@@ -1,0 +1,13 @@
+{
+  "base": "5664fde03cf5bf9334fd175becf820e4d3b22363",
+  "browser": "159.0.8154.110",
+  "checks": [
+    "duas reconstruções idênticas",
+    "diff restrito à imagem do evento da escada; posição, área de interação de 3 tiles, prioridade, passagem, script de saída, tiles, regiões e demais eventos iguais; configuração, MapInfos e Tilesets intactos",
+    "passagem igual: célula da escada bloqueia pelos três tiles de entrada; personagem no tile de entrada desenhado à frente da face, cabeça sobrepondo só 22 px da base do vão, como com o marcador anterior; âncora no tile do evento (quadro 144×144, face 144×96)",
+    "diálogo de saída aberto pelos três tiles; cancelar mantém mapa e sessão",
+    "entrada pelo debug, RAM e salvamento normal bloqueado preservados; confirmar a saída volta ao título sem transferência; armazenamento do navegador igual ao inicial",
+    "asset usado só pelo Map026; nenhum erro de página ou recurso ausente"
+  ],
+  "limits": "Automação não equivale à aprovação visual do responsável. Teste completo do piloto não repetido; testes manuais adiados."
+}
