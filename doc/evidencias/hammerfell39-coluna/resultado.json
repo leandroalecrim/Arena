@@ -1,0 +1,13 @@
+{
+  "base": "678a5fc2154240b0ceaaa147e98f90be2c8bd2b4",
+  "browser": "159.0.8154.110",
+  "checks": [
+    "duas reconstruções idênticas",
+    "diff restrito à imagem/nome do evento da coluna, ao campo asset e à sua etiqueta; tiles, regiões, colisão e demais placeholders iguais",
+    "base de um tile bloqueia pelos quatro lados; volta completa pelos oito tiles vizinhos com o teclado",
+    "personagem ao norte fica atrás e ao sul fica à frente; âncora no centro inferior da base; sem etiqueta",
+    "entrada pelo debug, RAM, salvamento normal bloqueado e saída preservados; armazenamento igual",
+    "asset usado só pelo Map026; nenhum erro de página ou recurso ausente"
+  ],
+  "limits": "Automação não equivale à aprovação visual do responsável. Teste completo do piloto não repetido."
+}
