@@ -114,7 +114,7 @@ const server=http.createServer((q,r)=>{const f=path.join(R,decodeURIComponent(ne
   // Water, props and placeholders.
   await place(...config.points[1].position,2);await frames(4);assert.equal(await p.evaluate(()=>ArenaDungeon.isSwimming()),true);await shot('04-salao-agua');
   for(const v of config.props){const at=v.origin;assert.equal(await p.evaluate(([x,y])=>$gamePlayer.canPass(x-1,y,6),at),v.collision!=='solid',v.id);}
-  const column=config.props.find(v=>v.resource==='NCOLUMN1.IMG');await place(column.origin[0]+2,column.origin[1],4);await shot('05-marcador-coluna');
+  const column=config.props.find(v=>v.resource==='NCOLUMN1.IMG');await place(column.origin[0]+2,column.origin[1],4);await shot('05-coluna');
   const brazier=config.props.find(v=>v.resource==='BRAZIER.DFA');await place(brazier.origin[0]+1,brazier.origin[1]+1,8);await shot('06-braseiro');
   const hatch=config.pending.floorHatch.cells[0];await place(3+(63-hatch[0])*3,3+hatch[1]*3,2);await shot('07-piso-alcapao-marcador');
   await place(...config.points[6].position,2);await shot('08-ala-nordeste');

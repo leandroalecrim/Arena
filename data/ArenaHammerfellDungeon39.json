@@ -787,7 +787,7 @@
    ],
    "resource": "NCOLUMN1.IMG",
    "collision": "solid",
-   "asset": null
+   "asset": "!$Arena_Hammerfell39_Column_V01"
   }
  ],
  "placeholders": [
@@ -806,10 +806,6 @@
   {
    "eventId": 138,
    "label": "RAÍZES"
-  },
-  {
-   "eventId": 140,
-   "label": "COLUNA"
   }
  ],
  "encounters": {

@@ -66,7 +66,7 @@ function build(){
  }
 
  // Static flats. Missing art gets a labelled marker in this technical area only.
- const FLATS={0x8001:{resource:'BRAZIER.DFA',file:'!$Arena_Fang_brazier_V02',solid:true,name:'Braseiro'},0x8006:{resource:'NCOLUMN1.IMG',label:'COLUNA',solid:true,name:'Coluna (arte pendente)'},0x8010:{resource:'ROOTS1.IMG',label:'RAÍZES',solid:false,name:'Raízes no teto (arte pendente)'},0x8011:{resource:'ROOTS2.IMG',label:'RAÍZES',solid:false,name:'Raízes no teto (arte pendente)'}};
+ const FLATS={0x8001:{resource:'BRAZIER.DFA',file:'!$Arena_Fang_brazier_V02',solid:true,name:'Braseiro'},0x8006:{resource:'NCOLUMN1.IMG',file:'!$Arena_Hammerfell39_Column_V01',solid:true,name:'Coluna'},0x8010:{resource:'ROOTS1.IMG',label:'RAÍZES',solid:false,name:'Raízes no teto (arte pendente)'},0x8011:{resource:'ROOTS2.IMG',label:'RAÍZES',solid:false,name:'Raízes no teto (arte pendente)'}};
  const props=[],placeholders=[];
  for(let oy=0;oy<H;oy++)for(let ox=0;ox<W;ox++){
   if(kind(ox,oy)!=='flat')continue;const f=FLATS[M[oy][ox]];if(!f)fail('objeto não previsto em '+[ox,oy]);
