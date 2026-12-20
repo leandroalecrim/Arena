@@ -1,0 +1,58 @@
+{
+ "resource": "NCOLUMN1.IMG",
+ "status": "amostra para avaliação; sem aprovação visual",
+ "scope": "somente Map026, objeto hammerfell39.prop.mif54.29",
+ "reference": {
+  "file": "GLOBAL.BSA/NCOLUMN1.IMG",
+  "sha256": "193617b6d9009eb4045f3ab9333e83f37f982483fb8330f7f0afef06e04eea00",
+  "size": [
+   56,
+   130
+  ],
+  "inf": "RD1.INF @FLATS ncolumn1.img F:1",
+  "role": "silhueta, proporções e musgo; nenhum pixel original usado ou distribuído"
+ },
+ "material": {
+  "file": "art/masters/pedra-piso-parede-v01.png",
+  "sha256": "c88c110a790421f8e4a8fcb4167b309aa0bcd5a2c0709cd5e03d6c3f020d3961",
+  "crop": [
+   515,
+   400,
+   785,
+   612
+  ],
+  "role": "superfície de pedra já integrada ao projeto"
+ },
+ "method": "Pintura procedural determinística deste script; sem geração por IA",
+ "master": {
+  "file": "art/masters/hammerfell39-column-v01/column-source.png",
+  "sha256": "74b1540ff7e44f816c05b4cb418aab12acb9e3f48a07b79446723696beeabdd5",
+  "size": [
+   368,
+   856
+  ]
+ },
+ "export": {
+  "file": "img/characters/!$Arena_Hammerfell39_Column_V01.png",
+  "sha256": "1fe52f5431632c09841d1cd2b860da3159f7a4b91674b756fcd95da58a5d3ef0",
+  "cell": [
+   64,
+   112
+  ],
+  "alphaBox": [
+   9,
+   3,
+   55,
+   110
+  ],
+  "identicalFrames": 12
+ },
+ "support": {
+  "tiles": [
+   1,
+   1
+  ],
+  "anchor": "centro inferior",
+  "bottomMargin": 2
+ }
+}
