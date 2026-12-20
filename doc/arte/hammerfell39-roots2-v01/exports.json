@@ -1,0 +1,49 @@
+{
+ "resource": "ROOTS2.IMG",
+ "status": "amostra para avaliação; sem aprovação visual",
+ "scope": "somente Map026, objetos hammerfell39.prop.mif55.1 e hammerfell39.prop.mif62.13",
+ "reference": {
+  "file": "GLOBAL.BSA/ROOTS2.IMG",
+  "sha256": "8611597955a5c96d06108d081d70f3d68d9e7f136cae0688c7b63ec437cd688f",
+  "size": [
+   36,
+   88
+  ],
+  "inf": "RD1.INF @FLATS roots2.img Y:-50 (sem F:1)",
+  "differenceFromROOTS1": "três raízes em vez de duas; as duas da esquerda se cruzam e fecham um laço, seguido de uma cauda única mais longa; a da direita é mais curta. 36×88 contra 34×76; mesma paleta média.",
+  "role": "forma e proporções; nenhum pixel original usado ou distribuído"
+ },
+ "method": "Pintura procedural determinística deste script; sem geração por IA; independente da proposta de ROOTS1",
+ "master": {
+  "file": "art/masters/hammerfell39-roots2-v01/roots2-source.png",
+  "sha256": "519813d9ad6ba3e82960b251606d9f832108eb7e36cb4896d81e2ac0e5fa15c1",
+  "size": [
+   240,
+   576
+  ]
+ },
+ "export": {
+  "file": "img/characters/!$Arena_Hammerfell39_Roots2_V01.png",
+  "sha256": "c3940a96655fa7a49240f053e6c0c36ae6fa1ba36fb8010c9e8cfb481bed2438",
+  "cell": [
+   48,
+   112
+  ],
+  "alphaBox": [
+   9,
+   3,
+   39,
+   75
+  ],
+  "identicalFrames": 12
+ },
+ "placement": {
+  "anchor": "centro inferior do tile de origem",
+  "visualSpanAboveFloor": [
+   37,
+   109
+  ],
+  "layer": "acima do personagem e passável, como o evento da base",
+  "transparency": "nenhuma nesta branch"
+ }
+}
