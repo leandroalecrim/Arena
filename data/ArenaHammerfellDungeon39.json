@@ -637,7 +637,7 @@
    ],
    "resource": "ROOTS2.IMG",
    "collision": "passable",
-   "asset": null
+   "asset": "!$Arena_Hammerfell39_Roots2_V01"
   },
   {
    "id": "hammerfell39.prop.mif59.4",
@@ -712,7 +712,7 @@
    ],
    "resource": "ROOTS2.IMG",
    "collision": "passable",
-   "asset": null
+   "asset": "!$Arena_Hammerfell39_Roots2_V01"
   },
   {
    "id": "hammerfell39.prop.mif49.14",
@@ -792,15 +792,7 @@
  ],
  "placeholders": [
   {
-   "eventId": 130,
-   "label": "RAÍZES"
-  },
-  {
    "eventId": 132,
-   "label": "RAÍZES"
-  },
-  {
-   "eventId": 135,
    "label": "RAÍZES"
   },
   {
