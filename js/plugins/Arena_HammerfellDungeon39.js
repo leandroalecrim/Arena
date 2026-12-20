@@ -78,6 +78,15 @@ var ArenaHammerfellDungeon39;
   b.fontSize=15;b.drawText(mark.label,2,3,68,17,'center');b.fontSize=12;b.drawText('sem arte',2,20,68,15,'center');
   s.anchor.set(0.5,1);this.addChild(s);
  };
+ // Ceiling objects stay above the player and turn translucent while the player stands under them.
+ var updateOther=Sprite_Character.prototype.updateOther;
+ Sprite_Character.prototype.updateOther=function(){
+  updateOther.apply(this,arguments);
+  if(!(this._character instanceof Game_Event)||!active())return;
+  if(this._dungeon39Overhead===undefined){var id=this._character.eventId(),p=c().props.filter(function(v){return v.eventId===id&&v.overhead;})[0];this._dungeon39Overhead=p?p.overhead:null;}
+  var o=this._dungeon39Overhead,t=o&&o.fadeTiles;
+  if(t&&$gamePlayer.x===t[0]&&$gamePlayer.y>=t[1]&&$gamePlayer.y<=t[2])this.opacity=Math.min(this.opacity,o.opacity);
+ };
  var createWindows=Scene_Map.prototype.createAllWindows;
  Scene_Map.prototype.createAllWindows=function(){
   createWindows.apply(this,arguments);if(!active())return;
