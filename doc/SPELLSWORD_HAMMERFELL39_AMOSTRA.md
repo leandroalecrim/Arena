@@ -1,6 +1,8 @@
 # Hammerfell · dungeon 39 — amostra visual do Spellsword
 
-21/12/2026. Branch `feature/opcional-hammerfell39-spellsword-amostra`, origem `5664fde03cf5bf9334fd175becf820e4d3b22363` (origin/develop). Entrega de **referências e uma amostra visual candidata**. Não há inimigo funcional, animação, cadastro, encontro ou regra nova. **Avaliação visual pendente do responsável**; testes manuais continuam adiados.
+21/12/2026. Branch `feature/opcional-hammerfell39-spellsword-amostra`, origem `5664fde03cf5bf9334fd175becf820e4d3b22363` (origin/develop). Entrega de **referências e uma amostra visual candidata**.
+
+> **v01 reprovada pelo responsável em 21/12/2026**: não atende a direção de arte. A identificação da família CHN permanece válida. Os arquivos da v01 ficam só como registro e **não podem servir de referência de estilo ou continuidade**. Próximo passo: [ficha-base e prompts da v02](arte/spellsword-v02/FICHA_BASE.md), sem geração ainda. Não há inimigo funcional, animação, cadastro, encontro ou regra nova. **Avaliação visual pendente do responsável**; testes manuais continuam adiados.
 
 ## Ocorrências no piloto
 
@@ -54,6 +56,18 @@ Os arquivos ficam fora de `img/` porque não estão aprovados nem integrados. Me
 - [Poses](arte/spellsword-v01/prancha-poses.png): 1:1 ao lado do jogador e do Warrior, 3× e 2× sobre fundo e piso existentes.
 
 São montagens de imagem, não execução do jogo. Nenhum mapa, encontro, plugin ou dado foi alterado. Reprodução: `python tools/draw-spellsword-sample.py` (usa só arquivos versionados). Registro de exportação: [exports.json](arte/spellsword-v01/exports.json).
+
+## Reprovação da v01 e correção proposta
+
+Pontos da [direção de arte](DIRECAO_DE_ARTE.md) descumpridos:
+
+1. Acabamento: exige pintura digital figurativa coerente com os assets de referência; a v01 é vetorial lisa, de leitura cartunesca, misturando linguagens entre categorias.
+2. Materiais: malha lê como tecido em 1:1; couro e botas sem desgaste; falta o tom antigo, austero e ameaçador.
+3. Luz e valores: sem volume pintado, valores achatados, silhueta menos legível que a do Warrior.
+4. Anatomia e pose: proporções rígidas, torso sem rotação, pega fraca; mapa frontal sem a câmera superior do Warrior.
+5. Processo: faltaram a ficha-base e o prompt com estilo fixo e três referências antes da produção; o desenho por código substituiu a geração pintada.
+
+Correção: [ficha-base e prompts da v02](arte/spellsword-v02/FICHA_BASE.md) no formato obrigatório. A geração pintada depende de um ambiente com gerador de imagem e de nova autorização.
 
 ## Pendências para animação e implementação
 

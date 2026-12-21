@@ -1,4 +1,5 @@
-"""Amostra visual candidata do Spellsword (família CHN masculina) para o piloto Hammerfell 39.
+"""REPROVADA em 21/12/2026 (não atende a direção de arte); mantida só para reprodução do registro.
+Amostra visual candidata do Spellsword (família CHN masculina) para o piloto Hammerfell 39.
 
 Desenho procedural autoral (sem pixels originais, sem gerador de imagem). Gera mestres e exportações em
 art/candidates/spellsword-v01/ e pranchas descartáveis em doc/arte/spellsword-v01/.
