@@ -1,0 +1,76 @@
+{
+  "base": "5664fde03cf5bf9334fd175becf820e4d3b22363",
+  "reviewBranch": "review/hammerfell39-visuais-combinados",
+  "mergeHead": "66c7aca413c251757b3cb928a7712d56316df6a3",
+  "sources": {
+    "opcional-hammerfell39-coluna": "3c5ea8cb154aa9d55369db51eb9f97316621fb8a",
+    "opcional-hammerfell39-roots1": "671baaaf4cb4e24221a8fac5b488fd4fd5281d75",
+    "opcional-hammerfell39-roots2": "66c2587be28fc682bc27d9a2b7748f1eceee8173",
+    "opcional-hammerfell39-piso-rfloorc2": "b388ec801423bcee75032284c90f2244dec5bc34",
+    "opcional-hammerfell39-saida-stairup": "d133ad1bd6c024b670f69b16891dc7dc46c33210"
+  },
+  "authorWorktrees": [
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-coluna/Arena",
+      "head": "3c5ea8cb154aa9d55369db51eb9f97316621fb8a",
+      "status": []
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-roots1/Arena",
+      "head": "671baaaf4cb4e24221a8fac5b488fd4fd5281d75",
+      "status": []
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-roots2/Arena",
+      "head": "66c2587be28fc682bc27d9a2b7748f1eceee8173",
+      "status": []
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-piso-rfloorc2/Arena",
+      "head": "b388ec801423bcee75032284c90f2244dec5bc34",
+      "status": []
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-saida-stairup/Arena",
+      "head": "d133ad1bd6c024b670f69b16891dc7dc46c33210",
+      "status": []
+    }
+  ],
+  "authorWorktreesAfter": "same HEAD and clean status; no writes",
+  "protectedRemoteRefs": {
+    "develop": "5664fde03cf5bf9334fd175becf820e4d3b22363",
+    "main": "b404c51d72e9ee4781d2e230a551a9d388aab70a"
+  },
+  "sourcesAreAncestorsOfReviewOnly": true,
+  "runtimeChangedFiles": [
+    "data/ArenaHammerfellDungeon39.json",
+    "data/Map026.json",
+    "data/Tilesets.json",
+    "img/characters/!$Arena_Hammerfell39_Column_V01.png",
+    "img/characters/!$Arena_Hammerfell39_Roots1_V01.png",
+    "img/characters/!$Arena_Hammerfell39_Roots2_V01.png",
+    "img/characters/!$Arena_Hammerfell39_StairUp_V01.png",
+    "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png",
+    "js/plugins/Arena_HammerfellDungeon39.js"
+  ],
+  "unchanged": [
+    "all campaign maps, data, assets and rules",
+    "js/plugins.js order/configuration",
+    "data/MapInfos.json",
+    "tileset records 0-17, including 7"
+  ],
+  "tilesetId": 18,
+  "technicalResults": [
+    "resultado.json",
+    "piloto/resultado.json"
+  ],
+  "notExecuted": [
+    "visual approval",
+    "DOS observation",
+    "personal or historical saves",
+    "whole campaign",
+    "Pages",
+    "develop/main promotion",
+    "tag/release"
+  ]
+}

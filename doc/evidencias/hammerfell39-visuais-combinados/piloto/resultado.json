@@ -1,0 +1,33 @@
+{
+  "base": "5664fde03cf5bf9334fd175becf820e4d3b22363",
+  "browser": "159.0.8154.110",
+  "checks": [
+    "duas reconstruções idênticas",
+    "runtime preexistente intacto; MapInfos.json, plugins.js e Tilesets.json só com entradas acrescentadas",
+    "2048 células MIF correspondem à grade 3×3; 1008 abertas; sem vínculo com campanha, mapa mundial ou descanso",
+    "campanha controlada atual: salvar e retomar slot isolado antes do piloto; adaptadores inativos fora dele",
+    "entrada pelo Debug Hub com teclado; salvamento normal bloqueado",
+    "ida e volta nativas: 9065/9072 tiles (diferença = 7 bases sólidas)",
+    "14 portas: bloqueio, abertura, travessia e fechamento pelos dois lados",
+    "RAM restaura posição, porta e inventário",
+    "contato e vitória de rato e goblin; derrota registrada só na sessão; quests iguais",
+    "RAM após vitória preserva derrotas e recibos de loot sem nova concessão",
+    "saída com cancelamento; armazenamento do navegador idêntico; sem erro de página ou recurso ausente",
+    "retomada da mesma campanha após sair: posição, identidade, recursos, inventário, quests e loot preservados; bytes persistentes iguais",
+    "reinício do piloto recria oito encontros e descarta RAM/ganhos; F5 descarta sessão; campanha retoma sem alteração",
+    "debug desabilitado: título só com comandos normais, nenhum acesso ao piloto; nenhum erro ou recurso ausente"
+  ],
+  "errors": [],
+  "missing": [],
+  "fixture": {
+    "kind": "Controlled current-format campaign fixture",
+    "historicalSave": false,
+    "personalSavesUsed": false
+  },
+  "isolation": {
+    "server": "127.0.0.1 ephemeral test port",
+    "browserContext": "disposable",
+    "persistentStorageBeforeAfterEqual": true
+  },
+  "limits": "Automação não equivale à avaliação visual, de navegação ou de balanceamento do responsável."
+}

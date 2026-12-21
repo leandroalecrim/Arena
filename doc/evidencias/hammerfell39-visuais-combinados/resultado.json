@@ -1,0 +1,54 @@
+{
+  "base": "5664fde03cf5bf9334fd175becf820e4d3b22363",
+  "browser": "159.0.8154.110",
+  "viewport": [
+    816,
+    624
+  ],
+  "checks": [
+    "duas reconstruções byte a byte estáveis de Map026, configuração, MapInfos e Tilesets",
+    "delta integral permitido: cinco objetos (coluna e quatro raízes), imagem STAIRUP e 279 overlays; todos os demais eventos, IDs, regiões, camadas 2–5, portas, água, encontros, geometria e recompensas iguais à base",
+    "tileset 18 antes livre, cópia do 7 com E próprio e nove flags 0; registros 0–17 preservados; um único hook ROOTS1, nenhum outro runtime ou asset de campanha alterado",
+    "cinco mestres e exportações idênticos às propostas; nenhuma arte gerada ou redesenhada",
+    "quatro raízes: sem etiquetas, quadro 48×112 e âncora preservados; passagem real por teclado nos dois eixos; opacidade 150 na faixa e 255 fora dela",
+    "coluna na posição original: base física de um tile bloqueia os quatro lados, âncora e quadro preservados; oclusão ao norte capturada e pendente de avaliação",
+    "hook compartilhado não aplica opacidade fora de sessão RAM (controle isolado do guard); ROOTS2 não duplica hooks",
+    "STAIRUP: quadro 144×144 ancorado; três tiles de interação, bloqueio da célula superior, diálogo e cancelamento por teclado preservados",
+    "guardar/carregar RAM, bloqueio de save normal e descarte ao título preservados; localStorage descartável intacto"
+  ],
+  "provenance": [
+    {
+      "source": "3c5ea8cb154aa9d55369db51eb9f97316621fb8a",
+      "master": "art/masters/hammerfell39-column-v01/column-source.png",
+      "asset": "img/characters/!$Arena_Hammerfell39_Column_V01.png",
+      "sha256": "1fe52f5431632c09841d1cd2b860da3159f7a4b91674b756fcd95da58a5d3ef0"
+    },
+    {
+      "source": "671baaaf4cb4e24221a8fac5b488fd4fd5281d75",
+      "master": "art/masters/hammerfell39-roots1-v01/roots1-source.png",
+      "asset": "img/characters/!$Arena_Hammerfell39_Roots1_V01.png",
+      "sha256": "3b7e8ec31456ec6233d6f8bdae59c97e87b388abde6adc53ff23cc0dfc452c8d"
+    },
+    {
+      "source": "66c2587be28fc682bc27d9a2b7748f1eceee8173",
+      "master": "art/masters/hammerfell39-roots2-v01/roots2-source.png",
+      "asset": "img/characters/!$Arena_Hammerfell39_Roots2_V01.png",
+      "sha256": "c3940a96655fa7a49240f053e6c0c36ae6fa1ba36fb8010c9e8cfb481bed2438"
+    },
+    {
+      "source": "b388ec801423bcee75032284c90f2244dec5bc34",
+      "master": "art/masters/hammerfell39-rfloorc2-v01/rfloorc2-source.png",
+      "asset": "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png",
+      "sha256": "d8c61ef2bb4007c6adcb29d941515d97278cb0dd7cbf4fd74c8d35701e4f9dc5"
+    },
+    {
+      "source": "d133ad1bd6c024b670f69b16891dc7dc46c33210",
+      "master": "art/masters/hammerfell39-stairup-v01/stairup-source.png",
+      "asset": "img/characters/!$Arena_Hammerfell39_StairUp_V01.png",
+      "sha256": "539b9b36e6f008cb2de1a9fde4473751a1575ac570025556a2543c197f935817"
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "limits": "Verificação focal controlada; posicionamento técnico e encontros afastados somente no perfil descartável. Não é aprovação visual, save histórico ou teste manual. Teste complementar do piloto registrado separadamente."
+}

@@ -1,5 +1,7 @@
 # Hammerfell · dungeon 39 — piloto opcional
 
+**Revisão combinada, somente nesta branch:** `review/hammerfell39-visuais-combinados`, base `origin/develop 5664fde03cf5bf9334fd175becf820e4d3b22363`. A matriz abaixo inclui as cinco propostas para avaliação conjunta. **Não foram promovidas a develop/main, publicadas no Pages ou aprovadas visualmente.** As seções de integração inicial e de autoria das amostras preservam o histórico de seus respectivos estados. Testes manuais continuam adiados.
+
 20/12/2026. Branch `feature/opcional-hammerfell-dungeon-39`, origem `60005bb50e265cf75553690e599da500e2b4b25c` (origin/develop). Conteúdo **opcional e isolado**: não é requisito do M02, não está na campanha, no mapa mundial ou na versão pública. Avaliação visual, de navegação e de balanceamento **pendente do responsável**.
 
 ## Seleção
@@ -68,12 +70,12 @@ Salvamento normal bloqueado durante toda a sessão. F5 ou sair descarta tudo.
 
 ## Manutenção e verificação
 
-- `node tools/build-hammerfell-dungeon39.cjs` gera Map026, ArenaHammerfellDungeon39.json e a entrada de MapInfos. Interrompe se o ID estiver ocupado, se um voxel não for previsto ou se alguma área ficar desconectada.
+- `node tools/build-hammerfell-dungeon39.cjs` gera Map026, ArenaHammerfellDungeon39.json, a entrada de MapInfos e, nesta revisão, o tileset 18 exclusivo. Interrompe se o ID estiver ocupado, se um voxel não for previsto ou se alguma área ficar desconectada. Tileset 7 permanece somente leitura.
 - `node tools/test-hammerfell-dungeon39.cjs` usa servidor próprio em porta efêmera e contexto Chrome descartável; não toca a porta canônica 8774. `ARENA_TEST_BASE` permite conferir a integração contra seu develop de origem; `ARENA_EVIDENCE_DIR` separa as evidências. [Resultado autoral](evidencias/hammerfell-dungeon39/resultado.json), preservado.
 
 ![Visão geral](evidencias/hammerfell-dungeon39/00-visao-geral.png)
 
-## Integração pelo Codex principal
+## Integração inicial pelo Codex principal — histórico
 
 | Reserva/arquivo compartilhado | Uso |
 | --- | --- |
@@ -97,24 +99,90 @@ Revisados os hooks: adaptadores de encontros só respondem pela área técnica n
 
 [Verificações da integração](evidencias/hammerfell-dungeon39-integracao/resultado.json), [auditoria de escopo](evidencias/hammerfell-dungeon39-integracao/auditoria.json) e [conferência dos insumos](evidencias/hammerfell-dungeon39-integracao/fontes.json). O teste foi ampliado com uma **fixture controlada de campanha no formato atual**, salva e retomada pelo menu antes/depois do piloto, F5/reentrada, RAM após vitórias e perfil com debug desabilitado. Não é save histórico nem pessoal. A primeira tentativa teve [falha de sincronização da automação](evidencias/hammerfell-dungeon39-integracao/falha-sincronizacao.json), corrigida aguardando o foco da lista; nenhum hook do jogo foi alterado para fazer o teste passar. A evidência autoral continua separada.
 
-**Estado:** integração técnica pelo Git Flow, exclusivamente para inspeção no debug. Não entrou na campanha, no mapa mundial ou nos requisitos do M02. Permanecem as seis ocorrências humanas sem assets, placeholders de coluna/raízes/piso, escada provisória, 23 candidatos de água sob parede e avaliações de fidelidade, navegação, visual e balanceamento. Nenhuma espécie foi substituída, passagem aberta por suposição, arte gerada ou recompensa nova acrescentada. Testes manuais adiados; sem Pages, tag/release ou aprovação de conclusão.
+**Estado na integração inicial:** integração técnica pelo Git Flow, exclusivamente para inspeção no debug. Não entrou na campanha, no mapa mundial ou nos requisitos do M02. Naquela revisão permaneciam as seis ocorrências humanas sem assets, placeholders de coluna/raízes/piso e escada provisória. Nesta branch de avaliação, as cinco propostas abaixo substituem esses marcadores visuais; os seis sorteios humanos sem assets, os 23 candidatos de água sob parede e as avaliações de fidelidade, navegação, visual e balanceamento continuam pendentes. Nenhuma espécie foi substituída, passagem aberta por suposição ou recompensa nova acrescentada.
 
-## Amostra da coluna
+## Amostra da coluna — escopo autoral
 
 Branch `feature/opcional-hammerfell39-coluna`, origem `678a5fc2154240b0ceaaa147e98f90be2c8bd2b4`. Substitui só a etiqueta da coluna em MIF (54,29), tile (30,90). As menções anteriores ao placeholder de coluna descrevem o estado na integração do piloto. [Referência, produção e limites](arte/hammerfell39-column-v01/README.md). Raízes, piso com alçapão, escada e inimigos humanos continuam pendentes.
 
-## Amostra das raízes ROOTS1
+## Amostra das raízes ROOTS1 — escopo autoral
 
 Branch `feature/opcional-hammerfell39-roots1`, origem `1e962062b0b6ee044592a932c15e7744d693493f`. Substitui só as etiquetas de MIF (2,10) e (15,27), tiles (186,33) e (147,84). Não inclui a amostra da coluna, que segue em branch própria. [Referência, produção e limites](arte/hammerfell39-roots1-v01/README.md).
 
-## Amostra das raízes ROOTS2
+## Amostra das raízes ROOTS2 — escopo autoral
 
 Branch `feature/opcional-hammerfell39-roots2`, origem `5664fde03cf5bf9334fd175becf820e4d3b22363`. Substitui só as etiquetas de MIF (55,1) e (62,13), tiles (27,6) e (6,42). Independente das amostras da coluna e de ROOTS1, que seguem em branches próprias. [Referência, produção e limites](arte/hammerfell39-roots2-v01/README.md).
 
-## Amostra do piso RFLOORC#2
+## Amostra do piso RFLOORC#2 — escopo autoral
 
 Branch `feature/opcional-hammerfell39-piso-rfloorc2`, origem `5664fde03cf5bf9334fd175becf820e4d3b22363`. Reserva o **tileset 18**, cópia do 7 com o slot E próprio, acrescentado como última linha de `data/Tilesets.json`; o Map026 passa a usá-lo. Independente das amostras da coluna, ROOTS1 e ROOTS2. [Referência, produção e limites](arte/hammerfell39-rfloorc2-v01/README.md).
 
-## Amostra da saída STAIRUP
+## Amostra da saída STAIRUP — escopo autoral
 
 Branch `feature/opcional-hammerfell39-saida-stairup`, origem `5664fde03cf5bf9334fd175becf820e4d3b22363`. Troca só a imagem do evento `Saída · escada` por `!$Arena_Hammerfell39_StairUp_V01`, que é uma folha própria. Não usa o tileset 18 da amostra RFLOORC#2 e é independente das amostras da coluna, ROOTS1 e ROOTS2. [Referência, produção e limites](arte/hammerfell39-stairup-v01/README.md).
+
+## Revisão técnica conjunta — branch de avaliação
+
+As cinco referências remotas foram conferidas antes da combinação; todas correspondiam aos commits solicitados. Worktrees autorais estavam limpas e foram preservadas. Somente esta branch de revisão recebe os cinco merges; **develop/main permanecem nas revisões anteriores**. A integração técnica inicial do piloto não significa aprovação das propostas visuais.
+
+[Auditoria de escopo e preservação](evidencias/hammerfell39-visuais-combinados/auditoria.json): SHAs completos, worktrees autorais, arquivos de runtime e referências protegidas. Remotos reconferidos ao concluir: develop `5664fde`, main `b404c51`, cinco fontes sem alteração.
+
+| Branch autoral | Commit incorporado | Ocorrências conferidas, MIF → MV base zero |
+| --- | --- | --- |
+| `feature/opcional-hammerfell39-coluna` | `3c5ea8c` | NCOLUMN1 (54,29) → (30,90) |
+| `feature/opcional-hammerfell39-roots1` | `671baaa` | ROOTS1 (2,10) → (186,33); (15,27) → (147,84) |
+| `feature/opcional-hammerfell39-roots2` | `66c2587` | ROOTS2 (55,1) → (27,6); (62,13) → (6,42) |
+| `feature/opcional-hammerfell39-piso-rfloorc2` | `b388ec8` | 31 células FLOR 8, incluindo (26,25), (58,11) e (7,26) |
+| `feature/opcional-hammerfell39-saida-stairup` | `d133ad1` | Escada (42,10); imagem/evento central (66,34), interação desde (65–67,35), chegada (66,36) |
+
+**Resolução dos conflitos:** o cadastro `FLATS` do gerador mantém coluna e ambos os tipos de raízes em uma única tabela. A sobreposição de ROOTS2 reutiliza os metadados `overhead` de ROOTS1 (mesmo X, Y−2 até Y; opacidade 150, retornando a 255 fora da faixa). Foi mantido **um único hook** de `Sprite_Character.updateOther`, ativo apenas no Map026 em sessão RAM e apenas para objetos com esses metadados. A tabela paralela de ROOTS2 deixou de ser necessária. Nenhum desenho foi alterado.
+
+Os conflitos em Map026 e na configuração foram resolvidos **pela reconstrução com o gerador combinado**, e não mesclando manualmente arrays do mapa. As linhas de cobertura e seções autorais deste documento foram reunidas sem descartar os cinco históricos. Os comentários sobre propostas separadas nas seções autorais descrevem aquele momento; a matriz e esta seção descrevem a revisão atual.
+
+**Reserva e arquivos compartilhados:** tileset **18** estava livre na base (registros 0–17). É cópia do 7 com o atlas RFLOORC#2 no slot E; os nove tiles de overlay têm flag 0, sem estrela, bloqueio ou dano. Cascalho na camada 0 e overlay na 1; camadas 2–5, regiões, água e colisões não mudaram. O registro 7 e todos os anteriores permanecem iguais. Só Map026 usa o 18. `data/MapInfos.json` e `js/plugins.js` permanecem iguais à base, sem entrada nova ou duplicação de plugin.
+
+O delta de runtime fica restrito a `data/Map026.json`, `data/ArenaHammerfellDungeon39.json`, `data/Tilesets.json`, ao hook no módulo `js/plugins/Arena_HammerfellDungeon39.js` e às cinco exportações de imagem do piloto. Compartilhados de autoria: `tools/build-hammerfell-dungeon39.cjs`, `tools/test-hammerfell-dungeon39.cjs` (compatibilidade de comparação e nome de captura das propostas) e este documento. Há ainda os cinco conjuntos autorais de mestre, exportador, referências, evidências e testes. Fontes originais e snapshot da composição não foram reextraídos ou modificados. Não houve observação nova em DOS.
+
+### Verificações desta combinação
+
+Chrome **159.0.8154.110**, Windows, contextos descartáveis, servidores próprios em portas efêmeras. Nenhum save pessoal ou armazenamento de outra origem foi lido. As fixtures de campanha são construídas **no formato atual**, não saves históricos reais. Vitórias representativas do teste existente são controladas por HP zero; não avaliam dificuldade ou balanceamento.
+
+- [Verificação conjunta das propostas](evidencias/hammerfell39-visuais-combinados/resultado.json): delta integral comparado à base, dois rebuilds byte a byte, cinco mestres/exportações idênticos aos commits autorais, ausência das etiquetas, colisão da coluna, quatro raízes passáveis nos dois eixos e transparência entrando/saindo da faixa. A inatividade do hook fora de RAM foi conferida por controle isolado do guard.
+- [Teste existente do piloto sobre o resultado combinado](evidencias/hammerfell39-visuais-combinados/piloto/resultado.json): 9.065/9.072 tiles alcançáveis, sete bases sólidas; nenhuma aresta transitável em sentido único; 14 portas abrindo/fechando pelos dois lados; água e objetos; contatos de rato/goblin; RAM antes/depois de vitória; bloqueio de saves normais; cancelamento/saída/F5/reentrada; descarte dos ganhos e retomada da campanha isolada com bytes persistentes iguais. Perfil com debug desabilitado não oferece o piloto. Sem erros de página ou recursos faltantes.
+- STAIRUP conserva os três tiles lógicos, diálogo, cancelamento e confirmação para o título. Não abre caminho para a campanha.
+
+Os cinco testes autorais de proposta isolada e suas evidências foram preservados. Não foram reapresentados como testes conjuntos: suas expectativas de diff pressupõem a ausência das outras propostas (ROOTS2 isolado esperava opacidade 255). O teste conjunto acrescenta o contrato combinado, sem enfraquecer os controles históricos. Não se repetiu toda a campanha nem a avaliação visual do responsável.
+
+Para reproduzir, na worktree da revisão, com Node/Playwright/Chrome disponíveis:
+
+```powershell
+$env:ARENA_PLAYWRIGHT = 'C:/Users/hplea/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright'
+node tools/test-hammerfell39-visual-review.cjs
+$env:ARENA_TEST_BASE = '5664fde03cf5bf9334fd175becf820e4d3b22363'
+$env:ARENA_EVIDENCE_DIR = 'doc/evidencias/hammerfell39-visuais-combinados/piloto'
+node tools/test-hammerfell-dungeon39.cjs
+```
+
+### Prévia local e roteiro para avaliação futura
+
+Worktree: `D:\RPG Maker MV\Projects\Arena-worktrees\hammerfell39-visuais-combinados`. Usar ali `tools\arena-local.cmd start`, abrir **http://127.0.0.1:8774/**; `status` identifica pasta/PID e `stop` encerra somente essa instância. Não substituir um serviço de outra worktree na mesma porta. Procedimento, no-store e distinção de origens em [EXECUCAO_LOCAL.md](EXECUCAO_LOCAL.md). O diagnóstico automatizado usa outras portas efêmeras explicitamente isoladas. Nenhuma publicação no Pages foi solicitada ou executada.
+
+1. Título → **Testes / Debug → Campanha e mapas → Hammerfell · dungeon 39 opcional (RAM)**. Na chegada, aproximar-se da escada; conferir o arco e a sobreposição na base. Enter abre o diálogo; Esc cancela e mantém a exploração.
+2. **Esc → Dungeon 39: pontos e RAM → Coluna, sudoeste**. A coluna está três tiles a oeste do ponto. Dar a volta pela base e observar o personagem ao norte e ao sul.
+3. Usar os pontos existentes e a [visão geral](evidencias/hammerfell39-visuais-combinados/piloto/00-visao-geral.png) para alcançar as raízes: **Canal oeste** para ROOTS2 em (27,6) e (6,42); **Ala nordeste** para ROOTS1 em (186,33); **Extremo sudeste** para ROOTS1 em (147,84). As coordenadas localizam os objetos, não indicam um trajeto em linha reta através das paredes. Passar embaixo e ao lado para comparar transparência e contato com paredes. Não foram acrescentados pontos técnicos.
+4. Inspecionar o piso: painel em (114,78), MIF (26,25), na região a leste de **Passagem corrediça, sul**; outro em (171,81), MIF (7,26), na região de **Extremo sudeste**. O exemplar com braseiro em (18,36), MIF (58,11), fica na região de **Canal oeste** e conserva sua base sólida. O painel não abre e não concede itens.
+5. Guardar em RAM, deslocar-se e carregar em RAM; sair pelo diálogo da escada ou pelo comando de retorno ao título. Nova entrada recria a sessão, sem ganhos anteriores. O menu normal de salvar permanece bloqueado.
+
+As coordenadas são referências de inspeção, não novos destinos na campanha ou no mapa mundial. Capturas em escala 816×624:
+
+![Escada e chegada](evidencias/hammerfell39-visuais-combinados/02-stairup.png)
+![Coluna, personagem ao norte](evidencias/hammerfell39-visuais-combinados/04-coluna-norte.png)
+![ROOTS1 translúcido](evidencias/hammerfell39-visuais-combinados/03-raiz-1-translucida.png)
+![ROOTS2 translúcido](evidencias/hammerfell39-visuais-combinados/03-raiz-2-translucida.png)
+![Piso do piloto](evidencias/hammerfell39-visuais-combinados/05-piso-1.png)
+
+### Decisões visuais ainda pendentes
+
+**Nenhuma das cinco propostas está aprovada.** Permanecem para orientação do responsável: coluna encobrindo o personagem ao norte; raízes com pouco contraste, apoio em teto invisível e contato com paredes; contraste do RFLOORC#2; contraste do arco STAIRUP e sobreposição na base da saída. São decisões visuais preservadas, sem variantes ou retoques nesta revisão. A única adaptação de combinação foi habilitar em ROOTS2 o mecanismo técnico já existente de ROOTS1.
+
+Permanecem também os seis sorteios humanos sem assets, as 23 paredes sobre água sem passagem comprovada e as avaliações de fidelidade, navegação e balanceamento. O piloto continua opcional, exclusivamente no debug e em RAM; não integra os requisitos de fechamento do M02. Sem merge em develop/main, Pages, tag ou release. Aguardar orientação antes de ampliar a aplicação.
