@@ -667,7 +667,15 @@
    ],
    "resource": "ROOTS1.IMG",
    "collision": "passable",
-   "asset": null
+   "asset": "!$Arena_Hammerfell39_Roots1_V01",
+   "overhead": {
+    "fadeTiles": [
+     186,
+     31,
+     33
+    ],
+    "opacity": 150
+   }
   },
   {
    "id": "hammerfell39.prop.mif17.12",
@@ -757,7 +765,15 @@
    ],
    "resource": "ROOTS1.IMG",
    "collision": "passable",
-   "asset": null
+   "asset": "!$Arena_Hammerfell39_Roots1_V01",
+   "overhead": {
+    "fadeTiles": [
+     147,
+     82,
+     84
+    ],
+    "opacity": 150
+   }
   },
   {
    "id": "hammerfell39.prop.mif58.28",
@@ -796,15 +812,7 @@
    "label": "RAÍZES"
   },
   {
-   "eventId": 132,
-   "label": "RAÍZES"
-  },
-  {
    "eventId": 135,
-   "label": "RAÍZES"
-  },
-  {
-   "eventId": 138,
    "label": "RAÍZES"
   }
  ],

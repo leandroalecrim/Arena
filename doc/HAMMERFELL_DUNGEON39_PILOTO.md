@@ -41,7 +41,8 @@ Reextrair só é necessário para atualizar o snapshot: `node tools/extract-hamm
 | 23 células de parede sobre água | Pendente de evidência | Possíveis passagens inferiores, mantidas sólidas. Nenhuma área depende delas. Coordenadas em `pending.coveredWater` |
 | Escada STAIRUP | Pendente de asset | Usa provisoriamente a escada de madeira de Fang Lair, que diverge do arco de pedra |
 | Coluna NCOLUMN1 (1) | Adaptado; amostra pendente de avaliação manual | [Coluna canelada V01](arte/hammerfell39-column-v01/README.md), só no Map026; posição e base sólida de um tile iguais às do piloto |
-| Raízes ROOTS1/2 (4) | Pendente de asset | Etiqueta "sem arte" no lugar exato; não bloqueiam |
+| Raízes ROOTS1 (2) | Adaptado; amostra pendente de avaliação manual | [Raízes pendentes V01](arte/hammerfell39-roots1-v01/README.md), só no Map026; passáveis, acima do personagem e translúcidas com ele embaixo |
+| Raízes ROOTS2 (2) | Pendente de asset | Etiqueta no lugar exato; não bloqueiam |
 | Piso com alçapão RFLOORC#2 (31 células) | Pendente de asset | Trecho de piso mais claro como marcador; desenho do alçapão ausente e sem função inferida |
 | Spellsword (5 sorteios) e Mage (1) | Pendente de asset | Não substituídos por outra criatura; posições guardadas em `sample.rolls` |
 | Tesouros | Não há fonte | Nenhum tesouro fixo nos dois blocos. Nada foi criado |
@@ -101,3 +102,7 @@ Revisados os hooks: adaptadores de encontros só respondem pela área técnica n
 ## Amostra da coluna
 
 Branch `feature/opcional-hammerfell39-coluna`, origem `678a5fc2154240b0ceaaa147e98f90be2c8bd2b4`. Substitui só a etiqueta da coluna em MIF (54,29), tile (30,90). As menções anteriores ao placeholder de coluna descrevem o estado na integração do piloto. [Referência, produção e limites](arte/hammerfell39-column-v01/README.md). Raízes, piso com alçapão, escada e inimigos humanos continuam pendentes.
+
+## Amostra das raízes ROOTS1
+
+Branch `feature/opcional-hammerfell39-roots1`, origem `1e962062b0b6ee044592a932c15e7744d693493f`. Substitui só as etiquetas de MIF (2,10) e (15,27), tiles (186,33) e (147,84). Não inclui a amostra da coluna, que segue em branch própria. [Referência, produção e limites](arte/hammerfell39-roots1-v01/README.md).

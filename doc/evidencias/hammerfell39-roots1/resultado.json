@@ -1,0 +1,13 @@
+{
+  "base": "1e962062b0b6ee044592a932c15e7744d693493f",
+  "browser": "159.0.8154.110",
+  "checks": [
+    "duas reconstruções idênticas",
+    "diff restrito às duas ocorrências ROOTS1: imagem, nome, asset, faixa de transparência e etiquetas; ROOTS2, coluna, tiles, regiões, passagem e prioridade iguais",
+    "duas ocorrências passáveis nos dois eixos com o teclado; acima do personagem, transparentes só com ele embaixo, opacas ao lado; âncora no tile de origem; sem etiqueta",
+    "ROOTS2 e coluna continuam com etiqueta",
+    "entrada pelo debug, RAM, salvamento normal bloqueado e saída preservados; armazenamento igual",
+    "asset usado só pelo Map026; nenhum erro de página ou recurso ausente"
+  ],
+  "limits": "Automação não equivale à aprovação visual do responsável. Teste completo do piloto não repetido."
+}

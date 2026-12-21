@@ -67,11 +67,12 @@ function build(){
 
  // Static flats. Missing art gets a labelled marker in this technical area only.
  const FLATS={0x8001:{resource:'BRAZIER.DFA',file:'!$Arena_Fang_brazier_V02',solid:true,name:'Braseiro'},0x8006:{resource:'NCOLUMN1.IMG',file:'!$Arena_Hammerfell39_Column_V01',solid:true,name:'Coluna'},0x8010:{resource:'ROOTS1.IMG',label:'RAÍZES',solid:false,name:'Raízes no teto (arte pendente)'},0x8011:{resource:'ROOTS2.IMG',label:'RAÍZES',solid:false,name:'Raízes no teto (arte pendente)'}};
+ FLATS[0x8010]={resource:'ROOTS1.IMG',file:'!$Arena_Hammerfell39_Roots1_V01',solid:false,name:'Raízes no teto',overhead:{rows:2,opacity:150}};
  const props=[],placeholders=[];
  for(let oy=0;oy<H;oy++)for(let ox=0;ox<W;ox++){
   if(kind(ox,oy)!=='flat')continue;const f=FLATS[M[oy][ox]];if(!f)fail('objeto não previsto em '+[ox,oy]);
   const at=center([ox,oy]),id='hammerfell39.prop.mif'+ox+'.'+oy,eventId=add(f.name,id,at,[page({image:image(f.file),through:!f.solid,priorityType:f.solid?1:2})]);
-  props.push({id,eventId,original:[ox,oy],origin:at,resource:f.resource,collision:f.solid?'solid':'passable',asset:f.file||null});
+  props.push({id,eventId,original:[ox,oy],origin:at,resource:f.resource,collision:f.solid?'solid':'passable',asset:f.file||null,...(f.overhead?{overhead:{fadeTiles:[at[0],at[1]-f.overhead.rows,at[1]],opacity:f.overhead.opacity}}:{})});
   if(f.label)placeholders.push({eventId,label:f.label});
  }
  const floorPlaceholders=[],coveredWater=[];

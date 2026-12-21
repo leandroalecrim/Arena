@@ -1,0 +1,48 @@
+{
+ "resource": "ROOTS1.IMG",
+ "status": "amostra para avaliação; sem aprovação visual",
+ "scope": "somente Map026, objetos hammerfell39.prop.mif2.10 e hammerfell39.prop.mif15.27",
+ "reference": {
+  "file": "GLOBAL.BSA/ROOTS1.IMG",
+  "sha256": "aa1fce569b8c4f511587d1e7e693a3117880fbfc2ab9a7c6219364877da657cc",
+  "size": [
+   34,
+   76
+  ],
+  "inf": "RD1.INF @FLATS roots1.img Y:-50 (sem F:1)",
+  "role": "duas raízes pendentes do teto com radículas; nenhum pixel original usado ou distribuído"
+ },
+ "method": "Pintura procedural determinística deste script; sem geração por IA",
+ "master": {
+  "file": "art/masters/hammerfell39-roots1-v01/roots1-source.png",
+  "sha256": "4b5ec454ab556f499d8b69e2b4c5cd154dc20ca12a57fc592f0f3d3ca552502e",
+  "size": [
+   224,
+   496
+  ]
+ },
+ "export": {
+  "file": "img/characters/!$Arena_Hammerfell39_Roots1_V01.png",
+  "sha256": "3b7e8ec31456ec6233d6f8bdae59c97e87b388abde6adc53ff23cc0dfc452c8d",
+  "cell": [
+   48,
+   112
+  ],
+  "alphaBox": [
+   10,
+   3,
+   38,
+   65
+  ],
+  "identicalFrames": 12
+ },
+ "placement": {
+  "anchor": "centro inferior do tile de origem",
+  "visualSpanAboveFloor": [
+   47,
+   109
+  ],
+  "layer": "acima do personagem, passável",
+  "scale": "0,82 px por pixel original, igual à coluna proposta"
+ }
+}
