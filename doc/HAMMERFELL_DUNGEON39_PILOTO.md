@@ -42,7 +42,7 @@ Reextrair só é necessário para atualizar o snapshot: `node tools/extract-hamm
 | Escada STAIRUP | Pendente de asset | Usa provisoriamente a escada de madeira de Fang Lair, que diverge do arco de pedra |
 | Coluna NCOLUMN1 (1) | Adaptado; amostra pendente de avaliação manual | [Coluna canelada V01](arte/hammerfell39-column-v01/README.md), só no Map026; posição e base sólida de um tile iguais às do piloto |
 | Raízes ROOTS1 (2) | Adaptado; amostra pendente de avaliação manual | [Raízes pendentes V01](arte/hammerfell39-roots1-v01/README.md), só no Map026; passáveis, acima do personagem e translúcidas com ele embaixo |
-| Raízes ROOTS2 (2) | Pendente de asset | Etiqueta no lugar exato; não bloqueiam |
+| Raízes ROOTS2 (2) | Adaptado; amostra pendente de avaliação manual | [Raízes pendentes ROOTS2 V01](arte/hammerfell39-roots2-v01/README.md), só no Map026; substitui estas duas etiquetas da linha anterior |
 | Piso com alçapão RFLOORC#2 (31 células) | Pendente de asset | Trecho de piso mais claro como marcador; desenho do alçapão ausente e sem função inferida |
 | Spellsword (5 sorteios) e Mage (1) | Pendente de asset | Não substituídos por outra criatura; posições guardadas em `sample.rolls` |
 | Tesouros | Não há fonte | Nenhum tesouro fixo nos dois blocos. Nada foi criado |
@@ -106,3 +106,7 @@ Branch `feature/opcional-hammerfell39-coluna`, origem `678a5fc2154240b0ceaaa147e
 ## Amostra das raízes ROOTS1
 
 Branch `feature/opcional-hammerfell39-roots1`, origem `1e962062b0b6ee044592a932c15e7744d693493f`. Substitui só as etiquetas de MIF (2,10) e (15,27), tiles (186,33) e (147,84). Não inclui a amostra da coluna, que segue em branch própria. [Referência, produção e limites](arte/hammerfell39-roots1-v01/README.md).
+
+## Amostra das raízes ROOTS2
+
+Branch `feature/opcional-hammerfell39-roots2`, origem `5664fde03cf5bf9334fd175becf820e4d3b22363`. Substitui só as etiquetas de MIF (55,1) e (62,13), tiles (27,6) e (6,42). Independente das amostras da coluna e de ROOTS1, que seguem em branches próprias. [Referência, produção e limites](arte/hammerfell39-roots2-v01/README.md).

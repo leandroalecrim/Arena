@@ -4,6 +4,7 @@ const fs=require('node:fs'),path=require('node:path'),R=path.resolve(__dirname,'
 const read=f=>JSON.parse(fs.readFileSync(path.join(R,f),'utf8')),copy=v=>JSON.parse(JSON.stringify(v)),fail=m=>{throw Error('Dungeon 39: '+m);};
 const MAP=26,TILESET=7,AREA='optional.hammerfell39',MAP_NAME='Hammerfell — dungeon 39 (piloto RAM)',MARGIN=2;
 const REGION={solid:1,floor:4,water:5,door:6};
+// Flats with a proposed asset, kept apart from the base table: ROOTS2 hangs from the ceiling (RD1.INF Y:-50).
 const ENEMY={1:{enemyId:1,troopId:1,name:'Rato'},2:{enemyId:2,troopId:2,name:'Goblin'}};
 // Encounter id = RD1.INF ITEM - 31: creatures 1-23, human classes 24-41.
 const ORIGINAL_NAMES=['','Rat','Goblin','Lizard Man','Wolf','Snow Wolf','Orc','Skeleton','Minotaur','Spider','Ghoul','Hell Hound','Ghost','Zombie','Troll','Wraith','Homonculus','Ice Golem','Stone Golem','Iron Golem','Fire Daemon','Medusa','Vampire','Lich',...['Mage','Spellsword','Battlemage','Sorcerer','Healer','Nightblade','Bard','Burglar','Rogue','Acrobat','Thief','Assassin','Monk','Archer','Ranger','Barbarian','Warrior','Knight'].map(v=>v+' (humano)')];
@@ -66,8 +67,13 @@ function build(){
  }
 
  // Static flats. Missing art gets a labelled marker in this technical area only.
- const FLATS={0x8001:{resource:'BRAZIER.DFA',file:'!$Arena_Fang_brazier_V02',solid:true,name:'Braseiro'},0x8006:{resource:'NCOLUMN1.IMG',file:'!$Arena_Hammerfell39_Column_V01',solid:true,name:'Coluna'},0x8010:{resource:'ROOTS1.IMG',label:'RAÍZES',solid:false,name:'Raízes no teto (arte pendente)'},0x8011:{resource:'ROOTS2.IMG',label:'RAÍZES',solid:false,name:'Raízes no teto (arte pendente)'}};
- FLATS[0x8010]={resource:'ROOTS1.IMG',file:'!$Arena_Hammerfell39_Roots1_V01',solid:false,name:'Raízes no teto',overhead:{rows:2,opacity:150}};
+ // One registry for all flat assets; ROOTS1/2 share the session-only opacity hook.
+ const FLATS={
+  0x8001:{resource:'BRAZIER.DFA',file:'!$Arena_Fang_brazier_V02',solid:true,name:'Braseiro'},
+  0x8006:{resource:'NCOLUMN1.IMG',file:'!$Arena_Hammerfell39_Column_V01',solid:true,name:'Coluna'},
+  0x8010:{resource:'ROOTS1.IMG',file:'!$Arena_Hammerfell39_Roots1_V01',solid:false,name:'Raízes no teto',overhead:{rows:2,opacity:150}},
+  0x8011:{resource:'ROOTS2.IMG',file:'!$Arena_Hammerfell39_Roots2_V01',solid:false,name:'Raízes no teto',overhead:{rows:2,opacity:150}}
+ };
  const props=[],placeholders=[];
  for(let oy=0;oy<H;oy++)for(let ox=0;ox<W;ox++){
   if(kind(ox,oy)!=='flat')continue;const f=FLATS[M[oy][ox]];if(!f)fail('objeto não previsto em '+[ox,oy]);
