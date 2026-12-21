@@ -44,7 +44,7 @@ function build(){
  // Entrance/exit: the only LEVELUP voxel of this single-level dungeon.
  const[sx,sy]=center(s.stair.original);
  if(region(sx,sy+2)!==REGION.floor)fail('escada sem acesso ao sul');
- add('Saída · escada','hammerfell39.exit',[sx,sy+1],[page({image:image('!$Arena_Fang_ExitFace_V01'),list:script('ArenaHammerfellDungeon39.exit();')})]);
+ add('Saída · escada','hammerfell39.exit',[sx,sy+1],[page({image:image('!$Arena_Hammerfell39_StairUp_V01'),list:script('ArenaHammerfellDungeon39.exit();')})]);
  for(const dx of[-1,1])add('Saída · área de interação','hammerfell39.exit',[sx+dx,sy+1],[page({image:image(),list:script('ArenaHammerfellDungeon39.exit();')})]);
 
  // Doors: nine native parts, fixed collider section, no locks in the source.

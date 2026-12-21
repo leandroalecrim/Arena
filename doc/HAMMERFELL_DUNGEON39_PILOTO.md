@@ -39,10 +39,10 @@ Reextrair só é necessário para atualizar o snapshot: `node tools/extract-hamm
 | Portas corrediças | Adaptado | Fechadas mostram a alvenaria; abertas liberam o vão. Sem quadros de deslizamento. A junção com a parede ao norte fica perceptível |
 | Encontros | Adaptado | Amostra finita, descrita abaixo |
 | 23 células de parede sobre água | Pendente de evidência | Possíveis passagens inferiores, mantidas sólidas. Nenhuma área depende delas. Coordenadas em `pending.coveredWater` |
-| Escada STAIRUP | Pendente de asset | Usa provisoriamente a escada de madeira de Fang Lair, que diverge do arco de pedra |
+| Escada STAIRUP | Adaptado; amostra pendente de avaliação manual | [Arco de pedra V01](arte/hammerfell39-stairup-v01/README.md) na face 3×2 da célula da escada; evento, área e diálogo de saída inalterados |
 | Coluna NCOLUMN1 (1) | Adaptado; amostra pendente de avaliação manual | [Coluna canelada V01](arte/hammerfell39-column-v01/README.md), só no Map026; posição e base sólida de um tile iguais às do piloto |
 | Raízes ROOTS1 (2) | Adaptado; amostra pendente de avaliação manual | [Raízes pendentes V01](arte/hammerfell39-roots1-v01/README.md), só no Map026; passáveis, acima do personagem e translúcidas com ele embaixo |
-| Raízes ROOTS2 (2) | Adaptado; amostra pendente de avaliação manual | [Raízes pendentes ROOTS2 V01](arte/hammerfell39-roots2-v01/README.md), só no Map026; substitui estas duas etiquetas da linha anterior |
+| Raízes ROOTS2 (2) | Adaptado; amostra pendente de avaliação manual | [Raízes pendentes ROOTS2 V01](arte/hammerfell39-roots2-v01/README.md), só no Map026; passáveis e com transparência compartilhada de ROOTS1 |
 | Piso RFLOORC#2 (31 células) | Adaptado; amostra pendente de avaliação manual | [Painel V01](arte/hammerfell39-rfloorc2-v01/README.md) na camada 1 sobre o cascalho, tileset próprio 18; só textura, sem função |
 | Spellsword (5 sorteios) e Mage (1) | Pendente de asset | Não substituídos por outra criatura; posições guardadas em `sample.rolls` |
 | Tesouros | Não há fonte | Nenhum tesouro fixo nos dois blocos. Nada foi criado |
@@ -114,3 +114,7 @@ Branch `feature/opcional-hammerfell39-roots2`, origem `5664fde03cf5bf9334fd175be
 ## Amostra do piso RFLOORC#2
 
 Branch `feature/opcional-hammerfell39-piso-rfloorc2`, origem `5664fde03cf5bf9334fd175becf820e4d3b22363`. Reserva o **tileset 18**, cópia do 7 com o slot E próprio, acrescentado como última linha de `data/Tilesets.json`; o Map026 passa a usá-lo. Independente das amostras da coluna, ROOTS1 e ROOTS2. [Referência, produção e limites](arte/hammerfell39-rfloorc2-v01/README.md).
+
+## Amostra da saída STAIRUP
+
+Branch `feature/opcional-hammerfell39-saida-stairup`, origem `5664fde03cf5bf9334fd175becf820e4d3b22363`. Troca só a imagem do evento `Saída · escada` por `!$Arena_Hammerfell39_StairUp_V01`, que é uma folha própria. Não usa o tileset 18 da amostra RFLOORC#2 e é independente das amostras da coluna, ROOTS1 e ROOTS2. [Referência, produção e limites](arte/hammerfell39-stairup-v01/README.md).
