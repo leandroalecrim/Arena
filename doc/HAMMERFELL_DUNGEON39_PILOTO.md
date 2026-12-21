@@ -40,7 +40,8 @@ Reextrair só é necessário para atualizar o snapshot: `node tools/extract-hamm
 | Encontros | Adaptado | Amostra finita, descrita abaixo |
 | 23 células de parede sobre água | Pendente de evidência | Possíveis passagens inferiores, mantidas sólidas. Nenhuma área depende delas. Coordenadas em `pending.coveredWater` |
 | Escada STAIRUP | Pendente de asset | Usa provisoriamente a escada de madeira de Fang Lair, que diverge do arco de pedra |
-| Coluna NCOLUMN1 (1) e raízes ROOTS1/2 (4) | Pendente de asset | Etiqueta "sem arte" no lugar exato; coluna bloqueia, raízes não |
+| Coluna NCOLUMN1 (1) | Adaptado; amostra pendente de avaliação manual | [Coluna canelada V01](arte/hammerfell39-column-v01/README.md), só no Map026; posição e base sólida de um tile iguais às do piloto |
+| Raízes ROOTS1/2 (4) | Pendente de asset | Etiqueta "sem arte" no lugar exato; não bloqueiam |
 | Piso com alçapão RFLOORC#2 (31 células) | Pendente de asset | Trecho de piso mais claro como marcador; desenho do alçapão ausente e sem função inferida |
 | Spellsword (5 sorteios) e Mage (1) | Pendente de asset | Não substituídos por outra criatura; posições guardadas em `sample.rolls` |
 | Tesouros | Não há fonte | Nenhum tesouro fixo nos dois blocos. Nada foi criado |
@@ -96,3 +97,7 @@ Revisados os hooks: adaptadores de encontros só respondem pela área técnica n
 [Verificações da integração](evidencias/hammerfell-dungeon39-integracao/resultado.json), [auditoria de escopo](evidencias/hammerfell-dungeon39-integracao/auditoria.json) e [conferência dos insumos](evidencias/hammerfell-dungeon39-integracao/fontes.json). O teste foi ampliado com uma **fixture controlada de campanha no formato atual**, salva e retomada pelo menu antes/depois do piloto, F5/reentrada, RAM após vitórias e perfil com debug desabilitado. Não é save histórico nem pessoal. A primeira tentativa teve [falha de sincronização da automação](evidencias/hammerfell-dungeon39-integracao/falha-sincronizacao.json), corrigida aguardando o foco da lista; nenhum hook do jogo foi alterado para fazer o teste passar. A evidência autoral continua separada.
 
 **Estado:** integração técnica pelo Git Flow, exclusivamente para inspeção no debug. Não entrou na campanha, no mapa mundial ou nos requisitos do M02. Permanecem as seis ocorrências humanas sem assets, placeholders de coluna/raízes/piso, escada provisória, 23 candidatos de água sob parede e avaliações de fidelidade, navegação, visual e balanceamento. Nenhuma espécie foi substituída, passagem aberta por suposição, arte gerada ou recompensa nova acrescentada. Testes manuais adiados; sem Pages, tag/release ou aprovação de conclusão.
+
+## Amostra da coluna
+
+Branch `feature/opcional-hammerfell39-coluna`, origem `678a5fc2154240b0ceaaa147e98f90be2c8bd2b4`. Substitui só a etiqueta da coluna em MIF (54,29), tile (30,90). As menções anteriores ao placeholder de coluna descrevem o estado na integração do piloto. [Referência, produção e limites](arte/hammerfell39-column-v01/README.md). Raízes, piso com alçapão, escada e inimigos humanos continuam pendentes.

@@ -1,0 +1,67 @@
+// Focused check of the NCOLUMN1 sample: data diff, two rebuilds, before/after captures, walk around the base.
+// Own ephemeral server and disposable browser contexts; never touches port 8774.
+const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),cp=require('node:child_process'),assert=require('node:assert/strict');
+const {chromium}=require(process.env.ARENA_PLAYWRIGHT||'playwright');
+const R=path.resolve(__dirname,'..'),OUT=process.env.ARENA_EVIDENCE_DIR||path.join(R,'doc/evidencias/hammerfell39-coluna'),BASE=process.env.ARENA_TEST_BASE||'678a5fc2154240b0ceaaa147e98f90be2c8bd2b4';
+const ASSET='!$Arena_Hammerfell39_Column_V01',DATA=['data/Map026.json','data/ArenaHammerfellDungeon39.json','data/MapInfos.json'],checks=[];
+const raw=f=>fs.readFileSync(path.join(R,f)),text=f=>raw(f).toString().replace(/\r/g,''),old=f=>cp.execFileSync('git',['show',BASE+':'+f],{cwd:R,maxBuffer:60e6}),copy=v=>JSON.parse(JSON.stringify(v));
+fs.mkdirSync(OUT,{recursive:true});
+
+const frozen=DATA.map(text);for(let i=0;i<2;i++){cp.execFileSync(process.execPath,['tools/build-hammerfell-dungeon39.cjs'],{cwd:R});DATA.forEach((f,k)=>assert.equal(text(f),frozen[k],f));}
+checks.push('duas reconstruções idênticas');
+const map=JSON.parse(raw(DATA[0])),config=JSON.parse(raw(DATA[1])),column=config.props.find(p=>p.resource==='NCOLUMN1.IMG'),[cx,cy]=column.origin;
+{const m=JSON.parse(old(DATA[0])),c=JSON.parse(old(DATA[1])),e=m.events[column.eventId];
+ assert.equal(e.pages[0].image.characterName,'');e.pages[0].image.characterName=ASSET;e.name='Coluna';assert.deepEqual(map,m);
+ c.props.find(p=>p.resource==='NCOLUMN1.IMG').asset=ASSET;c.placeholders=c.placeholders.filter(p=>p.eventId!==column.eventId);assert.deepEqual(config,c);
+ assert.deepEqual(config.placeholders.map(p=>p.label),['RAÍZES','RAÍZES','RAÍZES','RAÍZES']);assert.equal(text(DATA[2]),old(DATA[2]).toString().replace(/\r/g,''));
+ const p=map.events[column.eventId].pages[0];assert.ok(!p.through&&p.priorityType===1);}
+checks.push('diff restrito à imagem/nome do evento da coluna, ao campo asset e à sua etiqueta; tiles, regiões, colisão e demais placeholders iguais');
+
+const types={'.html':'text/html','.js':'text/javascript','.json':'application/json','.css':'text/css'};
+const serve=before=>new Promise(ok=>{const s=http.createServer((q,r)=>{const n=decodeURIComponent(new URL(q.url,'http://x').pathname).replace(/^\//,'')||'index.html',f=path.join(R,n);
+ if(!f.startsWith(R)||!fs.existsSync(f)||fs.statSync(f).isDirectory()){r.writeHead(404);return r.end();}
+ r.writeHead(200,{'Content-Type':types[path.extname(f)]||'application/octet-stream'});r.end(before&&DATA.includes(n)?old(n):fs.readFileSync(f));}).listen(0,'127.0.0.1',()=>ok(s));});
+const VIEWS=[['leste',2,0,4],['sul',0,1,8],['norte',0,-1,2],['oeste',-1,0,6]];
+async function run(browser,before){
+ const server=await serve(before),context=await browser.newContext({viewport:{width:816,height:624}}),p=await context.newPage(),errors=[],missing=[];p.setDefaultTimeout(30000);
+ p.on('pageerror',e=>errors.push(e.message));p.on('response',r=>{if(r.status()>=400&&!r.url().includes('__arena_dev')&&!r.url().endsWith('favicon.ico'))missing.push(r.url());});
+ const title=()=>p.waitForFunction(()=>window.SceneManager&&SceneManager._scene instanceof Scene_Title&&SceneManager._scene._commandWindow&&SceneManager._scene._commandWindow.isOpenAndActive());
+ const ready=()=>p.waitForFunction(()=>SceneManager._scene instanceof Scene_Map&&SceneManager._sceneStarted&&$gameMap.mapId()===26&&!$gamePlayer.isTransferring()&&$gamePlayer.canMove()&&ImageManager.isReady());
+ const frames=k=>p.evaluate(k=>new Promise((ok,no)=>{let left=k,last=Graphics.frameCount;(function f(){if(SceneManager._stopped)return no(Error('jogo parado'));if(Graphics.frameCount!==last){last=Graphics.frameCount;left--;}left>0?requestAnimationFrame(f):ok();})();}),k);
+ const key=async k=>{await p.keyboard.down(k);await frames(4);await p.keyboard.up(k);await frames(3);};
+ const storage=()=>p.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+ const place=async(x,y,d)=>{await p.evaluate(([x,y,d])=>{$gamePlayer.locate(x,y);$gamePlayer.setDirection(d);},[x,y,d]);await frames(6);};
+ const pos=()=>p.evaluate(()=>[$gamePlayer.x,$gamePlayer.y]);
+ try{
+  await p.goto('http://127.0.0.1:'+server.address().port+'/');await title();const stored=await storage();
+  await p.evaluate(()=>SceneManager._scene._commandWindow.selectSymbol('arenaDebugHub'));await key('Enter');
+  await p.waitForFunction(()=>SceneManager._scene._entries&&SceneManager._scene._categories&&SceneManager._scene._active);await frames(20);
+  await p.evaluate(()=>{const s=SceneManager._scene;s._categories.select(2);s.changeCategory();s.focusEntries();s._entries.select(s._entries._list.findIndex(e=>e.symbol==='arenaHammerfellDungeon39'));});
+  await p.waitForFunction(()=>SceneManager._scene._entries.isOpenAndActive()&&!SceneManager._scene._awaitNeutral);await key('Enter');await ready();
+  // Sample enemies stay still only so that contact does not interrupt this visual check.
+  await p.evaluate(()=>{$gameMap.events().forEach(e=>{if(/^ArenaEncounter/.test(e.event().note))e.setPosition(0,0);});});
+  for(const[n,dx,dy,d]of VIEWS){await place(cx+dx,cy+dy,d);await p.locator('#GameCanvas').first().screenshot({path:path.join(OUT,(before?'antes':'depois')+'-'+n+'.png')}).catch(async()=>p.screenshot({path:path.join(OUT,(before?'antes':'depois')+'-'+n+'.png')}));}
+  if(before)return;
+  // Blocked from the four sides, then one full loop around the base with real keys.
+  const arrow={2:'ArrowDown',4:'ArrowLeft',6:'ArrowRight',8:'ArrowUp'},step=async d=>{await key(arrow[d]);await p.waitForFunction(()=>!$gamePlayer.isMoving());await frames(2);};
+  for(const[dx,dy,d]of[[1,0,4],[-1,0,6],[0,1,8],[0,-1,2]]){await place(cx+dx,cy+dy,d);await step(d);assert.deepEqual(await pos(),[cx+dx,cy+dy]);}
+  await place(cx+1,cy+1,4);const loop=[];for(const d of[4,4,8,8,6,6,2,2]){await step(d);loop.push(await pos());}
+  assert.deepEqual(loop,[[cx,cy+1],[cx-1,cy+1],[cx-1,cy],[cx-1,cy-1],[cx,cy-1],[cx+1,cy-1],[cx+1,cy],[cx+1,cy+1]]);
+  checks.push('base de um tile bloqueia pelos quatro lados; volta completa pelos oito tiles vizinhos com o teclado');
+  const z=await p.evaluate(([id,x,y])=>{const s=SceneManager._scene._spriteset._characterSprites.find(v=>v._character===$gameMap.event(id)),q=SceneManager._scene._spriteset._characterSprites.find(v=>v._character===$gamePlayer),r=[];
+   for(const dy of[-1,1]){$gamePlayer.locate(x,y+dy);SceneManager._scene._spriteset.updateTilemap();q.update();s.update();r.push(Math.sign((q.z-s.z)||(q.y-s.y)));}return{order:r,frame:[s._frame.width,s._frame.height],children:s.children.length,foot:[s.x-$gameMap.event(id).screenX(),s.y-$gameMap.event(id).screenY()]};},[column.eventId,cx,cy]);
+  assert.deepEqual(z,{order:[-1,1],frame:[64,112],children:0,foot:[0,0]});
+  checks.push('personagem ao norte fica atrás e ao sul fica à frente; âncora no centro inferior da base; sem etiqueta');
+  assert.equal(await p.evaluate(()=>ArenaHammerfellDungeon39.store()&&ArenaHammerfellDungeon39.load()),true);await ready();assert.equal(await p.evaluate(id=>$gameMap.event(id).characterName(),column.eventId),ASSET);
+  assert.equal(await p.evaluate(()=>ArenaContinuation.labActive()&&!$gameSystem.isSaveEnabled()&&!DataManager.saveGame(1)&&!StorageManager.save(1,'x')),true);
+  await p.evaluate(()=>ArenaHammerfellDungeon39.leave());await title();assert.equal(await p.evaluate(()=>ArenaContinuation.labActive()),false);assert.equal(await storage(),stored);
+  checks.push('entrada pelo debug, RAM, salvamento normal bloqueado e saída preservados; armazenamento igual');
+ }finally{assert.deepEqual([errors,missing],[[],[]]);await context.close();server.close();}
+}
+(async()=>{
+ const refs=cp.execFileSync('git',['grep','-l','--untracked',ASSET.slice(2),'--','data','js'],{cwd:R,encoding:'utf8'}).trim().split('\n').sort();assert.deepEqual(refs,['data/ArenaHammerfellDungeon39.json','data/Map026.json']);
+ const browser=await chromium.launch({channel:'chrome',headless:true});
+ try{await Promise.all([run(browser,true),run(browser,false)]);checks.push('asset usado só pelo Map026; nenhum erro de página ou recurso ausente');
+  fs.writeFileSync(path.join(OUT,'resultado.json'),JSON.stringify({base:BASE,browser:browser.version(),checks,limits:'Automação não equivale à aprovação visual do responsável. Teste completo do piloto não repetido.'},null,2)+'\n');console.log(checks.join('\n'));
+ }finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exit(1);});
