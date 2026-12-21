@@ -11,10 +11,11 @@ const frozen=FILES.map(raw);for(let i=0;i<2;i++){cp.execFileSync(process.execPat
 checks.push('duas reconstruções idênticas');
 
 // Shared records: only additions after the recorded origin commit.
-const infos=read('data/MapInfos.json'),infos0=old('data/MapInfos.json');assert.deepEqual(infos.slice(0,infos0.length),infos0);
-const list=s=>JSON.parse(s.slice(s.indexOf('['),s.lastIndexOf(']')+1));assert.deepEqual(list(raw('js/plugins.js').toString()).filter(p=>p.name!=='Arena_HammerfellDungeon39'),list(git('show',BASE+':js/plugins.js')));
-const changed=git('diff','--name-only',BASE).trim().split('\n').filter(Boolean);assert.deepEqual(changed.filter(f=>/^(data|js|img|audio|fonts|index)/.test(f)&&!/Map026|HammerfellDungeon39/.test(f)).sort(),['data/MapInfos.json','js/plugins.js']);
-checks.push('runtime preexistente intacto; somente MapInfos.json e plugins.js receberam uma entrada cada');
+const config0=read('data/ArenaHammerfellDungeon39.json'),infos=read('data/MapInfos.json'),infos0=old('data/MapInfos.json');assert.deepEqual(infos.slice(0,infos0.length),infos0);
+const list=s=>JSON.parse(s.slice(s.indexOf('['),s.lastIndexOf(']')+1));assert.deepEqual(list(raw('js/plugins.js').toString()).filter(p=>p.name!=='Arena_HammerfellDungeon39'),list(git('show',BASE+':js/plugins.js')).filter(p=>p.name!=='Arena_HammerfellDungeon39'));
+const changed=git('diff','--name-only',BASE).trim().split('\n').filter(Boolean);assert.deepEqual(changed.filter(f=>/^(data|js|img|audio|fonts|index)/.test(f)&&!/Map026|Hammerfell(Dungeon)?39/.test(f)).sort(),['data/MapInfos.json','data/Tilesets.json','js/plugins.js'].filter(f=>changed.includes(f)));
+const sets=read('data/Tilesets.json'),sets0=old('data/Tilesets.json');assert.deepEqual(sets.slice(0,sets0.length),sets0);assert.ok(sets.length===sets0.length||sets.length===sets0.length+1&&sets.at(-1).id===config0.tilesetId);
+checks.push('runtime preexistente intacto; MapInfos.json, plugins.js e Tilesets.json só com entradas acrescentadas');
 
 // Cell-by-cell comparison, written independently from the generator.
 const s=read('doc/mapas/HAMMERFELL_DUNGEON39_SOURCE.json'),map=read('data/Map026.json'),config=read('data/ArenaHammerfellDungeon39.json'),n=map.width*map.height;

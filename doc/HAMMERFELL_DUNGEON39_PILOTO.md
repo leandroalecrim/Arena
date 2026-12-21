@@ -43,7 +43,7 @@ Reextrair só é necessário para atualizar o snapshot: `node tools/extract-hamm
 | Coluna NCOLUMN1 (1) | Adaptado; amostra pendente de avaliação manual | [Coluna canelada V01](arte/hammerfell39-column-v01/README.md), só no Map026; posição e base sólida de um tile iguais às do piloto |
 | Raízes ROOTS1 (2) | Adaptado; amostra pendente de avaliação manual | [Raízes pendentes V01](arte/hammerfell39-roots1-v01/README.md), só no Map026; passáveis, acima do personagem e translúcidas com ele embaixo |
 | Raízes ROOTS2 (2) | Adaptado; amostra pendente de avaliação manual | [Raízes pendentes ROOTS2 V01](arte/hammerfell39-roots2-v01/README.md), só no Map026; substitui estas duas etiquetas da linha anterior |
-| Piso com alçapão RFLOORC#2 (31 células) | Pendente de asset | Trecho de piso mais claro como marcador; desenho do alçapão ausente e sem função inferida |
+| Piso RFLOORC#2 (31 células) | Adaptado; amostra pendente de avaliação manual | [Painel V01](arte/hammerfell39-rfloorc2-v01/README.md) na camada 1 sobre o cascalho, tileset próprio 18; só textura, sem função |
 | Spellsword (5 sorteios) e Mage (1) | Pendente de asset | Não substituídos por outra criatura; posições guardadas em `sample.rolls` |
 | Tesouros | Não há fonte | Nenhum tesouro fixo nos dois blocos. Nada foi criado |
 | Descanso | Não há fonte | Nenhuma plataforma elevada na planta. Nada foi cadastrado |
@@ -110,3 +110,7 @@ Branch `feature/opcional-hammerfell39-roots1`, origem `1e962062b0b6ee044592a932c
 ## Amostra das raízes ROOTS2
 
 Branch `feature/opcional-hammerfell39-roots2`, origem `5664fde03cf5bf9334fd175becf820e4d3b22363`. Substitui só as etiquetas de MIF (55,1) e (62,13), tiles (27,6) e (6,42). Independente das amostras da coluna e de ROOTS1, que seguem em branches próprias. [Referência, produção e limites](arte/hammerfell39-roots2-v01/README.md).
+
+## Amostra do piso RFLOORC#2
+
+Branch `feature/opcional-hammerfell39-piso-rfloorc2`, origem `5664fde03cf5bf9334fd175becf820e4d3b22363`. Reserva o **tileset 18**, cópia do 7 com o slot E próprio, acrescentado como última linha de `data/Tilesets.json`; o Map026 passa a usá-lo. Independente das amostras da coluna, ROOTS1 e ROOTS2. [Referência, produção e limites](arte/hammerfell39-rfloorc2-v01/README.md).

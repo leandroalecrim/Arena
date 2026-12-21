@@ -1,0 +1,12 @@
+{
+  "base": "5664fde03cf5bf9334fd175becf820e4d3b22363",
+  "browser": "159.0.8154.110",
+  "checks": [
+    "duas reconstruções idênticas",
+    "diff restrito às 279 tiles das 31 células: cascalho na camada 0 e painel na camada 1; regiões, eventos e demais camadas iguais; tileset 18 = cópia do 7 com o slot E; registros anteriores de Tilesets.json intactos",
+    "células do painel atravessadas com o teclado nos dois eixos; nenhuma interação, queda ou transferência",
+    "entrada pelo debug, RAM, salvamento normal bloqueado e saída preservados; armazenamento igual",
+    "imagem usada só pelo tileset 18, e o tileset 18 só pelo Map026; nenhum erro de página ou recurso ausente"
+  ],
+  "limits": "Automação não equivale à aprovação visual do responsável. Teste completo do piloto não repetido."
+}

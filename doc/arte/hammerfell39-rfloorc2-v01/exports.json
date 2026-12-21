@@ -1,0 +1,36 @@
+{
+ "resource": "RFLOORC.SET#2",
+ "status": "amostra para avaliação; sem aprovação visual",
+ "scope": "somente Map026, 31 células FLOR 8",
+ "reference": {
+  "file": "GLOBAL.BSA/RFLOORC.SET, quadro 2 (bytes 8192–12287)",
+  "sha256": "2a397a4f1f7cf4f91e494168ad2d11ef6cc74a69d1f7360c6697cee7977f2cc9",
+  "inf": "RD1.INF @FLOORS *BOXCAP 2 rfloorc.set #3 (índice de piso 8)",
+  "content": "piso áspero com painel quadrado de moldura de ferro, tábuas avermelhadas, crânio com chifres em relevo e ferrolho com argola na borda sul",
+  "function": "nenhuma declarada: textura de piso, sem TRIG/LOCK nas células; não implementada",
+  "role": "forma e proporções; nenhum pixel original usado ou distribuído"
+ },
+ "method": "Pintura procedural determinística deste script; sem geração por IA",
+ "master": {
+  "file": "art/masters/hammerfell39-rfloorc2-v01/rfloorc2-source.png",
+  "sha256": "793286debff8447d20fcc3c11435099c538ce8ba72dc8154274fb8b76a5b9a1e",
+  "size": [
+   1152,
+   1152
+  ]
+ },
+ "export": {
+  "file": "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png",
+  "sha256": "d8c61ef2bb4007c6adcb29d941515d97278cb0dd7cbf4fd74c8d35701e4f9dc5",
+  "tiles": "E, ids 768+8×linha+coluna (3×3)",
+  "layer": 1,
+  "flags": 0,
+  "alphaBox": [
+   25,
+   27,
+   115,
+   121
+  ]
+ },
+ "placement": "sobreposição na camada 1 sobre o cascalho existente; espelhada em X como a planta"
+}

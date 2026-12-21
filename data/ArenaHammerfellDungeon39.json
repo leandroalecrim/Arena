@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "mapId": 26,
- "tilesetId": 7,
+ "tilesetId": 18,
  "areaId": "optional.hammerfell39",
  "title": "Hammerfell · dungeon 39",
  "entry": {
@@ -1408,7 +1408,9 @@
      21,
      30
     ]
-   ]
+   ],
+   "asset": "Arena_Hammerfell39_RFloorC2_V01",
+   "status": "amostra visual; nenhuma função original declarada ou implementada"
   },
   "coveredWater": {
    "note": "Parede MAP1 sobre FLOR aquático; passagem não comprovada, mantida sólida.",

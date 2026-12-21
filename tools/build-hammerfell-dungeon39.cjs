@@ -4,7 +4,8 @@ const fs=require('node:fs'),path=require('node:path'),R=path.resolve(__dirname,'
 const read=f=>JSON.parse(fs.readFileSync(path.join(R,f),'utf8')),copy=v=>JSON.parse(JSON.stringify(v)),fail=m=>{throw Error('Dungeon 39: '+m);};
 const MAP=26,TILESET=7,AREA='optional.hammerfell39',MAP_NAME='Hammerfell — dungeon 39 (piloto RAM)',MARGIN=2;
 const REGION={solid:1,floor:4,water:5,door:6};
-// Flats with a proposed asset, kept apart from the base table: ROOTS2 hangs from the ceiling (RD1.INF Y:-50).
+// Pilot-only tileset: a copy of tileset 7 plus the RFLOORC#2 panel overlay in slot E (tiles 768+8*row+col).
+const PILOT_TILESET=18,PILOT_TILESET_NAME='Hammerfell — dungeon 39 (piloto RAM)',HATCH_IMAGE='Arena_Hammerfell39_RFloorC2_V01',HATCH=768;
 const ENEMY={1:{enemyId:1,troopId:1,name:'Rato'},2:{enemyId:2,troopId:2,name:'Goblin'}};
 // Encounter id = RD1.INF ITEM - 31: creatures 1-23, human classes 24-41.
 const ORIGINAL_NAMES=['','Rat','Goblin','Lizard Man','Wolf','Snow Wolf','Orc','Skeleton','Minotaur','Spider','Ghoul','Hell Hound','Ghost','Zombie','Troll','Wraith','Homonculus','Ice Golem','Stone Golem','Iron Golem','Fire Daemon','Medusa','Vampire','Lich',...['Mage','Spellsword','Battlemage','Sorcerer','Healer','Nightblade','Bard','Burglar','Rogue','Acrobat','Thief','Assassin','Monk','Archer','Ranger','Barbarian','Warrior','Knight'].map(v=>v+' (humano)')];
@@ -31,7 +32,7 @@ function build(){
  for(let y=0;y<h;y++)for(let x=0;x<w;x++){
   if(solidAt(x,y)){put(0,x,y,masonry(x,y,y+3<h&&!solidAt(x,y+3)));put(5,x,y,REGION.solid);continue;}
   const[ox,oy]=cellAt(x,y),k=kind(ox,oy);
-  put(0,x,y,k==='water'?2048:floorTile(x,y,F[oy][ox]===8?PLACEHOLDER_FLOOR:GRAVEL));
+  put(0,x,y,k==='water'?2048:floorTile(x,y,GRAVEL));if(F[oy][ox]===8)put(1,x,y,HATCH+8*((y-MARGIN)%3)+(x-MARGIN)%3);
   put(5,x,y,k==='water'?REGION.water:k==='door'?REGION.door:REGION.floor);
  }
  const events=[null],pageBase=copy(read('data/Map013.json').events[600].pages[0]);
@@ -102,16 +103,23 @@ function build(){
  for(let i=0;i<queue.length;i++)for(const d of[1,-1,w,-w]){const q=queue[i]+d;if(!seen.has(q)&&data[5*n+q]!==REGION.solid&&!blocked.has(q)){seen.add(q);queue.push(q);}}
  const openTiles=data.slice(5*n).filter(v=>v!==REGION.solid).length;if(seen.size+blocked.size!==openTiles)fail('áreas desconectadas: '+(openTiles-blocked.size-seen.size)+' tiles');
 
- const map={...copy(donorMap),width:w,height:h,data,events,tilesetId:TILESET,displayName:'',note:'Piloto opcional; somente sessão RAM. Gerado por tools/build-hammerfell-dungeon39.cjs.'};
- const config={schemaVersion:1,mapId:MAP,tilesetId:TILESET,areaId:AREA,title:'Hammerfell · dungeon 39',entry,points,source:{snapshot:'doc/mapas/HAMMERFELL_DUNGEON39_SOURCE.json',seed:s.seed,blocks:s.level.blockNames},
+ const map={...copy(donorMap),width:w,height:h,data,events,tilesetId:PILOT_TILESET,displayName:'',note:'Piloto opcional; somente sessão RAM. Gerado por tools/build-hammerfell-dungeon39.cjs.'};
+ const config={schemaVersion:1,mapId:MAP,tilesetId:PILOT_TILESET,areaId:AREA,title:'Hammerfell · dungeon 39',entry,points,source:{snapshot:'doc/mapas/HAMMERFELL_DUNGEON39_SOURCE.json',seed:s.seed,blocks:s.level.blockNames},
   coordinates:{original:'MIF base zero',formula:'x=3+3*(63-originalX), y=3+3*originalY'},doors,doorAnimationFrames:24,swimming:{enabled:true,regionId:REGION.water,autotileKind:0,depth:32,offsetY:8},props,placeholders,
   encounters:{schemaVersion:1,mapId:MAP,areaId:AREA,completionQuestId:'optional.hammerfell39.none',mapVisuals,entries},sample,treasures:[],restPoints:[],
-  pending:{floorHatch:{resource:'RFLOORC.SET#2',cells:floorPlaceholders},coveredWater:{note:'Parede MAP1 sobre FLOR aquático; passagem não comprovada, mantida sólida.',cells:coveredWater}},
+  pending:{floorHatch:{resource:'RFLOORC.SET#2',cells:floorPlaceholders,asset:HATCH_IMAGE,status:'amostra visual; nenhuma função original declarada ou implementada'},coveredWater:{note:'Parede MAP1 sobre FLOR aquático; passagem não comprovada, mantida sólida.',cells:coveredWater}},
   coverage:{openCells:M.flatMap((r,y)=>r.map((_,x)=>kind(x,y))).filter(k=>k!=='solid').length,openTiles,doors:doors.length,props:props.length,encounters:entries.length,sampleRolls:sample.rolls.length}};
  const infos=read('data/MapInfos.json');if(infos[MAP]&&infos[MAP].name!==MAP_NAME)fail('Map026 ocupado');
  while(infos.length<MAP)infos.push(null);
  infos[MAP]={id:MAP,name:MAP_NAME,expanded:true,order:MAP,parentId:0,scrollX:0,scrollY:0};
  const write=(f,text)=>fs.writeFileSync(path.join(R,f),text+'\n');
+ // One appended Tilesets.json line, written textually: the other records keep their bytes.
+ const tsText=fs.readFileSync(path.join(R,'data/Tilesets.json'),'utf8'),eol=tsText.includes('\r\n')?'\r\n':'\n',lines=tsText.replace(/\r?\n$/,'').split(/\r?\n/);
+ if(tilesets[PILOT_TILESET]&&tilesets[PILOT_TILESET].name!==PILOT_TILESET_NAME)fail('tileset '+PILOT_TILESET+' ocupado');
+ const own={...copy(set),id:PILOT_TILESET,name:PILOT_TILESET_NAME,note:'Cópia do tileset 7 só para o Map026; E: sobreposição RFLOORC#2. Gerado por tools/build-hammerfell-dungeon39.cjs.'};
+ if(own.tilesetNames[8])fail('slot E do tileset 7 ocupado');own.tilesetNames[8]=HATCH_IMAGE;for(let r=0;r<3;r++)for(let c=0;c<3;c++)own.flags[HATCH+8*r+c]=0;
+ const ownLine=JSON.stringify(own);if(tilesets[PILOT_TILESET])lines[PILOT_TILESET+1]=ownLine+(lines[PILOT_TILESET+1].endsWith(',')?',':'');else{if(tilesets.length!==PILOT_TILESET)fail('Tilesets.json não termina em '+(PILOT_TILESET-1));lines[lines.length-2]+=',';lines.splice(lines.length-1,0,ownLine);}
+ if(lines[PILOT_TILESET+1].replace(/,$/,'')!==ownLine)fail('linha do tileset fora de lugar');fs.writeFileSync(path.join(R,'data/Tilesets.json'),lines.join(eol)+eol);
  write('data/Map026.json',JSON.stringify(map));write('data/ArenaHammerfellDungeon39.json',JSON.stringify(config,null,1));write('data/MapInfos.json','[\n'+infos.map(v=>JSON.stringify(v)).join(',\n')+'\n]');
  console.log('Map026 '+w+'×'+h+': '+JSON.stringify(config.coverage));return config;
 }
