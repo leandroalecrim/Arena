@@ -1,0 +1,66 @@
+# Hammerfell · dungeon 39 — amostra visual do Spellsword
+
+21/12/2026. Branch `feature/opcional-hammerfell39-spellsword-amostra`, origem `5664fde03cf5bf9334fd175becf820e4d3b22363` (origin/develop). Entrega de **referências e uma amostra visual candidata**. Não há inimigo funcional, animação, cadastro, encontro ou regra nova. **Avaliação visual pendente do responsável**; testes manuais continuam adiados.
+
+## Ocorrências no piloto
+
+`data/ArenaHammerfellDungeon39.json`, `sample.rolls` 1, 3, 4, 5 e 6: id 25, "Spellsword (humano)", nível 2, um indivíduo cada, estado "pendente de asset". Nada foi alterado no arquivo, nas posições ou na contagem. O Mage (rolagem 8) ficou fora desta entrega.
+
+## Identificação da família visual
+
+| Ponto | Situação | Fonte |
+| --- | --- | --- |
+| Spellsword é a classe 1 de 18 | Confirmado | ACD.EXE `0x3E462` (lista de classes) |
+| Armadura permitida: valor 1 = couro e malha, sem placas | Confirmado | ACD.EXE `0x36404`; UESP Arena:Classes p.3 e p.15 ("Best Armor: Chain") |
+| Famílias de sprite humanas: `plt chn ltr una mag mnk bar` | Confirmado | ACD.EXE `0x4239A`, modelos `0@XXXwlk/att/bow.cfa` em `0x423B6` |
+| Spellsword usa a família **CHN** (cota de malha) | Interpretação técnica sólida | Regra do OpenTESArena (`getHumanEnemyProperties`, commit db340fc): placas → PLT, malha → CHN, couro → LTR. A mesma regra dá PLT ao Warrior, como já documentado em [WARRIOR_M03](WARRIOR_M03.md). Sem observação de um Spellsword no DOS |
+| CHN é compartilhada | Confirmado pela mesma regra | Spellsword, Sorcerer, Healer, Bard, Rogue, Archer e Barbarian. O Barbarian possui arquivos BAR próprios que a regra não alcança: divergência registrada, não resolvida |
+| Raça | Não atribuída | UESP Arena:Monsters p.26: inimigos humanos podem ter qualquer raça e aparecem sempre como humanos de pele clara, em qualquer província. Aparecer em Hammerfell não faz dele Redguard |
+
+Detalhes, hashes e valores por classe: [sources.json](arte/spellsword-v01/sources.json). Extrações decodificadas ficaram fora do repositório.
+
+### Classe, identidade visual, equipamento e combate
+
+- **Classe:** Spellsword, mago-guerreiro do original. Nada de atributos, magias, resistências ou loot foi configurado.
+- **Identidade visual (0CHN, masculina):** pele clara, cabelo loiro curto, sem elmo; cota de malha no tronco, braços e pernas; braçadeiras e cinto de couro bordô; botas escuras com joelheiras; mãos nuas. Sem escudo, capa, insígnia ou uniforme regional.
+- **Variante feminina (1CHN):** existe e é diferente (cabelo longo, ombreiras vermelhas, saia longa de malha). Não foi desenhada.
+- **Equipamento:** a arma é uma sobreposição separada. Para não placas existem 01SWORD, 01AXE e 01MACE, e não há escudo fora da família PLT. Qual sobreposição cada inimigo usa não foi verificado.
+- **Combate:** fora desta entrega.
+
+## Reaproveitamento
+
+Nenhum asset ativo representa um humano de cota de malha. Warrior v01 é PLT (placas, elmo, escudo), os NPCs de Rihad/Winterhold têm identidade regional e os sprites do jogador dependem da raça escolhida. Por isso foi produzida uma amostra nova.
+
+## Amostra produzida
+
+Um único personagem, 0CHN masculino, em dois contextos:
+
+| Contexto | Arquivo | Contrato |
+| --- | --- | --- |
+| Combate lateral, espera, voltado à esquerda | `art/candidates/spellsword-v01/Arena_Combat_spellsword_idle_v01.png` | 192×160, apoio y=152, altura ocupada 90 px (Warrior 88, jogador 87) |
+| Mapa ortogonal, parado, voltado ao sul | `art/candidates/spellsword-v01/$Arena_spellsword_south_v01.png` | 64×80, apoio y=76, altura ocupada 53 px (Warrior 52, jogador 52) |
+| Mestres | `battle-master-8x.png`, `map-master-12x.png` na mesma pasta | Supersample 8× e 12×, fundo transparente |
+
+Os arquivos ficam fora de `img/` porque não estão aprovados nem integrados. Mesmo personagem, roupa, equipamento e proporções nos dois contextos; luz superior esquerda; transparência real, sem piso embutido.
+
+**Interpretações artísticas:** escolha do gênero masculino entre as duas variantes; espada reta da sobreposição genérica 01SWORD (não deduzida do nome da classe); rosto, paleta dark fantasy, câmera de três quartos e pose de guarda; vista frontal ao sul no mapa.
+
+**Processo:** desenho procedural autoral em `tools/draw-spellsword-sample.py` (formas, sombreamento e textura de malha calculados), sem copiar pixels originais e **sem gerador de imagem**, que não estava disponível neste ambiente. O acabamento é mais simples e mais liso que o dos inimigos pintados (Warrior, Orc). Se a identificação for aprovada mas o acabamento não, a mesma ficha pode orientar uma geração pintada.
+
+## Pranchas descartáveis (escala real)
+
+- [Combate 1:1](arte/spellsword-v01/prancha-combate-1x1.png): cópia da captura `12-combate-goblin.png`, goblin coberto por piso vizinho e janela de mensagem recortada; Spellsword na posição e linha de apoio do inimigo, jogador inalterado.
+- [Mapa 1:1](arte/spellsword-v01/prancha-mapa-1x1.png): cópia da captura `11-encontro-goblin.png`, goblins cobertos; Spellsword dois tiles à direita do jogador.
+- [Poses](arte/spellsword-v01/prancha-poses.png): 1:1 ao lado do jogador e do Warrior, 3× e 2× sobre fundo e piso existentes.
+
+São montagens de imagem, não execução do jogo. Nenhum mapa, encontro, plugin ou dado foi alterado. Reprodução: `python tools/draw-spellsword-sample.py` (usa só arquivos versionados). Registro de exportação: [exports.json](arte/spellsword-v01/exports.json).
+
+## Pendências para animação e implementação
+
+1. Aprovação visual da identidade e do acabamento (ou pedido de versão pintada).
+2. Decidir se a variante feminina 1CHN entra e como o gênero é sorteado.
+3. Confirmar qual sobreposição de arma o original usa para humanos não PLT.
+4. Combate: ataque, conjuração, dano e derrota; a folha do Warrior (4 fases por estado, 768×640) é o contrato mais próximo.
+5. Mapa: quatro direções com três passadas cada (contrato 64×80 do Warrior).
+6. Cadastro em Enemies/Troops, parâmetros, magias, resistência e loot, só em entrega atribuída.
+7. Conferir no jogo, com patrulha e encontro reais, antes de qualquer aprovação.

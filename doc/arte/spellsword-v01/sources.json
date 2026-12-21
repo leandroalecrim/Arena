@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-21",
+  "method": "Leitura somente de consulta: GLOBAL.BSA e PAL.COL da instalação local, ACD.EXE já descompactado em tmp/warrior (ignorado). Decodificação CFA com o mesmo procedimento das entregas Warrior/Winterhold. Pixels originais ficaram fora do repositório. Nenhuma observação nova de partida em DOS.",
+  "pilot": {
+    "file": "data/ArenaHammerfellDungeon39.json",
+    "sampleRolls": [
+      1,
+      3,
+      4,
+      5,
+      6
+    ],
+    "creatureId": 25,
+    "name": "Spellsword (humano)",
+    "level": 2,
+    "count": 1,
+    "status": "pendente de asset, inalterado"
+  },
+  "identification": {
+    "classIndex": 1,
+    "classNames": "ACD.EXE 0x3E462: Mage, Spellsword, Battlemage, ... Knight (18 classes, Spellsword = índice 1)",
+    "allowedArmors": {
+      "offset": "0x36404",
+      "values": {
+        "Mage": 3,
+        "Spellsword": 1,
+        "Battlemage": 2,
+        "Sorceror": 1,
+        "Healer": 1,
+        "Nightblade": 2,
+        "Bard": 1,
+        "Burglar": 2,
+        "Rogue": 1,
+        "Acrobat": 2,
+        "Thief": 2,
+        "Assassin": 2,
+        "Monk": 3,
+        "Archer": 1,
+        "Ranger": 0,
+        "Barbarian": 1,
+        "Warrior": 0,
+        "Knight": 0
+      },
+      "meaning": "0 couro+malha+placas, 1 couro+malha, 2 couro, 3 nenhuma (CharacterClassLibrary do OpenTESArena; UESP Arena:Classes, coluna Best Armor: Spellsword = Chain)"
+    },
+    "humanFilenameTypes": {
+      "offset": "0x4239A",
+      "values": [
+        "",
+        "chn",
+        "ltr",
+        "una",
+        "mag",
+        "mnk",
+        "bar"
+      ],
+      "templates": "0x423B6: 0@XXXwlk.cfa, 0@XXXatt.cfa, 0@XXXbow.cfa; 0/1 = gênero, @ = direção 1–5"
+    },
+    "rule": "OpenTESArena ArenaAnimUtils::getHumanEnemyProperties (commit db340fcd27dd): placas → plt; senão malha → chn; senão couro → ltr; senão conjurador → mag; Monk → mnk; Barbarian → bar; senão una. Spellsword → chn.",
+    "familyByClass": {
+      "Mage": "mag",
+      "Spellsword": "chn",
+      "Battlemage": "ltr",
+      "Sorceror": "chn",
+      "Healer": "chn",
+      "Nightblade": "ltr",
+      "Bard": "chn",
+      "Burglar": "ltr",
+      "Rogue": "chn",
+      "Acrobat": "ltr",
+      "Thief": "ltr",
+      "Assassin": "ltr",
+      "Monk": "mnk",
+      "Archer": "chn",
+      "Ranger": "plt",
+      "Barbarian": "chn",
+      "Warrior": "plt",
+      "Knight": "plt"
+    },
+    "sharedFamilyCHN": [
+      "Spellsword",
+      "Sorceror",
+      "Healer",
+      "Bard",
+      "Rogue",
+      "Archer",
+      "Barbarian"
+    ],
+    "certainty": "Índice da classe, valor de armadura e lista de famílias lidos no executável. A regra que converte armadura em família vem da reimplementação, conferida pelo caso já documentado do Warrior (placas → PLT); não houve observação no DOS de um Spellsword."
+  },
+  "visualFacts": {
+    "male_0CHN": "Humano de pele clara, cabelo loiro curto, sem elmo; cota de malha cobrindo tronco, braços e pernas; braçadeiras e cinto de couro bordô; botas escuras com joelheiras; mãos nuas; sem escudo, capa ou insígnia",
+    "female_1CHN": "Variante feminina distinta: cabelo loiro longo, ombreiras vermelhas, saia longa de malha com barra dourada. Não usada nesta amostra",
+    "weapon": "A arma é sobreposição separada (01SWORD/01AXE/01MACE para não placas; não há escudo fora da família PLT). Qual sobreposição cada inimigo usa não foi verificado",
+    "race": "UESP Arena:Monsters PDF26: humanos inimigos podem ter qualquer classe ou raça e aparecem sempre como humanos de pele clara, em qualquer província. Nenhuma raça foi atribuída"
+  },
+  "interpretation": [
+    "Gênero masculino escolhido entre as duas variantes existentes",
+    "Espada reta de 01SWORD como arma, por ser sobreposição genérica compatível; não é dedução do nome da classe",
+    "Tratamento dark fantasy, paleta, rosto, câmera lateral de três quartos e pose de espera",
+    "Pose de mapa frontal ao sul segundo o padrão dos personagens de mapa do projeto"
+  ],
+  "files": {
+    "GLOBAL.BSA": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+    "PAL.COL": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a",
+    "ACD.EXE unpacked (tmp/warrior/exe-unpacked.bin)": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca"
+  },
+  "cfa": {
+    "01CHNWLK.CFA": {
+      "bytes": 12581,
+      "sha256": "7ce06ef7473e6364ab3e5916fbebbc668a93c887fc7c30f1c712c8d0d00311e6",
+      "size": [
+        40,
+        102
+      ],
+      "frames": 6
+    },
+    "02CHNWLK.CFA": {
+      "bytes": 11378,
+      "sha256": "77e08e84bcd69bd22490b7b30cca85310ddb306a774076e5057f3c274b9b52e4",
+      "size": [
+        55,
+        101
+      ],
+      "frames": 6
+    },
+    "03CHNWLK.CFA": {
+      "bytes": 10096,
+      "sha256": "81d3bc1d832d0b175c43e0e6cb552af9991e1fb99cace4e23b4689df28bb8f14",
+      "size": [
+        69,
+        100
+      ],
+      "frames": 6
+    },
+    "04CHNWLK.CFA": {
+      "bytes": 9935,
+      "sha256": "3785c837bd56a8a0f2ec49b078d1b19c1d0fd04e6b340c947588cacf0b3651ae",
+      "size": [
+        56,
+        102
+      ],
+      "frames": 6
+    },
+    "05CHNWLK.CFA": {
+      "bytes": 10796,
+      "sha256": "e2e25e54e6d3765db249a4eb9993f2073ceeb4e54e41bddc1a1af5208f79471a",
+      "size": [
+        38,
+        104
+      ],
+      "frames": 6
+    },
+    "01CHNATT.CFA": {
+      "bytes": 6052,
+      "sha256": "07238bb87b3560cc68fefbd13ebe3a4d3f72740a57b8d4bf65f62127cb29a349",
+      "size": [
+        60,
+        103
+      ],
+      "frames": 3
+    },
+    "01SWORD.CFA": {
+      "bytes": 754,
+      "sha256": "c39b4d38be01b7aa4edb9a0930626b1555f763fb14a4afdc98627c452219b129",
+      "size": [
+        72,
+        61
+      ],
+      "frames": 3
+    },
+    "11CHNWLK.CFA": {
+      "bytes": 14237,
+      "sha256": "9240ecf06771da0891fc4b4a835cf26604e14ccdb7522159ed17fbd4640fa924",
+      "size": [
+        44,
+        105
+      ],
+      "frames": 6
+    },
+    "13CHNWLK.CFA": {
+      "bytes": 11463,
+      "sha256": "d5f92ae22aea5bb9479f9cb53ca767f9d938c4295ba87117d0fa34351e41adae",
+      "size": [
+        69,
+        102
+      ],
+      "frames": 6
+    },
+    "15CHNWLK.CFA": {
+      "bytes": 13148,
+      "sha256": "3977b8ad97e53d364f45a95ad1a12dd1aaa85e16416c4e8c703e0c9c698d183c",
+      "size": [
+        43,
+        105
+      ],
+      "frames": 6
+    },
+    "11CHNATT.CFA": {
+      "bytes": 6811,
+      "sha256": "099d92eb01eaf3637bc520d161f774fe2f269337a05b0770e64cf36e9e91c650",
+      "size": [
+        56,
+        106
+      ],
+      "frames": 3
+    },
+    "01MAGWLK.CFA": {
+      "bytes": 17882,
+      "sha256": "5e51a8fea176238e3a1cef3e64520f37244639c4b203454e5e3055057ffe7dea",
+      "size": [
+        57,
+        101
+      ],
+      "frames": 6
+    },
+    "01LTRWLK.CFA": {
+      "bytes": 12969,
+      "sha256": "d7014534959a10179177158189ddeb6f5e422f414704f25cb03baa242fa699d7",
+      "size": [
+        40,
+        104
+      ],
+      "frames": 6
+    },
+    "01UNAWLK.CFA": {
+      "bytes": 12658,
+      "sha256": "bbd96ad9ad3c745548ca53e72bb27ebe303cbad47d2a11d6b257c4c8624e0969",
+      "size": [
+        40,
+        104
+      ],
+      "frames": 6
+    },
+    "01CHNBOW.CFA": {
+      "bytes": 6931,
+      "sha256": "4d33ad4f7be7e18625d6e6c9aad353ea3a1afe2dfd46bba196d251e703ea7840",
+      "size": [
+        58,
+        120
+      ],
+      "frames": 3
+    },
+    "01MAGSWD.CFA": {
+      "bytes": 10161,
+      "sha256": "6bd3d4e51f4fd1cf3452dd68147fbfdb4199fec2c6ead3eb1be54e517da256a5",
+      "size": [
+        76,
+        119
+      ],
+      "frames": 3
+    }
+  },
+  "wiki": [
+    "doc/wiki/Arena_Classes - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf, p.3 (tabela) e p.15 (Spellsword)",
+    "doc/wiki/Arena_Monsters - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf, p.26 (Human Enemies)"
+  ]
+}
