@@ -1,6 +1,6 @@
 # Mage 0MAG — ficha-base v01 (antes da geração)
 
-22/12/2026. Ficha de continuidade exigida pela [direção de arte](../../DIRECAO_DE_ARTE.md#referências-e-continuidade). **Nada foi gerado.** Fontes e certeza de cada fato: [pesquisa](../../MAGE_HAMMERFELL39_PESQUISA.md). Prompts: [prompts.json](prompts.json). Produção pelo Codex.
+22/12/2026. Ficha fixada antes da geração, conforme a [direção de arte](../../DIRECAO_DE_ARTE.md#referências-e-continuidade). **Estado nesta branch: uma pose masculina de espera em combate produzida, candidata aguardando avaliação visual.** Mapa e animações não foram gerados. Fontes e certeza de cada fato: [pesquisa](../../MAGE_HAMMERFELL39_PESQUISA.md). Prompts preparados: [prompts.json](prompts.json); [prompt efetivo e referências](generation.json); [exportação e hashes](exports.json). Produção pelo Codex.
 
 ## Escopo
 

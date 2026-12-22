@@ -1,10 +1,12 @@
 # Hammerfell · dungeon 39 — pesquisa do inimigo Mage
 
-22/12/2026. Branch `feature/opcional-hammerfell39-mage-pesquisa`, continuação de `claude/project-thread-ro3702` (preservada em `7ec8aa6`), origem `5664fde03cf5bf9334fd175becf820e4d3b22363` (origin/develop). Entrega **somente documental**: nenhuma imagem, animação, cadastro, encontro, mapa ou regra foi criado ou alterado. O Mage continua "pendente de asset" no piloto. Testes manuais seguem adiados; nada aqui é aprovação visual ou funcional.
+22/12/2026. Pesquisa autoral da branch `feature/opcional-hammerfell39-mage-pesquisa`, continuação de `claude/project-thread-ro3702` (preservada em `7ec8aa6`), origem `5664fde03cf5bf9334fd175becf820e4d3b22363` (origin/develop). **A pesquisa e sua integração foram documentais**; a amostra visual produzida depois, em branch própria, está registrada abaixo e não altera suas conclusões. O Mage continua "pendente de asset" funcional no piloto. Testes manuais seguem adiados; nada aqui é aprovação visual ou funcional.
+
+**Estado visual nesta branch:** primeira espera masculina produzida, **candidata aguardando avaliação visual**. Uma única pose, fora de `img/`, sem mapa, variante feminina, animação ou cadastro. [Prancha e processo](#primeira-amostra-visual--somente-espera).
 
 **Conclusão:** o Mage do piloto usa a família de sprites **MAG** (manto e capuz). A conclusão vem dos dados e da leitura estática do código do ACD.EXE, não só do OpenTESArena. Não houve observação no jogo original. A [ficha-base](arte/mage-v01/FICHA_BASE.md) e os [prompts](arte/mage-v01/prompts.json) estão prontos para uma primeira amostra de combate.
 
-**Consolidação documental:** esta pesquisa e os complementos de [ataque/conjuração](MAGE_ESTADOS_ATAQUE_CONJURACAO.md), [dano/derrota](HUMANOS_DANO_DERROTA_ORIGINAL.md) e [LTR/CHN](SPELLSWORD_FAMILIA_LTR_CHN.md) foram reunidos sem implementar adaptações. Os registros são resultados do autor sobre o ACD.EXE descompactado de hash `8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca`; a revisão de integração conferiu consistência entre documentos/anexos, sem reproduzir a leitura do executável nem observar gameplay. A associação MAG, a escolha de ataque por arma e a ligação do corpo pelos INF são interpretações estáticas sustentadas pelos dados registrados, não observações em DOS. A preparação da amostra não constitui autorização de geração nesta entrega.
+**Consolidação documental anterior:** esta pesquisa e os complementos de [ataque/conjuração](MAGE_ESTADOS_ATAQUE_CONJURACAO.md), [dano/derrota](HUMANOS_DANO_DERROTA_ORIGINAL.md) e [LTR/CHN](SPELLSWORD_FAMILIA_LTR_CHN.md) foram reunidos sem implementar adaptações. Os registros são resultados do autor sobre o ACD.EXE descompactado de hash `8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca`; aquela revisão conferiu consistência entre documentos/anexos, sem reproduzir a leitura do executável nem observar gameplay. A associação MAG, a escolha de ataque por arma e a ligação do corpo pelos INF são interpretações estáticas sustentadas pelos dados registrados, não observações em DOS. A preparação da amostra não autorizava geração naquela etapa; a produção abaixo recebeu autorização própria.
 
 ## Divisão de responsabilidades
 
@@ -121,7 +123,46 @@ Nenhum asset ativo representa este inimigo. Thelen Kaarn é um NPC individual, d
 - Cajado: arma permitida e desenhada na própria família. Mostrá-lo em repouso é interpretação, pois a caminhada original tem mãos vazias.
 - Formato, critérios e referências por papel: [ficha-base](arte/mage-v01/FICHA_BASE.md). Prompts: [prompts.json](arte/mage-v01/prompts.json).
 
-## Reprodução e verificação
+## Primeira amostra visual — somente espera
+
+**Candidata aguardando avaliação visual.** Produção isolada em `feature/opcional-hammerfell39-mage-amostra`, worktree `D:\RPG Maker MV\Projects\Arena-worktrees\mage-amostra-v01`, baseada no develop remoto **`2fca833fffcb0307e1255501bbfe9fe36c6330cc`**. Foram consultados os cinco documentos preparados, a direção de arte e a divisão de responsabilidades. As pesquisas `5d7a847`/`f4d8ec5` já fazem parte dessa base. Spellsword v02, revisão combinada e outras propostas não foram incorporados ou usados como referência.
+
+### Processo e referências
+
+Foi feita **uma chamada à ferramenta integrada `image_gen`**, com transparência solicitada, para exatamente um Mage masculino em espera voltada à esquerda. Modelo e seed não são expostos pela ferramenta. Não se usou desenho procedural, alternativa CLI, espelhamento para corrigir pose ou geração de outras vistas.
+
+- **Identidade original:** `consulta-identidade.png` e `consulta-masculina.png`, já decodificadas pelo Claude em `tmp/mage-amostra/` de sua worktree de pesquisa. Foram inspecionadas sem modificar essa worktree. A prancha de identidade foi fornecida ao gerador: caminhada para a roupa/rosto e `01MAGSTF` somente para o cajado simples, sem copiar sua pose de ataque. Pixels originais e pranchas de consulta permanecem fora do repositório distribuível. Não houve nova observação no DOS nem execução do verificador original.
+- **Acabamento:** recortes das exportações ativas de Orc e Warrior, montados somente em `tmp/` e fornecidos como referência de pintura/volume. **Combate do Orc aprovado; avaliação visual do Warrior adiada.** Armadura, escudo, anatomia, cores e identidade deles não foram transferidos ao Mage. Thelen Kaarn não foi fornecido nem imitado.
+- **Continuidade:** [ficha-base](arte/mage-v01/FICHA_BASE.md) fixada antes da geração. Mostrar o cajado na mão direita anatômica durante a espera é interpretação documentada, pois a caminhada original tem mãos vazias. Rosto individual, acabamento e câmera lateral também são adaptações. Nenhuma raça ou identidade regional foi atribuída.
+
+Os [prompts preparados](arte/mage-v01/prompts.json) foram preservados como preparação; [generation.json](arte/mage-v01/generation.json) registra o texto efetivamente enviado, ordem/papel das imagens, estados de aprovação, hashes e resultado da ferramenta. A pose de mapa preparada **não foi executada**.
+
+| Arquivo | Entrega |
+| --- | --- |
+| `art/masters/mage-v01/battle-source.png` | Mestre gerado 1183×1329, RGBA, copiado sem alteração do resultado da ferramenta |
+| `art/candidates/mage-v01/Arena_Combat_mage_idle_v01.png` | Uma célula estática 192×160, fora de `img/`; corpo 88 px, apoio y=152; caixa ocupada (62,64)–(123,152) |
+| `doc/arte/mage-v01/prancha-combate-1x1-2x.png` | Montagem 1000×816: candidato junto ao jogador sobre fundo existente em 1:1, candidato ampliado e mesmo recorte 2× proporcional |
+| `tools/export-mage-amostra.py` | Exportador técnico dessa única pose; não desenha o personagem nem altera arquivos do jogo |
+
+**Escala pelo corpo:** janela de medida no mestre X≥400, excluindo o cajado à esquerda e mantendo o topo do capuz e a linha dos pés/barra. Extremos Y=12–1304, altura 1292; escala uniforme 88/1292. O cajado começa abaixo do topo do capuz e não alonga a altura usada. O recorte alfa >16 da figura inteira, incluindo cajado, recebe a mesma redução LANCZOS; pivô do corpo e apoio alinhados à célula, sem comprimir, recolorir, repintar ou cortar. [Transformações e hashes](arte/mage-v01/exports.json).
+
+### Prancha de inspeção
+
+![Montagem de espera do Mage, 1:1 e 2×](arte/mage-v01/prancha-combate-1x1-2x.png)
+
+**É uma montagem, não um inimigo funcional em execução.** Usa um recorte da captura existente `doc/evidencias/hammerfell-dungeon39/12-combate-goblin.png`, preservando o jogador e o fundo do projeto, sem o goblin ou a janela de mensagem. Repetir a mesma pose em 2× serve apenas à inspeção; não constitui alternativa ou animação. Rótulos não fazem parte do mestre/candidato.
+
+### Conferência e limites
+
+Alfa real, margens, dimensões, apoio e redução proporcional conferidos; duas reexportações estáveis. Mestre idêntico ao resultado da ferramenta. A inspeção visual conferiu cabeça/tronco voltados à esquerda, barba dentro do capuz, mão direita fechada no cajado simples, mão esquerda relaxada, peso da roupa e separação de azul/vermelho/faixas. Não há piso, moldura, texto ou sombra projetada incorporados ao personagem.
+
+Em 88 px, dedos, olhos e trama do tecido se fundem. **O cajado fino e escuro tem contraste limitado sobre o piso marrom da prancha em 1:1**; esse aspecto e a leitura dos tecidos ficam para avaliação, sem regenerar alternativas nesta entrega. Uma pose estática não demonstra continuidade animada ou funcionamento em batalha. [Verificação focal](arte/mage-v01/verificacao.json).
+
+Nenhum runtime, mapa, encontro, rolagem, parâmetro, recompensa, quest ou save foi alterado. Não houve teste de jogo ou uso de saves pessoais: não existe cadastro funcional do Mage. Conjuração, reação, queda, corpo e loot seguem no backlog futuro, intocado. Sem merge em develop/main, Pages, tag ou release. Testes manuais continuam adiados.
+
+Reprodução da exportação, com o mestre existente e Pillow: `python tools/export-mage-amostra.py`. Parar nesta única amostra; mapa, variante feminina, alternativas e animações dependem de avaliação e tarefa posterior.
+
+## Reprodução e verificação da pesquisa — histórico documental
 
 `python tools/check-mage-hammerfell39-sources.py --exe <ACD.EXE descompactado>` reconfere hashes, bytes e a lista de arquivos MAG, e recria as pranchas de consulta em `tmp/mage-amostra/`. O ACD.EXE descompactado usado está em `tmp/warrior/exe-unpacked.bin` do repositório principal. Requer Pillow e a instalação original, que é apenas lida.
 

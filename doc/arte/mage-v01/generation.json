@@ -1,0 +1,83 @@
+{
+  "status": "candidata aguardando avaliação visual",
+  "baseDevelop": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
+  "researchDependencies": [
+    "5d7a847322162015eb59937838396e9a97c76329",
+    "f4d8ec5d1d178d55a90007147888fba8624d70e5"
+  ],
+  "tool": "built-in image_gen",
+  "model": "not exposed by tool",
+  "seed": "not exposed by tool",
+  "generationCalls": 1,
+  "prompt": "PROJETO: Arena reinterpretation in RPG Maker MV.\nESTILO FIXO: dark medieval fantasy; figurative digital painting; credible aged materials; low-saturation earthy palette, cool shadows and restrained warm accents; clear silhouette; finish consistent with the supplied active project sprites (Orc battle art approved; Warrior art awaiting visual evaluation); no chibi, anime, cartoon, vector, pixel art or photoreal 3D.\nCATEGORIA E USO: ONE enemy battle sprite master, a single full-body IDLE/ready pose, read at about 88 px tall in a 192x160 cell.\nIDENTITY (from original Arena MAG human, male, reference1 authoritative): elderly human man, natural proportions, lean upright build under heavy cloth, pale weathered skin, stern face with deep-set eyes, short full white beard and white moustache, white hair visible only at the inner edge of the hood. Dark petrol-blue heavy wool HOOD, raised, continuous with a long petrol-blue CLOAK open at the front and falling almost to the ground, with a near-black blue lining and a worn hem. Floor-length dark muted RED robe with wide sleeves ending in a drooping point at the wrists. Petrol-blue ribbed cloth bands crossing in a V on the chest and continuing as two vertical strips down the front to the robe hem. Narrow plain dark belt. Simple reddish-brown leather shoes, almost fully covered. Bare hands. One long, straight, thin, dark worn WOODEN STAFF without head, gem or metal tip, held in the RIGHT anatomical hand. NO armor, shield, pointed hat, book, jewelry, insignia, runes, glowing eyes, glow or spell effect. Do not assign or suggest an ethnicity, region or uniform.\nREFERENCES: reference1 = decoded original Arena hooded mage frames, authoritative for silhouette, outfit, colors, beard and staff; reference2 = project Orc and Warrior battle sprites, STYLE AND FINISH ONLY, not anatomy, species, plate armor, helmet, shield or colors. Do not copy reference pixels, boards, labels or backgrounds.\nCONTINUITY: exactly the identity above; after evaluation this master becomes the continuity reference for the map pose.\nCAMERA AND COMPOSITION: true lateral three-quarter battle camera, figure FACING LEFT toward the opponent, robe hem and shoes on one horizontal support line. Calm wary stance: weight settled, head and torso turned the same way, right anatomical hand firmly closed around the staff, staff planted slightly diagonal in front of the body, its upper tip BELOW the top of the hood and its lower tip not below the support line; left hand free, slightly raised, natural fingers, no magic. Cloak falls behind the figure and keeps the red robe visible. Whole figure, cloak and staff inside generous transparent margins.\nLIGHT AND MATERIALS: soft upper-left light; heavy matte wool, faded cloth folds, worn wood; hood shadow must keep the face and white beard readable; hood, cloak lining, bands and robe separated by value; no pure black masses.\nSAIDA: one pose only, exactly one character, large painted master on truly transparent background (real alpha).\nEVITAR: text, numbers, watermark, labels, grid, checkerboard, floor, cast-shadow patch, scenery, cropped limbs, cloak or staff, extra fingers or limbs, floating or bent staff, hand swap, ornate staff, pointed wizard hat, teal scholar costume, inconsistent anatomy, detail that disappears at final scale, style change.\nACTUAL INPUTS, ROLES AND LIMITS: Image 1 consulta-identidade.png is the original male MAG reference board: upper row identifies the old man, blue hood/cloak, dark-red robe, blue V bands and empty walking hands; lower row shows only the plain wooden staff appearance, NOT the pose to reproduce. Original pictures are identity evidence, NOT a pixel-art style. Image 2 acabamento-ativo.png contains active Warrior on the left (visual evaluation deferred) and Orc on the right (battle art approved): painted finish, volume, soft lighting and apparent scale ONLY. Do not reproduce their armor, shields, skin, weapons, labels, boards or backgrounds. Continuity reference is FICHA_BASE.md supplied as the written identity specification above. No Spellsword or Thelen Kaarn image is supplied or to be imitated.\nSTRICT SINGLE-POSE SCOPE: one elderly MALE Mage in IDLE/WAIT, facing LEFT in a coherent lateral three-quarter battle camera; head, neck, chest and gaze turn together. Upright natural posture, NOT attacking or casting. Left hand relaxed near waist, not a casting gesture. No other poses, character sheet, alternatives, variants, map view, effects or scene.\nOUTFIT READABILITY: preserve aged petrol-blue hood continuous with the long open cloak, near-black navy lining, distinctly DARK RED robe, separate petrol-blue V chest bands continuing as two long front strips. Do not substitute brown for the red, or dress him as a teal scholar. White short full beard and moustache visible within the raised hood; a little white hair at its rim. No long wizard beard, pointed hat, jewelry, metal clasps, runes, book, armor or regional insignia. Fabric is heavy old wool with painted folds, weave and worn hems, not smooth plastic or vector color blocks.\nSTAFF AND SCALE: a single straight slender dark WOODEN ROD, no head, gem, metal tip or carved ornament; firm grasp in the RIGHT anatomical hand in front of the body, all fingers joined plausibly to the hand and rod. Its top ends BELOW the hood crown and bottom is at or ABOVE the feet support line. Show the entire hood, cloak, robe hem, shoes and rod with transparent breathing room, no floor or cast-shadow patch. This is an original adaptation of carrying the staff while idle; the original walking images have empty hands. Generate a high-definition painted master for later proportional export at body height about 88px; do not render as tiny low-resolution pixels.",
+  "transparent_background": true,
+  "references": [
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra/consulta-identidade.png",
+      "role": "original male MAG and plain staff identity; consultation only, no pixel reuse",
+      "sha256": "55f3b9588a762a51987eceff57a9490b1aef058ba7de6232bcf61fc57a15acc3"
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mage-amostra-v01\\tmp\\mage-reference\\acabamento-ativo.png",
+      "role": "painted finish only; Orc approved, Warrior visual evaluation deferred",
+      "sha256": "20d61bc21cfd3e730a8cf5b50c95b9f28280c968e144ac00e8580272dfdf2c77"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-hammerfell39-mage-pesquisa\\Arena\\tmp\\mage-amostra\\consulta-identidade.png",
+      "sha256": "55f3b9588a762a51987eceff57a9490b1aef058ba7de6232bcf61fc57a15acc3"
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-hammerfell39-mage-pesquisa\\Arena\\tmp\\mage-amostra\\consulta-masculina.png",
+      "sha256": "001772649f75bc40d0f17a16b094960837ce2dbc0b16e7bc6527d20fb9be96a5"
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mage-amostra-v01\\img\\enemies\\Arena_Combat_orc_v01.png",
+      "sha256": "4e2031a1cdb931d261994c376dc63d1c0bb16c43e91180e32b18f2193cb99646"
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mage-amostra-v01\\img\\enemies\\Arena_Combat_warrior_v01.png",
+      "sha256": "23f3b8ae660d952cb6440dce1a37b2d7adf91ac98203453627a51f5b8473ac40"
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mage-amostra-v01\\doc\\arte\\mage-v01\\FICHA_BASE.md",
+      "sha256": "401ecd4e150a8e87a1752201a5c14e19beef28449db2e14bf2a1ea6d3c96aa09"
+    }
+  ],
+  "preparedPrompt": "prompts.json#battle_idle",
+  "sourceEvidence": "sources.json",
+  "excluded": [
+    "Spellsword v01 and v02",
+    "Thelen Kaarn",
+    "female Mage",
+    "all animation and functional registration"
+  ],
+  "interpretation": [
+    "staff carried in idle despite original walking hands empty",
+    "left-facing side battle camera, painted dark fantasy finish and individual facial detail",
+    "no race or regional identity assigned"
+  ],
+  "toolOutput": "exec-8e5f4d5c-ab82-4626-bb07-9a40d9a3d0d4.png",
+  "master": "art/masters/mage-v01/battle-source.png",
+  "masterSha256": "3b0f8e0d6ab2017b47d6680d7edef9e37e53f750373e01950319ca9a708d71ea",
+  "process": "Exactly one built-in image_gen call for one male battle idle; tool output copied unchanged. No procedural painting, alternatives, map pose, sheet, CLI or runtime registration.",
+  "postprocess": "tools/export-mage-amostra.py: measured body crown/support in source x>=400 window, excluding staff. Proportional LANCZOS and body-pivot alignment to 192x160, body height 88, support y=152. Transparent candidate. Labelled montage uses existing project screenshot, 1:1 and uniform nearest-neighbor 2x.",
+  "inspection": {
+    "technical": [
+      "left-facing coherent lateral three-quarter pose",
+      "elderly white-bearded face visible inside raised hood",
+      "blue hood/cloak distinct from red robe and V/front bands",
+      "right anatomical hand grips plain straight staff; left hand relaxed",
+      "real alpha, no floor/frame/text/cast shadow embedded",
+      "body crown higher than staff tip; no crop or staff-based shrinking"
+    ],
+    "limitations": [
+      "face/finger/weave detail merges at 88px",
+      "thin dark staff has limited contrast over the brown existing battle floor at 1:1",
+      "single static pose does not demonstrate animated continuity or functional battle",
+      "no independent DOS observation; idle staff placement is interpretation",
+      "visual and manual approval pending"
+    ]
+  }
+}
