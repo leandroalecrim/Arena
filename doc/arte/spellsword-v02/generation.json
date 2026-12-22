@@ -1,0 +1,112 @@
+{
+  "status": "v02 candidata, aguardando avaliação visual",
+  "tool": "built-in image_gen",
+  "dependency": "d62b0d68b27b168b11f03b6374b64b8547c4ec89",
+  "preparedPrompts": "prompts.json",
+  "battle": {
+    "prompt": "PROJETO: Arena reinterpretation in RPG Maker MV.\nESTILO FIXO: dark medieval fantasy; figurative digital painting; credible aged materials; low-saturation earthy palette, cool shadows and restrained warm accents; clear silhouette; finish consistent with the supplied active project sprites (Orc battle art approved; Warrior art awaiting visual evaluation); no chibi, anime, cartoon, vector, pixel art or photoreal 3D.\nCATEGORIA E USO: ONE enemy battle sprite master, a single full-body IDLE/ready guard pose, read at about 88 px tall in a 192x160 cell.\nIDENTITY (from original Arena CHN human, reference1 authoritative): adult human man, natural proportions, medium athletic build, pale skin, clean-shaven serious angular face around thirty, short dark-blond hair with a fringe, NO helmet, hood or coif. Darkened steel chainmail hauberk covering torso and arms to the wrists, hem at mid-thigh, mail chausses on the legs down to the knees; readable rings, restrained sheen, light wear. Dark burgundy matte leather bracers on both forearms and a narrow burgundy leather belt, worn and simply stitched. Dark knee-high boots with rounded darkened-steel knee guards. Bare hands. One plain straight steel sword with short aged-brass crossguard, dark grip and round pommel held in the RIGHT anatomical hand. NO shield, cloak, mantle, insignia, jewelry, staff, glow or spell effect. Do not assign or suggest an ethnicity, region or uniform.\nREFERENCES: reference1 = decoded original Arena chainmail human frames, authoritative for silhouette, outfit, colors and hair; reference2 = project Orc (battle art approved) and Warrior (visual evaluation deferred) battle sprites, STYLE AND FINISH ONLY, not anatomy, species, plate armor, shield or colors. Do not copy reference pixels.\nCONTINUITY: exactly the identity above; this master becomes the continuity reference for the map pose.\nCAMERA AND COMPOSITION: true lateral three-quarter battle camera, figure FACING LEFT toward the opponent, feet planted on one horizontal support line, calm ready guard: knees slightly bent, torso turned naturally, sword held forward and low-mid with a firm grip joined to the right hand, left hand free and relaxed near the waist. Whole figure and blade fully visible with generous transparent margins.\nLIGHT AND MATERIALS: soft upper-left light; worn metal rings, matte leather, scuffed boots; readable values, no pure black masses.\nSAIDA: one pose only, large master on truly transparent background (real alpha).\nEVITAR: text, numbers, watermark, labels, grid, checkerboard, floor, cast-shadow patch, scenery, cropped limbs or blade, extra fingers or limbs, floating sword, hand swap, armor not in the identity, inconsistent anatomy, detail that disappears at final scale, style change.\nACTUAL IMAGE INPUTS: Image 1 original-identity.png is a consultation board of original male CHN frames and generic 01SWORD ONLY for identity/materials; Image 2 battle-style.png shows active Warrior on the left and Orc on the right ONLY for painted volume and finish. The rejected Spellsword v01 is NOT supplied and MUST NOT be used. Do not reproduce the boards, labels, backgrounds, original pixelation, plate armor, shield, helmet or Orc anatomy.\nMATERIAL CLARIFICATION: the entire torso is flexible linked-ring CHAINMAIL, not a sculpted plate cuirass, not knitted cloth. Mail sleeves under the burgundy bracers and mail upper legs. No plate shoulder pauldrons. Boots and small rounded knee caps remain dark.\nFRAMING: one isolated full body, in lateral three-quarter view facing the LEFT edge; right anatomical hand firmly encloses the grip behind the crossguard, blade extends left forward and slightly downward, entirely ABOVE the shared foot-support line. One free left hand visible, natural fingers. No cast shadow. Feet and complete sword must fit inside generous transparent margins. Large painted master, not a tiny upscaled sprite; simplify microdetail only enough to read at 88px tall. Exactly ONE character and ONE pose.",
+    "references": [
+      {
+        "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\spellsword-v02\\tmp\\spellsword-v02-references\\original-identity.png",
+        "role": "original identity; consultation only, ignored and not distributed",
+        "sha256": "8ee0cb712be0a4bcd1c8229853a06da9a793dad15e27f12b1a797e115361168b"
+      },
+      {
+        "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\spellsword-v02\\tmp\\spellsword-v02-references\\battle-style.png",
+        "role": "active painted finish only; Orc approved, Warrior deferred",
+        "sha256": "526f0a86673565e6003e26629292133a40b54d412f25655c0f55660ee5a8d0df"
+      }
+    ],
+    "transparent_background": true,
+    "toolOutput": "exec-adc81c0d-faa0-45c4-ba23-23dd3d44da97.png",
+    "inspectionBeforeMap": [
+      "left-facing lateral three-quarter pose",
+      "right anatomical sword grip",
+      "painted linked metal mail and burgundy leather",
+      "real alpha",
+      "export 192x160, occupied height 88px, support y=152",
+      "not visual approval"
+    ]
+  },
+  "map": {
+    "prompt": "PROJETO: Arena reinterpretation in RPG Maker MV.\nESTILO FIXO: dark medieval fantasy; figurative digital painting; credible aged materials; low-saturation earthy palette, cool shadows and restrained warm accents; clear silhouette; finish consistent with the supplied active project sprites (Orc approved, Warrior visual evaluation deferred); no chibi, anime, cartoon, vector, pixel art or photoreal 3D.\nCATEGORIA E USO: ONE map character master, a single STANDING pose facing SOUTH (down-screen), read at about 52 px tall in a 64x80 cell on a 48 px tile grid.\nIDENTITY (from original Arena CHN human, reference1 authoritative): adult human man, natural proportions, medium athletic build, pale skin, clean-shaven serious angular face around thirty, short dark-blond hair with a fringe, NO helmet, hood or coif. Darkened steel chainmail hauberk covering torso and arms to the wrists, hem at mid-thigh, mail chausses on the legs down to the knees; readable rings, restrained sheen, light wear. Dark burgundy matte leather bracers on both forearms and a narrow burgundy leather belt, worn and simply stitched. Dark knee-high boots with rounded darkened-steel knee guards. Bare hands. One plain straight steel sword with short aged-brass crossguard, dark grip and round pommel held in the RIGHT anatomical hand. NO shield, cloak, mantle, insignia, jewelry, staff, glow or spell effect. Do not assign or suggest an ethnicity, region or uniform.\nREFERENCES: reference1 = the generated v02 battle master, technically inspected but NOT visually approved by the responsible, LOCK identity, outfit, sword and proportions; reference2 = decoded original Arena chainmail human front view, authoritative for front silhouette; reference3 = project warrior map sheet ONLY for overhead orthogonal camera and scale, not plate armor, shield or colors.\nCONTINUITY: same person, outfit, materials and sword in the RIGHT anatomical hand (viewer's left when facing south), blade lowered beside the leg.\nCAMERA AND COMPOSITION: top-down orthogonal RPG map camera about 35 degrees downward, top of head and shoulders visible; not side battle camera, not isometric, no perspective floor. Neutral standing pose, feet slightly apart on the support line, fully contained with generous transparent margins.\nLIGHT AND MATERIALS: soft upper-left light, clear contours legible at 48 px tile scale.\nSAIDA: one pose only, master on truly transparent background (real alpha).\nEVITAR: text, numbers, watermark, labels, grid, checkerboard, floor, cast-shadow patch, scenery, cropped limbs or blade, extra fingers or limbs, floating sword, hand swap, armor not in the identity, inconsistent anatomy, detail that disappears at final scale, style change.\nACTUAL IMAGE INPUTS (ordered): Image 1 battle-source.png is the newly generated Spellsword v02 and is the PRIMARY identity/continuity reference. Match the exact same man, facial shape, swept short dark-blond fringe, age, body build, linked-chain rings, burgundy bracers and belt, dark scuffed knee-high boots, small rounded knee guards, short brass crossguard/dark grip/round brass pommel of his sword. Image 2 original-identity.png is consultation of original male CHN and generic sword only, NOT a style to reproduce. Image 3 map-camera.png shows Warrior south poses ONLY to establish the overhead camera and apparent scale. Warrior visual evaluation is deferred, not an approved armor/identity reference. Do not reproduce any board, labels, multiple poses, plate cuirass, helmet or shield.\nGEOMETRY: exactly one full body STANDING facing DOWN-SCREEN/SOUTH, straight shoulders and hips, viewed from ABOVE like the supplied map camera; clearly see crown/top of shoulders and foreshortening. The face must NOT be shown at eye-level or in a side battle camera. Torso and face face the same south direction. Natural non-chibi proportions.\nSWORD AND HANDS: right anatomical hand is on the LEFT of the image when facing south. Hold the SAME sword firmly with bare hand behind the crossguard, lowered beside the right leg and angled a little outward to image-left. Entire tip and both soles visible; tip stays at or ABOVE sole support line, not below feet. Free left hand on image-right. Do not swap hands, duplicate swords or detach the grip.\nMATERIALS: flexible linked steel chainmail, not knitted cloth or plate armor. Keep burgundy bracers over mail sleeves, mail mid-thigh hem and mail upper legs; dark boots and rounded knee caps. Painted dark-fantasy volume and moderate wear, restrained highlights, enough clear masses to read at 52px occupied height.\nOUTPUT: exactly ONE SOUTH standing pose, large high-definition painted master on genuine alpha transparency, no floor, cast shadow, pedestal, frame, label, background, grid, animation sheet or other orientations. The first image is an IDENTITY reference, not the camera to copy. Do not use the rejected Spellsword v01.",
+    "references": [
+      {
+        "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\spellsword-v02\\art\\masters\\spellsword-v02\\battle-source.png",
+        "role": "new generated battle master; continuity, not responsible approval",
+        "sha256": "56591ff8c9e3477794fbb52183e65c36bcbafd839f3fb939dd0b8a424077e3cb"
+      },
+      {
+        "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\spellsword-v02\\tmp\\spellsword-v02-references\\original-identity.png",
+        "role": "original identity only; ignored consultation",
+        "sha256": "8ee0cb712be0a4bcd1c8229853a06da9a793dad15e27f12b1a797e115361168b"
+      },
+      {
+        "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\spellsword-v02\\tmp\\spellsword-v02-references\\map-camera.png",
+        "role": "active Warrior south camera and scale only; visual evaluation deferred",
+        "sha256": "007e7cbe8f3d5421845e6e2ea32229543b18a4d7f90a9556b10556e9c5b3946b"
+      }
+    ],
+    "transparent_background": true,
+    "toolOutput": "exec-305e1789-b44a-4802-99ac-05e74e6ae3ab.png"
+  },
+  "excluded": [
+    "Spellsword v01 rejected; no style or continuity input"
+  ],
+  "model": "not exposed by tool",
+  "seed": "not exposed by tool",
+  "generationCalls": 2,
+  "process": "Built-in image_gen: one new battle pose, then one new south map pose using the battle master as continuity reference. No CLI, procedural painting, animation or runtime integration.",
+  "postprocess": "Reviewed Claude exporter: alpha>16 source bounding box, one proportional LANCZOS rescale per category, foot/body alignment, transparent cells. Local changes limited to empty-input guard, portable manifest paths, board spacing, map-board crop and proportional 2x enlargement. Masters copied unchanged from tool output.",
+  "originalReferences": "../spellsword-v01/sources.json",
+  "limitations": [
+    "visual evaluation deferred; not approval",
+    "CHN association follows documented reimplementation evidence, not observed Spellsword DOS gameplay",
+    "race unspecified",
+    "01SWORD chosen among compatible generic overlays; exact original allocation unknown",
+    "two single poses only; no combat or walk animation",
+    "small-scale chain rings, face and fingers merge; assess material masses and silhouette at 1:1"
+  ],
+  "referenceSourceFiles": [
+    {
+      "path": "img/enemies/Arena_Combat_orc_v01.png",
+      "role": "active approved Orc battle finish only",
+      "sha256": "4e2031a1cdb931d261994c376dc63d1c0bb16c43e91180e32b18f2193cb99646"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_warrior_v01.png",
+      "role": "active Warrior finish/scale; visual evaluation deferred",
+      "sha256": "23f3b8ae660d952cb6440dce1a37b2d7adf91ac98203453627a51f5b8473ac40"
+    },
+    {
+      "path": "img/characters/$Arena_warrior_walk_v01.png",
+      "role": "active Warrior overhead camera/scale; visual evaluation deferred",
+      "sha256": "fe1e004703b5b4fc77931f9ad20417c796e227dc46480e519613c0c65bae98e2"
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\spellsword-amostra\\ref\\01CHNWLK.CFA-0.png",
+      "role": "original consultation only, ignored; extraction metadata in v01/sources.json",
+      "sha256": "9e254e7a2e44f5fd7adbcec3eb126fd26be22d3838f1e4bfddab6390910b42b7"
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\spellsword-amostra\\ref\\02CHNWLK.CFA-0.png",
+      "role": "original consultation only, ignored; extraction metadata in v01/sources.json",
+      "sha256": "6e2e0b5f14ec5bb50ff0901870c485d147cb6dd1ad1c7bc87a45b593ea0542d9"
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\spellsword-amostra\\ref\\03CHNWLK.CFA-0.png",
+      "role": "original consultation only, ignored; extraction metadata in v01/sources.json",
+      "sha256": "b1fc484d606b3019395f96c2957a999ba0081b1d94894cb239469770b661a8db"
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\spellsword-amostra\\ref\\01CHNATT.CFA-0.png",
+      "role": "original consultation only, ignored; extraction metadata in v01/sources.json",
+      "sha256": "53b46f6f6322c97bab2e8faa7fd4403825f6255add01b8e40bd3d7d64201cf72"
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\spellsword-amostra\\ref\\01SWORD.CFA-1.png",
+      "role": "original consultation only, ignored; extraction metadata in v01/sources.json",
+      "sha256": "6f089fe8841844ef7b7382ff54187a37f6a1b6d8f4093d99a8d2985dcf6411f1"
+    }
+  ]
+}
