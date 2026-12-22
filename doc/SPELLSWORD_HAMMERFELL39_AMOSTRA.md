@@ -69,6 +69,16 @@ Pontos da [direção de arte](DIRECAO_DE_ARTE.md) descumpridos:
 
 Correção: [ficha-base e prompts da v02](arte/spellsword-v02/FICHA_BASE.md) no formato obrigatório. A geração pintada depende de um ambiente com gerador de imagem e de nova autorização.
 
+## v02 — estado em 22/12/2026
+
+**Geração pintada não executada: limitação do ambiente.** O ambiente do agente de qualidade não tem gerador de imagem, e a direção de arte não admite substituir a pintura por desenho procedural (motivo da reprovação da v01). Não há mestre nem candidato v02; nada foi apresentado como v02.
+
+Pronto para quando houver mestres pintados:
+
+- Prompts e referências por papel: [prompts.json](arte/spellsword-v02/prompts.json), [FICHA_BASE.md](arte/spellsword-v02/FICHA_BASE.md). Gerar primeiro o combate; conferir com a ficha; usá-lo como continuidade do mapa.
+- Salvar os mestres com alfa real em `art/masters/spellsword-v02/battle-source.png` e `map-source.png`.
+- `python tools/export-spellsword-v02.py`: recorta, escala às alturas do contrato (88 e 52 px), alinha o apoio (y=152 e y=76), grava em `art/candidates/spellsword-v02/` e monta as pranchas descartáveis de combate 1:1, mapa 1:1 e identidade. Recusa mestre sem transparência ou que não caiba na célula. Testado só com entradas fictícias, fora do repositório.
+
 ## Pendências para animação e implementação
 
 1. Aprovação visual da identidade e do acabamento (ou pedido de versão pintada).
