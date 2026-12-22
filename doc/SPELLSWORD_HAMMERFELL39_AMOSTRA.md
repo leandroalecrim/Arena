@@ -86,6 +86,8 @@ Leitura estática do ACD.EXE, detalhes em [familia-por-armadura.json](arte/spell
 
 **Impacto na v02 se a base passar a LTR:** trocar na ficha e nos prompts a cota de malha e as braçadeiras bordô pelo gibão de couro, a camisa visível, as meias listradas e as botas de cano dobrado; trocar a referência 1 para `01–05LTRWLK`/`01LTRATT`; os critérios de "malha legível como metal" passam a "couro gasto legível". Contratos, câmera, espada, ausências e processo não mudam. A malha poderia ficar como variante futura de 11–21%.
 
+**Decisão do responsável em 22/12/2026:** a v02 mantém a malha (CHN), como na ficha e nos prompts atuais, representando o caso de 11–21% dos sorteios. LTR fica registrado como o visual mais frequente, sem amostra.
+
 ## v02 — estado em 22/12/2026
 
 **Geração pintada não executada: limitação do ambiente.** O ambiente do agente de qualidade não tem gerador de imagem, e a direção de arte não admite substituir a pintura por desenho procedural (motivo da reprovação da v01). Não há mestre nem candidato v02; nada foi apresentado como v02.
