@@ -69,6 +69,23 @@ Pontos da [direção de arte](DIRECAO_DE_ARTE.md) descumpridos:
 
 Correção: [ficha-base e prompts da v02](arte/spellsword-v02/FICHA_BASE.md) no formato obrigatório. A geração pintada depende de um ambiente com gerador de imagem e de nova autorização.
 
+## Conferência da família por armadura equipada — 22/12/2026
+
+Leitura estática do ACD.EXE, detalhes em [familia-por-armadura.json](arte/spellsword-v02/familia-por-armadura.json). **Corrige a identificação anterior:** a família CHN vinha da regra do OpenTESArena (armadura *permitida*); o executável usa a armadura *equipada*.
+
+| Ponto | Situação |
+| --- | --- |
+| O sprite segue o material com 3+ peças equipadas incluindo couraça (`0x26D19`) | Comprovado no código |
+| O inimigo humano sempre recebe 4 peças do mesmo material forçado (`0x252B3`, `0x202E6`) | Comprovado no código; coincide com UESP Monsters p.26 |
+| Spellsword parte de couro e passa a malha se `rand%100 <= nível×10` (`0x1955D`, tabela `0x5D78`) | Comprovado no código |
+| Códigos 0 placas, 1 malha, 2 couro | Inferência sólida: ordem da lista de famílias e frase do UESP |
+| Spellsword nível 2 do piloto: **LTR (couro) em 79–89%**, CHN em 11–21%, nunca PLT ou MAG | Cálculo; o nível efetivo do registro (2 ou contado de zero) não foi confirmado |
+| Warrior e Knight partem de malha e só passam a placas com a mesma chance | Achado lateral; o Warrior v01 (PLT) não foi alterado |
+
+**0LTR masculino (consulta, não distribuível):** loiro, cabelo até a nuca; gibão de couro marrom texturizado de mangas longas, gola escura e abertura no peito com camisa vermelha e azul; cinto marrom com fivela de latão; meias-calças listradas verticalmente de vermelho e azul; botas escuras altas de cano dobrado; sem elmo e sem escudo. A variante 1LTR feminina usa roupa preta justa.
+
+**Impacto na v02 se a base passar a LTR:** trocar na ficha e nos prompts a cota de malha e as braçadeiras bordô pelo gibão de couro, a camisa visível, as meias listradas e as botas de cano dobrado; trocar a referência 1 para `01–05LTRWLK`/`01LTRATT`; os critérios de "malha legível como metal" passam a "couro gasto legível". Contratos, câmera, espada, ausências e processo não mudam. A malha poderia ficar como variante futura de 11–21%.
+
 ## v02 — estado em 22/12/2026
 
 **Geração pintada não executada: limitação do ambiente.** O ambiente do agente de qualidade não tem gerador de imagem, e a direção de arte não admite substituir a pintura por desenho procedural (motivo da reprovação da v01). Não há mestre nem candidato v02; nada foi apresentado como v02.

@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-22",
+  "exeSha256": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "method": "Leitura estática do ACD.EXE descompactado (tmp/warrior/exe-unpacked.bin), sem executar o jogo. Endereços = posição no arquivo; DS em 0x3BA00.",
+  "findings": [
+    {
+      "at": "0x252b3",
+      "hex": "1e56060fb64405501e569a577794115e1f58508d7c6e7263251f000fb6440650579a1d7c94115fbba03b8edba21e1006",
+      "reading": "Gerador de armadura do humano: pula se a classe não usa armadura; chama 0x1955D com o registro do inimigo e grava o resultado em [0x101E] (material forçado)",
+      "kind": "código"
+    },
+    {
+      "at": "0x1955d",
+      "hex": "ba0200bb0a000fb644053d100074053d11007506bb0a004aeb1568a03b0fa9be785db90400653804740546e2f8eb1a520fb64406f7e3501e68a03b1f900ee810d91f5b5a3bc377014a8bc2cb",
+      "reading": "Material: Warrior/Knight (bytes 0x10/0x11) partem de 1 e passam a 0 se rand%100 <= nível*10; classes da tabela 0x5D78 partem de 2 e passam a 1 na mesma condição; demais classes ficam em 2",
+      "kind": "código"
+    },
+    {
+      "at": "0x41778",
+      "hex": "e6210e4d",
+      "reading": "Tabela 0x5D78: bytes de classe 0xE6 Bard, 0x21 Spellsword, 0x0E Ranger, 0x4D Archer",
+      "kind": "dado"
+    },
+    {
+      "at": "0x16eb2",
+      "hex": "52519aa46e000033d2b96400f7f18bc2595ac3",
+      "reading": "Sorteio: rand % 100",
+      "kind": "código"
+    },
+    {
+      "at": "0x4f10",
+      "hex": "0001020603040500",
+      "reading": "Peças sempre geradas: 4 primeiras do conjunto (couraça, perneiras, botas, manoplas segundo o UESP); demais por limiares de nível",
+      "kind": "dado"
+    },
+    {
+      "at": "0x202e6",
+      "hex": "803e1e10ff74070fb61e1e10eb0233db",
+      "reading": "Criação da peça de armadura usa [0x101E] como material quando diferente de 0xFF",
+      "kind": "código"
+    },
+    {
+      "at": "0x26d19",
+      "hex": "64c70638a80c00568d746e33c00ee8ac01b9030033db6480bfa81203720964f787ab12ffff750343e2ec8bc35e648b1e3ea83d0300721af7c32000740bb8040064c70638a80d00c383fb4c7504b80500c383fb0f7503b80600c3",
+      "reading": "Família do sprite: primeiro material (0 plt, 1 chn, 2 ltr) com 3+ peças equipadas e couraça; sem conjunto: conjurador -> mag, Monk -> mnk, Barbarian -> bar, senão una",
+      "kind": "código"
+    },
+    {
+      "at": "0x26ed6",
+      "hex": "0fa0b8a03b8ee06633c06664a3a81264a3ab12569a6e7494118bc8e33c519a8674941123c0752c0fb6049a927594113d0000750e509a8a7494118bd864ff87ab1258e81800720c9a8a7494118bd864ff87a8125983c613e2c45e0fa1cb",
+      "reading": "Contagem por material das peças equipadas, excluindo tipos 7-10",
+      "kind": "código"
+    }
+  ],
+  "materialCodes": {
+    "0": "placas (plt)",
+    "1": "malha (chn)",
+    "2": "couro (ltr)",
+    "basis": "ordem da lista de famílias em 0x4239A e UESP Arena:Monsters p.26 ('0+10%/level chance to have a chain/plate one for corresponding classes')"
+  },
+  "spellswordPilot": {
+    "tableLevel": 2,
+    "chainChance": "(10*nível+1)%: 21% se o nível do registro for 2, 11% se for contado a partir de zero",
+    "leatherChance": "79% a 89%",
+    "plate": "impossível",
+    "mag": "impossível: as quatro peças sempre geradas formam conjunto"
+  },
+  "sideFinding": "Warrior e Knight partem de malha e só passam a placas com a mesma chance. A identificação PLT do Warrior v01 (WARRIOR_M03) não considerou isso; nada foi alterado no Warrior.",
+  "notVerified": [
+    "Nível efetivo gravado em [si+6] para encontros do piloto (2 ou ajuste pelo nível do jogador)",
+    "Execução no DOS"
+  ]
+}
