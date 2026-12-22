@@ -32,6 +32,8 @@ def export(c):
     if a.getextrema()[0] == 255:
         sys.exit(f"{c['src']}: sem transparência real")
     box = a.point(lambda v: 255 if v > 16 else 0).getbbox()
+    if box is None:
+        sys.exit(f"{c['src']}: figura vazia")
     fig = im.crop(box)
     scale = c['height'] / fig.height
     fig = fig.resize((max(1, round(fig.width * scale)), c['height']), Image.LANCZOS)
@@ -46,8 +48,8 @@ def export(c):
         sys.exit(f"{c['src']}: figura não cabe na célula {c['cell']}")
     cell.alpha_composite(fig, (x, y))
     cell.save(OUT / c['out'])
-    return cell, dict(source=str((SRC / c['src']).relative_to(ROOT)), sourceSha256=sha(SRC / c['src']), sourceBox=list(box),
-                      scale=round(scale, 5), file=str((OUT / c['out']).relative_to(ROOT)), size=list(c['cell']),
+    return cell, dict(source=(SRC / c['src']).relative_to(ROOT).as_posix(), sourceSha256=sha(SRC / c['src']), sourceBox=list(box),
+                      scale=round(scale, 5), file=(OUT / c['out']).relative_to(ROOT).as_posix(), size=list(c['cell']),
                       ground=c['ground'], alphaBox=list(cell.getchannel('A').getbbox()), sha256=sha(OUT / c['out']))
 
 
@@ -66,16 +68,20 @@ def boards(battle, mapimg):
     war = Image.open(ROOT / 'img/enemies/Arena_Combat_warrior_v01.png').crop((0, 0, 192, 160))
     orc = Image.open(ROOT / 'img/enemies/Arena_Combat_orc_v01.png').crop((0, 0, 192, 128))
     base = 36; floor = base + 152
-    s.alpha_composite(ply, (490, floor - 98)); s.alpha_composite(battle, (520, base))
+    s.alpha_composite(ply, (490, floor - 98)); s.alpha_composite(battle, (535, base))
     s.alpha_composite(war, (600, base)); ob = orc.getchannel('A').getbbox(); s.alpha_composite(orc, (700, floor - ob[3]))
     label(d, (490, 236), '1:1 jogador | v02 | Warrior (adiado) | Orc v01')
     s.save(DOC / 'prancha-combate-1x1.png')
     # mapa 1:1 sobre o piso existente, ao lado do jogador (goblins fora do recorte)
-    m = Image.open(EVID / '11-encontro-goblin.png').convert('RGBA').crop((336, 276, 640, 350))
-    m.alpha_composite(mapimg, (504 - 336 - 32, 327 - 276 - 76))
-    s2 = Image.new('RGBA', (900, 300), '#2b3036'); d2 = ImageDraw.Draw(s2); label(d2, (12, 8), tag, '#A58A55')
-    s2.alpha_composite(m, (12, 36)); s2.alpha_composite(m.resize((608, 136), Image.NEAREST), (12, 112))
-    label(d2, (12, 268), 'acima 1:1 (jogador à esquerda, de costas) · abaixo 2×', '#8B8D86')
+    m = Image.open(EVID / '11-encontro-goblin.png').convert('RGBA')
+    # Montage only: cover the goblin above the player with adjacent floor. Keep the
+    # whole player and candidate visible; the original narrow crop clipped hair.
+    m.paste(m.crop((440, 238, 484, 276)), (386, 238))
+    m = m.crop((336, 258, 640, 370))
+    m.alpha_composite(mapimg, (504 - 336 - 32, 327 - 258 - 76))
+    s2 = Image.new('RGBA', (900, 440), '#2b3036'); d2 = ImageDraw.Draw(s2); label(d2, (12, 8), tag, '#A58A55')
+    s2.alpha_composite(m, (12, 36)); s2.alpha_composite(m.resize((m.width * 2, m.height * 2), Image.NEAREST), (12, 176))
+    label(d2, (12, 414), 'acima 1:1 (jogador à esquerda, de costas) · abaixo 2× proporcional', '#8B8D86')
     s2.save(DOC / 'prancha-mapa-1x1.png')
     # identidade: as duas poses lado a lado em 3×
     s3 = Image.new('RGBA', (820, 520), '#2b3036'); d3 = ImageDraw.Draw(s3); label(d3, (12, 8), tag, '#A58A55')

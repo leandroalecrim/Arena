@@ -1,0 +1,56 @@
+{
+  "status": "v02 candidata, aguardando avaliação visual",
+  "battle": {
+    "source": "art/masters/spellsword-v02/battle-source.png",
+    "sourceSha256": "56591ff8c9e3477794fbb52183e65c36bcbafd839f3fb939dd0b8a424077e3cb",
+    "sourceBox": [
+      38,
+      48,
+      1115,
+      1262
+    ],
+    "scale": 0.07249,
+    "file": "art/candidates/spellsword-v02/Arena_Combat_spellsword_idle_v02.png",
+    "size": [
+      192,
+      160
+    ],
+    "ground": 152,
+    "alphaBox": [
+      47,
+      64,
+      125,
+      152
+    ],
+    "sha256": "16194359ba0328d8fe3bff298f2e5e2f9486b7730489446a484bffbb06d452ef"
+  },
+  "map": {
+    "source": "art/masters/spellsword-v02/map-source.png",
+    "sourceSha256": "c7a0521c51d43290aaa5e2e731f5be4d18c5e50c989221d45173b7c080e80f1c",
+    "sourceBox": [
+      102,
+      21,
+      834,
+      1504
+    ],
+    "scale": 0.03506,
+    "file": "art/candidates/spellsword-v02/$Arena_spellsword_south_v02.png",
+    "size": [
+      64,
+      80
+    ],
+    "ground": 76,
+    "alphaBox": [
+      20,
+      24,
+      46,
+      76
+    ],
+    "sha256": "b1fc8007496f71484a85af22c2d1db0627494730c91f99cf9dad9f5c6d15dcb1"
+  },
+  "boards": {
+    "prancha-combate-1x1.png": "bc411471cd98b105202723af39fdd75f8654c2e8ade6c5ec3bb505e0114ab379",
+    "prancha-mapa-1x1.png": "376480649240b1c654c2e890c22e7da3d667d207a009bc34ee163930338dc984",
+    "prancha-identidade.png": "7530697a9561763bf69b55139713710f071fea89be5f160156411bcc9cf0283e"
+  }
+}

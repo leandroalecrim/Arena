@@ -1,6 +1,6 @@
 # Spellsword 0CHN — ficha-base v02 (antes da geração)
 
-21/12/2026. Ficha de continuidade exigida pela [direção de arte](../../DIRECAO_DE_ARTE.md#referências-e-continuidade). **Nada foi gerado.** A v01 foi [reprovada](../../SPELLSWORD_HAMMERFELL39_AMOSTRA.md#reprovação-da-v01-e-correção-proposta) e não entra como referência. Prompts: [prompts.json](prompts.json).
+21/12/2026. Ficha de continuidade fixada antes da geração, conforme a [direção de arte](../../DIRECAO_DE_ARTE.md#referências-e-continuidade). **Estado atual: v02 candidata, aguardando avaliação visual.** A v01 foi [reprovada](../../SPELLSWORD_HAMMERFELL39_AMOSTRA.md#reprovação-da-v01-e-correção-proposta) e não entrou como referência. Preparação: [prompts.json](prompts.json); execução efetiva: [generation.json](generation.json). Mestres e exportações: [exports.json](exports.json).
 
 ## Escopo da v02
 
@@ -11,8 +11,8 @@ Um personagem, dois contextos, uma pose cada: espera de combate lateral voltada 
 | Papel | Arquivo | O que vale | O que não vale |
 | --- | --- | --- | --- |
 | 1. Original (identidade) | Decodificação de `01CHNWLK.CFA`–`05CHNWLK.CFA`, `01CHNATT.CFA` e `01SWORD.CFA` com PAL.COL, em `tmp/spellsword-amostra/ref/` (ignorado, não distribuível) | Silhueta, roupa, cores, cabelo, ausência de elmo e escudo, ângulos frontal/lateral/costas | Resolução baixa e pixels: não copiar |
-| 2. Estilo aprovado | `img/enemies/Arena_Combat_orc_v01.png` e `img/enemies/Arena_Combat_warrior_v01.png` (acabamento lateral); `img/characters/$Arena_warrior_walk_v01.png` (câmera e formato do mapa) | Pintura, desgaste, luz, densidade de detalhe, escala | Anatomia, espécie, armadura de placas, escudo, cores |
-| 3. Continuidade | Esta ficha; depois, o mestre de combate aprovado alimenta o de mapa | Tudo da seção seguinte | — |
+| 2. Estilo ativo e estados distintos | `img/enemies/Arena_Combat_orc_v01.png` (combate aprovado) e `img/enemies/Arena_Combat_warrior_v01.png` (avaliação visual adiada); `img/characters/$Arena_warrior_walk_v01.png` (câmera e formato, avaliação adiada) | Pintura, desgaste, luz, densidade de detalhe, escala | Anatomia, espécie, armadura de placas, escudo, cores |
+| 3. Continuidade | Esta ficha; mestre de combate v02 gerado primeiro, conferido tecnicamente e fornecido à geração do mapa conforme autorização desta entrega | Tudo da seção seguinte | Não representa aprovação visual do responsável |
 
 O Warrior está com avaliação visual adiada; entra só como referência de acabamento e câmera, como o Orc entrou no Warrior.
 

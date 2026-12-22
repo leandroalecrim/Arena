@@ -1,0 +1,85 @@
+{
+  "status": "v02 candidata, aguardando avaliação visual",
+  "dependency": "d62b0d68b27b168b11f03b6374b64b8547c4ec89",
+  "baseDevelop": "5664fde03cf5bf9334fd175becf820e4d3b22363",
+  "metrics": {
+    "battle": {
+      "size": [
+        192,
+        160
+      ],
+      "alphaBox": [
+        47,
+        64,
+        125,
+        152
+      ],
+      "occupiedHeight": 88,
+      "support": 152,
+      "sourceSize": [
+        1193,
+        1319
+      ],
+      "sourceAlphaRange": [
+        0,
+        255
+      ],
+      "uniformScale": 0.07249,
+      "sourceSha256": "56591ff8c9e3477794fbb52183e65c36bcbafd839f3fb939dd0b8a424077e3cb",
+      "exportSha256": "16194359ba0328d8fe3bff298f2e5e2f9486b7730489446a484bffbb06d452ef"
+    },
+    "map": {
+      "size": [
+        64,
+        80
+      ],
+      "alphaBox": [
+        20,
+        24,
+        46,
+        76
+      ],
+      "occupiedHeight": 52,
+      "support": 76,
+      "sourceSize": [
+        1024,
+        1536
+      ],
+      "sourceAlphaRange": [
+        0,
+        254
+      ],
+      "uniformScale": 0.03506,
+      "sourceSha256": "c7a0521c51d43290aaa5e2e731f5be4d18c5e50c989221d45173b7c080e80f1c",
+      "exportSha256": "b1fc8007496f71484a85af22c2d1db0627494730c91f99cf9dad9f5c6d15dcb1"
+    }
+  },
+  "twoExportsStable": true,
+  "mastersIdenticalToToolOutput": true,
+  "mapBoard2xUniform": true,
+  "figuresNotClippedOnBoards": true,
+  "runtimeDiff": [],
+  "gameTestsRun": false,
+  "personalSavesUsed": false,
+  "visualInspection": [
+    "lateral battle facing left, south overhead map",
+    "right anatomical hand grips sword in both poses",
+    "same hair/face, mail, leather, boots, knee guards and weapon",
+    "real alpha, no floor/frame/text/cast shadow embedded in characters",
+    "1:1 and enlarged boards inspected; not responsible approval"
+  ],
+  "limits": [
+    "static poses only; no animation or functional integration",
+    "tiny-scale ring/finger detail merges and remains for evaluation",
+    "race unspecified, original weapon allocation not confirmed",
+    "no DOS observation, no gameplay/balance evaluation"
+  ],
+  "files": {
+    "art\\candidates\\spellsword-v02\\Arena_Combat_spellsword_idle_v02.png": "16194359ba0328d8fe3bff298f2e5e2f9486b7730489446a484bffbb06d452ef",
+    "art\\candidates\\spellsword-v02\\$Arena_spellsword_south_v02.png": "b1fc8007496f71484a85af22c2d1db0627494730c91f99cf9dad9f5c6d15dcb1",
+    "doc\\arte\\spellsword-v02\\prancha-combate-1x1.png": "bc411471cd98b105202723af39fdd75f8654c2e8ade6c5ec3bb505e0114ab379",
+    "doc\\arte\\spellsword-v02\\prancha-mapa-1x1.png": "376480649240b1c654c2e890c22e7da3d667d207a009bc34ee163930338dc984",
+    "doc\\arte\\spellsword-v02\\prancha-identidade.png": "7530697a9561763bf69b55139713710f071fea89be5f160156411bcc9cf0283e",
+    "doc\\arte\\spellsword-v02\\exports.json": "93ac365efb054085f9dfde241766aa917a0327096ffbf817eb9a65ffa0d27c7b"
+  }
+}
