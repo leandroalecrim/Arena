@@ -1,0 +1,704 @@
+{
+ "date": "2026-12-23",
+ "base": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
+ "method": "Leitura estática do ACD.EXE descompactado e leitura do GLOBAL.BSA. \"at\" = posição no arquivo descompactado; segmento de dados em 0x3BA00. No BSA, \"offset\" = posição em GLOBAL.BSA. Nenhuma execução do jogo.",
+ "paths": {
+  "ACD.EXE descompactado": "D:/RPG Maker MV/Projects/Arena/tmp/warrior/exe-unpacked.bin",
+  "instalação (somente leitura)": "D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/ARENA"
+ },
+ "files": {
+  "ACD.EXE descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "GLOBAL.BSA": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+  "PAL.COL": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a"
+ },
+ "pilot": {
+  "file": "data/ArenaHammerfellDungeon39.json",
+  "mage": {
+   "sampleIndexField": [
+    8
+   ],
+   "id": 24,
+   "level": 2
+  },
+  "spellsword": {
+   "sampleIndexField": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "id": 25,
+   "level": 2
+  },
+  "shieldRecorded": false,
+  "weaponRecorded": false
+ },
+ "executable": [
+  {
+   "at": "0x363d1",
+   "kind": "dado",
+   "certainty": "comprovado por arquivo",
+   "reading": "Ponteiros de escudos permitidos: classe 0 (Mage) = 3C96; classe 1 (Spellsword) = 3C9B",
+   "hex": "963c9b3c"
+  },
+  {
+   "at": "0x363f6",
+   "kind": "dado",
+   "certainty": "comprovado por arquivo",
+   "reading": "Lista do Mage: 7, fim",
+   "hex": "07ff"
+  },
+  {
+   "at": "0x363fb",
+   "kind": "dado",
+   "certainty": "comprovado por arquivo",
+   "reading": "Lista do Spellsword: 7, 8, 9, fim",
+   "hex": "070809ff"
+  },
+  {
+   "at": "0x3de63",
+   "kind": "dado",
+   "certainty": "comprovado por arquivo",
+   "reading": "Nomes 7 a 10: Buckler, Round Shield, Kite Shield, Tower Shield",
+   "hex": "4275636b6c657200526f756e6420536869656c64004b69746520536869656c6400546f77657220536869656c6400"
+  },
+  {
+   "at": "0x363a9",
+   "kind": "dado",
+   "certainty": "comprovado por arquivo",
+   "reading": "Lista de armas do Mage: 1 (Dagger), 0 (Staff), fim",
+   "hex": "0100ff"
+  },
+  {
+   "at": "0x36387",
+   "kind": "dado",
+   "certainty": "comprovado por arquivo",
+   "reading": "Ponteiro de armas do Spellsword: 0, sem lista",
+   "hex": "0000"
+  },
+  {
+   "at": "0x3dc9e",
+   "kind": "dado",
+   "certainty": "comprovado por arquivo",
+   "reading": "Mãos por arma: 2 nos ids 0, 6, 10 e 12 a 17; 1 nos demais",
+   "hex": "020101010101020101010201020202020202"
+  },
+  {
+   "at": "0x3e12c",
+   "kind": "dado",
+   "certainty": "comprovado por arquivo",
+   "reading": "Qualidade dos escudos 7 a 10: 3, 4, 5, 6; abaixo do limite 0x14",
+   "hex": "03040506"
+  },
+  {
+   "at": "0x4247a",
+   "kind": "dado",
+   "certainty": "comprovado por arquivo",
+   "reading": "Nomes de camada: 0@shield, 0@pshld, 0@bshld",
+   "hex": "3040736869656c642e6366610030407073686c642e6366610030406273686c642e63666100"
+  },
+  {
+   "at": "0x2532e",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Depois da arma aceita, segue sempre para a rotina do escudo",
+   "hex": "5be8180083fb00750c3d000074078bd883ef13ebece85f00075e1fcb"
+  },
+  {
+   "at": "0x253a5",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Arma de duas mãos encerra sem escudo; senão sorteia na lista da classe, zera o material e cria a peça",
+   "hex": "baa03b8eea658a979e2280fa02741f57ba76328eea8bd803db658bb7713ce80e005f720ac6061e10008bd8e82000c3"
+  },
+  {
+   "at": "0x253d4",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Sorteio na lista: índice = rand % tamanho; lista vazia sai sem peça",
+   "hex": "33db658038ff740343ebf78bc323c0740c9aa355941103f0650fb604c3f9c3"
+  },
+  {
+   "at": "0x253f3",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Cria a peça: o salto condicional vai para a instrução seguinte, então só o ramo comum é alcançado; em seguida equipa",
+   "hex": "06579a6e5594111e073d020072009a89e89411eb059a4ee994115f07e80100c3"
+  },
+  {
+   "at": "0x201c9",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Ramo comum de armadura: guarda o id e limite 0x14",
+   "hex": "881eb086a2cc13e8e800e8da00c606ef1301e8e800beda1366a1fa1366a39113e83606c606ef1300cb"
+  },
+  {
+   "at": "0x20304",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Com id informado, mantém o id em DS:13F8",
+   "hex": "803eb086ff740c0fb616b086c606cc1314eb10505333c0bb0b009aea6e00008bd05b58525356570fb606cc13568bf303f23a045e72188816f81303fa66260fb60566a3fa1366a391135f5e5b5ac3"
+  },
+  {
+   "at": "0x20822",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Cria o registro: grava o id no primeiro byte",
+   "hex": "e896fa804c0e4080640ecfbff313268a4505"
+  },
+  {
+   "at": "0x25413",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Marca a peça como equipada (0x80) e copia para o inimigo",
+   "hex": "068e064210beda13804c0e80b913009a02770000"
+  },
+  {
+   "at": "0x18de4",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Procura peça equipada de categoria 0 com id 7 a 10",
+   "hex": "68a03b0fa956e8c5ff65a29d1222c0741db90400b80700565051bb0000650fb60e9d12e890ff720959585e40e2e95ef8cb83c408f9cb"
+  },
+  {
+   "at": "0x18e42",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Ids 7 a 10 são escudos",
+   "hex": "3d070072073d0a007702f9c3f8c3"
+  },
+  {
+   "at": "0x26d73",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Camada de escudo: limpa 0x800; sem escudo ou com família 4 ou maior devolve 0; senão marca 0x800 e devolve 1, ou 2 na família 0. O id do escudo não entra na escolha",
+   "hex": "568d746e81a40d04fff79aa4749411b80000731864833e36a804731040818c0d04000864833e36a8007501405ec3"
+  },
+  {
+   "at": "0x26cf0",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Monta o nome do escudo por último, só quando o índice não é 0",
+   "hex": "8b3e40a8c605008b0e3ca8e30749be7a6ae87a01"
+  },
+  {
+   "at": "0x1b93",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Desenho: quadro menor que 6 sai antes das camadas",
+   "hex": "807c0d060f8c1101"
+  },
+  {
+   "at": "0x1c35",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Desenho: testa 0x800 e em seguida há um salto incondicional (EB 6E) para a saída 0x1CAF; o desvio condicional de 0x1C41 não é alcançado",
+   "hex": "8b7c1265f7850d040008eb6e746c"
+  },
+  {
+   "at": "0x1c43",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Trecho que prepararia a camada de escudo; nenhum desvio para ele foi encontrado",
+   "hex": "8b1e1c6583061c65040fb644118a540c83e20f03c2d1e88987bad0538bd8bf0000d1dfe8214064037d4a8bdf64037d4a64037d4a648b4708642b450864034702642b4502f7d8648b4d06642b4f065b89bfb8d0e81700c3"
+  },
+  {
+   "at": "0x1caf",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Saída da rotina",
+   "hex": "c3"
+  }
+ ],
+ "selection": {
+  "certainty": "interpretação estática sólida",
+  "rows": [
+   {
+    "class": "Mage",
+    "weapon": "Staff (0)",
+    "shield": "nenhum"
+   },
+   {
+    "class": "Mage",
+    "weapon": "Dagger (1)",
+    "shield": "Buckler (7)"
+   },
+   {
+    "class": "Spellsword",
+    "weapon": "uma mão: 2, 3, 4, 5, 7, 8, 9, 11",
+    "shield": "um entre 7, 8 e 9"
+   },
+   {
+    "class": "Spellsword",
+    "weapon": "duas mãos: 6, 10, 12 a 16",
+    "shield": "nenhum"
+   }
+  ]
+ },
+ "search": {
+  "flag 0x800": "Único teste direto encontrado: 0x1C38. Escritas: 0x14DC3, 0x26D90 e a cópia em 0x1A4AF. Limpeza: 0x26D77.",
+  "entrada em 0x1C41 a 0x1C99": "Nenhuma chamada ou desvio direto encontrado. Endereçamento indireto não pode ser excluído por completo."
+ },
+ "archive": {
+  "01SHIELD.CFA": {
+   "offset": "0x2de7d",
+   "bytes": 2034,
+   "sha256": "c2b606ea95054326e8144eaf105070529011e5efdcbd62d27aa543e5a044df2a",
+   "size": [
+    33,
+    46
+   ],
+   "frames": 9
+  },
+  "11SHIELD.CFA": {
+   "offset": "0xb131b",
+   "bytes": 3427,
+   "sha256": "7f0ba425ff1b4442c0f7dad14f054df9c929f6f4cb78061b4f16e9bbb88f4c76",
+   "size": [
+    61,
+    62
+   ],
+   "frames": 9
+  },
+  "01LTRATT.CFA": {
+   "offset": "0xb371",
+   "bytes": 6199,
+   "sha256": "45870f126f8b80ca0b382b54fe3c65f28996ae6754bcc92125116bf4c81b13f2",
+   "size": [
+    60,
+    103
+   ],
+   "frames": 3
+  },
+  "11LTRATT.CFA": {
+   "offset": "0x9ad55",
+   "bytes": 5016,
+   "sha256": "5c730d741fbdc9f547fc5dcbfc2a6b51556ee9990f9229cdfad765371041fb5a",
+   "size": [
+    57,
+    105
+   ],
+   "frames": 3
+  },
+  "01CHNATT.CFA": {
+   "offset": "0x4f95",
+   "bytes": 6052,
+   "sha256": "07238bb87b3560cc68fefbd13ebe3a4d3f72740a57b8d4bf65f62127cb29a349",
+   "size": [
+    60,
+    103
+   ],
+   "frames": 3
+  },
+  "11CHNATT.CFA": {
+   "offset": "0x940ce",
+   "bytes": 6811,
+   "sha256": "099d92eb01eaf3637bc520d161f774fe2f269337a05b0770e64cf36e9e91c650",
+   "size": [
+    56,
+    106
+   ],
+   "frames": 3
+  },
+  "01LTRWLK.CFA": {
+   "offset": "0xe724",
+   "bytes": 12969,
+   "sha256": "d7014534959a10179177158189ddeb6f5e422f414704f25cb03baa242fa699d7",
+   "size": [
+    40,
+    104
+   ],
+   "frames": 6
+  },
+  "02LTRWLK.CFA": {
+   "offset": "0x3a142",
+   "bytes": 11788,
+   "sha256": "b34bb964c265091db36b7a3dfdde49738aa7590b99c115501c0d197ed1a40b16",
+   "size": [
+    56,
+    102
+   ],
+   "frames": 6
+  },
+  "03LTRWLK.CFA": {
+   "offset": "0x4ec47",
+   "bytes": 10529,
+   "sha256": "744ced308e2ab12026551ae03ac1fe497e7d11a846d4ce58ade1be7230eb4ec2",
+   "size": [
+    69,
+    101
+   ],
+   "frames": 6
+  },
+  "04LTRWLK.CFA": {
+   "offset": "0x6155b",
+   "bytes": 11528,
+   "sha256": "0309c6837fca766144f79534670b4d097abea5a2e28db9517ad05d139912a804",
+   "size": [
+    59,
+    104
+   ],
+   "frames": 6
+  },
+  "05LTRWLK.CFA": {
+   "offset": "0x75eaa",
+   "bytes": 12871,
+   "sha256": "f41dd1ade662f6cfaeede89bcc3b19765d534433312f17e963284f3cb47054b3",
+   "size": [
+    38,
+    105
+   ],
+   "frames": 6
+  },
+  "11LTRWLK.CFA": {
+   "offset": "0x9d830",
+   "bytes": 11582,
+   "sha256": "f48d70abb6f2dd58f94e5c9b7ea4f960ee6439e9200b17634b6d6fabd45b4a53",
+   "size": [
+    42,
+    105
+   ],
+   "frames": 6
+  },
+  "12LTRWLK.CFA": {
+   "offset": "0xbeed6",
+   "bytes": 10558,
+   "sha256": "b15b9be299f758a5cdaea0f3e54b125bcc2132e51d05b6ca6477651579604d21",
+   "size": [
+    63,
+    102
+   ],
+   "frames": 6
+  },
+  "13LTRWLK.CFA": {
+   "offset": "0xd041d",
+   "bytes": 9366,
+   "sha256": "43a9e13b335fab8972ed82b7676a831014a98bfc41e0815c3ed7d71c7b935846",
+   "size": [
+    69,
+    102
+   ],
+   "frames": 6
+  },
+  "14LTRWLK.CFA": {
+   "offset": "0xe0beb",
+   "bytes": 10076,
+   "sha256": "6ea043ba1bfa6fb7d16719cef3690211666008d2b5b0727097152ef8f03552dd",
+   "size": [
+    56,
+    104
+   ],
+   "frames": 6
+  },
+  "15LTRWLK.CFA": {
+   "offset": "0xf25d2",
+   "bytes": 11404,
+   "sha256": "46717b6eaccb7054b33819e7680840b228cc04d1685989754dc5a802d1e15f41",
+   "size": [
+    43,
+    105
+   ],
+   "frames": 6
+  },
+  "01CHNWLK.CFA": {
+   "offset": "0x824c",
+   "bytes": 12581,
+   "sha256": "7ce06ef7473e6364ab3e5916fbebbc668a93c887fc7c30f1c712c8d0d00311e6",
+   "size": [
+    40,
+    102
+   ],
+   "frames": 6
+  },
+  "02CHNWLK.CFA": {
+   "offset": "0x374d0",
+   "bytes": 11378,
+   "sha256": "77e08e84bcd69bd22490b7b30cca85310ddb306a774076e5057f3c274b9b52e4",
+   "size": [
+    55,
+    101
+   ],
+   "frames": 6
+  },
+  "03CHNWLK.CFA": {
+   "offset": "0x4c4d7",
+   "bytes": 10096,
+   "sha256": "81d3bc1d832d0b175c43e0e6cb552af9991e1fb99cace4e23b4689df28bb8f14",
+   "size": [
+    69,
+    100
+   ],
+   "frames": 6
+  },
+  "04CHNWLK.CFA": {
+   "offset": "0x5ee8c",
+   "bytes": 9935,
+   "sha256": "3785c837bd56a8a0f2ec49b078d1b19c1d0fd04e6b340c947588cacf0b3651ae",
+   "size": [
+    56,
+    102
+   ],
+   "frames": 6
+  },
+  "05CHNWLK.CFA": {
+   "offset": "0x7347e",
+   "bytes": 10796,
+   "sha256": "e2e25e54e6d3765db249a4eb9993f2073ceeb4e54e41bddc1a1af5208f79471a",
+   "size": [
+    38,
+    104
+   ],
+   "frames": 6
+  },
+  "11CHNWLK.CFA": {
+   "offset": "0x975b8",
+   "bytes": 14237,
+   "sha256": "9240ecf06771da0891fc4b4a835cf26604e14ccdb7522159ed17fbd4640fa924",
+   "size": [
+    44,
+    105
+   ],
+   "frames": 6
+  },
+  "12CHNWLK.CFA": {
+   "offset": "0xbbe1c",
+   "bytes": 12474,
+   "sha256": "04e5a76ad3f9cec1b4f4d480c2961457cd1f90cf7784f800fa064982e8e974f1",
+   "size": [
+    63,
+    102
+   ],
+   "frames": 6
+  },
+  "13CHNWLK.CFA": {
+   "offset": "0xcd756",
+   "bytes": 11463,
+   "sha256": "d5f92ae22aea5bb9479f9cb53ca767f9d938c4295ba87117d0fa34351e41adae",
+   "size": [
+    69,
+    102
+   ],
+   "frames": 6
+  },
+  "14CHNWLK.CFA": {
+   "offset": "0xdddb5",
+   "bytes": 11830,
+   "sha256": "b8aeda645fbc33c8ea1ac27add61350f52efa7fd92123042604226f080fbbe73",
+   "size": [
+    56,
+    104
+   ],
+   "frames": 6
+  },
+  "15CHNWLK.CFA": {
+   "offset": "0xef276",
+   "bytes": 13148,
+   "sha256": "3977b8ad97e53d364f45a95ad1a12dd1aaa85e16416c4e8c703e0c9c698d183c",
+   "size": [
+    43,
+    105
+   ],
+   "frames": 6
+  },
+  "01MAGWLK.CFA": {
+   "offset": "0x1bc8b",
+   "bytes": 17882,
+   "sha256": "5e51a8fea176238e3a1cef3e64520f37244639c4b203454e5e3055057ffe7dea",
+   "size": [
+    57,
+    101
+   ],
+   "frames": 6
+  },
+  "02MAGWLK.CFA": {
+   "offset": "0x3cf4e",
+   "bytes": 18792,
+   "sha256": "96b50907423de163413ab6633d533e31ec69c02ee3720933aac3161ba94caf70",
+   "size": [
+    76,
+    101
+   ],
+   "frames": 6
+  },
+  "03MAGWLK.CFA": {
+   "offset": "0x51568",
+   "bytes": 14381,
+   "sha256": "fbce8f0222659ab351b21b7d19750c98739102d99ad357f20f1e3d553487c8d2",
+   "size": [
+    70,
+    102
+   ],
+   "frames": 6
+  },
+  "04MAGWLK.CFA": {
+   "offset": "0x64263",
+   "bytes": 15475,
+   "sha256": "7f7d76025d3172af0bb81fe45e5cd40a8241ef5f2e3ed4ed25bb62e77651e4c3",
+   "size": [
+    62,
+    109
+   ],
+   "frames": 6
+  },
+  "05MAGWLK.CFA": {
+   "offset": "0x790f1",
+   "bytes": 11339,
+   "sha256": "31bef0117424530c33ee0aa3daf9620b9c64a07498e610e1969a167a4b86a76d",
+   "size": [
+    47,
+    110
+   ],
+   "frames": 6
+  },
+  "11MAGWLK.CFA": {
+   "offset": "0xa6f64",
+   "bytes": 15948,
+   "sha256": "82ac1b7577891f24c9e7912bda5dc93b853482b01c4396031b7ed8278c944c87",
+   "size": [
+    45,
+    103
+   ],
+   "frames": 6
+  },
+  "12MAGWLK.CFA": {
+   "offset": "0xc1814",
+   "bytes": 13866,
+   "sha256": "ec29789b3283f8ee289ff16b2983df3279a46e40ac87e48c2ac63b73c6462f43",
+   "size": [
+    63,
+    97
+   ],
+   "frames": 6
+  },
+  "13MAGWLK.CFA": {
+   "offset": "0xd28b3",
+   "bytes": 13093,
+   "sha256": "b72cd270b11ab345bcaa7fd3459c7f4fb8a5807f41a71e246dcc8e98487edd54",
+   "size": [
+    65,
+    98
+   ],
+   "frames": 6
+  },
+  "14MAGWLK.CFA": {
+   "offset": "0xe3347",
+   "bytes": 13579,
+   "sha256": "8ec7f26681c6c772d2f277d70e614592a39008b2ad86481e478cfeb9bee6cc89",
+   "size": [
+    52,
+    99
+   ],
+   "frames": 6
+  },
+  "15MAGWLK.CFA": {
+   "offset": "0xf525e",
+   "bytes": 14501,
+   "sha256": "995a1ffba8d02aa2af474e8e72834796c55f2a5d51ebb246fdcaa12f4b1a4f01",
+   "size": [
+    41,
+    101
+   ],
+   "frames": 6
+  },
+  "01MAGATT.CFA": {
+   "offset": "0x11c97",
+   "bytes": 8636,
+   "sha256": "64e8e43356b166e3624744e9cc7d0d1a1298fa033c791594391ab39db153af84",
+   "size": [
+    73,
+    108
+   ],
+   "frames": 3
+  },
+  "01MAGSWD.CFA": {
+   "offset": "0x194da",
+   "bytes": 10161,
+   "sha256": "6bd3d4e51f4fd1cf3452dd68147fbfdb4199fec2c6ead3eb1be54e517da256a5",
+   "size": [
+    76,
+    119
+   ],
+   "frames": 3
+  },
+  "01MAGSTF.CFA": {
+   "offset": "0x169dc",
+   "bytes": 11006,
+   "sha256": "e5a2f3be46de1536de063442feb5ab5e3b4474496f81e135ac6739e4eaa23533",
+   "size": [
+    166,
+    110
+   ],
+   "frames": 3
+  },
+  "11MAGATT.CFA": {
+   "offset": "0xa07bf",
+   "bytes": 6322,
+   "sha256": "42f03c6a8c5bc0168f2b8d5f415531b0073a2c1d612a2353b7c18383bea19e56",
+   "size": [
+    60,
+    103
+   ],
+   "frames": 3
+  },
+  "11MAGSWD.CFA": {
+   "offset": "0xa5612",
+   "bytes": 6482,
+   "sha256": "8546ce04248ed8053596bdbf01dbf927e75258ed052b1879b0fbad4cd8b3824a",
+   "size": [
+    80,
+    106
+   ],
+   "frames": 3
+  },
+  "11MAGSTF.CFA": {
+   "offset": "0xa3b16",
+   "bytes": 6908,
+   "sha256": "5e4dcbad9f7e7773b5167aa43d8aec7ae4c40adf46039a8b269b70712f5c5a7a",
+   "size": [
+    131,
+    123
+   ],
+   "frames": 3
+  }
+ },
+ "openTESArena": {
+  "commit": "db340fcd27dd3725d924606015a5923f7391a94b",
+  "blobs": {
+   "OpenTESArena/src/Entities/ArenaEntityUtils.cpp": "3dd6bbbc026ef4983921f3f43abd036066c4051d",
+   "OpenTESArena/src/Entities/ArenaAnimUtils.cpp": "0d4b6995a07d5000639edb78f44b903ebb683988",
+   "OpenTESArena/src/Entities/EntityChunkManager.cpp": "b281894ebfadbf4649544e99d224e8a1cdbb83f7"
+  },
+  "kind": "reimplementação; não prova o original"
+ },
+ "wiki": [
+  "doc/wiki/Arena_Classes - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf: melhor escudo, Mage Buckler e Spellsword Kite",
+  "doc/wiki/Arena_Monsters - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf, p.26: escudo se a arma gerada for de uma mão"
+ ],
+ "conclusions": [
+  {
+   "claim": "Mage permite broquel; Spellsword permite broquel, redondo e kite",
+   "certainty": "comprovado por arquivo"
+  },
+  {
+   "claim": "Arma de uma mão leva a escudo equipado; de duas mãos, não",
+   "certainty": "interpretação estática sólida"
+  },
+  {
+   "claim": "MAG não recebe camada de escudo",
+   "certainty": "interpretação estática sólida"
+  },
+  {
+   "claim": "LTR e CHN preparam SHIELD, mas a rotina examinada não o desenha",
+   "certainty": "interpretação estática sólida"
+  },
+  {
+   "claim": "Escudo equipado em cada encontro do piloto",
+   "certainty": "desconhecido"
+  },
+  {
+   "claim": "Ausência de escudo nas amostras",
+   "certainty": "compatível com a representação; não prova que o inimigo esteja sem escudo"
+  }
+ ]
+}
