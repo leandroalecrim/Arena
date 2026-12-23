@@ -1,0 +1,85 @@
+{
+  "status": "mapa candidato aguardando avaliação visual",
+  "master": {
+    "file": "art/masters/mage-v01/map-source.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "sha256": "1badb3f8313e5e1658742f8517c004a6e9f0e776ac68a0d580340d912fc72bd4",
+    "alphaRange": [
+      0,
+      255
+    ]
+  },
+  "transform": {
+    "alphaThreshold": 16,
+    "sourceBox": [
+      149,
+      31,
+      968,
+      1338
+    ],
+    "bodyMeasurementWindow": [
+      400,
+      0,
+      1122,
+      1402
+    ],
+    "bodyTop": 31,
+    "bodyBottom": 1338,
+    "bodyPivotSourceX": 652,
+    "scale": 0.03978576893649579,
+    "resizedFigure": [
+      33,
+      52
+    ],
+    "destination": [
+      12,
+      24
+    ],
+    "method": "proportional LANCZOS, body height, no drawing/reflection/recolor"
+  },
+  "candidate": {
+    "file": "art/candidates/mage-v01/$Arena_mage_south_v01.png",
+    "size": [
+      64,
+      80
+    ],
+    "bodyHeight": 52,
+    "support": 76,
+    "occupiedBox": [
+      12,
+      24,
+      45,
+      76
+    ],
+    "sha256": "4624338e1ecc9c3d38b5783c554165131e4ae5466590020ad7021f4bbfcc0d43"
+  },
+  "board": {
+    "file": "doc/arte/mage-v01/prancha-mapa-1x1-2x.png",
+    "sha256": "ed2254311c177482cd65e710f84c13558f3d952444b2dd20b7749db6be9293ef",
+    "source": "doc/evidencias/hammerfell-dungeon39/11-encontro-goblin.png",
+    "sourceSha256": "76adf626e67c89b60b27dbf382e29bf0bee898e31263010d07837a1fe51434ea",
+    "crop": [
+      336,
+      258,
+      640,
+      370
+    ],
+    "candidateOffset": [
+      136,
+      -7
+    ],
+    "normalPlacement": [
+      16,
+      64
+    ],
+    "enlargedPlacement": [
+      16,
+      224
+    ],
+    "enlargement": 2
+  },
+  "battleApproval": "40e93c609c6adb236abe4e55856239f02fa27c10; unchanged, not regenerated"
+}

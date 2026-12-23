@@ -2,7 +2,7 @@
 
 22/12/2026. Pesquisa autoral da branch `feature/opcional-hammerfell39-mage-pesquisa`, continuação de `claude/project-thread-ro3702` (preservada em `7ec8aa6`), origem `5664fde03cf5bf9334fd175becf820e4d3b22363` (origin/develop). **A pesquisa e sua integração foram documentais**; a amostra visual produzida depois, em branch própria, está registrada abaixo e não altera suas conclusões. O Mage continua "pendente de asset" funcional no piloto. Testes manuais seguem adiados; nada aqui é aprovação visual ou funcional.
 
-**Estado visual nesta branch:** primeira espera masculina produzida, **candidata aguardando avaliação visual**. Uma única pose, fora de `img/`, sem mapa, variante feminina, animação ou cadastro. [Prancha e processo](#primeira-amostra-visual--somente-espera).
+**Estado visual nesta branch:** espera masculina de `40e93c6` e sua identidade visual **aprovadas explicitamente pelo responsável**. A pose de mapa ao sul foi produzida depois e permanece **candidata aguardando avaliação visual**. Ambas fora de `img/`; sem outras direções, variantes, animações ou cadastro. [Combate histórico](#primeira-amostra-visual--somente-espera) e [mapa candidato](#pose-de-mapa-ao-sul--combate-aprovado-preservado).
 
 **Conclusão:** o Mage do piloto usa a família de sprites **MAG** (manto e capuz). A conclusão vem dos dados e da leitura estática do código do ACD.EXE, não só do OpenTESArena. Não houve observação no jogo original. A [ficha-base](arte/mage-v01/FICHA_BASE.md) e os [prompts](arte/mage-v01/prompts.json) estão prontos para uma primeira amostra de combate.
 
@@ -125,7 +125,7 @@ Nenhum asset ativo representa este inimigo. Thelen Kaarn é um NPC individual, d
 
 ## Primeira amostra visual — somente espera
 
-**Candidata aguardando avaliação visual.** Produção isolada em `feature/opcional-hammerfell39-mage-amostra`, worktree `D:\RPG Maker MV\Projects\Arena-worktrees\mage-amostra-v01`, baseada no develop remoto **`2fca833fffcb0307e1255501bbfe9fe36c6330cc`**. Foram consultados os cinco documentos preparados, a direção de arte e a divisão de responsabilidades. As pesquisas `5d7a847`/`f4d8ec5` já fazem parte dessa base. Spellsword v02, revisão combinada e outras propostas não foram incorporados ou usados como referência.
+**Registro da primeira entrega `40e93c6`: era candidata; foi aprovada explicitamente depois pelo responsável, incluindo esta pose e sua identidade visual.** Essa aprovação não cobre animações, cadastro, balanceamento ou a pose de mapa seguinte. Produção isolada em `feature/opcional-hammerfell39-mage-amostra`, worktree `D:\RPG Maker MV\Projects\Arena-worktrees\mage-amostra-v01`, baseada no develop remoto **`2fca833fffcb0307e1255501bbfe9fe36c6330cc`**. As pesquisas `5d7a847`/`f4d8ec5` já fazem parte dessa base. Spellsword v02, revisão combinada e outras propostas não foram incorporados ou usados como referência. Os arquivos/manifestações da entrega inicial, incluindo rótulos de candidata na prancha, são preservados como histórico anterior à aprovação.
 
 ### Processo e referências
 
@@ -161,6 +161,25 @@ Em 88 px, dedos, olhos e trama do tecido se fundem. **O cajado fino e escuro tem
 Nenhum runtime, mapa, encontro, rolagem, parâmetro, recompensa, quest ou save foi alterado. Não houve teste de jogo ou uso de saves pessoais: não existe cadastro funcional do Mage. Conjuração, reação, queda, corpo e loot seguem no backlog futuro, intocado. Sem merge em develop/main, Pages, tag ou release. Testes manuais continuam adiados.
 
 Reprodução da exportação, com o mestre existente e Pillow: `python tools/export-mage-amostra.py`. Parar nesta única amostra; mapa, variante feminina, alternativas e animações dependem de avaliação e tarefa posterior.
+
+## Pose de mapa ao sul — combate aprovado preservado
+
+Continuação na mesma branch e worktree, a partir do remoto confirmado `40e93c609c6adb236abe4e55856239f02fa27c10`, sem rebase, merge ou incorporação de outras propostas. A aprovação da espera e da identidade foi registrada separadamente da avaliação do mapa. Mestre, candidato, prancha, manifestos e exportador do combate foram preservados byte a byte.
+
+Foi feita **uma única chamada a `image_gen` para o mapa**. Referência principal: mestre de combate aprovado. Referências auxiliares: recorte ao sul do Warrior ativo **somente para câmera/escala, com avaliação visual adiada**, e consulta original masculina MAG somente para identidade. Spellsword e Thelen Kaarn não foram fornecidos. [Prompt efetivo, papéis e hashes](arte/mage-v01/map-generation.json). Manteve-se o homem idoso, barba, capuz/capa azul-petróleo, manto vermelho, faixas em V e tiras frontais, cinto, calçado e cajado simples. A mão direita anatômica aparece à esquerda da imagem; a outra permanece relaxada. Não se geraram outras direções ou ações.
+
+- Mestre: `art/masters/mage-v01/map-source.png`, **1122×1402 RGBA**, copiado sem alteração do resultado da ferramenta.
+- Candidato: `art/candidates/mage-v01/$Arena_mage_south_v01.png`, **64×80**, corpo de **52 px**, apoio **y=76**, caixa ocupada (12,24)–(45,76). É uma célula estática, não uma folha de caminhada ou recurso funcional.
+- Escala proporcional pelo corpo em janela X≥400 que exclui o cajado: topo Y31, apoio Y1338, fator 52/1307. Toda a figura recebe o mesmo fator e o pivô do corpo; nenhuma deformação, reflexão ou repintura. O cajado não reduz a altura do corpo. [Transformações e hashes](arte/mage-v01/map-exports.json).
+- Reprodução técnica: `python tools/export-mage-map-amostra.py`, somente exportação e montagem a partir do mestre existente. O exportador de combate não foi alterado nem executado nesta etapa.
+
+![Montagem do mapa ao sul, 1:1 e ampliação proporcional](arte/mage-v01/prancha-mapa-1x1-2x.png)
+
+Prancha identificada como **montagem**, sobre recorte de `11-encontro-goblin.png`, com jogador existente à esquerda e candidato à direita, 1:1 e mesmo contexto 2×; pose isolada 3×. O goblin acima do jogador foi coberto por piso vizinho somente na montagem. Nenhum evento, mapa ou piso do jogo foi alterado.
+
+Conferidos alfa, margens, apoio, câmera superior com topo do capuz/ombros visível, continuidade de identidade e pega do cajado. Duas reexportações estáveis e ampliações proporcionais, sem cortes; [verificação](arte/mage-v01/map-verificacao.json). Na escala de 52 px, rosto, dedos e trama se fundem e o cajado fino ainda tem contraste limitado sobre o cascalho. Câmera, continuidade aparente e legibilidade permanecem para avaliação do responsável; não equivalem à aprovação de animação ou gameplay.
+
+**Mapa candidato aguardando avaliação visual.** Testes manuais continuam adiados. Runtime, saves e backlog de conjuração/dano/queda/corpos/loot intactos. Sem merge em develop/main, Pages, tag ou release. Parar após esta pose; qualquer caminhada, direção ou implementação depende de tarefa posterior.
 
 ## Reprodução e verificação da pesquisa — histórico documental
 

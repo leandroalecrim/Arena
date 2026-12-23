@@ -1,10 +1,10 @@
 # Mage 0MAG — ficha-base v01 (antes da geração)
 
-22/12/2026. Ficha fixada antes da geração, conforme a [direção de arte](../../DIRECAO_DE_ARTE.md#referências-e-continuidade). **Estado nesta branch: uma pose masculina de espera em combate produzida, candidata aguardando avaliação visual.** Mapa e animações não foram gerados. Fontes e certeza de cada fato: [pesquisa](../../MAGE_HAMMERFELL39_PESQUISA.md). Prompts preparados: [prompts.json](prompts.json); [prompt efetivo e referências](generation.json); [exportação e hashes](exports.json). Produção pelo Codex.
+22/12/2026. Ficha fixada antes da geração, conforme a [direção de arte](../../DIRECAO_DE_ARTE.md#referências-e-continuidade). **Combate e identidade visual de `40e93c6` aprovados explicitamente pelo responsável; mapa ao sul candidato aguardando avaliação visual.** Nenhuma animação ou cadastro foi aprovado ou produzido. Fontes: [pesquisa](../../MAGE_HAMMERFELL39_PESQUISA.md). Preparação: [prompts.json](prompts.json); combate histórico: [geração](generation.json) e [exportação](exports.json); mapa: [geração](map-generation.json) e [exportação](map-exports.json). Produção pelo Codex.
 
 ## Escopo
 
-Um personagem. **Primeira e única amostra inicial: espera de combate**, voltada à esquerda. A pose parada no mapa, voltada ao sul, fica preparada para depois da avaliação. Sem ataque, conjuração, dano, derrota, caminhada ou variante feminina. A feminina (1MAG) é possibilidade futura, dependente de decisão do responsável.
+Um personagem. A espera de combate à esquerda foi aprovada em `40e93c6` e permaneceu intacta. A entrega seguinte autoriza somente uma pose parada de mapa ao sul, usando aquele mestre como continuidade principal. Sem ataque, conjuração, dano, derrota, caminhada ou variante feminina. A feminina (1MAG) é possibilidade futura, dependente de decisão do responsável.
 
 ## Referências por papel
 

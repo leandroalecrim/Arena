@@ -1,0 +1,44 @@
+{
+  "status": "mapa candidato aguardando avaliação visual",
+  "baseSample": "40e93c609c6adb236abe4e55856239f02fa27c10",
+  "tool": "built-in image_gen",
+  "model": "not exposed",
+  "seed": "not exposed",
+  "generationCalls": 1,
+  "prompt": "PROJETO: Arena reinterpretation in RPG Maker MV.\nESTILO FIXO: dark medieval fantasy; figurative digital painting; credible aged materials; low-saturation earthy palette, cool shadows and restrained warm accents; clear silhouette; finish consistent with the supplied active project sprites (Orc battle art approved; Warrior art awaiting visual evaluation); no chibi, anime, cartoon, vector, pixel art or photoreal 3D.\nCATEGORIA E USO: ONE map character master, a single STANDING pose facing SOUTH (down-screen), read at about 52 px tall in a 64x80 cell on a 48 px tile grid.\nIDENTITY (from original Arena MAG human, male, reference1 authoritative): elderly human man, natural proportions, lean upright build under heavy cloth, pale weathered skin, stern face with deep-set eyes, short full white beard and white moustache, white hair visible only at the inner edge of the hood. Dark petrol-blue heavy wool HOOD, raised, continuous with a long petrol-blue CLOAK open at the front and falling almost to the ground, with a near-black blue lining and a worn hem. Floor-length dark muted RED robe with wide sleeves ending in a drooping point at the wrists. Petrol-blue ribbed cloth bands crossing in a V on the chest and continuing as two vertical strips down the front to the robe hem. Narrow plain dark belt. Simple reddish-brown leather shoes, almost fully covered. Bare hands. One long, straight, thin, dark worn WOODEN STAFF without head, gem or metal tip, held in the RIGHT anatomical hand. NO armor, shield, pointed hat, book, jewelry, insignia, runes, glowing eyes, glow or spell effect. Do not assign or suggest an ethnicity, region or uniform.\nREFERENCES: reference1 = the evaluated Mage battle master, LOCK identity, outfit, staff and proportions; reference2 = decoded original Arena hooded mage front view, authoritative for front silhouette; reference3 = project warrior map sheet (visual evaluation deferred) ONLY for overhead orthogonal camera and scale, not plate armor, shield or colors.\nCONTINUITY: same person, outfit, materials and staff in the RIGHT anatomical hand (viewer's left when facing south), staff upright beside the body, upper tip below the top of the hood.\nCAMERA AND COMPOSITION: top-down orthogonal RPG map camera about 35 degrees downward, top of hood and shoulders visible; not side battle camera, not isometric, no perspective floor. Neutral standing pose on the support line, cloak open enough to show the red robe and the blue V bands, fully contained with generous transparent margins.\nLIGHT AND MATERIALS: soft upper-left light, clear contours legible at 48 px tile scale, white beard readable inside the hood.\nSAIDA: one pose only, master on truly transparent background (real alpha).\nEVITAR: text, numbers, watermark, labels, grid, checkerboard, floor, cast-shadow patch, scenery, cropped limbs, cloak or staff, extra fingers or limbs, floating or bent staff, hand swap, ornate staff, pointed wizard hat, teal scholar costume, inconsistent anatomy, detail that disappears at final scale, style change.\nACTUAL INPUTS: Image 1 is the APPROVED male Mage battle master from commit 40e93c6: PRIMARY authority for the EXACT SAME person, hood, white short full beard, hair, dark petrol-blue cloak, dark red robe, blue V bands and two vertical front strips, dark belt, worn hems, reddish shoes, bare hands and plain wooden staff. KEEP THAT IDENTITY. Image 2 shows active Warrior south map poses ONLY for the overhead orthogonal camera and apparent scale; its visual evaluation is deferred, not an identity/armor reference. Image 3 shows original male MAG identity and staff references only; do NOT copy the pixel-art style, labels, backgrounds, multiple poses or attack motions.\nEXACT SCOPE: ONE stationary SOUTH-facing full-body map pose, no other directions or animation. Elevated orthogonal RPG map camera consistent with Image 2, clearly showing top of hood and shoulders, foreshortened torso and cape. Not an eye-level portrait, not the lateral battle camera, not isometric. Head and chest naturally oriented south; no neck twist. Keep natural proportions and the approved face and white beard visible under the blue hood.\nHAND AND STAFF: right anatomical hand is on the LEFT side of the image in south view. Firm natural grasp around the same simple straight wooden rod beside the body; top below hood crown, bottom at or above the shoe/robe support line. A subtle worn lighter edge may aid legibility, but keep it plain wood: NO gem, carved head, metal cap, glow or new ornament. Free left hand relaxed, not casting.\nOUTPUT: ONE high-definition painted isolated figure on REAL ALPHA; no floor, projected shadow, scene, frame, text, labels, effects or sheet. Generous clear margins, feet/robe/staff fully contained. Export target is 64x80 with about52px BODY height and support y76; staff must not force a smaller body. Preserve painted dark fantasy finish, wool fold volume and wear; maintain separation between blue cloak and red robe at small scale. No Spellsword, Thelen Kaarn, female version, alternative outfit or new design.",
+  "references": [
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mage-amostra-v01\\art\\masters\\mage-v01\\battle-source.png",
+      "role": "approved battle identity and finish, commit40e93c6",
+      "sha256": "3b0f8e0d6ab2017b47d6680d7edef9e37e53f750373e01950319ca9a708d71ea"
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mage-amostra-v01\\tmp\\mage-reference\\map-camera.png",
+      "role": "Warrior active south camera/scale only; visual evaluation deferred",
+      "sha256": "dabcb9212946c90a99bc608a5322570e1f9002eaf6f5e470b4d716565cdfeafe"
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra/consulta-identidade.png",
+      "role": "original male MAG identity; consultation only",
+      "sha256": "55f3b9588a762a51987eceff57a9490b1aef058ba7de6232bcf61fc57a15acc3"
+    }
+  ],
+  "transparent_background": true,
+  "battleApproval": "Explicit owner approval of battle pose and visual identity at40e93c6; no animation or functional approval",
+  "excluded": [
+    "all other visual proposals",
+    "map walking/other directions",
+    "casting/hit/death/corpses/loot"
+  ],
+  "toolOutput": "exec-8f92647f-d3e7-454a-a026-93d20f1b02cd.png",
+  "master": "art/masters/mage-v01/map-source.png",
+  "masterSha256": "1badb3f8313e5e1658742f8517c004a6e9f0e776ac68a0d580340d912fc72bd4",
+  "postprocess": "Proportional LANCZOS by body crown/support (source x>=400 excludes rod), target52px in64x80, support76. Body-pivot placement. No recolor/reflection/painting. Master copied unchanged. Labelled montage only.",
+  "inspection": [
+    "same face/beard, hood/cloak, red robe, V/front bands and plain staff as approved battle",
+    "south-facing elevated orthogonal camera: hood top/shoulders visible; no lateral battle view",
+    "right anatomical hand grips rod on image-left; free left hand relaxed",
+    "real alpha, complete silhouette/staff, proportional body scale and support",
+    "staff is thin and low-contrast on gravel at1:1; facial/weave detail merges at52px; visual assessment pending"
+  ]
+}
