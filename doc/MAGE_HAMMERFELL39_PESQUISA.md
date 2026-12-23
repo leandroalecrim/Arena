@@ -2,7 +2,7 @@
 
 22/12/2026. Pesquisa autoral da branch `feature/opcional-hammerfell39-mage-pesquisa`, continuação de `claude/project-thread-ro3702` (preservada em `7ec8aa6`), origem `5664fde03cf5bf9334fd175becf820e4d3b22363` (origin/develop). **A pesquisa e sua integração foram documentais**; a amostra visual produzida depois, em branch própria, está registrada abaixo e não altera suas conclusões. O Mage continua "pendente de asset" funcional no piloto. Testes manuais seguem adiados; a pesquisa não constitui aprovação visual ou funcional. As aprovações posteriores das duas poses estáticas estão delimitadas no estado seguinte.
 
-**Estado visual vigente nesta branch:** espera masculina/identidade de `40e93c6`, mapa ao sul de `0eb7f7e` e caminhada de `a8ad2fb` **aprovados explicitamente pelo responsável**. A aprovação da caminhada veio no pedido do ataque; mestres, candidatos, pranchas, prévias e registros históricos foram preservados. O [ataque com cajado](#ataque-com-cajado--candidata-isolada) é **candidato aguardando avaliação visual**, fora de `img/`, sem cadastro. As seções anteriores conservam o estado de candidata de cada entrega à época; esta atualização registra as aprovações posteriores sem reescrever aqueles manifestos. [Combate histórico](#primeira-amostra-visual--somente-espera), [mapa](#pose-de-mapa-ao-sul--combate-aprovado-preservado) e [caminhada histórica](#caminhada-candidata--quatro-direções).
+**Estado visual vigente nesta branch:** espera masculina/identidade de `40e93c6`, mapa ao sul de `0eb7f7e`, caminhada de `a8ad2fb` e ataque com cajado de `75115c0` **aprovados explicitamente pelo responsável**. A aprovação do ataque veio no pedido de conjuração; mestres, candidatos, pranchas, prévias, exportadores e registros históricos permanecem intactos, incluindo suas ressalvas. A [conjuração](#conjuração--candidata-isolada) é **candidata aguardando avaliação visual**, fora de `img/`, sem cadastro. As seções e manifestos de cada entrega preservam seu estado de candidata à época; o estado vigente registra separadamente as aprovações posteriores. [Combate histórico](#primeira-amostra-visual--somente-espera), [mapa](#pose-de-mapa-ao-sul--combate-aprovado-preservado), [caminhada](#caminhada-candidata--quatro-direções) e [ataque histórico](#ataque-com-cajado--candidata-isolada).
 
 **Conclusão:** o Mage do piloto usa a família de sprites **MAG** (manto e capuz). A conclusão vem dos dados e da leitura estática do código do ACD.EXE, não só do OpenTESArena. Não houve observação no jogo original. A [ficha-base](arte/mage-v01/FICHA_BASE.md) e os [prompts](arte/mage-v01/prompts.json) estão prontos para uma primeira amostra de combate.
 
@@ -267,6 +267,49 @@ Conferidos cabeça/corpo à esquerda, identidade, duas mãos e pega no cajado, a
 Verificação focal: contratos, alfa/caixas, quatro quadros distintos, sequência e durações de GIF/APNG, linha do tempo pura, duas exportações estáveis, preservação dos assets/manifestos anteriores e comparação do runtime. [Resultados](arte/mage-v01/staff-attack-verificacao.json). Isso não comprova dano, contato, colisões, saves ou combate: nada foi cadastrado e nenhum laboratório funcional foi criado. **Ataque com cajado candidato aguardando avaliação visual.** Testes manuais continuam adiados. Sem adaga, conjuração, reação, queda, corpos, loot ou variante. Sem merge em develop/main, Pages, tag ou release; somente a branch desta animação é publicada. Parar após esta entrega.
 
 Reprodução: `python tools/export-mage-staff-attack.py` com Pillow/numpy, usando os mestres existentes.
+
+## Conjuração — candidata isolada
+
+Branch `feature/opcional-hammerfell39-mage-conjuracao`, worktree `D:\RPG Maker MV\Projects\Arena-worktrees\mage-conjuracao-v01`, baseada no remoto **`75115c069f3ca87c0b896949b7440cf98a0ee2f3`**. O responsável aprovou esse ataque ao pedir a conjuração. Aprovação registrada acima, sem mudar seus mestres, candidatos, pranchas, prévias, manifestos, scripts ou a variação residual do cajado descrita na entrega anterior. As demais branches/worktrees e propostas visuais continuam separadas.
+
+### Referência e adaptação
+
+O [estudo de estados](MAGE_ESTADOS_ATAQUE_CONJURACAO.md) não encontrou uso de `MAGSPL` no caminho original examinado; isso não prova impossibilidade de outro uso. O gesto próprio é **adaptação deliberada do responsável**, agora autorizada somente como animação candidata. Não se estende ao Spellsword, não define magias, custos, dano ou inteligência e não altera o runtime. O registro documental antigo de direção sem produção permanece como histórico daquela etapa.
+
+Consulta delimitada a **`01MAGSPL.CFA`**, masculino, três quadros **82×117**: mãos preparadas, braços estendidos e efeitos junto às palmas. Reutilizados os quadros extraídos; recurso e paleta relidos em modo somente leitura na instalação com o decoder existente, conferindo hashes e igualdade dos três quadros. [Registro](arte/mage-v01/cast-original-check.json). Não se leu novamente o executável nem se observou ou executou o DOS. A existência e a aparência do recurso não demonstram seu uso no jogo.
+
+Referência principal de identidade, proporções, câmera e pintura: **mestre de combate aprovado**. MAGSPL serviu somente ao gesto; sua câmera frontal, brilho verde/amarelo, explosão e pixels não foram incorporados. Terceira referência: prancha técnica da própria espera aprovada em 1:1/4×, apenas para apoio, escala e pega. Nenhum outro personagem, proposta visual ou estudo de magias foi incorporado. [Prompt efetivo, referências e hashes](arte/mage-v01/cast-generation.json).
+
+### Produção e contrato
+
+**Uma chamada à ferramenta integrada `image_gen`** para uma única sequência lateral de quatro fases: preparação, concentração, palma de liberação e retorno. Modelo/seed não expostos. O mestre foi copiado sem alteração do arquivo da ferramenta. Cajado simples na mão direita anatômica, próximo da posição de repouso; mão esquerda livre faz o gesto à frente do braço/arma quando se sobrepõe. Pés apoiados, movimento restrito dos tecidos, cabeça/corpo à esquerda. Não há magia desenhada nos quadros. Não se regenerou nenhum asset aprovado.
+
+| Arquivo | Conteúdo |
+| --- | --- |
+| `art/masters/mage-v01/cast/source.png` | Mestre gerado, quatro figuras em 2×2, **1374×1145 RGBA** |
+| `art/candidates/mage-v01/Arena_Combat_mage_cast_v01.png` | Folha candidata **768×160**, quatro células **192×160**, apoio **y=152** |
+| `doc/arte/mage-v01/prancha-conjuracao-1x1-2x.png` | Montagem identificada em 1:1/2×, com espera aprovada antes/depois e jogador/cenário existentes |
+| `doc/arte/mage-v01/cast-preview.gif` e `cast-preview.png` | Prévia animada externa, GIF/APNG, sem laboratório ou runtime |
+| `doc/arte/mage-v01/cast-motion.json` | Retângulos, tempos e ponto visual proposto; perfil parcial externo, sem cadastro |
+| `tools/export-mage-cast.py` | Exportador técnico dos quadros já pintados, sem geração ou escrita em `img/` |
+
+Conferidos `Arena_BattleMotion.js` e `MV_MotionTimeline.js`: quadros por retângulos e durações inteiras, sem quantidade universal obrigatória. Mantido o contrato do Mage **192×160/apoio152/corpo~88px**. Os tempos **10/12/10/12 atualizações** são escolha de apresentação da candidata, não timing original. Total **44**, cerca de **733 ms a60fps**. GIF arredonda a170/200/170/200ms; APNG a167/200/167/200ms; espera aprovada por400ms em cada extremo.
+
+**Liberação visual proposta:** índice **2**, atualização **22** (~367ms após iniciar o gesto), centro aproximado da palma esquerda **(69,83)** na célula. Metadado separado, sem marcador desenhado no personagem. `impact:null`: nenhuma pausa de impacto ou lançamento, callback, efeito ou habilidade foi implementado. A posição é uma proposta para futura integração, sujeita à avaliação.
+
+Um único fator de densidade **88/539** para todo o mestre, sem normalização individual de corpo/cajado. Altura ocupada **87/87/88/88 px**; variação de um pixel na fonte, apoio sempre152. Eixo do par de sapatos registrado à referência aprovada, sem seguir a mão livre ou a capa para centralizar cada recorte. Cajado com eixo aparente aproximado de **76–77 px**, sem a variação maior do ataque já aprovado. Posição dos tecidos e pequenos deslocamentos laterais devem ser avaliados no ciclo; não se afirma imobilidade pixel a pixel. [Recortes, pivôs, transformações e hashes](arte/mage-v01/cast-exports.json).
+
+### Prancha, prévias e verificações
+
+![Montagem da conjuração candidata em 1:1 e 2×](arte/mage-v01/prancha-conjuracao-1x1-2x.png)
+
+[GIF](arte/mage-v01/cast-preview.gif) · [APNG](arte/mage-v01/cast-preview.png). **São montagens, não execução do Mage no jogo.** Jogador/fundo vêm da captura existente `12-combate-goblin.png`; a folha conserva alfa real sem chão, sombra, interface ou efeito. A espera dos extremos usa os pixels exatos do arquivo aprovado.
+
+Inspecionados mestre e prancha: identidade, orientação, anatomia, mão direita fechada no cajado, mão esquerda preparando/abrindo/recolhendo, sobreposição do antebraço próximo, margens, apoio e retorno à espera. A palma foi conferida também sobre fundo neutro: os resíduos de cor visíveis fora do recorte na prévia bruta não sobrevivem à composição por alfa. Não houve pintura ou limpeza procedural. Dedos, rosto e madeira perdem detalhe em88px; a leitura e a fluidez continuam para avaliação visual do responsável.
+
+Verificações focais de alfa/caixas/quatro quadros distintos, GIF/APNG, ponto visual dentro da palma, linha do tempo pura, exportação estável e preservação dos arquivos anteriores/runtime. [Resultado](arte/mage-v01/cast-verificacao.json). Nenhum teste de jogo, save pessoal ou laboratório funcional. **Conjuração candidata aguardando avaliação visual.** Testes manuais adiados. Sem repertório/custos/dano/IA, reação, queda, variante, corpos, loot, mapas ou parâmetros. Sem merge em develop/main, Pages, tag ou release; somente a branch desta animação é publicada. Parar após esta tarefa.
+
+Reprodução: `python tools/export-mage-cast.py` com Pillow/numpy, usando o mestre existente.
 
 ## Reprodução e verificação da pesquisa — histórico documental
 

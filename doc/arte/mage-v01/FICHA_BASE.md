@@ -1,10 +1,10 @@
 # Mage 0MAG — ficha-base v01 (antes da geração)
 
-22/12/2026. Ficha fixada antes da geração, conforme a [direção de arte](../../DIRECAO_DE_ARTE.md#referências-e-continuidade). **Espera/identidade de `40e93c6`, mapa ao sul de `0eb7f7e` e caminhada de `a8ad2fb` aprovados explicitamente pelo responsável.** A aprovação da caminhada foi dada no pedido do ataque com cajado, sem alterar seus registros históricos de candidata. **Ataque com cajado candidato aguardando avaliação visual**; não há cadastro funcional. Fontes: [pesquisa](../../MAGE_HAMMERFELL39_PESQUISA.md). Preparação: [prompts.json](prompts.json); combate histórico: [geração](generation.json) e [exportação](exports.json); mapa histórico: [geração](map-generation.json) e [exportação](map-exports.json); caminhada histórica: [prompts](walk-generation.json), [chamadas efetivas](walk-calls.json) e [exportação](walk-exports.json); ataque: [prompt](staff-attack-generation.json), [chamadas](staff-attack-calls.json) e [exportação](staff-attack-exports.json). Produção pelo Codex.
+22/12/2026. Ficha fixada antes da geração, conforme a [direção de arte](../../DIRECAO_DE_ARTE.md#referências-e-continuidade). **Espera/identidade de `40e93c6`, mapa ao sul de `0eb7f7e`, caminhada de `a8ad2fb` e ataque com cajado de `75115c0` aprovados explicitamente pelo responsável.** A aprovação do ataque foi dada no pedido de conjuração, sem reescrever seus registros históricos de candidata ou corrigir por associação as ressalvas registradas. **Conjuração candidata aguardando avaliação visual**; não há cadastro funcional. Fontes: [pesquisa](../../MAGE_HAMMERFELL39_PESQUISA.md). Preparação: [prompts.json](prompts.json); combate histórico: [geração](generation.json) e [exportação](exports.json); mapa histórico: [geração](map-generation.json) e [exportação](map-exports.json); caminhada histórica: [prompts](walk-generation.json), [chamadas efetivas](walk-calls.json) e [exportação](walk-exports.json); ataque histórico: [prompt](staff-attack-generation.json), [chamadas](staff-attack-calls.json) e [exportação](staff-attack-exports.json); conjuração: [prompt](cast-generation.json) e [exportação](cast-exports.json). Produção pelo Codex.
 
 ## Escopo
 
-Um personagem. Espera, mapa e caminhada aprovados permanecem intactos. Esta entrega autoriza somente um ataque corpo a corpo com cajado à esquerda, usando o mestre de combate aprovado como referência principal. Sem adaga, conjuração, dano, derrota, variante feminina ou cadastro. A feminina (1MAG) é possibilidade futura, dependente de decisão do responsável.
+Um personagem. Espera, mapa, caminhada e ataque aprovados permanecem intactos. Esta entrega autoriza somente um gesto de conjuração à esquerda, usando o mestre de combate aprovado como referência principal. Sem magia específica, efeito elemental, lançamento, reação, queda, variante feminina ou cadastro. A feminina (1MAG) é possibilidade futura, dependente de decisão do responsável.
 
 ## Referências por papel
 
@@ -45,7 +45,8 @@ Paleta de direção (não rígida), com os tons medidos em `01MAGWLK` quadro 0: 
 | Combate, espera, voltado à esquerda | 192×160 | y=152 | ~88 px, do topo do capuz à barra |
 | Mapa, parado, voltado ao sul | 64×80 | y=76 | ~52 px, do topo do capuz à barra |
 | Caminhada aprovada, quatro direções | 64×80 por quadro; folha 192×320 | y=76 | 51–52 px ocupados, escala proporcional comum por linha |
-| Ataque com cajado candidato à esquerda | 192×160 por quadro; faixa 768×160 | y=152 | Densidade de corpo em repouso 88 px; leve flexão no golpe, sem escala pelo cajado |
+| Ataque com cajado aprovado à esquerda | 192×160 por quadro; faixa 768×160 | y=152 | Densidade de corpo em repouso 88 px; leve flexão no golpe, sem escala pelo cajado |
+| Conjuração candidata à esquerda | 192×160 por quadro; faixa 768×160 | y=152 | 87–88 px ocupados, densidade comum; cajado na direita e gesto na esquerda |
 
 **Atenção na exportação:** o exportador do Spellsword escala pela altura total da silhueta. Se o cajado passar do capuz, o corpo encolhe. Por isso o prompt mantém a ponta do cajado abaixo do topo do capuz; se ela passar, escalar pelo corpo, não pelo cajado.
 
@@ -72,7 +73,7 @@ A direção Redguard dos NPCs de Hammerfell não se aplica: o original não dá 
 - Barba visível dentro do capuz; rosto não some na sombra.
 - Cajado reto, inteiro, preso à mão direita anatômica e acima da linha de apoio.
 - Não confundível com Thelen Kaarn nem com um mago genérico de chapéu pontudo.
-- Espera, mapa e caminhada aprovados separadamente. Ataque exige avaliação própria na prancha 1:1 e prévia externa; nenhuma aprovação implica cadastro ou balanceamento.
+- Espera, mapa, caminhada e ataque aprovados separadamente. Conjuração exige avaliação própria na prancha 1:1 e prévia externa; nenhuma aprovação implica cadastro, repertório ou balanceamento.
 
 ## Caminhada candidata — contrato conferido
 
@@ -85,3 +86,9 @@ O cajado durante a caminhada é **adaptação de continuidade**, pois os recurso
 Uma sequência de quatro fases: preparação, aceleração, contato e retorno. `MAGSTF` orienta o golpe com duas mãos, sem copiar sua câmera frontal; não produz gesto de conjuração. Mão direita conserva o cajado, esquerda ajuda durante o golpe e solta no retorno. Sem broquel: a pesquisa só o permite com adaga. As poses e registros históricos da caminhada acima continuam intactos; sua aprovação posterior está no topo.
 
 A espera aprovada é usada **sem alteração** nos extremos das prévias. Tempos demonstrativos 12/12/10/14 atualizações, derivados do contrato ativo do Warrior; não são timing original confirmado do Mage nem cadastro. [Processo, pranchas e limitações](../../MAGE_HAMMERFELL39_PESQUISA.md#ataque-com-cajado--candidata-isolada).
+
+## Conjuração — candidata, adaptação deliberada
+
+Gesto próprio autorizado pelo responsável: preparação, concentração, palma de liberação e retorno. `MAGSPL` é referência visual de gesto, **não comportamento original confirmado**; câmera frontal, pixels e efeitos não são transferidos. Cajado permanece na mão direita anatômica; apenas a mão esquerda livre gesticula, passando à frente da direita quando necessário. Sem projétil, brilho, explosão ou elemento mágico no personagem.
+
+Ponto proposto de liberação: **quadro 2, atualização 22, palma na célula (69,83)**. É registro visual externo; `impact:null`, sem pausa de lançamento, habilidade ou efeito funcional. Tempos demonstrativos 10/12/10/12 atualizações. [Processo e limites](../../MAGE_HAMMERFELL39_PESQUISA.md#conjuração--candidata-isolada). Arquivos e rótulos históricos do ataque permanecem intactos; sua aprovação posterior está no topo.
