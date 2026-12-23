@@ -1,6 +1,6 @@
 # Spellsword — seleção e representação da arma no original
 
-22/12/2026. Branch `claude/project-thread-4d2qs7`, base `2fca833fffcb0307e1255501bbfe9fe36c6330cc` (origin/develop). Documento independente, restrito à arma do Spellsword nos encontros do piloto da dungeon 39. Nenhuma imagem, ficha, prompt, dado ou regra foi criado ou alterado.
+22/12/2026. Branch `feature/opcional-hammerfell39-spellsword-arma`, continuação de `claude/project-thread-4d2qs7` (preservada em `82d5908`), base `2fca833fffcb0307e1255501bbfe9fe36c6330cc` (origin/develop). Documento independente, restrito à arma do Spellsword nos encontros do piloto da dungeon 39. Nenhuma imagem, ficha, prompt, dado ou regra foi criado ou alterado.
 
 **Conclusão:** a espada reta simples é uma representação **compatível**. Pela leitura do código, nas famílias LTR e CHN toda arma de lâmina que este inimigo pode receber usa a mesma camada, `SWORD`, que mostra uma espada reta. Ela **não é a única** possibilidade: o sorteio também dá maça, mangual, martelo, machado e arco curto. A arma de cada encontro do piloto continua desconhecida.
 
