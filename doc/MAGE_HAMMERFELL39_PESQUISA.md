@@ -2,7 +2,7 @@
 
 22/12/2026. Pesquisa autoral da branch `feature/opcional-hammerfell39-mage-pesquisa`, continuação de `claude/project-thread-ro3702` (preservada em `7ec8aa6`), origem `5664fde03cf5bf9334fd175becf820e4d3b22363` (origin/develop). **A pesquisa e sua integração foram documentais**; a amostra visual produzida depois, em branch própria, está registrada abaixo e não altera suas conclusões. O Mage continua "pendente de asset" funcional no piloto. Testes manuais seguem adiados; a pesquisa não constitui aprovação visual ou funcional. As aprovações posteriores das duas poses estáticas estão delimitadas no estado seguinte.
 
-**Estado visual nesta branch:** espera masculina/identidade de `40e93c6` e pose de mapa ao sul de `0eb7f7e` **aprovadas explicitamente pelo responsável**. A aprovação do mapa foi dada no pedido de caminhada e não aprova a animação. As duas poses estão preservadas; a [caminhada em quatro direções](#caminhada-candidata--quatro-direções) é **candidata aguardando avaliação visual**, fora de `img/`, sem cadastro. [Combate histórico](#primeira-amostra-visual--somente-espera) e [pose de mapa](#pose-de-mapa-ao-sul--combate-aprovado-preservado).
+**Estado visual vigente nesta branch:** espera masculina/identidade de `40e93c6`, mapa ao sul de `0eb7f7e` e caminhada de `a8ad2fb` **aprovados explicitamente pelo responsável**. A aprovação da caminhada veio no pedido do ataque; mestres, candidatos, pranchas, prévias e registros históricos foram preservados. O [ataque com cajado](#ataque-com-cajado--candidata-isolada) é **candidato aguardando avaliação visual**, fora de `img/`, sem cadastro. As seções anteriores conservam o estado de candidata de cada entrega à época; esta atualização registra as aprovações posteriores sem reescrever aqueles manifestos. [Combate histórico](#primeira-amostra-visual--somente-espera), [mapa](#pose-de-mapa-ao-sul--combate-aprovado-preservado) e [caminhada histórica](#caminhada-candidata--quatro-direções).
 
 **Conclusão:** o Mage do piloto usa a família de sprites **MAG** (manto e capuz). A conclusão vem dos dados e da leitura estática do código do ACD.EXE, não só do OpenTESArena. Não houve observação no jogo original. A [ficha-base](arte/mage-v01/FICHA_BASE.md) e os [prompts](arte/mage-v01/prompts.json) estão prontos para uma primeira amostra de combate.
 
@@ -225,6 +225,48 @@ O verificador offline `python tools/check-mage-walk-amostra.py` reproduz a expor
 Na escala final, cajado fino/escuro e mãos têm contraste limitado sobre o cascalho; os três padrões e a capa longa limitam a leitura das pernas, especialmente nos perfis. As prévias são ciclos no lugar, sem movimento no mapa. Não se afirma validação de caminhada funcional, contato, colisão, combate ou saves: não há cadastro e esses sistemas não foram alterados. **Caminhada candidata aguardando avaliação visual.** Testes manuais adiados; corpos, loot, conjuração e outras ações permanecem no backlog futuro, sem implementação. Nenhum runtime, mapa, encontro, parâmetro ou save mudou. Sem merge em develop/main, Pages, tag ou release; somente esta branch de produção é publicada. Parar nesta tarefa.
 
 Reprodução, com Pillow/numpy: `python tools/export-mage-walk-amostra.py`. Reutiliza os mestres existentes e o exportador não chama geração nem escreve em `img/`.
+
+## Ataque com cajado — candidata isolada
+
+Branch `feature/opcional-hammerfell39-mage-ataque-cajado`, worktree `D:\RPG Maker MV\Projects\Arena-worktrees\mage-ataque-cajado-v01`, baseada no remoto **`a8ad2fb497c1f01eb08e776db93b9128866e9cf5`**. Aprovação da caminhada registrada separadamente no estado vigente acima. Nenhuma imagem, prévia ou manifesto anterior foi regenerado; a branch da caminhada permanece preservada. Nenhuma outra proposta foi incorporada.
+
+### Fontes e adaptação
+
+Reutilizada a [pesquisa de estados](MAGE_ESTADOS_ATAQUE_CONJURACAO.md): `MAGSTF` é associado ao cajado pela leitura estática, `MAGSWD` à adaga; não se transportou o ataque genérico do OpenTESArena. A associação é pesquisa registrada, **não observação em DOS**. A consulta visual delimitada ao `01MAGSTF.CFA` masculino conferiu três quadros **166×110**, poses frontais com duas mãos, preparação e orientação transversal/diagonal do cajado. Sua câmera e pixels não foram copiados para o asset lateral.
+
+O recurso específico e a paleta foram relidos da instalação, com o decoder existente, comparando hashes e os três quadros já extraídos. [Registro dessa conferência](arte/mage-v01/staff-attack-original-check.json). Não se leu novamente o executável nem se executou o original. A coreografia lateral de quatro fases, a transição desde a espera com cajado e os tempos de apresentação são **adaptações**. A pesquisa de armas/escudos mantém o broquel apenas com adaga; nenhum escudo foi desenhado.
+
+Referências fornecidas: **mestre de combate aprovado como autoridade principal de identidade, proporções, câmera e pintura**; prancha original MAGSTF apenas para movimento (ignorada, não distribuível); Orc ativo aprovado apenas para acabamento/volume, sem copiar equipamento/anatomia. Spellsword, Thelen, outras propostas e câmera de mapa não foram usados. [Prompt efetivo e papéis/hashes](arte/mage-v01/staff-attack-generation.json).
+
+### Produção e exportação
+
+**Quatro chamadas a `image_gen`**, modelo/seed não expostos. Primeira fonte de quatro fases, correção de proporções/cajado, tentativa de estender a extremidade no contato (excessiva, não exportada), e correção isolada do contato. Selecionados quadros 0/1/3 de `source-v02.png` e o contato de `contact-source.png`. As tentativas `source-v01.png` e `source-v03.png` ficam somente como histórico. [Chamadas, prompts, resultados e hashes](arte/mage-v01/staff-attack-calls.json). Código apenas recorta componentes, registra densidade e exporta; não pinta, interpola, espelha ou fabrica posições da arma.
+
+| Arquivo | Entrega |
+| --- | --- |
+| `art/masters/mage-v01/staff-attack/source-v02.png` | Mestre selecionado para preparação, aceleração e retorno |
+| `art/masters/mage-v01/staff-attack/contact-source.png` | Mestre da correção isolada do contato |
+| `art/candidates/mage-v01/Arena_Combat_mage_staff_attack_v01.png` | Faixa candidata **768×160**, quatro células **192×160**, apoio **y=152** |
+| `doc/arte/mage-v01/prancha-ataque-cajado-1x1-2x.png` | Montagem identificada, sequência com espera aprovada em 1:1 e quadros ampliados 2× |
+| `doc/arte/mage-v01/staff-attack-preview.gif` e `staff-attack-preview.png` | Prévia externa em GIF e APNG, 1:1/2×, com jogador e cenário existentes |
+| `doc/arte/mage-v01/staff-attack-motion.json` | Retângulos e tempos demonstrativos, fora do runtime; perfil parcial, sem cadastro |
+| `tools/export-mage-staff-attack.py` | Exportação técnica reproduzível, sem geração ou escrita em `img/` |
+
+Conferidos `Arena_BattleMotion.js`, `MV_MotionTimeline.js` e perfil ativo do Warrior: células 192×160, apoio 152 e quadros por retângulo explícito. O consumidor não exige universalmente quatro fases; esta candidata usa quatro por compatibilidade com aquele exemplo. Ritmo **12/12/10/14 atualizações**, total **48** (800 ms a 60 fps), contato demonstrativo no índice **2**. Isso **não muda ações, dano, custos ou o instante de impacto de qualquer inimigo ativo**. O GIF arredonda a 10 ms (200/200/170/230); o APNG usa 200/200/167/233 ms. Espera aprovada preservada por 400 ms em cada extremo.
+
+Densidade comum da fonte selecionada: **88/525**, medida pelo corpo em retorno, sem reduzir o personagem pelo cajado elevado. O contato corrigido veio em outra resolução: seus 969 px de corpo foram registrados aos **511 px da pose correspondente na fonte-base**, aplicando depois a mesma densidade. Essa diferença de resolução não foi tratada como mudança de tamanho do personagem. Pivôs dos pés alinhados ao x=96 e apoio y=152; leve flexão reduz a altura aparente no golpe. Sem deformação, reflexão, troca de cor ou reescala para caber na largura. [Transformações, caixas, medidas e hashes](arte/mage-v01/staff-attack-exports.json).
+
+### Inspeção e limites
+
+![Montagem do ataque com cajado, 1:1 e 2×](arte/mage-v01/prancha-ataque-cajado-1x1-2x.png)
+
+[Prévia GIF](arte/mage-v01/staff-attack-preview.gif) · [Prévia APNG](arte/mage-v01/staff-attack-preview.png). **São montagens externas, não batalha funcional.** O cenário/jogador vêm da captura existente `12-combate-goblin.png`; a folha conserva alfa real, sem chão, sombras ou interface incorporados. A espera dos extremos usa os pixels exatos do candidato aprovado, sem regeneração.
+
+Conferidos cabeça/corpo à esquerda, identidade, duas mãos e pega no cajado, arco de preparação/contato/retorno, margens, apoio e encaixe com a espera. Não há membro ou equipamento adicional. O eixo aparente do cajado, medido aproximadamente pelos extremos pintados, varia **74–81 px**: é variação residual do desenho da candidata, a avaliar, sem alegar preservação milimétrica da arma nem esconder a diferença por reescala do corpo. A mão e a madeira perdem detalhe em 1:1. Pequenas mudanças da barra/capa e do apoio lateral dos sapatos também devem ser avaliadas no ciclo; a linha vertical de apoio permanece estável.
+
+Verificação focal: contratos, alfa/caixas, quatro quadros distintos, sequência e durações de GIF/APNG, linha do tempo pura, duas exportações estáveis, preservação dos assets/manifestos anteriores e comparação do runtime. [Resultados](arte/mage-v01/staff-attack-verificacao.json). Isso não comprova dano, contato, colisões, saves ou combate: nada foi cadastrado e nenhum laboratório funcional foi criado. **Ataque com cajado candidato aguardando avaliação visual.** Testes manuais continuam adiados. Sem adaga, conjuração, reação, queda, corpos, loot ou variante. Sem merge em develop/main, Pages, tag ou release; somente a branch desta animação é publicada. Parar após esta entrega.
+
+Reprodução: `python tools/export-mage-staff-attack.py` com Pillow/numpy, usando os mestres existentes.
 
 ## Reprodução e verificação da pesquisa — histórico documental
 

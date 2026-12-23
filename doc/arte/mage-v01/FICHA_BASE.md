@@ -1,10 +1,10 @@
 # Mage 0MAG — ficha-base v01 (antes da geração)
 
-22/12/2026. Ficha fixada antes da geração, conforme a [direção de arte](../../DIRECAO_DE_ARTE.md#referências-e-continuidade). **Combate e identidade visual de `40e93c6` aprovados; pose de mapa ao sul de `0eb7f7e` também aprovada explicitamente pelo responsável no pedido de caminhada.** A caminhada desta branch é candidata aguardando avaliação visual; não há cadastro funcional. Fontes: [pesquisa](../../MAGE_HAMMERFELL39_PESQUISA.md). Preparação: [prompts.json](prompts.json); combate histórico: [geração](generation.json) e [exportação](exports.json); mapa histórico: [geração](map-generation.json) e [exportação](map-exports.json); caminhada: [prompts](walk-generation.json), [chamadas efetivas](walk-calls.json) e [exportação](walk-exports.json). Produção pelo Codex.
+22/12/2026. Ficha fixada antes da geração, conforme a [direção de arte](../../DIRECAO_DE_ARTE.md#referências-e-continuidade). **Espera/identidade de `40e93c6`, mapa ao sul de `0eb7f7e` e caminhada de `a8ad2fb` aprovados explicitamente pelo responsável.** A aprovação da caminhada foi dada no pedido do ataque com cajado, sem alterar seus registros históricos de candidata. **Ataque com cajado candidato aguardando avaliação visual**; não há cadastro funcional. Fontes: [pesquisa](../../MAGE_HAMMERFELL39_PESQUISA.md). Preparação: [prompts.json](prompts.json); combate histórico: [geração](generation.json) e [exportação](exports.json); mapa histórico: [geração](map-generation.json) e [exportação](map-exports.json); caminhada histórica: [prompts](walk-generation.json), [chamadas efetivas](walk-calls.json) e [exportação](walk-exports.json); ataque: [prompt](staff-attack-generation.json), [chamadas](staff-attack-calls.json) e [exportação](staff-attack-exports.json). Produção pelo Codex.
 
 ## Escopo
 
-Um personagem. A espera de combate à esquerda de `40e93c6` e a pose parada ao sul de `0eb7f7e` permanecem intactas. Esta entrega autoriza somente caminhada sul/oeste/leste/norte, três quadros por direção, usando o mestre de mapa aprovado como continuidade principal. Sem ataque, conjuração, dano, derrota, variante feminina ou cadastro. A feminina (1MAG) é possibilidade futura, dependente de decisão do responsável.
+Um personagem. Espera, mapa e caminhada aprovados permanecem intactos. Esta entrega autoriza somente um ataque corpo a corpo com cajado à esquerda, usando o mestre de combate aprovado como referência principal. Sem adaga, conjuração, dano, derrota, variante feminina ou cadastro. A feminina (1MAG) é possibilidade futura, dependente de decisão do responsável.
 
 ## Referências por papel
 
@@ -44,7 +44,8 @@ Paleta de direção (não rígida), com os tons medidos em `01MAGWLK` quadro 0: 
 | --- | --- | --- | --- |
 | Combate, espera, voltado à esquerda | 192×160 | y=152 | ~88 px, do topo do capuz à barra |
 | Mapa, parado, voltado ao sul | 64×80 | y=76 | ~52 px, do topo do capuz à barra |
-| Caminhada candidata, quatro direções | 64×80 por quadro; folha 192×320 | y=76 | 51–52 px ocupados, escala proporcional comum por linha |
+| Caminhada aprovada, quatro direções | 64×80 por quadro; folha 192×320 | y=76 | 51–52 px ocupados, escala proporcional comum por linha |
+| Ataque com cajado candidato à esquerda | 192×160 por quadro; faixa 768×160 | y=152 | Densidade de corpo em repouso 88 px; leve flexão no golpe, sem escala pelo cajado |
 
 **Atenção na exportação:** o exportador do Spellsword escala pela altura total da silhueta. Se o cajado passar do capuz, o corpo encolhe. Por isso o prompt mantém a ponta do cajado abaixo do topo do capuz; se ela passar, escalar pelo corpo, não pelo cajado.
 
@@ -71,10 +72,16 @@ A direção Redguard dos NPCs de Hammerfell não se aplica: o original não dá 
 - Barba visível dentro do capuz; rosto não some na sombra.
 - Cajado reto, inteiro, preso à mão direita anatômica e acima da linha de apoio.
 - Não confundível com Thelen Kaarn nem com um mago genérico de chapéu pontudo.
-- Combate e pose de mapa ao sul aprovados separadamente. Caminhada exige avaliação própria nas pranchas 1:1 e prévias externas; nenhuma aprovação implica cadastro ou balanceamento.
+- Espera, mapa e caminhada aprovados separadamente. Ataque exige avaliação própria na prancha 1:1 e prévia externa; nenhuma aprovação implica cadastro ou balanceamento.
 
 ## Caminhada candidata — contrato conferido
 
 Linhas nativas 2/4/6/8 = sul/oeste/leste/norte. Três padrões 0/1/2; ciclo do MV 0→1→2→1; parado usa 1. O sul central reutiliza **os pixels exatos** do candidato estático aprovado. Os dois contatos sul e os nove quadros das demais direções vieram de pintura gerada, sem espelhamento, interpolação, deformação de poses ou deslocamento de uma imagem rígida para fingir passos. Cajado sempre à direita anatômica: sul à esquerda da imagem; norte à direita; oeste no braço distante; leste no braço próximo.
 
 O cajado durante a caminhada é **adaptação de continuidade**, pois os recursos `MAGWLK` originais têm mãos vazias. Nada foi novamente observado no DOS. Não atribuir raça ou identidade regional. [Processo, prévias e limitações](../../MAGE_HAMMERFELL39_PESQUISA.md#caminhada-candidata--quatro-direções).
+
+## Ataque com cajado — candidata
+
+Uma sequência de quatro fases: preparação, aceleração, contato e retorno. `MAGSTF` orienta o golpe com duas mãos, sem copiar sua câmera frontal; não produz gesto de conjuração. Mão direita conserva o cajado, esquerda ajuda durante o golpe e solta no retorno. Sem broquel: a pesquisa só o permite com adaga. As poses e registros históricos da caminhada acima continuam intactos; sua aprovação posterior está no topo.
+
+A espera aprovada é usada **sem alteração** nos extremos das prévias. Tempos demonstrativos 12/12/10/14 atualizações, derivados do contrato ativo do Warrior; não são timing original confirmado do Mage nem cadastro. [Processo, pranchas e limitações](../../MAGE_HAMMERFELL39_PESQUISA.md#ataque-com-cajado--candidata-isolada).

@@ -1,0 +1,82 @@
+{
+  "status": "candidata aguardando avaliação visual",
+  "base": "a8ad2fb497c1f01eb08e776db93b9128866e9cf5",
+  "tool": "built-in image_gen",
+  "model": "not exposed",
+  "seed": "not exposed",
+  "scope": "Only one four-phase male Mage melee staff attack; approved idle/maps/walk unchanged",
+  "prompt": "Create a FOUR-KEYFRAME hand-painted dark fantasy MELEE STAFF ATTACK sprite source, a single continuous action, not alternative designs. Exactly the SAME elderly male Mage as reference1, the APPROVED battle master: identical aged face, full short white beard/moustache, white hair at hood rim, worn petrol-blue raised hood and long continuous open cloak, dark navy lining, long dark-red robe, blue V bands and two vertical front strips, narrow plain dark belt, red-brown small leather shoes, bare hands; one plain straight dark wooden staff about 0.9 of his standing height. No gems, metal tips, weapons, shield, spells, effects, hat or ornaments. No other person. Reference1 is PRIMARY identity, proportions, painted finish and LEFT-FACING side battle camera. Reference2 is original Arena MAGSTF ONLY for the concept of a close two-handed staff swing with preparation, transverse blow, diagonal followthrough; it is FRONTAL so DO NOT copy its camera, pixels or low resolution. Reference3 approved Orc is finish/volume only; never borrow its anatomy, equipment, colors or camera.\nFOUR consecutive full-body poses, ALL looking/facing LEFT, in a TWO BY TWO grid in reading order, isolated in four imaginary equal-sized panels, no drawn grid/labels. Keep the SAME lateral camera, body scale, face/hood size, costume, staff LENGTH and THICKNESS in every panel. Stationary feet supporting the same comfortable stance on the same imaginary groundline per row; hips above support, modest weight/shoulder shift, no running, jump or new step. Whole cloth, hood, feet and entire staff must remain INSIDE each panel with generous empty margins, no touching adjacent poses. Staff attached continuously to the RIGHT anatomical hand, same grip segment along the shaft. The left hand may join to help the blow; correct wrists/thumbs/fingers gripping ONE rigid staff, two hands only, natural separated grip, never crossed/dislocated arms or shaft passing through fingers. Show articulated shoulder/elbow/wrist action and moderate cloth motion, not a static figure with a displaced stick.\nPanel0 TOP LEFT: wind-up from the approved vertical-staff rest, bring the staff inward toward shoulder/chest, shaft tilted backward, left hand joins a separated forward grip, elbows naturally bent. Panel1 TOP RIGHT: accelerate the upper end forward and down toward image-LEFT, staff diagonal up-left to down-right, both hands guide its rotation, slight forward shoulder lean while feet stay supported. Panel2 BOTTOM LEFT: the one contact/extension pose, a chest-high near-horizontal leftward staff blow with leading tip well extended LEFT; right hand is the trailing powered grip and left hand the leading guide, body coherently leaning toward target, no magic. Panel3 BOTTOM RIGHT: recover, retract and lower the shaft back toward its approved almost-vertical resting position on his forward/left-image side, right hand retains grip, left hand releasing toward its relaxed position; head, hips and feet return near approved rest. This is ONE attack with wind-up, acceleration, contact and recovery; no dagger, casting, hurt or defeat.\nFinal consumer cell192x160, original standing body about88px, support y152; all poses must keep consistent BODY scale, never shrink because a staff projects upward/sideways. Generate at high detail resolution; proportional technical downscale later. True transparent RGBA background, fully empty outside silhouettes and between panels: no floor, shadows, haze, glow, backdrop, text, frames, guide lines or grid. Worn figurative painted fabric/wood and subdued dark fantasy lighting from upper left, not cartoon, vector, glossy3D or pixel art. Preserve anatomical continuity, readable grip and enough margins for all shaft ends.",
+  "references": [
+    {
+      "path": "art/masters/mage-v01/battle-source.png",
+      "role": "approved 40e93c6 PRIMARY identity, proportions, side camera and finish",
+      "sha256": "3b0f8e0d6ab2017b47d6680d7edef9e37e53f750373e01950319ca9a708d71ea",
+      "size": [
+        1183,
+        1329
+      ]
+    },
+    {
+      "path": "tmp/mage-staff-ref/MAGSTF-consulta.png",
+      "role": "original 01MAGSTF frames0-2, movement only; frontal camera NOT copied; ignored, not distributable",
+      "sha256": "21060e452d28eb228ac2e03bd2634300d33b12314e2e51fa39a35aba91e8b749",
+      "size": [
+        1590,
+        410
+      ],
+      "derivation": "3 existing decoded 01MAGSTF.CFA frames, enlarged3x with labels in ignored tmp; specific resource/palette verified against installed GLOBAL.BSA; original pixels not committed",
+      "originalCheck": "doc/arte/mage-v01/staff-attack-original-check.json"
+    },
+    {
+      "path": "tmp/mage-staff-ref/orc-acabamento.png",
+      "role": "approved Orc finish/volume only; active asset, no identity or equipment",
+      "sha256": "aad30ec62eac5a009a9398788b277040aa17f4f372590bab0b40fd60175aa82f",
+      "size": [
+        500,
+        330
+      ],
+      "source": "img/enemies/Arena_Combat_orc_v01.png",
+      "sourceSha256": "4e2031a1cdb931d261994c376dc63d1c0bb16c43e91180e32b18f2193cb99646",
+      "sourceRect": [
+        0,
+        0,
+        192,
+        128
+      ]
+    }
+  ],
+  "contract": {
+    "cell": [
+      192,
+      160
+    ],
+    "support": 152,
+    "bodyHeight": 88,
+    "attackFrames": 4,
+    "sourceLayout": [
+      2,
+      2
+    ],
+    "candidateLayout": [
+      4,
+      1
+    ],
+    "previewDurationsTicks": [
+      12,
+      12,
+      10,
+      14
+    ],
+    "previewImpactIndex": 2,
+    "referenceProfile": "data/ArenaBattleMotion.json enemies14 Warrior; exact durations a candidate choice, not an original Mage timing or runtime registration"
+  },
+  "transparent_background": true,
+  "approvals": {
+    "idle": "40e93c609c6adb236abe4e55856239f02fa27c10",
+    "southMap": "0eb7f7e4300033609ee0944932a33d7586fa74f6",
+    "walk": "a8ad2fb497c1f01eb08e776db93b9128866e9cf5; explicit owner approval in staff-attack request"
+  },
+  "branch": "feature/opcional-hammerfell39-mage-ataque-cajado",
+  "callRecord": "doc/arte/mage-v01/staff-attack-calls.json",
+  "exports": "doc/arte/mage-v01/staff-attack-exports.json"
+}
