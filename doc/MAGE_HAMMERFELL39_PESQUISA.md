@@ -1,8 +1,8 @@
 # Hammerfell · dungeon 39 — pesquisa do inimigo Mage
 
-22/12/2026. Pesquisa autoral da branch `feature/opcional-hammerfell39-mage-pesquisa`, continuação de `claude/project-thread-ro3702` (preservada em `7ec8aa6`), origem `5664fde03cf5bf9334fd175becf820e4d3b22363` (origin/develop). **A pesquisa e sua integração foram documentais**; a amostra visual produzida depois, em branch própria, está registrada abaixo e não altera suas conclusões. O Mage continua "pendente de asset" funcional no piloto. Testes manuais seguem adiados; nada aqui é aprovação visual ou funcional.
+22/12/2026. Pesquisa autoral da branch `feature/opcional-hammerfell39-mage-pesquisa`, continuação de `claude/project-thread-ro3702` (preservada em `7ec8aa6`), origem `5664fde03cf5bf9334fd175becf820e4d3b22363` (origin/develop). **A pesquisa e sua integração foram documentais**; a amostra visual produzida depois, em branch própria, está registrada abaixo e não altera suas conclusões. O Mage continua "pendente de asset" funcional no piloto. Testes manuais seguem adiados; a pesquisa não constitui aprovação visual ou funcional. As aprovações posteriores das duas poses estáticas estão delimitadas no estado seguinte.
 
-**Estado visual nesta branch:** espera masculina de `40e93c6` e sua identidade visual **aprovadas explicitamente pelo responsável**. A pose de mapa ao sul foi produzida depois e permanece **candidata aguardando avaliação visual**. Ambas fora de `img/`; sem outras direções, variantes, animações ou cadastro. [Combate histórico](#primeira-amostra-visual--somente-espera) e [mapa candidato](#pose-de-mapa-ao-sul--combate-aprovado-preservado).
+**Estado visual nesta branch:** espera masculina/identidade de `40e93c6` e pose de mapa ao sul de `0eb7f7e` **aprovadas explicitamente pelo responsável**. A aprovação do mapa foi dada no pedido de caminhada e não aprova a animação. As duas poses estão preservadas; a [caminhada em quatro direções](#caminhada-candidata--quatro-direções) é **candidata aguardando avaliação visual**, fora de `img/`, sem cadastro. [Combate histórico](#primeira-amostra-visual--somente-espera) e [pose de mapa](#pose-de-mapa-ao-sul--combate-aprovado-preservado).
 
 **Conclusão:** o Mage do piloto usa a família de sprites **MAG** (manto e capuz). A conclusão vem dos dados e da leitura estática do código do ACD.EXE, não só do OpenTESArena. Não houve observação no jogo original. A [ficha-base](arte/mage-v01/FICHA_BASE.md) e os [prompts](arte/mage-v01/prompts.json) estão prontos para uma primeira amostra de combate.
 
@@ -179,7 +179,52 @@ Prancha identificada como **montagem**, sobre recorte de `11-encontro-goblin.png
 
 Conferidos alfa, margens, apoio, câmera superior com topo do capuz/ombros visível, continuidade de identidade e pega do cajado. Duas reexportações estáveis e ampliações proporcionais, sem cortes; [verificação](arte/mage-v01/map-verificacao.json). Na escala de 52 px, rosto, dedos e trama se fundem e o cajado fino ainda tem contraste limitado sobre o cascalho. Câmera, continuidade aparente e legibilidade permanecem para avaliação do responsável; não equivalem à aprovação de animação ou gameplay.
 
-**Mapa candidato aguardando avaliação visual.** Testes manuais continuam adiados. Runtime, saves e backlog de conjuração/dano/queda/corpos/loot intactos. Sem merge em develop/main, Pages, tag ou release. Parar após esta pose; qualquer caminhada, direção ou implementação depende de tarefa posterior.
+**Estado histórico da entrega `0eb7f7e`: mapa candidato; aprovado explicitamente depois pelo responsável no pedido de caminhada.** Os rótulos da prancha e registros daquela entrega ficam intactos como histórico. A autorização seguinte cobre somente caminhada candidata, registrada abaixo. Testes manuais continuam adiados. Runtime, saves e backlog de conjuração/dano/queda/corpos/loot intactos. Sem merge em develop/main, Pages, tag ou release.
+
+## Caminhada candidata — quatro direções
+
+Entrega isolada em `feature/opcional-hammerfell39-mage-caminhada`, worktree `D:\RPG Maker MV\Projects\Arena-worktrees\mage-caminhada-v01`, baseada em **`0eb7f7e4300033609ee0944932a33d7586fa74f6`** da amostra aprovada. A branch/worktree da amostra e as outras propostas permanecem separadas. **Combate aprovado em `40e93c6`; mapa ao sul aprovado pelo responsável neste pedido; caminhada ainda candidata.** A verificação técnica não é aprovação visual ou manual.
+
+### Produção e continuidade
+
+Foram realizadas **sete chamadas à ferramenta integrada `image_gen`**: sul inicial, correção de pé oposto, oeste, leste, norte, tentativa de corrigir alfa sul e nova fonte sul limpa. Quatro mestres selecionados; três tentativas sul arquivadas apenas como histórico, sem exportação. Modelo/seed não expostos. [Prompts e referências](arte/mage-v01/walk-generation.json), [ordem e textos efetivos das chamadas](arte/mage-v01/walk-calls.json). A edição e a nova geração foram limitadas aos quadros de caminhada não aprovados; nenhuma pose estática foi regenerada.
+
+Referência principal: **mestre de mapa aprovado**; mestre de combate aprovado somente para identidade/material. A folha ativa do Warrior foi anexada numa prancha de câmera/formato, **com avaliação visual adiada**, sem importar sua roupa, equipamento ou rosto. Não houve nova consulta do executável, observação no DOS nem incorporação de Spellsword, Thelen ou revisão visual combinada. A identidade original MAG continua fundamentada na pesquisa acima. O cajado na caminhada, diferente das mãos vazias do original, é adaptação já explicitada na ficha.
+
+Oeste e leste foram **gerados separadamente**, com o cajado na mão direita anatômica, respeitando o braço distante no oeste e próximo no leste. Sul: cajado à esquerda da imagem; norte: à direita. Costas sem rosto, barba ou faixas frontais. Há alteração de pernas, calçados, barra e dobras entre os contatos e a passagem; não se usou uma imagem rígida transladada para simular movimento. A capa longa oculta parte das pernas, e detalhes da pega/cajado ficam pouco definidos em 52 px; avaliação visual continua necessária.
+
+### Arquivos e contrato efetivo
+
+| Arquivo | Conteúdo |
+| --- | --- |
+| `art/masters/mage-v01/walk/{south,west,east,north}-source.png` | Quatro mestres selecionados, copiados sem alteração dos resultados da ferramenta |
+| `art/masters/mage-v01/walk/south-source-v01.png`, `-v02.png`, `-v03.png` | Tentativas sul históricas não exportadas |
+| `art/candidates/mage-v01/$Arena_mage_walk_v01.png` | Folha candidata **192×320**, 3×4 células **64×80**; linhas sul/oeste/leste/norte |
+| `doc/arte/mage-v01/prancha-caminhada-1x1-3x.png` | Montagem identificada: todos os quadros em **1:1** e **3×** sobre piso existente, com a pose sul aprovada separada |
+| `doc/arte/mage-v01/walk-preview/{south,west,east,north}.gif` | Quatro prévias externas; célula 1:1 e ampliação proporcional 3×; sem runtime |
+| `tools/export-mage-walk-amostra.py` | Organização, recorte por alfa, escala proporcional, montagem e GIF; não desenha nem altera poses |
+
+Conferido em `Sprite_Character.patternWidth/patternHeight/characterPatternY` de `js/rpg_sprites.js`: prefixo `$` significa uma folha com três colunas e quatro linhas; direção `(direction-2)/2`. `Game_CharacterBase.pattern/updatePattern` de `js/rpg_objects.js` dá ciclo **0→1→2→1** e padrão parado **1**. As prévias têm **200 ms por padrão**, ciclo de **800 ms**, equivalente à contagem nativa em movimento com velocidade 3 a 60 fps; isso é cadência demonstrativa, não configuração funcional do Mage.
+
+O **padrão 1 do sul preserva os pixels RGBA exatos** de `$Arena_mage_south_v01.png`. Os demais quadros recebem um único fator proporcional por mestre/linha, calculado pelo corpo (capuz até calçado), com cajado dentro desse intervalo vertical; não há normalização de escala independente por quadro. Apoio **y=76** em todos; altura ocupada **52 px**, exceto a passagem norte de **51 px**, variação de pose de um pixel sem reescala individual. Pivô medido no capuz para não seguir a oscilação da capa. Alfa real e margens preservados, sem piso ou sombra incorporados. [Transformações, caixas e hashes](arte/mage-v01/walk-exports.json).
+
+### Prancha e prévias
+
+![Montagem da caminhada candidata, 1:1 e 3×](arte/mage-v01/prancha-caminhada-1x1-3x.png)
+
+[Sul](arte/mage-v01/walk-preview/south.gif) · [Oeste](arte/mage-v01/walk-preview/west.gif) · [Leste](arte/mage-v01/walk-preview/east.gif) · [Norte](arte/mage-v01/walk-preview/north.gif).
+
+São **montagens e prévias de arquivos**, não inimigo cadastrado ou laboratório funcional. O cascalho vem de um recorte da captura existente `11-encontro-goblin.png` e não integra a folha transparente. A paleta dos GIFs é compartilhada por direção para evitar oscilações de quantização; nenhuma interpolação, reflexão ou desenho procedural.
+
+### Verificação e limites
+
+Inspecionados mestres e prancha: identidade, quatro orientações, alternância dos passos, mão/cajado e sobreposição coerentes entre os lados, margens, apoio e leitura na escala final. Conferidos 12 quadros distintos, sul central idêntico ao aprovado, alfa, sequência/duração dos quatro GIFs e **duas exportações estáveis**. [Registro focal](arte/mage-v01/walk-verificacao.json). A medição não comprova sozinha anatomia, fluidez ou ausência de deslizamento em deslocamento real.
+
+O verificador offline `python tools/check-mage-walk-amostra.py` reproduz a exportação e compara hashes, contratos, GIFs, vínculos e preservação dos arquivos. Na preparação da checagem, a comparação literal de um JSON com o blob Git acusou CRLF de checkout, e um vínculo para o próprio registro foi verificado antes de sua criação. Corrigida a ordem e aplicada a normalização textual do Git; PNGs continuam comparados byte a byte. Não eram falhas do jogo nem justificaram alteração da arte aprovada. Resultado final: **14 arquivos estáticos protegidos e 517 arquivos de runtime preservados**; 44 vínculos locais conferidos. Nenhuma suíte funcional foi executada.
+
+Na escala final, cajado fino/escuro e mãos têm contraste limitado sobre o cascalho; os três padrões e a capa longa limitam a leitura das pernas, especialmente nos perfis. As prévias são ciclos no lugar, sem movimento no mapa. Não se afirma validação de caminhada funcional, contato, colisão, combate ou saves: não há cadastro e esses sistemas não foram alterados. **Caminhada candidata aguardando avaliação visual.** Testes manuais adiados; corpos, loot, conjuração e outras ações permanecem no backlog futuro, sem implementação. Nenhum runtime, mapa, encontro, parâmetro ou save mudou. Sem merge em develop/main, Pages, tag ou release; somente esta branch de produção é publicada. Parar nesta tarefa.
+
+Reprodução, com Pillow/numpy: `python tools/export-mage-walk-amostra.py`. Reutiliza os mestres existentes e o exportador não chama geração nem escreve em `img/`.
 
 ## Reprodução e verificação da pesquisa — histórico documental
 
