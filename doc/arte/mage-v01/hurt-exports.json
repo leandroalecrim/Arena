@@ -1,0 +1,258 @@
+{
+  "status": "candidata aguardando avaliação visual",
+  "method": "Generated articulated poses; component isolation alpha>16, one common premultiplied proportional LANCZOS density, fixed shoe-pair axes/support. No painting, mirroring, pose warping/interpolation or effects.",
+  "master": {
+    "file": "art/masters/mage-v01/hurt/source.png",
+    "size": [
+      1176,
+      1337
+    ],
+    "sha256": "8cf4d8d9784bca208a2d9b0bf98051bc113f57a201087e423d57ded0993b2471"
+  },
+  "candidate": {
+    "file": "art/candidates/mage-v01/Arena_Combat_mage_hurt_v01.png",
+    "sha256": "dbb3af3c8acd1be7a101cd18e339a3b2b0d8f03d2f590efd69d347b7f935cdaf",
+    "size": [
+      768,
+      160
+    ],
+    "cell": [
+      192,
+      160
+    ],
+    "support": 152
+  },
+  "transforms": [
+    {
+      "index": 0,
+      "phase": "Impacto inicial",
+      "sourceBox": [
+        96,
+        17,
+        539,
+        621
+      ],
+      "bodySourceHeight": 604,
+      "scale": 0.1444991789819376,
+      "sourceShoeAxis": 268,
+      "targetShoeAxis": 86.5,
+      "resizedFigure": [
+        64,
+        87
+      ],
+      "destination": [
+        62,
+        65
+      ],
+      "occupiedBox": [
+        62,
+        65,
+        126,
+        152
+      ],
+      "approximateStaffEndpoints": [
+        [
+          190,
+          87
+        ],
+        [
+          106,
+          615
+        ]
+      ],
+      "approximateStaffAxisFinalPx": 77.26,
+      "rgbaSha256": "34fa10b5d5f2c5c953b330342c63bb9f334cab00e970c3d05768747cb4460c47"
+    },
+    {
+      "index": 1,
+      "phase": "Recuo moderado",
+      "sourceBox": [
+        671,
+        17,
+        1126,
+        621
+      ],
+      "bodySourceHeight": 604,
+      "scale": 0.1444991789819376,
+      "sourceShoeAxis": 846,
+      "targetShoeAxis": 86.5,
+      "resizedFigure": [
+        66,
+        87
+      ],
+      "destination": [
+        61,
+        65
+      ],
+      "occupiedBox": [
+        61,
+        65,
+        127,
+        152
+      ],
+      "approximateStaffEndpoints": [
+        [
+          795,
+          87
+        ],
+        [
+          679,
+          615
+        ]
+      ],
+      "approximateStaffAxisFinalPx": 78.12,
+      "rgbaSha256": "963395c178fdf8d5a57365443745cc007b92ce2ad62156f2949b983c4351d80f"
+    },
+    {
+      "index": 2,
+      "phase": "Recuperação",
+      "sourceBox": [
+        101,
+        688,
+        541,
+        1296
+      ],
+      "bodySourceHeight": 608,
+      "scale": 0.1444991789819376,
+      "sourceShoeAxis": 268,
+      "targetShoeAxis": 86.5,
+      "resizedFigure": [
+        64,
+        88
+      ],
+      "destination": [
+        62,
+        64
+      ],
+      "occupiedBox": [
+        62,
+        64,
+        126,
+        152
+      ],
+      "approximateStaffEndpoints": [
+        [
+          187,
+          759
+        ],
+        [
+          110,
+          1285
+        ]
+      ],
+      "approximateStaffAxisFinalPx": 76.82,
+      "rgbaSha256": "72cdd8447cf51d47037ba47c0c55b625685e48d3b2849f8a9081f7cdee1fbb00"
+    },
+    {
+      "index": 3,
+      "phase": "Retorno",
+      "sourceBox": [
+        684,
+        687,
+        1129,
+        1296
+      ],
+      "bodySourceHeight": 609,
+      "scale": 0.1444991789819376,
+      "sourceShoeAxis": 846,
+      "targetShoeAxis": 86.5,
+      "resizedFigure": [
+        64,
+        88
+      ],
+      "destination": [
+        63,
+        64
+      ],
+      "occupiedBox": [
+        63,
+        64,
+        127,
+        152
+      ],
+      "approximateStaffEndpoints": [
+        [
+          773,
+          760
+        ],
+        [
+          691,
+          1285
+        ]
+      ],
+      "approximateStaffAxisFinalPx": 76.78,
+      "rgbaSha256": "3f0b4049ed997bd011f14f1adb2768ac7e72dc1c878a6fc55bd1d4c7a39dd5c1"
+    }
+  ],
+  "approvedIdle": {
+    "file": "art/candidates/mage-v01/Arena_Combat_mage_idle_v01.png",
+    "sha256": "971a2f22df90e7015b553f3af7d8a8ad1f9393d450f0a5e6308c8eaf467e8a22",
+    "bookendPixelsUnchanged": true
+  },
+  "motion": {
+    "file": "doc/arte/mage-v01/hurt-motion.json",
+    "sha256": "f4149c0d2ecfcc03b86cec313511947f1d4aa9ea98be4882abe1bdff23968cbf",
+    "ticks": [
+      5,
+      7,
+      8,
+      10
+    ],
+    "totalTicks": 30,
+    "impact": null
+  },
+  "board": {
+    "file": "doc/arte/mage-v01/prancha-dano-1x1-2x.png",
+    "sha256": "2382ee6338df17a5e62ea01c13236052deafcd47aff4efc34a51dd5944399238",
+    "background": "doc/evidencias/hammerfell-dungeon39/12-combate-goblin.png",
+    "backgroundSha256": "0c3733f309f617b28e242637be60bdedbaf3dfaac72edf18292bc0ce9f3ef4b9",
+    "nativeCellCrop": [
+      304,
+      226,
+      496,
+      386
+    ],
+    "sceneCrop": [
+      100,
+      230,
+      560,
+      400
+    ],
+    "candidateSceneOffset": [
+      204,
+      -4
+    ]
+  },
+  "previews": [
+    {
+      "file": "doc/arte/mage-v01/hurt-preview.gif",
+      "sha256": "da5b44f91ebd6a80f7ed839787d9f16d6e05d70d7a9641285abc395da0b1c5e7",
+      "durationsMs": [
+        400,
+        80,
+        120,
+        130,
+        170,
+        400
+      ]
+    },
+    {
+      "file": "doc/arte/mage-v01/hurt-preview.png",
+      "sha256": "0188fd81087efa901933abfd02dbf8bd6458d1ad6a9ae1f14e3ef081c0e29bd4",
+      "durationsMs": [
+        400,
+        83,
+        117,
+        133,
+        167,
+        400
+      ]
+    }
+  ],
+  "limits": [
+    "generic hurt is project adaptation, not literal original recreation",
+    "visual evaluation pending; fine face/finger/staff details merge at88px",
+    "source height/stance/cloth varies slightly between poses; no per-frame density fitting",
+    "no game rules, action interruption, invulnerability or personal-save/game tests"
+  ]
+}

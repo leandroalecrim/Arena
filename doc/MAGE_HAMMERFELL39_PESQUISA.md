@@ -2,7 +2,7 @@
 
 22/12/2026. Pesquisa autoral da branch `feature/opcional-hammerfell39-mage-pesquisa`, continuação de `claude/project-thread-ro3702` (preservada em `7ec8aa6`), origem `5664fde03cf5bf9334fd175becf820e4d3b22363` (origin/develop). **A pesquisa e sua integração foram documentais**; a amostra visual produzida depois, em branch própria, está registrada abaixo e não altera suas conclusões. O Mage continua "pendente de asset" funcional no piloto. Testes manuais seguem adiados; a pesquisa não constitui aprovação visual ou funcional. As aprovações posteriores das duas poses estáticas estão delimitadas no estado seguinte.
 
-**Estado visual vigente nesta branch:** espera masculina/identidade de `40e93c6`, mapa ao sul de `0eb7f7e`, caminhada de `a8ad2fb` e ataque com cajado de `75115c0` **aprovados explicitamente pelo responsável**. A aprovação do ataque veio no pedido de conjuração; mestres, candidatos, pranchas, prévias, exportadores e registros históricos permanecem intactos, incluindo suas ressalvas. A [conjuração](#conjuração--candidata-isolada) é **candidata aguardando avaliação visual**, fora de `img/`, sem cadastro. As seções e manifestos de cada entrega preservam seu estado de candidata à época; o estado vigente registra separadamente as aprovações posteriores. [Combate histórico](#primeira-amostra-visual--somente-espera), [mapa](#pose-de-mapa-ao-sul--combate-aprovado-preservado), [caminhada](#caminhada-candidata--quatro-direções) e [ataque histórico](#ataque-com-cajado--candidata-isolada).
+**Estado visual vigente nesta branch:** espera masculina/identidade de `40e93c6`, mapa ao sul de `0eb7f7e`, caminhada de `a8ad2fb`, ataque de `75115c0` e conjuração de `a95c367` **aprovados explicitamente pelo responsável**. A aprovação da conjuração veio no pedido de reação ao dano; assets, pranchas, prévias, exportadores e manifestos anteriores permanecem intactos, incluindo suas ressalvas e estados históricos de candidata. A [reação ao dano](#reação-ao-dano--candidata-isolada) é **candidata aguardando avaliação visual**, fora de `img/`, sem cadastro. O estado vigente registra aprovações posteriores sem reescrever o histórico. [Espera](#primeira-amostra-visual--somente-espera), [mapa](#pose-de-mapa-ao-sul--combate-aprovado-preservado), [caminhada](#caminhada-candidata--quatro-direções), [ataque](#ataque-com-cajado--candidata-isolada) e [conjuração histórica](#conjuração--candidata-isolada).
 
 **Conclusão:** o Mage do piloto usa a família de sprites **MAG** (manto e capuz). A conclusão vem dos dados e da leitura estática do código do ACD.EXE, não só do OpenTESArena. Não houve observação no jogo original. A [ficha-base](arte/mage-v01/FICHA_BASE.md) e os [prompts](arte/mage-v01/prompts.json) estão prontos para uma primeira amostra de combate.
 
@@ -310,6 +310,47 @@ Inspecionados mestre e prancha: identidade, orientação, anatomia, mão direita
 Verificações focais de alfa/caixas/quatro quadros distintos, GIF/APNG, ponto visual dentro da palma, linha do tempo pura, exportação estável e preservação dos arquivos anteriores/runtime. [Resultado](arte/mage-v01/cast-verificacao.json). Nenhum teste de jogo, save pessoal ou laboratório funcional. **Conjuração candidata aguardando avaliação visual.** Testes manuais adiados. Sem repertório/custos/dano/IA, reação, queda, variante, corpos, loot, mapas ou parâmetros. Sem merge em develop/main, Pages, tag ou release; somente a branch desta animação é publicada. Parar após esta tarefa.
 
 Reprodução: `python tools/export-mage-cast.py` com Pillow/numpy, usando o mestre existente.
+
+## Reação ao dano — candidata isolada
+
+Branch `feature/opcional-hammerfell39-mage-dano`, worktree `D:\RPG Maker MV\Projects\Arena-worktrees\mage-dano-v01`, baseada na entrega remota aprovada **`a95c3673550be0c00c20300090a16ce9f9a968c9`**. A aprovação da conjuração foi registrada separadamente no estado vigente; seus arquivos e rótulos históricos não foram reescritos. Nenhuma outra branch/proposta foi incorporada, nem se regenerou asset aprovado.
+
+### Direção e referências
+
+A [pesquisa de dano/derrota](HUMANOS_DANO_DERROTA_ORIGINAL.md) registra que as famílias examinadas MAG/LTR/CHN não fornecem quadros próprios de reação. O autor interpretou o caminho estático como manutenção do quadro corrente com um efeito separado. Isso não é observação reproduzida em DOS nesta entrega. **A reação articulada é adaptação deliberada do responsável (HUM-F02), não reprodução literal do original.** A tarefa cobre só a animação genérica do Mage; não implementa queda, corpo, loot, interrupção ou invulnerabilidade.
+
+Referência principal: **mestre da espera aprovada de `40e93c6`**, para identidade, proporções, câmera e pintura. Auxiliares: prancha técnica da própria espera 1:1/4× para apoio/pega e recorte da pose de retorno da conjuração aprovada **somente para continuidade de roupa/corpo/cajado**, sem copiar o gesto de conjuração. Nenhum recurso de dano original inexistente foi simulado como fonte, nem outro personagem/proposta usado. Não houve nova leitura do executável ou recursos originais nem observação no jogo. [Prompt efetivo, referências, recortes, hashes e resultado](arte/mage-v01/hurt-generation.json).
+
+### Produção e arquivos
+
+**Uma chamada a `image_gen`**, modelo/seed não expostos. Quatro fases à esquerda: início do impacto, pico moderado do recuo, recuperação e retorno. O impacto frontal é pressuposto vindo da esquerda; nenhum atacante, projétil, sangue, número, clarão ou efeito elemental foi desenhado. Cabeça e tronco recuam acima da base, sem caminhar ou cair. Mão direita permanece fechada no mesmo cajado simples; esquerda vazia se recolhe próximo ao tronco e relaxa. Não há perda da arma ou alteração de equipamento.
+
+| Arquivo | Conteúdo |
+| --- | --- |
+| `art/masters/mage-v01/hurt/source.png` | Mestre gerado **1176×1337 RGBA**, quatro fases em2×2, copiado sem alteração da ferramenta |
+| `art/candidates/mage-v01/Arena_Combat_mage_hurt_v01.png` | Folha candidata **768×160**, quatro células **192×160**, apoio **y=152** |
+| `doc/arte/mage-v01/prancha-dano-1x1-2x.png` | Montagem identificada, todos os quadros em1:1 e ampliação2×, espera aprovada antes/depois |
+| `doc/arte/mage-v01/hurt-preview.gif` e `hurt-preview.png` | Prévias externas GIF/APNG, com jogador/fundo existentes; não são combate funcional |
+| `doc/arte/mage-v01/hurt-motion.json` | Retângulos e tempos demonstrativos, perfil parcial externo; sem cadastro ou regra de dano |
+| `tools/export-mage-hurt.py` | Recorte e exportação dos desenhos gerados; não pinta nem altera arquivos ativos |
+
+Conferidos `Arena_BattleMotion.js`, `MV_MotionTimeline.js` e exemplo `hurt` do Warrior: retângulos explícitos, célula192×160, apoio152. A linha do tempo não obriga quantidade universal de quadros. Esta candidata usa quatro com **5/7/8/10 atualizações**, total **30** (~500ms a60fps); são tempos de apresentação da adaptação, não valores originais ou alterações no combate. `impact:null`, sem evento de dano, pausa de ação ou invulnerabilidade implementados. GIF usa80/120/130/170ms e APNG83/117/133/167ms; a espera aprovada permanece400ms em cada extremo.
+
+Um único fator de densidade **88/609** para o mestre inteiro; corpo ocupado87/87/88/88px, sem reescala individual para caber no cajado. Eixos fixos do par de sapatos por coluna do mestre são registrados à base da espera; apoio vertical152. O recuo é desenhado nas articulações, não por transladar ou inclinar uma figura rígida. A prévia mantém a mesma posição do canvas em todas as fases e retorna aos pixels exatos da espera. Mudanças pequenas de contorno, barra, apoio lateral e expressão entre poses continuam próprias da candidata, não uma promessa de imobilidade pixel a pixel.
+
+Eixo aparente do cajado medido aproximadamente em **77–78px**. A haste acompanha a mão direita, com pequena mudança de ângulo durante o recuo; não desaparece, se duplica ou acumula deslocamento. Alfa e pega foram também inspecionados sobre fundo neutro, sem os resíduos de cor ocultos da prévia bruta. [Transformações, caixas e hashes](arte/mage-v01/hurt-exports.json). Código só isolou por alfa, reduziu proporcionalmente e montou/exportou; sem pintura, efeitos, reflexão ou interpolação de poses.
+
+### Prancha, prévias e verificação
+
+![Montagem da reação ao dano candidata, 1:1 e2×](arte/mage-v01/prancha-dano-1x1-2x.png)
+
+[GIF](arte/mage-v01/hurt-preview.gif) · [APNG](arte/mage-v01/hurt-preview.png). **Montagens externas, não execução do Mage no jogo.** O jogador/fundo vêm de `12-combate-goblin.png`; não há chão, sombra, interface ou efeitos incorporados à folha transparente. A espera aprovada foi reutilizada sem modificação nos extremos.
+
+Inspecionados mestre e prancha: identidade, anatomia, orientação à esquerda, recuo e recuperação, mãos/cajado, apoio e margens. Detalhes do rosto e dos dedos se fundem em88px; a leitura da expressão, intensidade do recuo e fluidez ainda dependem da avaliação visual. A checagem técnica não demonstra funcionamento de dano ou resultado de combate.
+
+Verificações focais de alfa/caixas, quatro quadros distintos, sequência/duração GIF/APNG, linha do tempo pura, exportação estável e preservação dos assets/manifestos/runtime. [Resultado](arte/mage-v01/hurt-verificacao.json). Nenhum teste de jogo, perfil/save pessoal ou laboratório funcional. **Reação ao dano candidata aguardando avaliação visual.** Testes manuais adiados; sem regras de dano, interrupção, invulnerabilidade, queda, corpos ou loot. Sem merge em develop/main, Pages, tag ou release; somente a branch desta animação é publicada. Parar após esta tarefa.
+
+Reprodução: `python tools/export-mage-hurt.py` com Pillow/numpy, usando o mestre existente.
 
 ## Reprodução e verificação da pesquisa — histórico documental
 
