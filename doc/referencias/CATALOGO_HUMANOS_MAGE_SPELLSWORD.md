@@ -1,0 +1,193 @@
+# Catálogo de referência: Mage e Spellsword
+
+23/12/2026. Primeiro catálogo de inimigos humanos do Arena, somente com estas duas classes. Serve para localizar referências. Não define combate, atributos nem regras de jogo.
+
+Os dados por arquivo (dimensões, quadros, cores, posição e hash) estão em [catalogo-humanos.json](catalogo-humanos.json). A localização das extrações está no [inventário](INVENTARIO_EXTRACOES_ORIGINAIS.md).
+
+## Visão rápida
+
+| | Mage | Spellsword |
+| --- | --- | --- |
+| Id de encontro | 24 | 25 |
+| No piloto da dungeon 39 | 1 indivíduo | 5 indivíduos |
+| Família visual | `MAG` | `LTR` (couro) ou `CHN` (malha) |
+| Armas permitidas | Cajado ou adaga | De Shortsword a Short Bow |
+| Escudo | Broquel, só com adaga | Broquel, redondo ou kite, só com arma de uma mão |
+| Extração disponível | Completa | `CHN` parcial; `LTR` com um quadro |
+| Arte do projeto | Duas poses aprovadas; caminhada candidata | v02 candidata; v01 reprovada |
+
+**Três cuidados:**
+
+- **`MAGSPL` existe, mas não há uso comprovado.** Não a apresente como a conjuração original.
+- **`CHN` não é a única aparência do Spellsword.** O couro é o ponto de partida do gerador, e a malha depende de sorteio.
+- **Escudo que não aparece não é escudo ausente.** Ele pode estar equipado sem ser desenhado.
+
+## 1. O que existe nos arquivos
+
+São 54 arquivos CFA em `GLOBAL.BSA`: 18 MAG, 14 LTR, 14 CHN e 8 camadas de equipamento.
+
+| Família | Arquivos | Quadros | Decodificados |
+| --- | ---: | ---: | ---: |
+| `MAG` | 18 | 84 | 84 |
+| `LTR` | 14 | 72 | 1 |
+| `CHN` | 14 | 72 | 14 |
+| Camadas | 8 | 36 | 18 |
+
+**Leitura do nome:** em `01MAGWLK`, o primeiro dígito é o gênero (0 masculino, 1 feminino) e o segundo é a direção.
+
+**Cores:** cada arquivo tem uma tabela própria que aponta para `PAL.COL`. A quantidade de cores está no JSON.
+
+Nenhuma das três famílias tem arquivo próprio de espera, dor ou morte.
+
+### Caminhada
+
+Seis quadros por direção. Dimensões em pixels.
+
+| `MAG` | 1 frente | 2 diagonal frontal | 3 perfil | 4 diagonal traseira | 5 costas |
+| --- | --- | --- | --- | --- | --- |
+| Masculina | 57×101 | 76×101 | 70×102 | 62×109 | 47×110 |
+| Feminina | 45×103 | 63×97 | 65×98 | 52×99 | 41×101 |
+
+| `LTR` | 1 frente | 2 diagonal frontal | 3 perfil | 4 diagonal traseira | 5 costas |
+| --- | --- | --- | --- | --- | --- |
+| Masculina | 40×104 | 56×102 | 69×101 | 59×104 | 38×105 |
+| Feminina | 42×105 | 63×102 | 69×102 | 56×104 | 43×105 |
+
+| `CHN` | 1 frente | 2 diagonal frontal | 3 perfil | 4 diagonal traseira | 5 costas |
+| --- | --- | --- | --- | --- | --- |
+| Masculina | 40×102 | 55×101 | 69×100 | 56×102 | 38×104 |
+| Feminina | 44×105 | 63×102 | 69×102 | 56×104 | 43×105 |
+
+### Ataque
+
+Três quadros por arquivo, somente de frente.
+
+| Arquivo | Conteúdo | Masculina | Feminina |
+| --- | --- | --- | --- |
+| `MAGATT` | ataque genérico | 73×108 | 60×103 |
+| `MAGSWD` | ataque com lâmina | 76×119 | 80×106 |
+| `MAGSTF` | ataque com cajado | 166×110 | 131×123 |
+| `MAGSPL` | magia, só pelo nome do arquivo | 82×117 | 86×100 |
+| `LTRATT` | ataque genérico | 60×103 | 57×105 |
+| `LTRBOW` | arco | 58×120 | 51×127 |
+| `CHNATT` | ataque genérico | 60×103 | 56×106 |
+| `CHNBOW` | arco | 58×120 | 51×128 |
+
+### Camadas de equipamento
+
+| Arquivo | Quadros | Masculina | Feminina |
+| --- | ---: | --- | --- |
+| `SWORD` | 3 | 72×61 | 44×78 |
+| `AXE` | 3 | 89×58 | 34×70 |
+| `MACE` | 3 | 86×57 | 33×57 |
+| `SHIELD` | 9 | 33×46 | 61×62 |
+
+### Dano e derrota
+
+- `BLOODEXP.CFA`: 5 quadros de 51×44. É um efeito visual, não um quadro do personagem.
+- `DEADBODY.IMG`: imagem única de 90×34, igual para todos os humanos.
+
+## 2. Uso inferido por leitura estática
+
+São conclusões sobre o código do `ACD.EXE`, sem execução do jogo.
+
+| Tema | Leitura | Pesquisa |
+| --- | --- | --- |
+| Família do Mage | `MAG`, porque não usa armadura e é conjurador | [Mage](../MAGE_HAMMERFELL39_PESQUISA.md) |
+| Família do Spellsword | Começa em `LTR`. Passa a `CHN` se `rand % 100 <= nível × 10`; no piloto, valores até 20 | [Couro ou malha](../SPELLSWORD_FAMILIA_LTR_CHN.md) |
+| Variante feminina | Escolhida quando `rand % 100 < 25`. É a condição do código, não uma frequência observada | [Mage](../MAGE_HAMMERFELL39_PESQUISA.md) |
+| Arquivo de ataque do Mage | `MAGSWD` com adaga, `MAGSTF` com cajado, `MAGATT` somente sem arma | [Estados do Mage](../MAGE_ESTADOS_ATAQUE_CONJURACAO.md) |
+| MAGSPL | O arquivo e o nome no executável existem, mas nenhum uso foi encontrado. A existência não comprova o uso | [Estados do Mage](../MAGE_ESTADOS_ATAQUE_CONJURACAO.md) |
+| Conjuração | O corpo ficaria no quadro 0 da caminhada, com o efeito mágico separado | [Estados do Mage](../MAGE_ESTADOS_ATAQUE_CONJURACAO.md) |
+| Magias do Mage | Nenhuma é atribuída na criação; a escolha ocorre no lançamento | [Magias](https://github.com/tjsp-lalecrim/Arena/blob/b64ea7cd3917e0676d5b9bffbfce4e1ad433303e/doc/MAGE_MAGIAS_ORIGINAL.md) |
+| Camada de arma em LTR e CHN | Ids 2–10 usam `SWORD`, 11–12 `MACE`, 13–15 `AXE`. Short Bow usa `LTRBOW` ou `CHNBOW`, sem camada | [Arma](https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/SPELLSWORD_ARMA_ORIGINAL.md) |
+| Momento da arma | A camada só é desenhada no ataque frontal, quadros 6 a 8. Espera e caminhada ficam de mãos vazias | [Arma](https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/SPELLSWORD_ARMA_ORIGINAL.md) |
+| Escudo do Spellsword | `SHIELD` é preparada, mas um salto incondicional pula o desenho. A ausência visual não comprova ausência de equipamento | [Escudo](https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/HUMANOS_ESCUDO_ORIGINAL.md) |
+| Escudo do Mage | O broquel pode ser equipado, mas MAG não recebe camada | [Escudo](https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/HUMANOS_ESCUDO_ORIGINAL.md) |
+| Dano e derrota | Sem quadros próprios: efeito `BLOODEXP` no golpe e `DEADBODY` após a derrota | [Dano e derrota](../HUMANOS_DANO_DERROTA_ORIGINAL.md) |
+
+## 3. Comportamento de outra implementação
+
+Escolhas do OpenTESArena, commit `db340fcd`. As duas primeiras divergem da leitura do executável:
+
+- Escolhe a família pela armadura permitida à classe; o Spellsword sai sempre em CHN.
+- Usa sempre o ataque genérico, como MAGATT para o Mage.
+- Trata o quadro 0 da caminhada como espera.
+- Completa as outras três direções por espelhamento.
+- Define DEADBODY diretamente no código.
+
+Não use essas escolhas como prova do original. As comparações estão nas pesquisas de [Mage](../MAGE_HAMMERFELL39_PESQUISA.md), [couro ou malha](../SPELLSWORD_FAMILIA_LTR_CHN.md), [estados](../MAGE_ESTADOS_ATAQUE_CONJURACAO.md) e [dano](../HUMANOS_DANO_DERROTA_ORIGINAL.md).
+
+## 4. Comportamento observado no original
+
+**Nada até agora.** Não há captura, vídeo nem sessão registrada destes dois inimigos.
+
+## 5. Adaptações e arte do projeto
+
+Nada nesta seção é fonte original. Nenhum destes arquivos está no develop nem em uso no jogo.
+
+| Classe | Asset | Estado | Alcance |
+| --- | --- | --- | --- |
+| Mage | [Espera de combate v01](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/art/candidates/mage-v01/Arena_Combat_mage_idle_v01.png) | **Aprovada** | Pose e identidade masculina |
+| Mage | [Pose de mapa ao sul v01](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/art/candidates/mage-v01/$Arena_mage_south_v01.png) | **Aprovada** | Somente a pose parada |
+| Mage | [Caminhada v01, quatro direções](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/art/candidates/mage-v01/$Arena_mage_walk_v01.png) | **Candidata** | Aguarda avaliação visual |
+| Spellsword | [Espera de combate v02](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/art/candidates/spellsword-v02/Arena_Combat_spellsword_idle_v02.png) | **Candidata** | Versão CHN; aguarda avaliação visual |
+| Spellsword | [Pose de mapa ao sul v02](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/art/candidates/spellsword-v02/$Arena_spellsword_south_v02.png) | **Candidata** | Versão CHN; aguarda avaliação visual |
+| Spellsword | [Amostra v01, combate e mapa](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/art/candidates/spellsword-v01/Arena_Combat_spellsword_idle_v01.png) | **Reprovada em 21/12/2026** | Histórico; não usar como referência |
+
+- **A aprovação das poses do Mage não cobre animação.** Caminhada, ataque, conjuração, dor e queda precisam de avaliação própria.
+- **O registro atual da aprovação** está no [documento da caminhada](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/MAGE_HAMMERFELL39_PESQUISA.md). Manifestos anteriores ainda dizem "candidata" porque preservam o histórico.
+- **Arma na mão em repouso é adaptação**, tanto no cajado do Mage quanto na espada do Spellsword v02.
+
+Decisões e pendências do responsável, sem implementação:
+
+- **Gesto próprio de conjuração do Mage:** decidido em 22/12/2026; não implementado nem autorizado para produção. [Registro](../MAGE_ESTADOS_ATAQUE_CONJURACAO.md).
+- **Dor, queda e corpo próprios para humanos:** decidido em 22/12/2026; backlog HUM-F, sem marco. [Registro](../HUMANOS_DANO_DERROTA_ORIGINAL.md).
+- **Variante feminina do Mage:** não autorizada nem planejada; depende de decisão. [Registro](../MAGE_HAMMERFELL39_PESQUISA.md).
+
+## Uso pelo Codex
+
+Os caminhos abaixo são locais e temporários. Confira se existem antes de usar.
+
+| Preciso de | Mage | Spellsword em malha | Spellsword em couro |
+| --- | --- | --- | --- |
+| **Identidade** | `consulta-identidade.png` e a [ficha](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/arte/mage-v01/FICHA_BASE.md) | `consulta-CHN.png` e a [ficha](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/arte/spellsword-v02/FICHA_BASE.md) | Só `01LTRWLK` quadro 0, em `consulta-CHN.png` |
+| **Materiais** | `consulta-masculina.png` e [vestuário por variante](../MAGE_HAMMERFELL39_PESQUISA.md#vestuário-por-variante) | `01CHNWLK` a `05CHNWLK`, quadro 0 | Insuficiente; pedir extração focal |
+| **Caminhada** | `01MAGWLK` a `05MAGWLK`, completas | Insuficiente; só há o quadro 0 de cada vista e o 2 da frente | Insuficiente |
+| **Ataque** | `01MAGSWD` ou `01MAGSTF`, conforme a arma | `01CHNATT` com `01SWORD` | Insuficiente |
+
+- **Mage:** `C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra`
+- **Spellsword:** `D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref`
+
+Regras de consulta:
+
+1. O original orienta identidade, roupa, materiais e movimento. Os pixels não devem ser copiados.
+2. Para acabamento e câmera, siga a [direção de arte](../DIRECAO_DE_ARTE.md). O combate do Orc está aprovado. O Warrior serve só para câmera e formato, pois sua avaliação está adiada.
+3. Não use a v01 do Spellsword como referência.
+4. Um gesto de conjuração do Mage é criação do projeto. `MAGSPL` pode inspirar, mas não comprova o original.
+
+## Dúvidas abertas
+
+- Observar no DOS a camada de arma, a falta do escudo e a conjuração.
+- Uso de MAGSPL por um caminho não localizado.
+- Gênero, raça, arma, escudo e família de cada indivíduo do piloto.
+- Aparência completa de LTR, sobretudo a feminina, ainda não decodificada.
+- Como o projeto tratará couro e malha entre os cinco Spellswords.
+
+## Consulta e reprodução
+
+Para listar os arquivos de uma família, rode na raiz do repositório:
+
+```powershell
+node -e "const c=require('./doc/referencias/catalogo-humanos.json');console.table(c.recursos.filter(r=>r.familia==='CHN').map(r=>({arquivo:r.arquivo,estado:r.estado,vista:r.vista,quadros:r.quadros,extracao:r.extracao.estado})))"
+```
+
+Troque `CHN` por `LTR`, `MAG` ou `camada`.
+
+Para conferir os hashes contra a instalação, somente leitura:
+
+```powershell
+node -e "const f=require('fs'),h=require('crypto'),c=require('./doc/referencias/catalogo-humanos.json'),b=f.readFileSync('D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/ARENA/GLOBAL.BSA');const r=[...c.recursos,...c.auxiliares],e=r.filter(x=>h.createHash('sha256').update(b.subarray(+x.offsetNoBSA,+x.offsetNoBSA+x.bytes)).digest('hex')!==x.sha256);console.log(r.length,'conferidos;',e.length,'divergentes')"
+```
+
+Os quadros `MAG` podem ser recriados com `tools/check-mage-hammerfell39-sources.py`, em worktree própria. Não há ferramenta versionada para `LTR`, `CHN` ou `SHIELD`. Uma extração focal dessas três fica como pendência, sem execução nesta entrega.

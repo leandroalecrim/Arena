@@ -2,7 +2,7 @@
 
 23/12/2026. Lista o que já foi extraído do jogo original, onde está e como refazer. Nada foi extraído de novo.
 
-O manifesto completo, com caminho absoluto, origem, comando e limitações de cada conjunto, está em [inventario-extracoes.json](inventario-extracoes.json). O uso para inimigos humanos está no catálogo de Mage e Spellsword, na mesma pasta.
+O manifesto completo, com caminho absoluto, origem, comando e limitações de cada conjunto, está em [inventario-extracoes.json](inventario-extracoes.json). O uso para inimigos humanos está no [catálogo de Mage e Spellsword](CATALOGO_HUMANOS_MAGE_SPELLSWORD.md).
 
 ## Resumo
 
