@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-24",
+ "base": "4fcf0dec06753fae63f8660c20a0a3ea9f49a8e2",
+ "method": "Leitura estática do ACD.EXE descompactado e dos cabeçalhos do GLOBAL.BSA. Nenhuma execução, composição ou extração.",
+ "files": {
+  "ACD.EXE descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "GLOBAL.BSA": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d"
+ },
+ "executable": [
+  {
+   "at": "0x1b93",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Quadro menor que 6 sai antes das camadas",
+   "hex": "807c0d060f8c1101"
+  },
+  {
+   "at": "0x1bc1",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Corpo: segundo bloco carregado (ataque); deslocamentos 0 e 0",
+   "hex": "64037d4a33c95b89bfb8d033c0e8df00"
+  },
+  {
+   "at": "0x1bd4",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Espada só com o sinal 0x400",
+   "hex": "65f7850d0400047458"
+  },
+  {
+   "at": "0x1c03",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Espada: terceiro bloco. dy = (Ys+Hs) - (Yc+Hc) + 14; dx = Xs - Xc + 4",
+   "hex": "64037d4a8bdf64037d4a648b4708642b450864034702642b4502f7d8050e00648b4d06642b4f0683e9fc5b89bfb8d0e87b00"
+  },
+  {
+   "at": "0x1cb0",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Copia o registro do inimigo; grava dy em +02, dx em +14 (sinal trocado se espelhado), textura em +0C, marca +0E e quadro - 6 em +0D",
+   "hex": "8bd98b3e7a62b91c00f3a4893e7a628945e6f745f302007402f7db895df8a11c652d0400c1e8028845f0c645f2ff834df30483ee1c8a440d2c068845f1c3"
+  },
+  {
+   "at": "0x1a31",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Registra a lista na ordem em que foi montada",
+   "hex": "813e7a627c627422a17a622d7c62b11cf6f18bc8be7c625651f6061310ff7503e804e4595e83c61ce2edcb"
+  },
+  {
+   "at": "0xbfee",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Lista por posição do mapa: entrada nova vai para o fim",
+   "hex": "f704ffff74048b34ebf68bdee808008937c7040000ebd3be"
+  },
+  {
+   "at": "0xc0ce",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Percorre e desenha a lista do início ao fim",
+   "hex": "39470274078b1f23db75f5c350535152565755068b5f04e80900075d5f5e5a595b58c3"
+  },
+  {
+   "at": "0xc178",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Registro com o sinal 4 usa a escala vertical",
+   "hex": "f7470f04007461"
+  },
+  {
+   "at": "0xc1f3",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Lê quadro (+0D), dx (+14), escala (+16), posição e dy (+02)",
+   "hex": "8a470d32e48be853891e9ccd8b4714a336d48b4716a338d48b078b4f04c60696cd01f6470eff790d8b5f02"
+  },
+  {
+   "at": "0xc55c",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Altura = H x escala / 256 (se houver) x DS:D434 / 256; topo = base - altura",
+   "hex": "50268b4402f70638d4ffff7408f72638d40facd008f60697cd017408f72634d40facd0082bd88be8"
+  },
+  {
+   "at": "0xc5a1",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Soma dx antes da projeção",
+   "hex": "030636d4c70636d40000e8841a0306d6c3031ed8c3a336a8"
+  },
+  {
+   "at": "0xc5c7",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Largura projetada; esquerda = centro - largura / 2",
+   "hex": "268b04f70638d4ffff7408f72638d40facd0088bdde8531a23c00f8e590123db0f8e53018bd0d1ea291636a8"
+  },
+  {
+   "at": "0xc630",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "O quadro escolhe os dados dentro do CFA",
+   "hex": "8b1e3aa803db268b4c04268b54022603700c"
+  },
+  {
+   "at": "0xe032",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Projeção: X e Y divididos pela profundidade",
+   "hex": "f72ef4ccf7f9508bc3f72ef6ccf7f98bd858c3"
+  },
+  {
+   "at": "0x229a1",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "DS:D434 = 0xC8 (200)",
+   "hex": "c70634d4c800"
+  }
+ ],
+ "archive": {
+  "01SWORD.CFA": {
+   "offset": "0x2e66f",
+   "bytes": 754,
+   "sha256": "c39b4d38be01b7aa4edb9a0930626b1555f763fb14a4afdc98627c452219b129",
+   "size": [
+    72,
+    61
+   ],
+   "origin": [
+    125,
+    38
+   ],
+   "frames": 3
+  },
+  "11SWORD.CFA": {
+   "offset": "0xb207e",
+   "bytes": 761,
+   "sha256": "34ac2a95d6ed4a52f032d61488ac0809d29d005cbc2bf0e0f44671cac4fb08ec",
+   "size": [
+    44,
+    78
+   ],
+   "origin": [
+    128,
+    0
+   ],
+   "frames": 3
+  },
+  "01CHNATT.CFA": {
+   "offset": "0x4f95",
+   "bytes": 6052,
+   "sha256": "07238bb87b3560cc68fefbd13ebe3a4d3f72740a57b8d4bf65f62127cb29a349",
+   "size": [
+    60,
+    103
+   ],
+   "origin": [
+    125,
+    50
+   ],
+   "frames": 3
+  },
+  "11CHNATT.CFA": {
+   "offset": "0x940ce",
+   "bytes": 6811,
+   "sha256": "099d92eb01eaf3637bc520d161f774fe2f269337a05b0770e64cf36e9e91c650",
+   "size": [
+    56,
+    106
+   ],
+   "origin": [
+    130,
+    43
+   ],
+   "frames": 3
+  },
+  "01LTRATT.CFA": {
+   "offset": "0xb371",
+   "bytes": 6199,
+   "sha256": "45870f126f8b80ca0b382b54fe3c65f28996ae6754bcc92125116bf4c81b13f2",
+   "size": [
+    60,
+    103
+   ],
+   "origin": [
+    125,
+    50
+   ],
+   "frames": 3
+  },
+  "11LTRATT.CFA": {
+   "offset": "0x9ad55",
+   "bytes": 5016,
+   "sha256": "5c730d741fbdc9f547fc5dcbfc2a6b51556ee9990f9229cdfad765371041fb5a",
+   "size": [
+    57,
+    105
+   ],
+   "origin": [
+    129,
+    43
+   ],
+   "frames": 3
+  }
+ },
+ "frames": [
+  {
+   "enemyFrame": 6,
+   "bodyIndex": 0,
+   "swordIndex": 0
+  },
+  {
+   "enemyFrame": 7,
+   "bodyIndex": 1,
+   "swordIndex": 1
+  },
+  {
+   "enemyFrame": 8,
+   "bodyIndex": 2,
+   "swordIndex": 2
+  }
+ ],
+ "offsets": {
+  "unit": "unidades do mundo, antes da perspectiva; dx entre centros, dy entre bases, positivo para baixo",
+  "headerOnly": "cálculo de comparação desta pesquisa, não valor usado pelo código",
+  "rows": [
+   {
+    "body": "01CHNATT.CFA",
+    "sword": "01SWORD.CFA",
+    "dx": 4,
+    "dy": -40,
+    "centerByHeaderOnly": 6.0,
+    "baseByHeaderOnlyScaled": -42.1875
+   },
+   {
+    "body": "01LTRATT.CFA",
+    "sword": "01SWORD.CFA",
+    "dx": 4,
+    "dy": -40,
+    "centerByHeaderOnly": 6.0,
+    "baseByHeaderOnlyScaled": -42.1875
+   },
+   {
+    "body": "11CHNATT.CFA",
+    "sword": "11SWORD.CFA",
+    "dx": 2,
+    "dy": -57,
+    "centerByHeaderOnly": -8.0,
+    "baseByHeaderOnlyScaled": -55.46875
+   },
+   {
+    "body": "11LTRATT.CFA",
+    "sword": "11SWORD.CFA",
+    "dx": 3,
+    "dy": -56,
+    "centerByHeaderOnly": -7.5,
+    "baseByHeaderOnlyScaled": -54.6875
+   }
+  ]
+ },
+ "openTESArena": {
+  "commit": "db340fcd27dd3725d924606015a5923f7391a94b",
+  "reading": "ArenaAnimUtils.cpp não seleciona camada de arma; não serve de comparação para o alinhamento"
+ },
+ "unconfirmed": [
+  "aparência final no DOS",
+  "efeito do deslocamento horizontal feminino",
+  "valor da escala +16 nos encontros",
+  "duração e momento do dano"
+ ]
+}
