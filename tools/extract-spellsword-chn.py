@@ -48,6 +48,12 @@ def stream_ends(data):
     return False
 
 
+def check_target(path):
+    """Do not follow existing output aliases or overwrite non-regular files."""
+    if path.is_symlink() or (path.exists() and (not path.is_file() or path.stat().st_nlink > 1)):
+        sys.exit(f'Saída recusada (link, hardlink ou arquivo não regular): {path}')
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--out', default=str(ROOT / 'tmp/spellsword-chn')); ap.add_argument('--write', action='store_true')
@@ -100,10 +106,17 @@ def main():
                                    'frames': sum(len(r['frames']) for r in resources if r['state'] == s)} for s in STATES.values()}},
         'otherNamesWithCHN': {'names': others, 'note': 'Contêm as letras CHN, mas não seguem o padrão da família; não foram extraídos'},
         'resources': resources}
-    if a.write:
-        MANIFEST.write_text(json.dumps(record, indent=1, ensure_ascii=False) + '\n', encoding='utf8', newline='\n')
-    elif json.loads(MANIFEST.read_text(encoding='utf8')) != record:
+    if not a.write and json.loads(MANIFEST.read_text(encoding='utf8')) != record:
         sys.exit('Diferente do manifesto registrado; nenhum quadro foi gravado.')
+
+    # Validate ALL targets before the first write, including the opt-in manifest.
+    # Checking only the directory would still let im.save() follow a linked PNG.
+    for name, frames in images.items():
+        for i in range(len(frames)):
+            check_target(out / f'{name}-{i}.png')
+    if a.write:
+        check_target(MANIFEST)
+        MANIFEST.write_text(json.dumps(record, indent=1, ensure_ascii=False) + '\n', encoding='utf8', newline='\n')
 
     out.mkdir(parents=True, exist_ok=True)
     for name, frames in images.items():
