@@ -1,5 +1,7 @@
 # Mage 0MAG — ficha-base v01 (antes da geração)
 
+**Atualização posterior — integração técnica:** queda `aa07867` aprovada explicitamente pelo responsável, completando as sete aprovações. Assets anteriores intactos; Mage disponível exclusivamente no piloto RAM (Enemy19/Troop20). Estado, parâmetros, testes e limites em [HAMMERFELL_DUNGEON39_PILOTO.md](../../HAMMERFELL_DUNGEON39_PILOTO.md#estado-operacional--mage-masculino-integrado-tecnicamente). Os estados de candidata e escopos das entregas abaixo são registros históricos, sem reescrita de geração/exportação. Avaliação manual funcional e balanceamento seguem adiados.
+
 22/12/2026. Ficha fixada antes da geração, conforme a [direção de arte](../../DIRECAO_DE_ARTE.md#referências-e-continuidade). **Espera/identidade `40e93c6`, mapa `0eb7f7e`, caminhada `a8ad2fb`, ataque `75115c0`, conjuração `a95c367` e reação ao dano `ff04d69` aprovados explicitamente pelo responsável.** A aprovação da reação foi dada no pedido de queda, sem reescrever seus registros históricos de candidata nem revisar assets anteriores. **Queda candidata aguardando avaliação visual**; não há cadastro funcional. Fontes: [pesquisa](../../MAGE_HAMMERFELL39_PESQUISA.md). Históricos: [espera](generation.json), [mapa](map-generation.json), [caminhada](walk-generation.json), [ataque](staff-attack-generation.json), [conjuração](cast-generation.json) e [reação](hurt-generation.json); queda: [prompt](fall-generation.json), [chamadas](fall-calls.json) e [exportação](fall-exports.json). Produção pelo Codex.
 
 ## Escopo

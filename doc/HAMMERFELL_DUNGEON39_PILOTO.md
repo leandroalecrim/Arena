@@ -1,5 +1,40 @@
 # Hammerfell · dungeon 39 — piloto opcional
 
+## Estado operacional — Mage masculino integrado tecnicamente
+
+Esta seção prevalece sobre as contagens históricas abaixo. Integração em `feature/integracao-hammerfell39-mage`, baseada em `origin/develop 2fca833fffcb0307e1255501bbfe9fe36c6330cc`. Implementação funcional no commit `0aaa5df4a7750191afcaaa05ce72778063929db7`. Histórico de arte incorporado pelo merge `1519640`, vindo de `feature/opcional-hammerfell39-mage-queda` em `aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6`. **O responsável aprovou explicitamente a queda nesse commit.** Permanecem as aprovações da espera `40e93c6`, mapa `0eb7f7e`, caminhada `a8ad2fb`, cajado `75115c0`, conjuração `a95c367` e reação `ff04d69`. Os registros originais de candidata são históricos e foram preservados; essa aprovação artística não aprova parâmetros, navegação ou balanceamento.
+
+**Cobertura atual:** nove exemplares ativos (quatro ratos, quatro goblins e um Mage), dez sorteios preservados; cinco ocorrências de Spellsword continuam pendentes. O Mage ocupa a origem já sorteada `hammerfell39.sample.8.1`, MIF **(59,28)**, Map026 **(15,87)**; o ponto de referência do sorteio é MIF(60,27), não sua posição de spawn. Foi acrescentado depois dos oito eventos existentes para preservar seus IDs. Não houve novo sorteio, deslocamento de inimigos, alteração de geometria, porta, água, tesouro, encontro da campanha ou mapa mundial.
+
+### Cadastro e limites provisórios
+
+| Contrato | Configuração ativa somente no piloto |
+| --- | --- |
+| Banco | Enemy **19**, Troop **20**, nome `Mage`; troop de um membro, compatível com grupos runtime por origem |
+| Atributos MV | Vida40, Mana24, ATQ10, DEF5, MAG4, MDF3, AGI8, SOR5; acerto físico90%. Base física do Warrior/Orc técnico existente; Mana24 permite quatro usos da magia existente e MAG4 é escolha técnica mínima para exercitar sua fórmula, sem equivalência numérica ao original |
+| Ações | Skill1 `Atacar` (cajado visual, custo0) e skill10 `Dardo de fogo` (Mana6); condições sempre, rating5 para ambas, seleção e restrição de Mana nativas do MV. Sem regeneração, repertório original, resistência, nova IA ou habilidade |
+| Recompensas | EXP0, ouro0, tabela técnica vazia derivada do Warrior RAM. Não há configuração de campanha. O fluxo automático mantém recibo por origem, inclusive vazio, sem reconfigurar as recompensas de ratos/goblins |
+| Perseguição | Mesmo padrão compartilhado: Manhattan, detecção5, desistência10, velocidade4; patrulha original raio2/região4. Agrupamento preservado: **200ms/4tiles**, caminho local e sem propagação em cadeia |
+| Mapa | Folha64×80, apoio76, três quadros por direção S/O/L/N; cópia binária da caminhada aprovada |
+| Combate | Célula192×160, apoio152, atlas1152×800. Espera estática aprovada, golpe4, conjuração4, reação4, queda6. Orientação nativa à esquerda, sem espelhamento; demais perfis mantêm sua orientação anterior |
+| Sincronização | Golpe: impacto no quadro2/tick24. Conjuração: quadro2/tick22, liberação visual aprovada. `skillMotions` opcional escolhe a apresentação; processamento de ação, Mana, efeito e resultado continua nativo, uma vez |
+
+A reação é apenas apresentação: não adiciona invulnerabilidade nem cancelamento de ações. O gesto próprio de conjuração e as transições de dano/queda são **adaptações deliberadas**, não quadros observados no original. `MAGSPL` não foi encontrado no caminho original examinado; isso não prova impossibilidade. A aparência do cajado em repouso segue a interpretação aprovada. Consultar [pesquisa](MAGE_HAMMERFELL39_PESQUISA.md), [estados](MAGE_ESTADOS_ATAQUE_CONJURACAO.md) e [backlog de humanos](HUMANOS_DANO_DERROTA_ORIGINAL.md).
+
+### Acesso e preservação
+
+**Título → Testes / Debug → Campanha e mapas → Hammerfell · dungeon 39 opcional (RAM).** Pela entrada normal, o Mage fica no setor sudoeste da planta adaptada; o ponto existente `Coluna, sudoeste` também permite inspeção, seguindo para oeste até Map026(15,87). Não foi criado outro laboratório/acesso. Só o hub habilitado permite iniciar; o perfil público sem debug não oferece entrada. Não há viagem, marcador, quest ou ligação com a campanha/mapa mundial.
+
+Salvar/carregar somente em RAM; slots normais bloqueados. Título, reinício ou descarte eliminam ganhos/estados técnicos. **Corpo persistente no mapa, loot no corpo, coleta parcial e reset especial continuam no backlog futuro**, com as dúvidas já registradas; a queda termina na pose de combate e o fluxo ativo continua removendo o evento e concedendo loot automático.
+
+Spellsword v02 e `review/hammerfell39-visuais-combinados` permanecem separados. Coluna, ROOTS1/2, RFLOORC#2 e STAIRUP não foram importados. Continuam os placeholders, as23 passagens aquáticas não comprovadas e as avaliações manuais adiadas. Não houve geração/regeneração de arte. Nenhuma publicação no Pages, tag ou release nesta entrega; M02 permanece aberto.
+
+### Reconstrução e evidências
+
+`python tools/build-mage-runtime.py` organiza apenas pixels aprovados; o medidor compartilhado `tools/build-contact-formation-bounds.py` respeita `facing=left`, preservando a medição anterior dos demais inimigos; depois `node tools/build-hammerfell-dungeon39.cjs` reconstrói configuração e mapa. [Manifesto de exportação](arte/mage-v01/runtime-exports.json): hashes de fontes/saídas, linhas, âncoras e ponto de liberação. Não executar os exportadores históricos de geração para reconstruir o runtime.
+
+[Auditoria de escopo e propostas preservadas](evidencias/hammerfell39-mage-integracao/auditoria.json). Verificações focais: [isolamento e circulação](evidencias/hammerfell39-mage-integracao/isolamento/resultado.json), [Mage individual/grupo](evidencias/hammerfell39-mage-integracao/funcional/resultado.json). Usam servidor efêmero, perfil descartável e fixtures controladas atuais; não são saves históricos, saves pessoais ou avaliação manual. Ações forçadas nativas e RNG fixo servem para medir custo/efeito, não para validar variedade ou balanceamento. O teste do piloto retoma uma campanha controlada antes/depois, verifica14 portas pelos dois lados,9065/9072 tiles (sete bases sólidas), RAM, descarte e ocultação pública. O teste focal verifica12 quadros, sincronização, reação/queda, grupo misto e recibos. [Reconstruções combinadas e identidade de pixels](evidencias/hammerfell39-mage-integracao/reconstrucao.json) também conferem o medidor compartilhado. As [tentativas de automação](evidencias/hammerfell39-mage-integracao/funcional/tentativas-automacao.json) registram correções da fixture/orquestração, sem ajustar o jogo para passar. Validador de movimentos e testes do timeline são verificações adicionais do contrato; nenhuma suíte completa é declarada aprovada.
+
 20/12/2026. Branch `feature/opcional-hammerfell-dungeon-39`, origem `60005bb50e265cf75553690e599da500e2b4b25c` (origin/develop). Conteúdo **opcional e isolado**: não é requisito do M02, não está na campanha, no mapa mundial ou na versão pública. Avaliação visual, de navegação e de balanceamento **pendente do responsável**.
 
 ## Seleção

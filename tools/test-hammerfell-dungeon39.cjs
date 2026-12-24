@@ -2,7 +2,7 @@
 // Own server on a free port and a disposable browser profile; never touches port 8774.
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),cp=require('node:child_process'),assert=require('node:assert/strict');
 const {chromium}=require(process.env.ARENA_PLAYWRIGHT||'playwright');
-const R=path.resolve(__dirname,'..'),OUT=process.env.ARENA_EVIDENCE_DIR||path.join(R,'doc/evidencias/hammerfell-dungeon39'),BASE=process.env.ARENA_TEST_BASE||'60005bb50e265cf75553690e599da500e2b4b25c',MAP=26;
+const R=path.resolve(__dirname,'..'),OUT=process.env.ARENA_EVIDENCE_DIR||path.join(R,'doc/evidencias/hammerfell39-mage-integracao/isolamento'),BASE=process.env.ARENA_TEST_BASE||'2fca833fffcb0307e1255501bbfe9fe36c6330cc',MAP=26;
 const raw=f=>fs.readFileSync(path.join(R,f)),read=f=>JSON.parse(raw(f)),git=(...a)=>cp.execFileSync('git',a,{cwd:R,maxBuffer:60e6,encoding:'utf8'}),old=f=>JSON.parse(git('show',BASE+':'+f)),checks=[];
 const FILES=['data/Map026.json','data/ArenaHammerfellDungeon39.json','data/MapInfos.json'];
 
@@ -12,9 +12,17 @@ checks.push('duas reconstruções idênticas');
 
 // Shared records: only additions after the recorded origin commit.
 const infos=read('data/MapInfos.json'),infos0=old('data/MapInfos.json');assert.deepEqual(infos.slice(0,infos0.length),infos0);
-const list=s=>JSON.parse(s.slice(s.indexOf('['),s.lastIndexOf(']')+1));assert.deepEqual(list(raw('js/plugins.js').toString()).filter(p=>p.name!=='Arena_HammerfellDungeon39'),list(git('show',BASE+':js/plugins.js')));
-const changed=git('diff','--name-only',BASE).trim().split('\n').filter(Boolean);assert.deepEqual(changed.filter(f=>/^(data|js|img|audio|fonts|index)/.test(f)&&!/Map026|HammerfellDungeon39/.test(f)).sort(),['data/MapInfos.json','js/plugins.js']);
-checks.push('runtime preexistente intacto; somente MapInfos.json e plugins.js receberam uma entrada cada');
+const list=s=>JSON.parse(s.slice(s.indexOf('['),s.lastIndexOf(']')+1)),priorPlugins=list(git('show',BASE+':js/plugins.js'));
+const integratedBase=priorPlugins.some(p=>p.name==='Arena_HammerfellDungeon39');
+assert.deepEqual(list(raw('js/plugins.js').toString()).filter(p=>integratedBase||p.name!=='Arena_HammerfellDungeon39'),priorPlugins);
+const changed=git('diff','--name-only',BASE).trim().split('\n').filter(Boolean),runtime=changed.filter(f=>/^(data|js|img|audio|fonts|index)/.test(f)&&!/Map026|HammerfellDungeon39/.test(f)).sort();
+if(integratedBase){
+ const allowed=['data/ArenaBattle.json','data/ArenaBattleMotion.json','data/ArenaBattleUI.json','data/ArenaLoot.json','data/ArenaPursuit.json','data/Enemies.json','data/Troops.json','img/characters/$Arena_mage_walk_v01.png','img/enemies/Arena_Combat_mage_v01.png','js/plugins/Arena_BattleMotion.js','js/plugins/Arena_BattleUI.js'];
+ assert(runtime.every(f=>allowed.includes(f)),runtime.join('\n'));
+ const priorMap=old('data/Map026.json');assert.deepEqual(read('data/Map026.json').events.slice(0,priorMap.events.length),priorMap.events);
+ assert.deepEqual(read('data/Map026.json').data,priorMap.data);
+}else assert.deepEqual(runtime,['data/MapInfos.json','js/plugins.js']);
+checks.push('registros anteriores, ordem dos plugins, geometria e IDs preexistentes preservados');
 
 // Cell-by-cell comparison, written independently from the generator.
 const s=read('doc/mapas/HAMMERFELL_DUNGEON39_SOURCE.json'),map=read('data/Map026.json'),config=read('data/ArenaHammerfellDungeon39.json'),n=map.width*map.height;
@@ -24,7 +32,7 @@ for(let y=0;y<32;y++)for(let x=0;x<64;x++){
  const expected=stair?1:m===0?(f===13?5:4):(m>>12)===8?4:(m>>12)===11?6:1;if(expected!==1)open++;
  for(let dy=0;dy<3;dy++)for(let dx=0;dx<3;dx++)assert.equal(map.data[5*n+(2+y*3+dy)*196+2+(63-x)*3+dx],expected,'célula '+x+','+y);
 }
-assert.equal(open,1008);assert.equal(config.doors.length,14);assert.equal(config.props.length,11);assert.equal(config.encounters.entries.length,8);assert.deepEqual([config.treasures,config.restPoints],[[],[]]);
+assert.equal(open,1008);assert.equal(config.doors.length,14);assert.equal(config.props.length,11);assert.equal(config.encounters.entries.length,9);assert.deepEqual([config.treasures,config.restPoints],[[],[]]);
 assert(!JSON.stringify(read('data/ArenaRecovery.json')).includes('hammerfell39')&&!raw('data/ArenaWorldMap.json').includes('hammerfell39')&&!raw('data/ArenaCampaign.json').includes('hammerfell39'));
 checks.push('2048 células MIF correspondem à grade 3×3; 1008 abertas; sem vínculo com campanha, mapa mundial ou descanso');
 
@@ -162,7 +170,7 @@ const server=http.createServer((q,r)=>{const f=path.join(R,decodeURIComponent(ne
   assert.equal(await p.evaluate(()=>$arenaHammerfellDungeon39.encounters.entries.every(e=>!$gameMap.event(e.eventId)._erased)),true);
   assert.equal(await p.evaluate(()=>ArenaHammerfellDungeon39.store()),true);await p.evaluate(()=>$gameParty.gainGold(100));
   await p.reload();await title();assert.equal(await p.evaluate(()=>ArenaContinuation.labActive()||ArenaHammerfellDungeon39.load()),false);assert.equal(await storage(),stored);
-  await resumeCampaign();assert.equal(await storage(),stored);checks.push('reinício do piloto recria oito encontros e descarta RAM/ganhos; F5 descarta sessão; campanha retoma sem alteração');
+  await resumeCampaign();assert.equal(await storage(),stored);checks.push('reinício do piloto recria nove encontros e descarta RAM/ganhos; F5 descarta sessão; campanha retoma sem alteração');
   // Player profile: intercept only its existing debug setting, no disk mutation.
   const publicContext=await browser.newContext({viewport:{width:1100,height:850}}),publicPage=await publicContext.newPage();
   publicPage.on('pageerror',e=>errors.push(e.message));publicPage.on('response',r=>{if(r.status()>=400&&!r.url().includes('__arena_dev')&&!r.url().endsWith('favicon.ico'))missing.push(r.url());});

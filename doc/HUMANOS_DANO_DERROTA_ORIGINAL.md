@@ -1,5 +1,7 @@
 # Inimigos humanos — dano e derrota no original
 
+**Atualização posterior de escopo:** o [Mage masculino aprovado](HAMMERFELL_DUNGEON39_PILOTO.md#estado-operacional--mage-masculino-integrado-tecnicamente) passou a usar conjuração, reação e queda próprias exclusivamente no piloto RAM. Isso não estende a implementação aos demais humanos nem implementa qualquer item de corpos/coleta/reset abaixo. O fluxo ativo continua com remoção do evento e coleta automática; tratamento de corpo sem loot e preservação de itens de quest no reset permanecem sem decisão. A pesquisa original e a proveniência das decisões futuras são preservadas.
+
 22/12/2026. Branch `feature/opcional-hammerfell39-mage-estados`, base `5664fde03cf5bf9334fd175becf820e4d3b22363` (origin/develop). Documento independente, com foco no Mage e no Spellsword do piloto da dungeon 39. Entrega somente documental.
 
 **Conclusão da pesquisa registrada:** as famílias consultadas de Mage e Spellsword **não têm quadros próprios de dano nem de queda**. Pela interpretação estática do caminho examinado, ao receber um golpe o inimigo mantém o quadro em que estava e o jogo cria um efeito de sangue separado. Ao ser derrotado, ele é trocado diretamente por `DEADBODY.IMG`, um corpo genérico de uma única imagem.
