@@ -1,0 +1,459 @@
+{
+ "date": "2026-12-23",
+ "method": "Leitura estática do ACD.EXE descompactado e leitura direta de GLOBAL.BSA. Endereço = posição no arquivo descompactado; dados em 0x3BA00. Nenhuma execução do jogo.",
+ "files": {
+  "ACD.EXE descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "GLOBAL.BSA": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d"
+ },
+ "secondary": {
+  "OpenTESArena": {
+   "commit": "db340fcd27dd3725d924606015a5923f7391a94b",
+   "EntityChunkManager.cpp": "08625210a075bfcc5cd8f538c3e8a3c1881c62db2df152e25c99baef065fd5a7"
+  },
+  "wiki local": [
+   "Arena_Combat",
+   "Arena_Magical Effects"
+  ]
+ },
+ "previousResearch": {
+  "dano e derrota": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md",
+  "estados": "doc/MAGE_ESTADOS_ATAQUE_CONJURACAO.md",
+  "magias": "b64ea7c",
+  "magias defensivas": "adb86c5"
+ },
+ "effectFiles": [
+  {
+   "position": 0,
+   "file": "EXP_AB.CFA",
+   "size": 9279,
+   "frames": 12,
+   "sha256": "b76b8c57946f57894922d1d16b46411c1db28a1507964b9f6eb326995c4c141b"
+  },
+  {
+   "position": 1,
+   "file": "EXP_AD.CFA",
+   "size": 1911,
+   "frames": 12,
+   "sha256": "fc97b7f93bb8f271f1a051fd35e777ec4b3ad51f98296dce8fd88007d7f773ca"
+  },
+  {
+   "position": 2,
+   "file": "EXP_EB.CFA",
+   "size": 9066,
+   "frames": 16,
+   "sha256": "d5389a58e37c9642a8c7cd30c80061f80741aaf6227dfa1618110de8884ec847"
+  },
+  {
+   "position": 3,
+   "file": "EXP_ED.CFA",
+   "size": 6922,
+   "frames": 10,
+   "sha256": "dedcd8c64a33bfe080d5a36fa840b4f05d6885ac53a6ff2321d2c069ceb1bc2e"
+  },
+  {
+   "position": 4,
+   "file": "EXP_FB.CFA",
+   "size": 9139,
+   "frames": 14,
+   "sha256": "fd01c808c7d5dd3bd5aca8e0e9cbb21c6ae1733cf7635bcc14046588f71005be"
+  },
+  {
+   "position": 5,
+   "file": "EXP_FD.CFA",
+   "size": 1985,
+   "frames": 12,
+   "sha256": "3c33ab8a995064e785d9bfeb3f5683261e94c5cb80dec2b3308b81446b75b5a5"
+  },
+  {
+   "position": 6,
+   "file": "EXP_GB.CFA",
+   "size": 13226,
+   "frames": 14,
+   "sha256": "dd8c7fa8a01ce3ed73d3480ca7c5b35bc31835e50b4f7da8560293c5eb78ffd8"
+  },
+  {
+   "position": 7,
+   "file": "EXP_GD.CFA",
+   "size": 12371,
+   "frames": 14,
+   "sha256": "e421d121beffb6fb2bf37e71620c53eb2656c4f70c5f3eb639b4929c397dc931"
+  },
+  {
+   "position": 8,
+   "file": "EXP_IB.CFA",
+   "size": 8666,
+   "frames": 12,
+   "sha256": "181d85d4ee69c3fece270ced3a829901f52b724d6eeaa54d4207d69cecdd57b9"
+  },
+  {
+   "position": 9,
+   "file": "EXP_ID.CFA",
+   "size": 1365,
+   "frames": 9,
+   "sha256": "08204c8be3020b85f956aa764fd2df084a3d9b9b883ded72bd89c0bed80a9344"
+  },
+  {
+   "position": 10,
+   "file": "EXP_MB.CFA",
+   "size": 12163,
+   "frames": 12,
+   "sha256": "f9892738dcd556d398e26efcede97aed9a6bb2067f7c2fd9e52f2ad38649f75e"
+  },
+  {
+   "position": 11,
+   "file": "EXP_MD.CFA",
+   "size": 2954,
+   "frames": 12,
+   "sha256": "0585cb058045d6bccd497424e693245b9020b3c9b17860b13ea7e10be8726c61"
+  },
+  {
+   "position": 12,
+   "file": "FX_AB.CFA",
+   "size": 1543,
+   "frames": 10,
+   "sha256": "a4d6575c719044e242538c4d209f5911b8daac2a9dbe5811f087ec10e6eb453f"
+  },
+  {
+   "position": 13,
+   "file": "FX_AD.CFA",
+   "size": 397,
+   "frames": 5,
+   "sha256": "faf7fae67b431746cf37fa5c2d4ab0910ceac8c91a69fed8c317202e6b2eb946"
+  },
+  {
+   "position": 14,
+   "file": "FX_EB.CFA",
+   "size": 3100,
+   "frames": 5,
+   "sha256": "2e3deafb4b0732389b082df4a3e7fc056ac8faa4a207c6733641e09e77bb8a93"
+  },
+  {
+   "position": 15,
+   "file": "FX_ED.CFA",
+   "size": 3280,
+   "frames": 4,
+   "sha256": "659dbf7dc0e01f3b8c04e93bbe6befd7f7fd6c30a004dd16379a3a6c7dd8810e"
+  },
+  {
+   "position": 16,
+   "file": "FX_FB.CFA",
+   "size": 3565,
+   "frames": 5,
+   "sha256": "bd65e4dd9d3f1d54d5bab63e6f9a0eebe03d2af4a1de79089740ae362241aed5"
+  },
+  {
+   "position": 17,
+   "file": "FX_FD.CFA",
+   "size": 664,
+   "frames": 5,
+   "sha256": "a9b580216f5a5fe3b4fa45f3bcccc0e72acbb64d308eb518c8a550c12738181a"
+  },
+  {
+   "position": 18,
+   "file": "FX_GB.CFA",
+   "size": 3426,
+   "frames": 5,
+   "sha256": "608984d9ff672ccc372fc4320ab88acb643e84ebedecd15baaeabfd950a0d108"
+  },
+  {
+   "position": 19,
+   "file": "FX_GD.CFA",
+   "size": 738,
+   "frames": 5,
+   "sha256": "225abbec2e6044283590d33b34fa96236ff095203356624a9496f06b11d56f10"
+  },
+  {
+   "position": 20,
+   "file": "FX_IB.CFA",
+   "size": 3104,
+   "frames": 5,
+   "sha256": "e0bc1e94bee1b4c7fa0d8da48832fe7ff7bce25fc6733beb215dda6109ba50f1"
+  },
+  {
+   "position": 21,
+   "file": "FX_ID.CFA",
+   "size": 1134,
+   "frames": 5,
+   "sha256": "83439e83275ce998f1529ed46663faa9164c2133ff6fdbf41113a33bc7ace6ae"
+  },
+  {
+   "position": 22,
+   "file": "FX_MB.CFA",
+   "size": 4940,
+   "frames": 5,
+   "sha256": "5fcbf86876bb516199aecf313e948f4f3f8e356c860f28e09875d016cd6dfd8d"
+  },
+  {
+   "position": 23,
+   "file": "FX_MD.CFA",
+   "size": 3140,
+   "frames": 9,
+   "sha256": "faae5995e65813dbed2970b233d2233077945331c3e5e6c89b09735c59d6e085"
+  },
+  {
+   "position": 24,
+   "file": "BLOODEXP.CFA",
+   "size": 1505,
+   "frames": 5,
+   "sha256": "b68357b423589d289d054cac60d2611cfd5a9d9dcb91f41836b306594da89caa"
+  },
+  {
+   "position": 25,
+   "file": "SPARKLE.CFA",
+   "size": 1546,
+   "frames": 6,
+   "sha256": "33cf929bc99f7cc28ebaef24fcef1d49ad80ff4b14191ad4c43b36b558959192"
+  }
+ ],
+ "elementEffects": [
+  {
+   "element": 0,
+   "name": "Fogo",
+   "options": [
+    {
+     "projectile": "fx_fb.cfa",
+     "impact": "exp_fb.cfa"
+    },
+    {
+     "projectile": "fx_fb.cfa",
+     "impact": "exp_fb.cfa"
+    }
+   ]
+  },
+  {
+   "element": 1,
+   "name": "Frio",
+   "options": [
+    {
+     "projectile": "fx_id.cfa",
+     "impact": "exp_id.cfa"
+    },
+    {
+     "projectile": "fx_id.cfa",
+     "impact": "exp_id.cfa"
+    }
+   ]
+  },
+  {
+   "element": 2,
+   "name": "Veneno",
+   "options": [
+    {
+     "projectile": "fx_gd.cfa",
+     "impact": "exp_gd.cfa"
+    },
+    {
+     "projectile": "fx_ad.cfa",
+     "impact": "exp_ad.cfa"
+    }
+   ]
+  },
+  {
+   "element": 3,
+   "name": "Choque",
+   "options": [
+    {
+     "projectile": "fx_ed.cfa",
+     "impact": "exp_ed.cfa"
+    },
+    {
+     "projectile": "fx_ed.cfa",
+     "impact": "exp_ed.cfa"
+    }
+   ]
+  },
+  {
+   "element": 4,
+   "name": "Magia",
+   "options": [
+    {
+     "projectile": "fx_md.cfa",
+     "impact": "exp_md.cfa"
+    },
+    {
+     "projectile": "fx_md.cfa",
+     "impact": "exp_md.cfa"
+    }
+   ]
+  }
+ ],
+ "pathsExamined": [
+  "magia do jogador com projétil, alvo único ou área à distância",
+  "magia do jogador por toque",
+  "magia de área centrada no jogador",
+  "dano imediato à vida",
+  "dano periódico à vida",
+  "atualização de quadro e ação do humano",
+  "derrota e desistência do humano"
+ ],
+ "executable": [
+  {
+   "at": "0x2a1d1",
+   "kind": "código, leitura estática",
+   "reading": "Projétil atinge algo: separa magia de arma",
+   "hex": "ff0eb87dc6441100f7440f0010751b837c12fe740c568b74069a42a900005eeb59"
+  },
+  {
+   "at": "0x2a1f2",
+   "kind": "código, leitura estática",
+   "reading": "Projétil de arma: segue para a rotina de golpe, a do sangue",
+   "hex": "23c07455e85f00eb50"
+  },
+  {
+   "at": "0x2a1fb",
+   "kind": "código, leitura estática",
+   "reading": "Projétil de magia: toca o som 8, centraliza na célula, troca o projétil pela explosão (posição - 12) e só então aplica a magia",
+   "hex": "56e81fffb808009a2a00ba235e812480ff81640480ff83044083440440836c020aff06b87d806c0c0c8a5c0c32ff8a8797ca247ffec8884411c6440d0088440ec7440affff8b048b5c048b7412e85d04"
+  },
+  {
+   "at": "0x2a5cb",
+   "kind": "código, leitura estática",
+   "reading": "Escolha do efeito pelo elemento da magia",
+   "hex": "650fb65c2683fb057504b0055bc3"
+  },
+  {
+   "at": "0x2a619",
+   "kind": "código, leitura estática",
+   "reading": "Escolha entre duas opções do elemento",
+   "hex": "c1e3029aa46e000025010003c04003d88a87217f5b8b"
+  },
+  {
+   "at": "0x43921",
+   "kind": "dado",
+   "reading": "Tabela de efeitos por elemento, quatro valores cada",
+   "hex": "050405040809080906070001020302030a0b0a0b"
+  },
+  {
+   "at": "0x3f503",
+   "kind": "dado",
+   "reading": "Lista de arquivos de efeito",
+   "hex": "2e242a00006578705f61622e636661006578705f61642e636661006578705f65622e636661006578705f65642e636661006578705f66622e636661006578705f66642e636661006578705f67622e636661006578705f67642e636661006578705f69622e636661006578705f69642e636661006578705f6d622e636661006578705f6d642e6366610066785f61622e6366610066785f61642e6366610066785f65622e6366610066785f65642e6366610066785f66622e6366610066785f66642e6366610066785f67622e6366610066785f67642e6366610066785f69622e6366610066785f69642e6366610066785f6d622e6366610066785f6d642e63666100626c6f6f646578702e63666100737061726b6c652e63666100647573742e636661006172"
+  },
+  {
+   "at": "0x2a6a8",
+   "kind": "código, leitura estática",
+   "reading": "Define os alvos e aplica a magia",
+   "hex": "530fb41c64807f2404745364807f2403744c5b833e447aff7455813e447aa4017428833e447a0f7246b81c00f726447a05b30a8bd8a142108b5f12891e5c0da35e0dc7065a0d0100eb22c7065c0da401c7065e0da03bc7065a0d0100eb0e5b56c7065a0d00009ad908dd2c5ee81affc3"
+  },
+  {
+   "at": "0x2d6d0",
+   "kind": "código, leitura estática",
+   "reading": "Área: inclui inimigos nas células próximas, sem criar efeito visual neles",
+   "hex": "b90800be570c51f7440f00407538807c0cc574328b048b5404c1e807c1ea07c1e20802c08ae6e82400731b53a142108b1e5a0dc1e3028b4c12898f5c0d89875e0dff065a0d5b83c61c59e2bacb"
+  },
+  {
+   "at": "0x43e51",
+   "kind": "dado",
+   "reading": "Deslocamentos das 21 células da área",
+   "hex": "fefd00fe02fefcfefefe00ff02ff04fffcfffeff000002000400040102010001fe00fc0002020002fe01"
+  },
+  {
+   "at": "0x29d0a",
+   "kind": "código, leitura estática",
+   "reading": "Área centrada no jogador: som e aplicação, sem projétil",
+   "hex": "80f903753f8bf38b5c1423db780d8b078b5f04e88809e87900f9cb5657530fb53433c0e89a088b0e90cbb808009a2a00ba235b5f5ea1d0c38b1ed4c3e85f09e85000f9cb"
+  },
+  {
+   "at": "0x29d6d",
+   "kind": "código, leitura estática",
+   "reading": "Toque: cria o efeito 0x19, sparkle, no alvo e depois aplica a magia",
+   "hex": "22c075135653b819009ae52700005b5e8b74128e26421089365c0d8c265e0dc7065a0d01008bf3e89a08e80200f9cb"
+  },
+  {
+   "at": "0x2a631",
+   "kind": "código, leitura estática",
+   "reading": "Para cada alvo: teste de resistência e depois os efeitos",
+   "hex": "83640afe8b0e5a0de36c893686a80fb534bf5c0d658b4427a34f84c7067612000057510fa856568b3686a88b5c08668b05663b44045e750e65807c2403742365807c24007e116633d20fb41553579a380add2c5f5b720b6633d20fb4159a0c00dd2c5e0fa9595f83c704030e7612c70676120000e2abc3"
+  },
+  {
+   "at": "0x2d85c",
+   "kind": "código, leitura estática",
+   "reading": "Spell Shield: teste que pode anular a magia",
+   "hex": "6467f7821a0400007c1c0f84aa006467f7821a040000001c0f849c006467f7821a0400000010740abb3000e88c000f828400"
+  },
+  {
+   "at": "0x2d058",
+   "kind": "código, leitura estática",
+   "reading": "Dano imediato à vida: escudo, redução, desconto e teste de derrota; nenhum quadro gravado",
+   "hex": "650fb64426500fa052e836095e1f5be80100c3539a4f0ccf295b9a350bcf29f7840d048000740bf7840d040040750301445b0144598b445b3944597e03894459e80a0075071e9aa006a12a1fc3"
+  },
+  {
+   "at": "0x2a93f",
+   "kind": "código, leitura estática",
+   "reading": "Shield: absorve e devolve o excedente",
+   "hex": "33c923c0790349f7d88bd8f7840d0400107516f7841c04ffff740e33db29841c047906879c1c04f7db8bc323c97902f7d8cb"
+  },
+  {
+   "at": "0x2a825",
+   "kind": "código, leitura estática",
+   "reading": "Redução do dano por atributo do alvo; não grava quadro",
+   "hex": "5253500fb6442bbb1a0033d2f7f38bd85823c0780b2bc35b5a7f1033c0e9f90003c35b5a7c0533c0e9ee00"
+  },
+  {
+   "at": "0x2cf24",
+   "kind": "código, leitura estática",
+   "reading": "Cria dano periódico",
+   "hex": "650fb65c26530fa052e8770a5e1f9a4f0ccf295b9a350bcf2950b800029a0201bd2e58720389440ee85508c3"
+  },
+  {
+   "at": "0x2efb9",
+   "kind": "código, leitura estática",
+   "reading": "Dano periódico aplicado à vida; nenhum quadro nem efeito visual",
+   "hex": "8b450e8b7c2823c07457791e26f7851c04ffff741506571e5606575e1ff7d89a4f0ccf29f7d85e1f5f0726f7850d048000740d26f7850d0400407504e82300c366260fbf5d5933d223c07804268b555b660fbfc06603d8e8680026895d59e88c00c3"
+  },
+  {
+   "at": "0x2f0a6",
+   "kind": "código, leitura estática",
+   "reading": "Dano periódico: com a vida zerada, chama a rotina comum de derrota",
+   "hex": "0fa068a03b0fa126837d5900761526f7850d0400107409520657e825005f075a0fa1c326f7850d0400407505e81300eb059ab402862664892e36a84dbeffff0fa1c31e56061f8bf79aa006a12a5e1fc3"
+  },
+  {
+   "at": "0x2b0b0",
+   "kind": "código, leitura estática",
+   "reading": "Rotina comum: vida acima de zero testa desistência; senão, derrota",
+   "hex": "68a03b0fa19a4a03dd2c837c59007f3ae8f100723fe83e00f7840d0480007415807c0417740f837c5b007f1e66509a8400bd2e6658bba03b8edbbea4016601840904810eca050001f9cbe8b7007205b8a03b8ed8f8cb"
+  },
+  {
+   "at": "0x2b168",
+   "kind": "código, leitura estática",
+   "reading": "Derrota: liga o sinal 0x100",
+   "hex": "818c0d040001"
+  },
+  {
+   "at": "0x2b1b4",
+   "kind": "código, leitura estática",
+   "reading": "Condições iniciais da desistência",
+   "hex": "64f706ca0540000f849100f7840d0400100f8587008b445bd1e83b44597e7d0fb65c0583e31f83c3181e56b8a03b8ed89ad1a194115e1f"
+  },
+  {
+   "at": "0x2aa52",
+   "kind": "código, leitura estática",
+   "reading": "Golpe de arma: som e efeito 0x18, sangue, para humano",
+   "hex": "b809008b0e90cb9a2a00ba23b818008b3602141e8e1e42100fb65c04f7840d0400101f740e4b83fb297503bb17000fb687a3828b369e129ae5270000"
+  },
+  {
+   "at": "0x3b78",
+   "kind": "código, leitura estática",
+   "reading": "Rotina de golpe ou projétil de arma no inimigo",
+   "hex": "bfa401893e00148bd68b7412893602149a0000a12acb"
+  },
+  {
+   "at": "0x228b",
+   "kind": "código, leitura estática",
+   "reading": "Quadro e ação do humano: consulta sinais e contadores, não a vida",
+   "hex": "8e2642108b5c1264f7870d044000757764f7870d0400100f8591fe64f7870d0400017416c6440dff0fb60636c903068ec388440c83640fdfeb4df7440f10007520807c0d087440f7440f0100750ee812fa7209fe440d807c0d06722bc6440d00c3fe440d807c0d09721d568b4412a30014c7060214a40133c09ad800a12a5ec6440d0883640fefc3"
+  },
+  {
+   "at": "0x1ed4",
+   "kind": "código, leitura estática",
+   "reading": "Conjuração: não consulta dano recente nem vida",
+   "hex": "e84e0183640ffee810fe0f82bf008b5c128e26421064f7871a0400020f85ad0064f7870d040010754664f6470520743a0fa05356e840045e5b0fa1722d56e88d005e73265051834c0f01e8874f33d2b91600f7f123d25958757364294f66568bfe8bf39a4501cf295ec383640ffec3"
+  },
+  {
+   "at": "0x27e5",
+   "kind": "código, leitura estática",
+   "reading": "Efeito visual separado, em vetor paralelo ao dos inimigos",
+   "hex": "0fa056578b1cb9e2ff8b540481eeb30a81c66a5f891c894c0289540488440cc7440f0000988bd8c1e302ffb7b8d08b9fbad0e870345b8e263090640fb6470b0c8088440ec6440d00814c0f00015f5e0fa1cb"
+  }
+ ]
+}
