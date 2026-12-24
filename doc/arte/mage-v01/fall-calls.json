@@ -1,0 +1,139 @@
+{
+  "tool": "built-in image_gen",
+  "model": "not exposed",
+  "seed": "not exposed",
+  "status": "candidata aguardando avaliação visual",
+  "calls": [
+    {
+      "number": 1,
+      "prompt": "fall-generation.json#prompt",
+      "references": "fall-generation.json#references",
+      "output": "exec-fd2cb5ff-301c-49db-a25f-ee423636d87b.png",
+      "archive": "art/masters/mage-v01/fall/source-v01.png",
+      "selected": false,
+      "note": "Initial 3x2 source: staff shortened during descent; not exported.",
+      "sha256": "7c394175acf0eecd263970bf983dc15c1334d352c346cc50aa7936d07fada53d",
+      "size": [
+        1536,
+        1024
+      ],
+      "copiedUnchanged": true
+    },
+    {
+      "number": 2,
+      "prompt": "fall-correction.json#prompt",
+      "references": [
+        "art/masters/mage-v01/fall/source-v01.png",
+        "art/masters/mage-v01/battle-source.png"
+      ],
+      "output": "exec-6c804dae-c923-4a00-9877-d70facf05a91.png",
+      "archive": "art/masters/mage-v01/fall/source-v02.png",
+      "selectedFrames": [
+        0
+      ],
+      "note": "2x3 re-layout. First phase retains full staff; later staffs still short, corrected in next call.",
+      "sha256": "b0f1f114e68c6475d64c03532cbca9b4b4300e296f3783727562f454e13ae65b",
+      "size": [
+        1024,
+        1536
+      ],
+      "copiedUnchanged": true
+    },
+    {
+      "number": 3,
+      "promptText": "Edit IMAGE1, the unapproved six-frame Mage fall painting, ONLY to repair the wooden STAFF. IMAGE2 is a TECHNICAL ANNOTATION of the SAME poses, with CYAN straight lines/circles/text marking the desired staff AXIS and exact full-length ENDPOINTS (about424source pixels in each panel). These cyan lines are NOT art and must never appear in output. Paint the SAME worn straight wooden rod following EACH cyan axis and BOTH endpoints, maintaining original shaft thickness/material. In frames1/2 extend the upper end beyond the short stump while preserving the lower ground end; in frame3 extend the long end beyond the right fist up-right across/in front of the robe; in frames4/5 extend the lying shaft's trailing right end to the marked endpoint. Do NOT stop the rod inside the gripping hand. Hand/fingers must wrap the shaft; the rod may naturally occlude cloth in front but NEVER penetrate anatomy/floor. IMAGE1 bodies, identities, clothes, camera, hands, poses, relative scale and whole trajectory otherwise stay unchanged; image3 approved idle master is identity reference only and not editable. Six poses in2columns3rows, all same density. Full rod same physical length424px and thickness in EVERY pose, including intermediate braced descent and final still pose. The right anatomical hand stays attached to the one rod throughout, no duplicate/drop. Keep the final body side-lying, head LEFT, feet RIGHT, shaft alongside/in front on ground, non-graphic. Render the complete six-frame art as TRUE transparent RGBA: remove all gray/hazy backdrop, guide lines, circles, labels, shadows, floor and any colored traces. No blood, wounds, magic, flash or effects. Leave enough blank transparent margins. Do not redesign, rescale or create other falls. The guides merely clarify geometry; the FINAL STAFF must be hand-painted by the image model with the same dark-fantasy finish as the bodies.",
+      "references": [
+        "art/masters/mage-v01/fall/source-v02.png",
+        "tmp/mage-fall-ref/staff-geometry-guide.png",
+        "art/masters/mage-v01/battle-source.png"
+      ],
+      "output": "exec-69e0697b-38a9-4e5d-a5e9-d69720bcb6c4.png",
+      "archive": "art/masters/mage-v01/fall/source.png",
+      "selectedFrames": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "Guide only indicates endpoints/axis. Final rods are painted by image model, not drawn/rotated/composited from a synthetic rod by code. First phase taken from prior source.",
+      "sha256": "d660b7d6d1a7fe5c9fac0b1fa5dd19aa3789be3dd2f4471f66ece4c32ddec8be",
+      "size": [
+        1024,
+        1536
+      ],
+      "copiedUnchanged": true
+    }
+  ],
+  "technicalGuide": {
+    "source": "art/masters/mage-v01/fall/source-v02.png",
+    "file": "tmp/mage-fall-ref/staff-geometry-guide.png",
+    "neutralBackdrop": "#555b61",
+    "purpose": "annotated input only; not a character asset or runtime surface",
+    "axes": [
+      [
+        [
+          137,
+          111
+        ],
+        [
+          84,
+          532
+        ]
+      ],
+      [
+        [
+          662,
+          130
+        ],
+        [
+          522,
+          531
+        ]
+      ],
+      [
+        [
+          219,
+          602
+        ],
+        [
+          20,
+          976
+        ]
+      ],
+      [
+        [
+          506,
+          969
+        ],
+        [
+          905,
+          831
+        ]
+      ],
+      [
+        [
+          19,
+          1365
+        ],
+        [
+          442,
+          1365
+        ]
+      ],
+      [
+        [
+          516,
+          1367
+        ],
+        [
+          939,
+          1367
+        ]
+      ]
+    ],
+    "lines": "cyan #00ffff,4px; endpoint circles radius6; labels outside geometry. Guide never composited into exported art.",
+    "archivedCopy": "doc/arte/mage-v01/fall-staff-guide.png",
+    "sha256": "b2f9fa7d5cf196eeb54c3350227774e76756536106e35e97227228c0b5d2ddcb"
+  }
+}

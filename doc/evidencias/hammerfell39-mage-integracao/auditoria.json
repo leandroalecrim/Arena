@@ -1,0 +1,121 @@
+{
+  "base": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
+  "runtimeCommit": "0aaa5df4a7750191afcaaa05ce72778063929db7",
+  "runtimeFiles": [
+    "data/ArenaBattle.json",
+    "data/ArenaBattleMotion.json",
+    "data/ArenaBattleUI.json",
+    "data/ArenaHammerfellDungeon39.json",
+    "data/ArenaLoot.json",
+    "data/ArenaPursuit.json",
+    "data/Enemies.json",
+    "data/Map026.json",
+    "data/Troops.json",
+    "img/characters/$Arena_mage_walk_v01.png",
+    "img/enemies/Arena_Combat_mage_v01.png",
+    "js/plugins/Arena_BattleMotion.js",
+    "js/plugins/Arena_BattleUI.js",
+    "js/plugins/Arena_HammerfellDungeon39.js"
+  ],
+  "approvedMasterAndCandidatePixelsUnchanged": true,
+  "excludedProposals": [
+    {
+      "branch": "feature/opcional-hammerfell39-spellsword-v02",
+      "sha": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+      "ancestorOfIntegration": false
+    },
+    {
+      "branch": "review/hammerfell39-visuais-combinados",
+      "sha": "84c7507d817b5296eb579270bf4b4d42fee86aca",
+      "ancestorOfIntegration": false
+    },
+    {
+      "branch": "feature/opcional-hammerfell39-coluna",
+      "sha": "3c5ea8cb154aa9d55369db51eb9f97316621fb8a",
+      "ancestorOfIntegration": false
+    },
+    {
+      "branch": "feature/opcional-hammerfell39-roots1",
+      "sha": "671baaaf4cb4e24221a8fac5b488fd4fd5281d75",
+      "ancestorOfIntegration": false
+    },
+    {
+      "branch": "feature/opcional-hammerfell39-roots2",
+      "sha": "66c2587be28fc682bc27d9a2b7748f1eceee8173",
+      "ancestorOfIntegration": false
+    },
+    {
+      "branch": "feature/opcional-hammerfell39-piso-rfloorc2",
+      "sha": "b388ec801423bcee75032284c90f2244dec5bc34",
+      "ancestorOfIntegration": false
+    },
+    {
+      "branch": "feature/opcional-hammerfell39-saida-stairup",
+      "sha": "d133ad1bd6c024b670f69b16891dc7dc46c33210",
+      "ancestorOfIntegration": false
+    },
+    {
+      "branch": "feature/qualidade-fundo-batalha-imperial",
+      "sha": "f4eaa8ef4dee21c9b75774fc2b08d1683a7941d7",
+      "ancestorOfIntegration": false
+    },
+    {
+      "branch": "feature/qualidade-contraste-pisos-stonekeep",
+      "sha": "a02ccb45265eafd5329fa37655f9c5fefc1135b8",
+      "ancestorOfIntegration": false
+    },
+    {
+      "branch": "feature/qualidade-retratos-raciais",
+      "sha": "bdc36277680a7c99dc20addd9cd96388f250b2d7",
+      "ancestorOfIntegration": false
+    },
+    {
+      "branch": "feature/qualidade-porta-lateral",
+      "sha": "4b29bcd7fc0137af6dd7343990b3f572086a84fe",
+      "ancestorOfIntegration": false
+    },
+    {
+      "branch": "feature/qualidade-porta-inicial-shift-gate",
+      "sha": "db6f1e13aed2cc41f29cdfb78ece0f75922f154d",
+      "ancestorOfIntegration": false
+    },
+    {
+      "branch": "feature/qualidade-aranha-geracoes",
+      "sha": "899b71a77cdd940ae0baa44f8945f84d47a30c97",
+      "ancestorOfIntegration": false
+    },
+    {
+      "branch": "feature/qualidade-composicao-narrativa",
+      "sha": "e57055d7a3852e6a2ab021c80f0b2c7c4add9af5",
+      "ancestorOfIntegration": false
+    },
+    {
+      "branch": "feature/qualidade-paleta-menus",
+      "sha": "9d36e340a8f7603604b48b79f4825f4d26add9c8",
+      "ancestorOfIntegration": false
+    },
+    {
+      "branch": "feature/qualidade-prototipo-menu",
+      "sha": "529350a274c5dedddb8ada58397c13951e985475",
+      "ancestorOfIntegration": false
+    },
+    {
+      "branch": "feature/qualidade-titulo-modernizacao",
+      "sha": "ab30ecaebc568d8de5997cddc8c3533c8834b725",
+      "ancestorOfIntegration": false
+    }
+  ],
+  "pluginsRegistryUnchanged": true,
+  "scope": "Mage RAM pilot only; no Pages/tag/release; manual tests deferred",
+  "automaticChecks": {
+    "pilotIsolation": "PASS (Chrome disposable context; existing UI hub and controlled campaign fixture)",
+    "mageIndividualGroup": "PASS (native forced actions, fixed RNG, three valid contacts in controlled chase fixture)",
+    "validate-battle-motion.cjs": "PASS 16 identities / 19 enemies",
+    "test-motion-timeline.cjs": "PASS variable durations / hold-release / invalid config"
+  },
+  "limitations": [
+    "Not personal or historical saves",
+    "No complete suite run or manual balance/gameplay approval",
+    "Original random sample remains reimplementation-assisted, not DOS gameplay observation"
+  ]
+}

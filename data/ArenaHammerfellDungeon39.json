@@ -838,6 +838,15 @@
     ],
     "ground": 62,
     "animationWait": 10
+   },
+   "19": {
+    "file": "$Arena_mage_walk_v01",
+    "cell": [
+     64,
+     80
+    ],
+    "ground": 76,
+    "animationWait": 12
    }
   },
   "entries": [
@@ -1016,6 +1025,28 @@
      8
     ],
     "sampleRoll": 10
+   },
+   {
+    "id": "hammerfell39.sample.8.1",
+    "eventId": 149,
+    "enemyId": 19,
+    "troopId": 20,
+    "origin": [
+     15,
+     87
+    ],
+    "radius": 2,
+    "regions": [
+     4
+    ],
+    "interval": 90,
+    "scale": 1,
+    "questSpecific": false,
+    "sourceOriginal": [
+     59,
+     28
+    ],
+    "sampleRoll": 8
    }
   ]
  },
@@ -1211,7 +1242,7 @@
       28
      ]
     ],
-    "status": "pendente de asset"
+    "status": "implementado"
    },
    {
     "index": 9,
@@ -1502,7 +1533,7 @@
   "openTiles": 9072,
   "doors": 14,
   "props": 11,
-  "encounters": 8,
+  "encounters": 9,
   "sampleRolls": 10
  }
 }

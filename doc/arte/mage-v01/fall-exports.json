@@ -1,0 +1,395 @@
+{
+  "status": "candidata aguardando avaliação visual",
+  "method": "Generated articulated fall; alpha>16 component cutouts; ONE density88/498; source-panel horizontal world axes and floor-contact registration; premultiplied proportional LANCZOS. No body rotation, warping, per-frame density fit, procedural shaft or new body asset.",
+  "masters": [
+    {
+      "file": "art/masters/mage-v01/fall/source-v02.png",
+      "sha256": "b0f1f114e68c6475d64c03532cbca9b4b4300e296f3783727562f454e13ae65b"
+    },
+    {
+      "file": "art/masters/mage-v01/fall/source.png",
+      "sha256": "d660b7d6d1a7fe5c9fac0b1fa5dd19aa3789be3dd2f4471f66ece4c32ddec8be"
+    }
+  ],
+  "candidate": {
+    "file": "art/candidates/mage-v01/Arena_Combat_mage_fall_v01.png",
+    "sha256": "017c0c3165d7faf7fd60a6543479988a1ba9aa52e8f0f74f572e6852f427de5e",
+    "size": [
+      1152,
+      160
+    ],
+    "cell": [
+      192,
+      160
+    ],
+    "support": 152
+  },
+  "transforms": [
+    {
+      "index": 0,
+      "phase": "Perda de apoio",
+      "source": "art/masters/mage-v01/fall/source-v02.png",
+      "sourceIndex": 0,
+      "sourceBox": [
+        79,
+        39,
+        447,
+        537
+      ],
+      "scale": 0.17670682730923695,
+      "sourceWorldAxis": 237,
+      "nativeTargetAxis": 86.5,
+      "resizedFigure": [
+        65,
+        88
+      ],
+      "nativeDestination": [
+        59,
+        64
+      ],
+      "floorContactSourceY": 537,
+      "approximateStaffEndpoints": [
+        [
+          137,
+          111
+        ],
+        [
+          84,
+          532
+        ]
+      ],
+      "approximateStaffAxisFinalPx": 74.98,
+      "destination": [
+        59,
+        64
+      ],
+      "occupiedBox": [
+        59,
+        64,
+        124,
+        152
+      ],
+      "rgbaSha256": "b7316d8415a42bd6c77a3044992a97fcfe74137241d81a3cd424bfb5403b959f"
+    },
+    {
+      "index": 1,
+      "phase": "Descida",
+      "source": "art/masters/mage-v01/fall/source.png",
+      "sourceIndex": 1,
+      "sourceBox": [
+        519,
+        91,
+        979,
+        537
+      ],
+      "scale": 0.17670682730923695,
+      "sourceWorldAxis": 749,
+      "nativeTargetAxis": 86.5,
+      "resizedFigure": [
+        81,
+        79
+      ],
+      "nativeDestination": [
+        46,
+        73
+      ],
+      "floorContactSourceY": 537,
+      "approximateStaffEndpoints": [
+        [
+          658,
+          130
+        ],
+        [
+          522,
+          532
+        ]
+      ],
+      "approximateStaffAxisFinalPx": 74.99,
+      "destination": [
+        46,
+        73
+      ],
+      "occupiedBox": [
+        46,
+        73,
+        127,
+        152
+      ],
+      "rgbaSha256": "9d5e5dc91771797752bd0dd09ebdfa812e82bdea7ff1deb3e7a97d4c6da39d6e"
+    },
+    {
+      "index": 2,
+      "phase": "Apoio da mão",
+      "source": "art/masters/mage-v01/fall/source.png",
+      "sourceIndex": 2,
+      "sourceBox": [
+        15,
+        592,
+        493,
+        985
+      ],
+      "scale": 0.17670682730923695,
+      "sourceWorldAxis": 237,
+      "nativeTargetAxis": 86.5,
+      "resizedFigure": [
+        84,
+        69
+      ],
+      "nativeDestination": [
+        47,
+        83
+      ],
+      "floorContactSourceY": 985,
+      "approximateStaffEndpoints": [
+        [
+          225,
+          596
+        ],
+        [
+          20,
+          980
+        ]
+      ],
+      "approximateStaffAxisFinalPx": 76.92,
+      "destination": [
+        47,
+        83
+      ],
+      "occupiedBox": [
+        47,
+        83,
+        131,
+        152
+      ],
+      "rgbaSha256": "22b24538e012ed95e4ab38d7c4f666584cc6b6880b553ab163c7c4c2ed9f8c87"
+    },
+    {
+      "index": 3,
+      "phase": "Contato lateral",
+      "source": "art/masters/mage-v01/fall/source.png",
+      "sourceIndex": 3,
+      "sourceBox": [
+        496,
+        705,
+        1015,
+        976
+      ],
+      "scale": 0.17670682730923695,
+      "sourceWorldAxis": 749,
+      "nativeTargetAxis": 86.5,
+      "resizedFigure": [
+        92,
+        48
+      ],
+      "nativeDestination": [
+        42,
+        104
+      ],
+      "floorContactSourceY": 976,
+      "approximateStaffEndpoints": [
+        [
+          500,
+          970
+        ],
+        [
+          919,
+          834
+        ]
+      ],
+      "approximateStaffAxisFinalPx": 77.84,
+      "destination": [
+        42,
+        104
+      ],
+      "occupiedBox": [
+        42,
+        104,
+        134,
+        152
+      ],
+      "rgbaSha256": "e55f7e1d3d6e8b615ee0bc392804e023f33ca4ae74aaf548d32b27b38d9e4340"
+    },
+    {
+      "index": 4,
+      "phase": "Acomodação",
+      "source": "art/masters/mage-v01/fall/source.png",
+      "sourceIndex": 4,
+      "sourceBox": [
+        15,
+        1196,
+        496,
+        1378
+      ],
+      "scale": 0.17670682730923695,
+      "sourceWorldAxis": 237,
+      "nativeTargetAxis": 86.5,
+      "resizedFigure": [
+        85,
+        32
+      ],
+      "nativeDestination": [
+        47,
+        120
+      ],
+      "floorContactSourceY": 1378,
+      "approximateStaffEndpoints": [
+        [
+          18,
+          1367
+        ],
+        [
+          438,
+          1367
+        ]
+      ],
+      "approximateStaffAxisFinalPx": 74.22,
+      "destination": [
+        47,
+        120
+      ],
+      "occupiedBox": [
+        47,
+        120,
+        132,
+        152
+      ],
+      "rgbaSha256": "4d48607040d9efcc4f1aeaa5db5d2485b1111c18ea333cea71225d9af211d3b6"
+    },
+    {
+      "index": 5,
+      "phase": "Imóvel",
+      "source": "art/masters/mage-v01/fall/source.png",
+      "sourceIndex": 5,
+      "sourceBox": [
+        512,
+        1218,
+        1012,
+        1379
+      ],
+      "scale": 0.17670682730923695,
+      "sourceWorldAxis": 749,
+      "nativeTargetAxis": 86.5,
+      "resizedFigure": [
+        88,
+        28
+      ],
+      "nativeDestination": [
+        45,
+        124
+      ],
+      "floorContactSourceY": 1379,
+      "approximateStaffEndpoints": [
+        [
+          516,
+          1367
+        ],
+        [
+          944,
+          1367
+        ]
+      ],
+      "approximateStaffAxisFinalPx": 75.63,
+      "destination": [
+        45,
+        124
+      ],
+      "occupiedBox": [
+        45,
+        124,
+        133,
+        152
+      ],
+      "rgbaSha256": "eb9c217ab53ad2bb1876eee9d3a5f42a6f854130c6194dfca7cf2639a02f17d3"
+    }
+  ],
+  "framing": {
+    "widthCandidates": [
+      192,
+      224,
+      256,
+      288
+    ],
+    "widthsChecked": [
+      192
+    ],
+    "chosenWidth": 192,
+    "symmetricIdlePadding": 0,
+    "occupiedXEnvelope": [
+      42,
+      134
+    ],
+    "note": "Measured envelope fits selected width without body shrink. Wider cells are supported by existing engine; none are activated here."
+  },
+  "approvedIdle": {
+    "file": "art/candidates/mage-v01/Arena_Combat_mage_idle_v01.png",
+    "sha256": "971a2f22df90e7015b553f3af7d8a8ad1f9393d450f0a5e6308c8eaf467e8a22",
+    "pixelsUnchanged": true
+  },
+  "motion": {
+    "file": "doc/arte/mage-v01/fall-motion.json",
+    "sha256": "6d912dd96d15f4113b9037c0c785e95c0e56e84d4f64d050d31f853f6368c3e5",
+    "ticks": [
+      8,
+      10,
+      10,
+      10,
+      12,
+      36
+    ],
+    "totalTicks": 86,
+    "impact": null
+  },
+  "board": {
+    "file": "doc/arte/mage-v01/prancha-queda-1x1-2x.png",
+    "sha256": "87752067e8dabdeb509fef6124d2e91b551c6a8e1952318b7eab21a8aecce503",
+    "background": "doc/evidencias/hammerfell-dungeon39/12-combate-goblin.png",
+    "backgroundSha256": "0c3733f309f617b28e242637be60bdedbaf3dfaac72edf18292bc0ce9f3ef4b9",
+    "sceneCrop": [
+      100,
+      230,
+      560,
+      400
+    ],
+    "candidateSceneOffset": [
+      204,
+      -4
+    ]
+  },
+  "previews": [
+    {
+      "file": "doc/arte/mage-v01/fall-preview.gif",
+      "sha256": "63730646632dc42f37278bc716bc3b2cb6f21b6f08e870d0143a2c00fa991662",
+      "durationsMs": [
+        400,
+        130,
+        170,
+        170,
+        170,
+        200,
+        3000
+      ],
+      "playOnce": true
+    },
+    {
+      "file": "doc/arte/mage-v01/fall-preview.png",
+      "sha256": "a43c1322db3f13f08817a46ba88493955459bdc984d0fee3cbf25c9ab5030abd",
+      "durationsMs": [
+        400,
+        133,
+        167,
+        167,
+        167,
+        200,
+        3000
+      ],
+      "playOnce": true
+    }
+  ],
+  "limits": [
+    "candidate visual evaluation pending",
+    "grip/rod angle and cloth support residuals require owner evaluation; no claim of invariant physical measurement",
+    "fine fingers/beard/wood details merge at88px",
+    "final pose is a combat animation frame only, not a map body or loot/reset system",
+    "no game or personal save tests"
+  ]
+}

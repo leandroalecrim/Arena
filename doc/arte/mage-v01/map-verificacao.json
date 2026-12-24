@@ -1,0 +1,52 @@
+{
+  "status": "mapa candidato aguardando avaliação visual",
+  "battleApprovalCommit": "40e93c609c6adb236abe4e55856239f02fa27c10",
+  "battleProtectedFilesUnchanged": [
+    "art/masters/mage-v01/battle-source.png",
+    "art/candidates/mage-v01/Arena_Combat_mage_idle_v01.png",
+    "doc/arte/mage-v01/prancha-combate-1x1-2x.png",
+    "doc/arte/mage-v01/generation.json",
+    "doc/arte/mage-v01/exports.json",
+    "doc/arte/mage-v01/verificacao.json",
+    "tools/export-mage-amostra.py"
+  ],
+  "imageGenerationCallsThisDelivery": 1,
+  "bodyHeight": 52,
+  "cell": [
+    64,
+    80
+  ],
+  "support": 76,
+  "occupiedBox": [
+    12,
+    24,
+    45,
+    76
+  ],
+  "realAlpha": true,
+  "twoExportsStable": true,
+  "boardUniform2xAnd3x": true,
+  "masterUnchangedFromTool": true,
+  "bodyScale": 0.03978576893649579,
+  "staffExcludedFromHeightMeasurement": true,
+  "files": {
+    "art/candidates/mage-v01/$Arena_mage_south_v01.png": "4624338e1ecc9c3d38b5783c554165131e4ae5466590020ad7021f4bbfcc0d43",
+    "doc/arte/mage-v01/prancha-mapa-1x1-2x.png": "ed2254311c177482cd65e710f84c13558f3d952444b2dd20b7749db6be9293ef",
+    "doc/arte/mage-v01/map-exports.json": "415e7b815340599065acb3057bba9152cee4f9d3d1247eb8e01b7acdd5b9d1ce"
+  },
+  "runtimeDiff": [],
+  "gameTestsRun": false,
+  "personalSavesUsed": false,
+  "visualInspection": [
+    "same face/beard, blue hood/cloak, red robe, bands and plain staff",
+    "elevated south camera, visible hood top/shoulders; projection awaits owner evaluation",
+    "right hand at image-left with firm grip, left hand relaxed",
+    "alpha/margins/support and no crop"
+  ],
+  "limits": [
+    "staff thin/low contrast on gravel at1:1",
+    "fine facial and fabric detail merges at52px",
+    "battle approval does not approve this map pose, animation or registration",
+    "manual tests deferred"
+  ]
+}

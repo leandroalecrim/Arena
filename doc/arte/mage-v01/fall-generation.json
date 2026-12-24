@@ -1,0 +1,95 @@
+{
+  "status": "candidata aguardando avaliação visual",
+  "base": "ff04d69ebddfd2d8143fb4383388cfb84c8c8ce2",
+  "branch": "feature/opcional-hammerfell39-mage-queda",
+  "tool": "built-in image_gen",
+  "model": "not exposed",
+  "seed": "not exposed",
+  "approvals": {
+    "idle": "40e93c6",
+    "southMap": "0eb7f7e",
+    "walk": "a8ad2fb",
+    "staffAttack": "75115c0",
+    "cast": "a95c367",
+    "hurt": "ff04d69; explicitly approved by owner in fall request"
+  },
+  "prompt": "Create ONE coherent SIX-KEYFRAME painted dark fantasy FALL animation source of the EXACT SAME elderly MALE Mage as APPROVED reference1, starting from his LEFT-FACING battle rest. SIX full-body sequential poses arranged THREE columns by TWO rows in reading order. Not alternatives, not multiple characters. This is ONE contained loss of support, descent and settling on the floor, ending motionless. Not a map corpse. Reference1 PRIMARY approved battle idle master controls identity, adult anatomy, costume, camera and finish. Reference2 exact approved idle export at1x/4x is scale/grip/support only, NOT pixel-art style. Reference3 approved hurt RETURN cutout is continuity of face/hood/cloth/staff only; do not repeat hurt recoils. Dedicated original humanoid fall frames were not found in the examined families; this is a deliberate PROJECT ADAPTATION, not original-animation reproduction.\nSame elderly man in EVERY panel: stern weathered face, short full white beard/moustache, white hair at hood rim, raised worn PETROL-BLUE hood continuous with long open PETROL-BLUE cloak, dark navy lining, floor-length DARK RED robe, BLUE V chest bands and TWO long blue vertical front strips, plain narrow dark belt, red-brown shoes, bare hands, ONE plain straight thin dark wooden STAFF about0.88 of his standing body height. Normal long adult proportions; same head/hood size and limb lengths in every frame. Worn figurative digital painting with muted upper-left lighting and credible cloth/wood volume. No other individual, armor, shield, dagger, book, gem, new ornament or equipment.\nCRITICAL FIXED SCALE: use IDENTICAL physical body density and staff length/thickness across ALL SIX PANELS. Upright frame0 body roughly500 source pixels tall; a lying man's FULL HEAD-TO-TOE LENGTH is about the same500px, not a miniature and not a stretched giant. Kneeling/collapsing poses naturally become LOWER and WIDER. NEVER rescale shorter poses to fill a panel vertically. Same lateral/three-quarter battle camera, not top-down/isometric or a camera turn. Keep all support points on ONE consistent implied horizontal floor line per row, no visible floor painted. Same imaginary equal-size panels, wide enough for prone body/staff, generous TRANSPARENT margins/gutters; no clipping or neighbor overlap. Later target192/224/256x160 as needed at unchanged88px standing body density and ground152. Body must not be compressed to fit. The fall stays local: pelvis/feet descend within a small area, head comes forward/down toward image-LEFT, shoes trail on image-RIGHT; no flying, large slide, flip or accumulated travel.\nSTAFF CONTINUITY: retain it in the RIGHT ANATOMICAL HAND the ENTIRE sequence. This is the far arm in the approved left-facing standing view. Same firm grip segment and one continuous straight rod in all frames. It progressively tilts from nearly vertical rest to diagonal then almost horizontal, lowering with the RIGHT hand and settling on the floor parallel/beside the body's front, still held. No release, dropped teleport, duplicate shaft, shortening, elastic bending or rod through torso/floor. Keep the right wrist/grip visible near the shaft wherever possible. LEFT hand remains empty; it can brace the descent naturally then relax. Exactly two hands/two arms, coherent elbows/shoulders/hips/knees/ankles under the robe. Do not swap anatomical hands between frames. No floor penetration, floating body or disconnected limb.\nFRAME0 TOP LEFT: support begins to fail from approved left-facing rest; knees SOFTEN noticeably, pelvis starts down, torso leans slightly forward LEFT, empty left hand begins to lower as a brace, right hand retains staff. It still clearly matches approved stance, no new attack or casting. FRAME1 TOP MIDDLE: lowered to knees, robe folds convincingly around bent knees, pelvis significantly lower, torso forward, empty left hand descending toward floor; right-hand staff now tilts forward/down following arm, no giant head or body shrink. FRAME2 TOP RIGHT: left palm meets implied floor to brace; torso diagonal roughly45degrees as shoulder/head descend LEFT, knees/hips naturally folded, right hand continuously guides staff down toward horizontal. Not a static standing figure rotated. FRAME3 BOTTOM LEFT: body gently contacts near side/forearm/hip, head and shoulders much LOWER near floor, boots still trailing right, robe/cape drape and spread under gravity, staff held near front as it nears floor. FRAME4 BOTTOM MIDDLE: almost fully down, weight settles on side/shoulder/hip, legs ease into a natural relaxed bend toward right, right fist keeps same shaft grip and staff lies along front of body, no separation. FRAME5 BOTTOM RIGHT: final COMPLETELY STILL resting pose on the side, hooded head LEFT and shoes RIGHT, face/beard partly visible, right hand visibly holding the same STAFF lying alongside on the floor, left arm relaxed/bent near chest. Human head-to-toe length and staff length consistent with frame0, no shortening/foreshortening to hide mistakes. Supported by floor plane along shoulder/hip/legs, not hovering or sinking. This last pose belongs ONLY to the combat fall, not a map-body design. Keep final pose modest/non-graphic, no exposed wounds.\nNO BLOOD, injury, impact flash, numbers, particles, dust, projectile, magical/elemental effect, glow, death symbol, text, grid, panel border, scenery, FLOOR or cast shadow. True TRANSPARENT RGBA outside every figure and in all gaps. No vector/cartoon/pixel art/glossy3D or procedural silhouette. Draw real articulated loss of support and cloth settling; not a rigid pose translated, rotated or scaled between frames. Do NOT regenerate/edit any approved image: create only the new six-frame fall.",
+  "references": [
+    {
+      "path": "art/masters/mage-v01/battle-source.png",
+      "role": "approved primary identity/anatomy/camera/finish and initial rest",
+      "sha256": "3b0f8e0d6ab2017b47d6680d7edef9e37e53f750373e01950319ca9a708d71ea",
+      "size": [
+        1183,
+        1329
+      ]
+    },
+    {
+      "path": "tmp/mage-fall-ref/idle-contrato.png",
+      "role": "exact approved idle1x/4x for support/grip/body density, no edited approved art",
+      "sha256": "e5ee0280ec19d8c9a1978da489f9e8b5929ca1bf33d8d1907213a9f4dd14e644",
+      "size": [
+        900,
+        730
+      ],
+      "source": "art/candidates/mage-v01/Arena_Combat_mage_idle_v01.png",
+      "sourceSha256": "971a2f22df90e7015b553f3af7d8a8ad1f9393d450f0a5e6308c8eaf467e8a22",
+      "derivation": "Exact idle reused in temporary1x/4x reference montage; no approved pixels edited"
+    },
+    {
+      "path": "tmp/mage-fall-ref/approved-hurt-return.png",
+      "role": "approved hurt-return cutout, identity/cloth/staff continuity only",
+      "sha256": "c4763ca3fb5485c52fe72536a69ed15f63353c6fe218db0f2c17556c225a5128",
+      "size": [
+        445,
+        609
+      ],
+      "derivation": {
+        "hurtReturnSource": "art/masters/mage-v01/hurt/source.png",
+        "sourceBox": [
+          684,
+          687,
+          1129,
+          1296
+        ],
+        "sourceIndex": 3,
+        "role": "approved ff04d69 return only, identity/cloth/staff continuity; not literal original fall reference"
+      },
+      "sourceSha256": "8cf4d8d9784bca208a2d9b0bf98051bc113f57a201087e423d57ded0993b2471"
+    }
+  ],
+  "research": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md: no dedicated fall frames in examined families; adaptation authorized, no new EXE read or DOS observation",
+  "plannedContract": {
+    "height": 160,
+    "support": 152,
+    "standingBodyHeight": 88,
+    "frames": 6,
+    "sourceLayout": [
+      3,
+      2
+    ],
+    "candidateLayout": [
+      6,
+      1
+    ],
+    "width": "choose after measuring192/224/256 envelope without shrinking body",
+    "timingTicks": [
+      8,
+      10,
+      10,
+      10,
+      12,
+      36
+    ],
+    "impact": null,
+    "finalPreviewHoldMs": 3000,
+    "previewPlayback": "once; ends on held final pose, not back to idle"
+  },
+  "transparent_background": true,
+  "actualSelectedSourceLayout": [
+    2,
+    3
+  ],
+  "callRecord": "doc/arte/mage-v01/fall-calls.json",
+  "exports": "doc/arte/mage-v01/fall-exports.json"
+}
