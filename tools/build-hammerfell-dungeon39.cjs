@@ -4,7 +4,7 @@ const fs=require('node:fs'),path=require('node:path'),R=path.resolve(__dirname,'
 const read=f=>JSON.parse(fs.readFileSync(path.join(R,f),'utf8')),copy=v=>JSON.parse(JSON.stringify(v)),fail=m=>{throw Error('Dungeon 39: '+m);};
 const MAP=26,TILESET=7,AREA='optional.hammerfell39',MAP_NAME='Hammerfell — dungeon 39 (piloto RAM)',MARGIN=2;
 const REGION={solid:1,floor:4,water:5,door:6};
-const ENEMY={1:{enemyId:1,troopId:1,name:'Rato'},2:{enemyId:2,troopId:2,name:'Goblin'}};
+const ENEMY={1:{enemyId:1,troopId:1,name:'Rato'},2:{enemyId:2,troopId:2,name:'Goblin'},24:{enemyId:19,troopId:20,name:'Mage'}};
 // Encounter id = RD1.INF ITEM - 31: creatures 1-23, human classes 24-41.
 const ORIGINAL_NAMES=['','Rat','Goblin','Lizard Man','Wolf','Snow Wolf','Orc','Skeleton','Minotaur','Spider','Ghoul','Hell Hound','Ghost','Zombie','Troll','Wraith','Homonculus','Ice Golem','Stone Golem','Iron Golem','Fire Daemon','Medusa','Vampire','Lich',...['Mage','Spellsword','Battlemage','Sorcerer','Healer','Nightblade','Bard','Burglar','Rogue','Acrobat','Thief','Assassin','Monk','Archer','Ranger','Barbarian','Warrior','Knight'].map(v=>v+' (humano)')];
 function build(){
@@ -78,10 +78,12 @@ function build(){
  for(let oy=0;oy<H;oy++)for(let ox=0;ox<W;ox++){const k=kind(ox,oy);if(k!=='solid'&&F[oy][ox]===8)floorPlaceholders.push([ox,oy]);if(k==='solid'&&F[oy][ox]===13)coveredWater.push([ox,oy]);}
 
  const sample=rollSample(s,(x,y)=>x>=0&&y>=0&&x<W&&y<H&&!isStair(x,y)&&M[y][x]===0&&F[y][x]<12),visuals=read('data/ArenaStonekeepWhole.json').encounters.mapVisuals,entries=[],mapVisuals={};
- for(const roll of sample.rolls){
+ // Append the newly supported Mage after the eight existing events: old event IDs
+ // and all PRNG rolls/origins remain stable. Never sort the source sample itself.
+ for(const roll of sample.rolls.slice().sort((a,b)=>(a.original.id===24)-(b.original.id===24))){
   const known=ENEMY[roll.original.id];roll.status=known?'implementado':'pendente de asset';
   roll.spawns.forEach((original,i)=>{
-   if(!known)return;const id='hammerfell39.sample.'+roll.index+'.'+(i+1),origin=center(original),visual=visuals[known.enemyId];
+   if(!known)return;const id='hammerfell39.sample.'+roll.index+'.'+(i+1),origin=center(original),visual=known.enemyId===19?{file:'$Arena_mage_walk_v01',cell:[64,80],ground:76,animationWait:12}:visuals[known.enemyId];
    const eventId=add(known.name+' / '+id,'ArenaEncounter:'+id,origin,[page({image:image(visual.file,2,1),trigger:2,through:false,walkAnime:true,directionFix:false,moveSpeed:3,list:script("ArenaEncounters.start('"+id+"');")})]);
    mapVisuals[known.enemyId]=copy(visual);entries.push({id,eventId,enemyId:known.enemyId,troopId:known.troopId,origin,radius:2,regions:[REGION.floor],interval:90,scale:1,questSpecific:false,sourceOriginal:original,sampleRoll:roll.index});
   });

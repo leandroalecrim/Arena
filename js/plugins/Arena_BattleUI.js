@@ -84,11 +84,12 @@ var ArenaBattleUI;
         slots.forEach(function(s,i){cursor+=s.gap*scale;var centre=cursor+s.width*scale/2,e=s.bounds;if(i===b.index())result={x:centre-(e.left+e.right)*scale/2,y:baseline,scale:scale,panelX:cursor,panelY:baseline+e.top*scale-(28+ArenaBattle.resources(b).length*24)-c.panelGap,panelWidth:Math.floor(s.width*scale),bounds:{left:centre-(e.right-e.left)*scale/2,right:centre+(e.right-e.left)*scale/2,top:baseline+e.top*scale,bottom:baseline+e.bottom*scale}};cursor+=s.width*scale;});return result;
     }
     Sprite_Enemy.prototype.setBattler=function(b){eb.apply(this,arguments);var p=ArenaBattleMotion.profile(b),layout=contactFormation(b);this._arenaFormationLayout=layout;
-        if(layout){this.setHome(layout.x,layout.y+(p.cell[1]-p.ground)*layout.scale);this.scale.set(-layout.scale,layout.scale);return;}
-        var homes=config().enemyHomes[String($gameTroop.members().length)];if(!homes||!homes[b.index()])throw Error('Arena UI: formação de inimigos sem configuração.');var h=homes[b.index()];this.setHome(h[0],h[1]+p.cell[1]-p.ground);this.scale.set(-1,1);
+        var facing=p.facing==='left'?1:-1; // Existing right-facing atlases keep their previous mirror.
+        if(layout){this.setHome(layout.x,layout.y+(p.cell[1]-p.ground)*layout.scale);this.scale.set(facing*layout.scale,layout.scale);return;}
+        var homes=config().enemyHomes[String($gameTroop.members().length)];if(!homes||!homes[b.index()])throw Error('Arena UI: formação de inimigos sem configuração.');var h=homes[b.index()];this.setHome(h[0],h[1]+p.cell[1]-p.ground);this.scale.set(facing,1);
     };
     var anim=Sprite_Battler.prototype.startAnimation;
-    Sprite_Battler.prototype.startAnimation=function(animation,mirror,delay){return anim.call(this,animation,ArenaBattleMotion.profile(this._battler)?!mirror:mirror,delay);};
+    Sprite_Battler.prototype.startAnimation=function(animation,mirror,delay){var p=ArenaBattleMotion.profile(this._battler);return anim.call(this,animation,p&&!(this._battler.isEnemy()&&p.facing==='left')?!mirror:mirror,delay);};
     Spriteset_Battle.prototype.createBattleback=function(){
         var backdrop=backgroundForArea(BattleManager._arenaBattleAreaId);
         this._back1Sprite=new Sprite(ImageManager.loadPicture(backdrop.file));

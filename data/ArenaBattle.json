@@ -549,6 +549,21 @@
         "hurt": 2,
         "defeat": 3
       }
+    },
+    "19": {
+      "file": "Arena_Combat_mage_v01",
+      "cell": [
+        192,
+        160
+      ],
+      "ground": 152,
+      "speed": 8,
+      "rows": {
+        "wait": 0,
+        "action": 1,
+        "hurt": 3,
+        "defeat": 4
+      }
     }
   }
 }

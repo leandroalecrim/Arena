@@ -113,5 +113,5 @@ var ArenaHammerfellDungeon39;
   w.setHandler('leave',ArenaHammerfellDungeon39.leave);
   this.addWindow(w);
  };
- ArenaDebugHub.register({symbol:'arenaHammerfellDungeon39',name:'Hammerfell · dungeon 39 opcional (RAM)',category:'campaign',description:'Piloto opcional: planta completa, 14 portas e amostra de 8 inimigos. Sem quest, tesouro ou descanso. Esc: pontos.',saving:'Somente RAM · slots bloqueados'},ArenaHammerfellDungeon39.start);
+ ArenaDebugHub.register({symbol:'arenaHammerfellDungeon39',name:'Hammerfell · dungeon 39 opcional (RAM)',category:'campaign',description:'Piloto opcional: planta completa, 14 portas e amostra de 9 inimigos, incluindo Mage. Sem quest, tesouro ou descanso. Esc: pontos.',saving:'Somente RAM · slots bloqueados'},ArenaHammerfellDungeon39.start);
 })();
