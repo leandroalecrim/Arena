@@ -1,0 +1,1906 @@
+{
+ "data": "2026-12-23",
+ "consolidacao": "doc/referencias/consolidacao-pesquisas-mage.json",
+ "escopo": "Somente os inimigos humanos Mage e Spellsword. Não é banco de dados de gameplay nem especificação de combate.",
+ "inventario": "doc/referencias/inventario-extracoes.json",
+ "niveis": {
+  "1": "recurso existente nos arquivos",
+  "2": "uso inferido por leitura estática",
+  "3": "comportamento de outra implementação",
+  "4": "comportamento observado no original",
+  "5": "adaptação ou proposta do projeto"
+ },
+ "paleta": {
+  "arquivo": "PAL.COL",
+  "bytes": 776,
+  "sha256": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a",
+  "nota": "Cada CFA traz uma tabela própria de cores, a partir do byte 76, que aponta para PAL.COL."
+ },
+ "nomenclatura": {
+  "primeiro dígito": "0 masculino, 1 feminino",
+  "segundo dígito": {
+   "1": "frente",
+   "2": "diagonal frontal",
+   "3": "perfil",
+   "4": "diagonal traseira",
+   "5": "costas"
+  }
+ },
+ "classes": [
+  {
+   "id": 24,
+   "indiceDeClasse": 0,
+   "nome": "Mage",
+   "familias": [
+    {
+     "familia": "MAG",
+     "nivel": 2,
+     "condicao": "Nenhum conjunto de armadura equipado e classe com sinal de conjurador"
+    }
+   ],
+   "indicesNoPiloto": [
+    8
+   ],
+   "equipamento": {
+    "nivel": 2,
+    "armadura": "nenhuma",
+    "armas": [
+     "Staff",
+     "Dagger"
+    ],
+    "escudos": [
+     "Buckler"
+    ],
+    "regra": "O cajado ocupa as duas mãos e impede o broquel"
+   },
+   "pesquisas": [
+    "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+    "doc/MAGE_ESTADOS_ATAQUE_CONJURACAO.md",
+    "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md",
+    "doc/HUMANOS_ESCUDO_ORIGINAL.md",
+    "doc/MAGE_MAGIAS_ORIGINAL.md",
+    "doc/MAGE_RECUPERACAO_MAGIA_ORIGINAL.md",
+    "doc/MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md",
+    "doc/MAGE_DANO_MAGICO_ORIGINAL.md",
+    "doc/MAGE_DEFESAS_SAVE_ORIGINAL.md"
+   ]
+  },
+  {
+   "id": 25,
+   "indiceDeClasse": 1,
+   "nome": "Spellsword",
+   "familias": [
+    {
+     "familia": "LTR",
+     "nivel": 2,
+     "condicao": "Valor inicial do gerador: couro"
+    },
+    {
+     "familia": "CHN",
+     "nivel": 2,
+     "condicao": "Malha, quando rand % 100 <= nível × 10; no piloto, com nível bruto 2, valores até 20"
+    }
+   ],
+   "indicesNoPiloto": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "equipamento": {
+    "nivel": 2,
+    "armadura": "couro ou malha",
+    "armas": "Ids 2 a 16, de Shortsword a Short Bow",
+    "escudos": [
+     "Buckler",
+     "Round Shield",
+     "Kite Shield"
+    ],
+    "regra": "Escudo apenas com arma de uma mão"
+   },
+   "avisos": [
+    "CHN não é a única aparência do Spellsword",
+    "LTR e CHN não são exclusivas do Spellsword"
+   ],
+   "pesquisas": [
+    "doc/SPELLSWORD_FAMILIA_LTR_CHN.md",
+    "doc/SPELLSWORD_ARMA_ORIGINAL.md",
+    "doc/HUMANOS_ESCUDO_ORIGINAL.md",
+    "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md"
+   ]
+  }
+ ],
+ "recursos": [
+  {
+   "arquivo": "01AXE.CFA",
+   "familia": "camada",
+   "variante": "masculina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "camada de machado",
+   "quadros": 3,
+   "largura": 89,
+   "altura": 58,
+   "origem": [
+    111,
+    45
+   ],
+   "bitsPorPixel": 5,
+   "coresNaTabela": 30,
+   "offsetNoBSA": "0x2",
+   "bytes": 737,
+   "sha256": "50f9253a617238dbe01f381d17bdcf72a5e110fc993fa5631116b0609eab6adb",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "arquivo": "01CHNATT.CFA",
+   "familia": "CHN",
+   "variante": "masculina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "ataque genérico",
+   "quadros": 3,
+   "largura": 60,
+   "altura": 103,
+   "origem": [
+    125,
+    50
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 39,
+   "offsetNoBSA": "0x4f95",
+   "bytes": 6052,
+   "sha256": "07238bb87b3560cc68fefbd13ebe3a4d3f72740a57b8d4bf65f62127cb29a349",
+   "extracao": {
+    "estado": "completa",
+    "local": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref",
+    "quadros": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "arquivo": "01CHNBOW.CFA",
+   "familia": "CHN",
+   "variante": "masculina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "arco",
+   "quadros": 3,
+   "largura": 58,
+   "altura": 120,
+   "origem": [
+    120,
+    23
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 48,
+   "offsetNoBSA": "0x6739",
+   "bytes": 6931,
+   "sha256": "4d33ad4f7be7e18625d6e6c9aad353ea3a1afe2dfd46bba196d251e703ea7840",
+   "extracao": {
+    "estado": "somente em prancha",
+    "quadros": [],
+    "somenteNaPrancha": [
+     0
+    ],
+    "prancha": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref/consulta-CHN.png"
+   }
+  },
+  {
+   "arquivo": "01CHNWLK.CFA",
+   "familia": "CHN",
+   "variante": "masculina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 40,
+   "altura": 102,
+   "origem": [
+    142,
+    49
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 37,
+   "offsetNoBSA": "0x824c",
+   "bytes": 12581,
+   "sha256": "7ce06ef7473e6364ab3e5916fbebbc668a93c887fc7c30f1c712c8d0d00311e6",
+   "extracao": {
+    "estado": "parcial",
+    "local": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref",
+    "quadros": [
+     0
+    ],
+    "somenteNaPrancha": [
+     2
+    ],
+    "prancha": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref/consulta-CHN.png"
+   }
+  },
+  {
+   "arquivo": "01LTRATT.CFA",
+   "familia": "LTR",
+   "variante": "masculina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "ataque genérico",
+   "quadros": 3,
+   "largura": 60,
+   "altura": 103,
+   "origem": [
+    125,
+    50
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 47,
+   "offsetNoBSA": "0xb371",
+   "bytes": 6199,
+   "sha256": "45870f126f8b80ca0b382b54fe3c65f28996ae6754bcc92125116bf4c81b13f2",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "01LTRBOW.CFA",
+   "familia": "LTR",
+   "variante": "masculina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "arco",
+   "quadros": 3,
+   "largura": 58,
+   "altura": 120,
+   "origem": [
+    217,
+    30
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 55,
+   "offsetNoBSA": "0xcba8",
+   "bytes": 7036,
+   "sha256": "86994b08f6894038130808b64b3c26b12ce1e24a0fcb1156ce89413c78045dda",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "01LTRWLK.CFA",
+   "familia": "LTR",
+   "variante": "masculina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 40,
+   "altura": 104,
+   "origem": [
+    142,
+    49
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 50,
+   "offsetNoBSA": "0xe724",
+   "bytes": 12969,
+   "sha256": "d7014534959a10179177158189ddeb6f5e422f414704f25cb03baa242fa699d7",
+   "extracao": {
+    "estado": "somente em prancha",
+    "quadros": [],
+    "somenteNaPrancha": [
+     0
+    ],
+    "prancha": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref/consulta-CHN.png"
+   }
+  },
+  {
+   "arquivo": "01MACE.CFA",
+   "familia": "camada",
+   "variante": "masculina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "camada de maça",
+   "quadros": 3,
+   "largura": 86,
+   "altura": 57,
+   "origem": [
+    117,
+    39
+   ],
+   "bitsPorPixel": 5,
+   "coresNaTabela": 26,
+   "offsetNoBSA": "0x119cd",
+   "bytes": 714,
+   "sha256": "bd02f84e38014d40722f4ba699fb8aa9903accca5c7730c7a09c9ebcdeda9266",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "arquivo": "01MAGATT.CFA",
+   "familia": "MAG",
+   "variante": "masculina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "ataque genérico",
+   "quadros": 3,
+   "largura": 73,
+   "altura": 108,
+   "origem": [
+    119,
+    51
+   ],
+   "bitsPorPixel": 5,
+   "coresNaTabela": 28,
+   "offsetNoBSA": "0x11c97",
+   "bytes": 8636,
+   "sha256": "64e8e43356b166e3624744e9cc7d0d1a1298fa033c791594391ab39db153af84",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "arquivo": "01MAGSPL.CFA",
+   "familia": "MAG",
+   "variante": "masculina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "magia, só pelo nome do arquivo",
+   "quadros": 3,
+   "largura": 82,
+   "altura": 117,
+   "origem": [
+    123,
+    42
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 40,
+   "offsetNoBSA": "0x13e53",
+   "bytes": 11145,
+   "sha256": "476cf6ed42f58dc85a2c6f1685da6335e6bcc36753f8ced07bf925ac29b3f86f",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "arquivo": "01MAGSTF.CFA",
+   "familia": "MAG",
+   "variante": "masculina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "ataque com cajado",
+   "quadros": 3,
+   "largura": 166,
+   "altura": 110,
+   "origem": [
+    47,
+    51
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 37,
+   "offsetNoBSA": "0x169dc",
+   "bytes": 11006,
+   "sha256": "e5a2f3be46de1536de063442feb5ab5e3b4474496f81e135ac6739e4eaa23533",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "arquivo": "01MAGSWD.CFA",
+   "familia": "MAG",
+   "variante": "masculina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "ataque com lâmina",
+   "quadros": 3,
+   "largura": 76,
+   "altura": 119,
+   "origem": [
+    116,
+    40
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 34,
+   "offsetNoBSA": "0x194da",
+   "bytes": 10161,
+   "sha256": "6bd3d4e51f4fd1cf3452dd68147fbfdb4199fec2c6ead3eb1be54e517da256a5",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "arquivo": "01MAGWLK.CFA",
+   "familia": "MAG",
+   "variante": "masculina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 57,
+   "altura": 101,
+   "origem": [
+    132,
+    48
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 37,
+   "offsetNoBSA": "0x1bc8b",
+   "bytes": 17882,
+   "sha256": "5e51a8fea176238e3a1cef3e64520f37244639c4b203454e5e3055057ffe7dea",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "arquivo": "01SHIELD.CFA",
+   "familia": "camada",
+   "variante": "masculina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "camada de escudo",
+   "quadros": 9,
+   "largura": 33,
+   "altura": 46,
+   "origem": [
+    155,
+    63
+   ],
+   "bitsPorPixel": 4,
+   "coresNaTabela": 14,
+   "offsetNoBSA": "0x2de7d",
+   "bytes": 2034,
+   "sha256": "c2b606ea95054326e8144eaf105070529011e5efdcbd62d27aa543e5a044df2a",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "01SWORD.CFA",
+   "familia": "camada",
+   "variante": "masculina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "camada de espada",
+   "quadros": 3,
+   "largura": 72,
+   "altura": 61,
+   "origem": [
+    125,
+    38
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 35,
+   "offsetNoBSA": "0x2e66f",
+   "bytes": 754,
+   "sha256": "c39b4d38be01b7aa4edb9a0930626b1555f763fb14a4afdc98627c452219b129",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "arquivo": "02CHNWLK.CFA",
+   "familia": "CHN",
+   "variante": "masculina",
+   "direcao": 2,
+   "vista": "diagonal frontal",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 55,
+   "altura": 101,
+   "origem": [
+    135,
+    49
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 39,
+   "offsetNoBSA": "0x374d0",
+   "bytes": 11378,
+   "sha256": "77e08e84bcd69bd22490b7b30cca85310ddb306a774076e5057f3c274b9b52e4",
+   "extracao": {
+    "estado": "parcial",
+    "local": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref",
+    "quadros": [
+     0
+    ]
+   }
+  },
+  {
+   "arquivo": "02LTRWLK.CFA",
+   "familia": "LTR",
+   "variante": "masculina",
+   "direcao": 2,
+   "vista": "diagonal frontal",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 56,
+   "altura": 102,
+   "origem": [
+    132,
+    49
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 50,
+   "offsetNoBSA": "0x3a142",
+   "bytes": 11788,
+   "sha256": "b34bb964c265091db36b7a3dfdde49738aa7590b99c115501c0d197ed1a40b16",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "02MAGWLK.CFA",
+   "familia": "MAG",
+   "variante": "masculina",
+   "direcao": 2,
+   "vista": "diagonal frontal",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 76,
+   "altura": 101,
+   "origem": [
+    115,
+    50
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 37,
+   "offsetNoBSA": "0x3cf4e",
+   "bytes": 18792,
+   "sha256": "96b50907423de163413ab6633d533e31ec69c02ee3720933aac3161ba94caf70",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "arquivo": "03CHNWLK.CFA",
+   "familia": "CHN",
+   "variante": "masculina",
+   "direcao": 3,
+   "vista": "perfil",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 69,
+   "altura": 100,
+   "origem": [
+    127,
+    49
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 39,
+   "offsetNoBSA": "0x4c4d7",
+   "bytes": 10096,
+   "sha256": "81d3bc1d832d0b175c43e0e6cb552af9991e1fb99cace4e23b4689df28bb8f14",
+   "extracao": {
+    "estado": "parcial",
+    "local": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref",
+    "quadros": [
+     0
+    ]
+   }
+  },
+  {
+   "arquivo": "03LTRWLK.CFA",
+   "familia": "LTR",
+   "variante": "masculina",
+   "direcao": 3,
+   "vista": "perfil",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 69,
+   "altura": 101,
+   "origem": [
+    122,
+    49
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 41,
+   "offsetNoBSA": "0x4ec47",
+   "bytes": 10529,
+   "sha256": "744ced308e2ab12026551ae03ac1fe497e7d11a846d4ce58ade1be7230eb4ec2",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "03MAGWLK.CFA",
+   "familia": "MAG",
+   "variante": "masculina",
+   "direcao": 3,
+   "vista": "perfil",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 70,
+   "altura": 102,
+   "origem": [
+    114,
+    49
+   ],
+   "bitsPorPixel": 5,
+   "coresNaTabela": 28,
+   "offsetNoBSA": "0x51568",
+   "bytes": 14381,
+   "sha256": "fbce8f0222659ab351b21b7d19750c98739102d99ad357f20f1e3d553487c8d2",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "arquivo": "04CHNWLK.CFA",
+   "familia": "CHN",
+   "variante": "masculina",
+   "direcao": 4,
+   "vista": "diagonal traseira",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 56,
+   "altura": 102,
+   "origem": [
+    130,
+    49
+   ],
+   "bitsPorPixel": 5,
+   "coresNaTabela": 29,
+   "offsetNoBSA": "0x5ee8c",
+   "bytes": 9935,
+   "sha256": "3785c837bd56a8a0f2ec49b078d1b19c1d0fd04e6b340c947588cacf0b3651ae",
+   "extracao": {
+    "estado": "parcial",
+    "local": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref",
+    "quadros": [
+     0
+    ]
+   }
+  },
+  {
+   "arquivo": "04LTRWLK.CFA",
+   "familia": "LTR",
+   "variante": "masculina",
+   "direcao": 4,
+   "vista": "diagonal traseira",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 59,
+   "altura": 104,
+   "origem": [
+    127,
+    49
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 40,
+   "offsetNoBSA": "0x6155b",
+   "bytes": 11528,
+   "sha256": "0309c6837fca766144f79534670b4d097abea5a2e28db9517ad05d139912a804",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "04MAGWLK.CFA",
+   "familia": "MAG",
+   "variante": "masculina",
+   "direcao": 4,
+   "vista": "diagonal traseira",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 62,
+   "altura": 109,
+   "origem": [
+    122,
+    49
+   ],
+   "bitsPorPixel": 5,
+   "coresNaTabela": 23,
+   "offsetNoBSA": "0x64263",
+   "bytes": 15475,
+   "sha256": "7f7d76025d3172af0bb81fe45e5cd40a8241ef5f2e3ed4ed25bb62e77651e4c3",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "arquivo": "05CHNWLK.CFA",
+   "familia": "CHN",
+   "variante": "masculina",
+   "direcao": 5,
+   "vista": "costas",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 38,
+   "altura": 104,
+   "origem": [
+    140,
+    49
+   ],
+   "bitsPorPixel": 5,
+   "coresNaTabela": 32,
+   "offsetNoBSA": "0x7347e",
+   "bytes": 10796,
+   "sha256": "e2e25e54e6d3765db249a4eb9993f2073ceeb4e54e41bddc1a1af5208f79471a",
+   "extracao": {
+    "estado": "parcial",
+    "local": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref",
+    "quadros": [
+     0
+    ]
+   }
+  },
+  {
+   "arquivo": "05LTRWLK.CFA",
+   "familia": "LTR",
+   "variante": "masculina",
+   "direcao": 5,
+   "vista": "costas",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 38,
+   "altura": 105,
+   "origem": [
+    140,
+    49
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 39,
+   "offsetNoBSA": "0x75eaa",
+   "bytes": 12871,
+   "sha256": "f41dd1ade662f6cfaeede89bcc3b19765d534433312f17e963284f3cb47054b3",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "05MAGWLK.CFA",
+   "familia": "MAG",
+   "variante": "masculina",
+   "direcao": 5,
+   "vista": "costas",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 47,
+   "altura": 110,
+   "origem": [
+    135,
+    49
+   ],
+   "bitsPorPixel": 4,
+   "coresNaTabela": 16,
+   "offsetNoBSA": "0x790f1",
+   "bytes": 11339,
+   "sha256": "31bef0117424530c33ee0aa3daf9620b9c64a07498e610e1969a167a4b86a76d",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "arquivo": "11AXE.CFA",
+   "familia": "camada",
+   "variante": "feminina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "camada de machado",
+   "quadros": 3,
+   "largura": 34,
+   "altura": 70,
+   "origem": [
+    134,
+    4
+   ],
+   "bitsPorPixel": 5,
+   "coresNaTabela": 23,
+   "offsetNoBSA": "0x8e71b",
+   "bytes": 762,
+   "sha256": "df74a1d5d1411da5a80a3ace62105bddb43bbb1832edbd363cc028e8b810dc80",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "arquivo": "11CHNATT.CFA",
+   "familia": "CHN",
+   "variante": "feminina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "ataque genérico",
+   "quadros": 3,
+   "largura": 56,
+   "altura": 106,
+   "origem": [
+    130,
+    43
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 62,
+   "offsetNoBSA": "0x940ce",
+   "bytes": 6811,
+   "sha256": "099d92eb01eaf3637bc520d161f774fe2f269337a05b0770e64cf36e9e91c650",
+   "extracao": {
+    "estado": "somente em prancha",
+    "quadros": [],
+    "somenteNaPrancha": [
+     1
+    ],
+    "prancha": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref/consulta-CHN.png"
+   }
+  },
+  {
+   "arquivo": "11CHNBOW.CFA",
+   "familia": "CHN",
+   "variante": "feminina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "arco",
+   "quadros": 3,
+   "largura": 51,
+   "altura": 128,
+   "origem": [
+    127,
+    24
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 53,
+   "offsetNoBSA": "0x95b69",
+   "bytes": 6735,
+   "sha256": "7bc04a45902d7ec72daaa0232c1ab9aca535216f09ee1fe417c0664206866d92",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "11CHNWLK.CFA",
+   "familia": "CHN",
+   "variante": "feminina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 44,
+   "altura": 105,
+   "origem": [
+    136,
+    41
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 49,
+   "offsetNoBSA": "0x975b8",
+   "bytes": 14237,
+   "sha256": "9240ecf06771da0891fc4b4a835cf26604e14ccdb7522159ed17fbd4640fa924",
+   "extracao": {
+    "estado": "somente em prancha",
+    "quadros": [],
+    "somenteNaPrancha": [
+     0
+    ],
+    "prancha": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref/consulta-CHN.png"
+   }
+  },
+  {
+   "arquivo": "11LTRATT.CFA",
+   "familia": "LTR",
+   "variante": "feminina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "ataque genérico",
+   "quadros": 3,
+   "largura": 57,
+   "altura": 105,
+   "origem": [
+    129,
+    43
+   ],
+   "bitsPorPixel": 5,
+   "coresNaTabela": 27,
+   "offsetNoBSA": "0x9ad55",
+   "bytes": 5016,
+   "sha256": "5c730d741fbdc9f547fc5dcbfc2a6b51556ee9990f9229cdfad765371041fb5a",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "11LTRBOW.CFA",
+   "familia": "LTR",
+   "variante": "feminina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "arco",
+   "quadros": 3,
+   "largura": 51,
+   "altura": 127,
+   "origem": [
+    0,
+    0
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 46,
+   "offsetNoBSA": "0x9c0ed",
+   "bytes": 5955,
+   "sha256": "396105ceca4b5595389ba1300161a955bd668fb265ad1d48223648cd9a43b61b",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "11LTRWLK.CFA",
+   "familia": "LTR",
+   "variante": "feminina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 42,
+   "altura": 105,
+   "origem": [
+    138,
+    41
+   ],
+   "bitsPorPixel": 5,
+   "coresNaTabela": 28,
+   "offsetNoBSA": "0x9d830",
+   "bytes": 11582,
+   "sha256": "f48d70abb6f2dd58f94e5c9b7ea4f960ee6439e9200b17634b6d6fabd45b4a53",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "11MACE.CFA",
+   "familia": "camada",
+   "variante": "feminina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "camada de maça",
+   "quadros": 3,
+   "largura": 33,
+   "altura": 57,
+   "origem": [
+    130,
+    17
+   ],
+   "bitsPorPixel": 4,
+   "coresNaTabela": 15,
+   "offsetNoBSA": "0xa056e",
+   "bytes": 593,
+   "sha256": "9b440f4b3abc2105c1735cca0686af586d7143a1aa3e9c2bdf5062108ed9d932",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "arquivo": "11MAGATT.CFA",
+   "familia": "MAG",
+   "variante": "feminina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "ataque genérico",
+   "quadros": 3,
+   "largura": 60,
+   "altura": 103,
+   "origem": [
+    114,
+    45
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 36,
+   "offsetNoBSA": "0xa07bf",
+   "bytes": 6322,
+   "sha256": "42f03c6a8c5bc0168f2b8d5f415531b0073a2c1d612a2353b7c18383bea19e56",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "arquivo": "11MAGSPL.CFA",
+   "familia": "MAG",
+   "variante": "feminina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "magia, só pelo nome do arquivo",
+   "quadros": 3,
+   "largura": 86,
+   "altura": 100,
+   "origem": [
+    106,
+    44
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 40,
+   "offsetNoBSA": "0xa2071",
+   "bytes": 6821,
+   "sha256": "b8d46da08ef4cd7f70577e55de0e461fe5a7a5f900ca821b7c5115fb8c37eac7",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "arquivo": "11MAGSTF.CFA",
+   "familia": "MAG",
+   "variante": "feminina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "ataque com cajado",
+   "quadros": 3,
+   "largura": 131,
+   "altura": 123,
+   "origem": [
+    45,
+    23
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 43,
+   "offsetNoBSA": "0xa3b16",
+   "bytes": 6908,
+   "sha256": "5e4dcbad9f7e7773b5167aa43d8aec7ae4c40adf46039a8b269b70712f5c5a7a",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "arquivo": "11MAGSWD.CFA",
+   "familia": "MAG",
+   "variante": "feminina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "ataque com lâmina",
+   "quadros": 3,
+   "largura": 80,
+   "altura": 106,
+   "origem": [
+    94,
+    42
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 43,
+   "offsetNoBSA": "0xa5612",
+   "bytes": 6482,
+   "sha256": "8546ce04248ed8053596bdbf01dbf927e75258ed052b1879b0fbad4cd8b3824a",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "arquivo": "11MAGWLK.CFA",
+   "familia": "MAG",
+   "variante": "feminina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 45,
+   "altura": 103,
+   "origem": [
+    0,
+    0
+   ],
+   "bitsPorPixel": 7,
+   "coresNaTabela": 103,
+   "offsetNoBSA": "0xa6f64",
+   "bytes": 15948,
+   "sha256": "82ac1b7577891f24c9e7912bda5dc93b853482b01c4396031b7ed8278c944c87",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "arquivo": "11SHIELD.CFA",
+   "familia": "camada",
+   "variante": "feminina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "camada de escudo",
+   "quadros": 9,
+   "largura": 61,
+   "altura": 62,
+   "origem": [
+    133,
+    51
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 42,
+   "offsetNoBSA": "0xb131b",
+   "bytes": 3427,
+   "sha256": "7f0ba425ff1b4442c0f7dad14f054df9c929f6f4cb78061b4f16e9bbb88f4c76",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "11SWORD.CFA",
+   "familia": "camada",
+   "variante": "feminina",
+   "direcao": 1,
+   "vista": "frente",
+   "estado": "camada de espada",
+   "quadros": 3,
+   "largura": 44,
+   "altura": 78,
+   "origem": [
+    128,
+    0
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 34,
+   "offsetNoBSA": "0xb207e",
+   "bytes": 761,
+   "sha256": "34ac2a95d6ed4a52f032d61488ac0809d29d005cbc2bf0e0f44671cac4fb08ec",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "arquivo": "12CHNWLK.CFA",
+   "familia": "CHN",
+   "variante": "feminina",
+   "direcao": 2,
+   "vista": "diagonal frontal",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 63,
+   "altura": 102,
+   "origem": [
+    134,
+    48
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 56,
+   "offsetNoBSA": "0xbbe1c",
+   "bytes": 12474,
+   "sha256": "04e5a76ad3f9cec1b4f4d480c2961457cd1f90cf7784f800fa064982e8e974f1",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "12LTRWLK.CFA",
+   "familia": "LTR",
+   "variante": "feminina",
+   "direcao": 2,
+   "vista": "diagonal frontal",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 63,
+   "altura": 102,
+   "origem": [
+    134,
+    48
+   ],
+   "bitsPorPixel": 5,
+   "coresNaTabela": 27,
+   "offsetNoBSA": "0xbeed6",
+   "bytes": 10558,
+   "sha256": "b15b9be299f758a5cdaea0f3e54b125bcc2132e51d05b6ca6477651579604d21",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "12MAGWLK.CFA",
+   "familia": "MAG",
+   "variante": "feminina",
+   "direcao": 2,
+   "vista": "diagonal frontal",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 63,
+   "altura": 97,
+   "origem": [
+    0,
+    0
+   ],
+   "bitsPorPixel": 7,
+   "coresNaTabela": 118,
+   "offsetNoBSA": "0xc1814",
+   "bytes": 13866,
+   "sha256": "ec29789b3283f8ee289ff16b2983df3279a46e40ac87e48c2ac63b73c6462f43",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "arquivo": "13CHNWLK.CFA",
+   "familia": "CHN",
+   "variante": "feminina",
+   "direcao": 3,
+   "vista": "perfil",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 69,
+   "altura": 102,
+   "origem": [
+    126,
+    47
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 50,
+   "offsetNoBSA": "0xcd756",
+   "bytes": 11463,
+   "sha256": "d5f92ae22aea5bb9479f9cb53ca767f9d938c4295ba87117d0fa34351e41adae",
+   "extracao": {
+    "estado": "somente em prancha",
+    "quadros": [],
+    "somenteNaPrancha": [
+     0
+    ],
+    "prancha": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref/consulta-CHN.png"
+   }
+  },
+  {
+   "arquivo": "13LTRWLK.CFA",
+   "familia": "LTR",
+   "variante": "feminina",
+   "direcao": 3,
+   "vista": "perfil",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 69,
+   "altura": 102,
+   "origem": [
+    126,
+    47
+   ],
+   "bitsPorPixel": 5,
+   "coresNaTabela": 27,
+   "offsetNoBSA": "0xd041d",
+   "bytes": 9366,
+   "sha256": "43a9e13b335fab8972ed82b7676a831014a98bfc41e0815c3ed7d71c7b935846",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "13MAGWLK.CFA",
+   "familia": "MAG",
+   "variante": "feminina",
+   "direcao": 3,
+   "vista": "perfil",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 65,
+   "altura": 98,
+   "origem": [
+    0,
+    0
+   ],
+   "bitsPorPixel": 7,
+   "coresNaTabela": 91,
+   "offsetNoBSA": "0xd28b3",
+   "bytes": 13093,
+   "sha256": "b72cd270b11ab345bcaa7fd3459c7f4fb8a5807f41a71e246dcc8e98487edd54",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "arquivo": "14CHNWLK.CFA",
+   "familia": "CHN",
+   "variante": "feminina",
+   "direcao": 4,
+   "vista": "diagonal traseira",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 56,
+   "altura": 104,
+   "origem": [
+    132,
+    47
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 47,
+   "offsetNoBSA": "0xdddb5",
+   "bytes": 11830,
+   "sha256": "b8aeda645fbc33c8ea1ac27add61350f52efa7fd92123042604226f080fbbe73",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "14LTRWLK.CFA",
+   "familia": "LTR",
+   "variante": "feminina",
+   "direcao": 4,
+   "vista": "diagonal traseira",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 56,
+   "altura": 104,
+   "origem": [
+    132,
+    47
+   ],
+   "bitsPorPixel": 5,
+   "coresNaTabela": 25,
+   "offsetNoBSA": "0xe0beb",
+   "bytes": 10076,
+   "sha256": "6ea043ba1bfa6fb7d16719cef3690211666008d2b5b0727097152ef8f03552dd",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "14MAGWLK.CFA",
+   "familia": "MAG",
+   "variante": "feminina",
+   "direcao": 4,
+   "vista": "diagonal traseira",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 52,
+   "altura": 99,
+   "origem": [
+    0,
+    0
+   ],
+   "bitsPorPixel": 7,
+   "coresNaTabela": 103,
+   "offsetNoBSA": "0xe3347",
+   "bytes": 13579,
+   "sha256": "8ec7f26681c6c772d2f277d70e614592a39008b2ad86481e478cfeb9bee6cc89",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "arquivo": "15CHNWLK.CFA",
+   "familia": "CHN",
+   "variante": "feminina",
+   "direcao": 5,
+   "vista": "costas",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 43,
+   "altura": 105,
+   "origem": [
+    138,
+    47
+   ],
+   "bitsPorPixel": 6,
+   "coresNaTabela": 40,
+   "offsetNoBSA": "0xef276",
+   "bytes": 13148,
+   "sha256": "3977b8ad97e53d364f45a95ad1a12dd1aaa85e16416c4e8c703e0c9c698d183c",
+   "extracao": {
+    "estado": "somente em prancha",
+    "quadros": [],
+    "somenteNaPrancha": [
+     0
+    ],
+    "prancha": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref/consulta-CHN.png"
+   }
+  },
+  {
+   "arquivo": "15LTRWLK.CFA",
+   "familia": "LTR",
+   "variante": "feminina",
+   "direcao": 5,
+   "vista": "costas",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 43,
+   "altura": 105,
+   "origem": [
+    138,
+    47
+   ],
+   "bitsPorPixel": 5,
+   "coresNaTabela": 25,
+   "offsetNoBSA": "0xf25d2",
+   "bytes": 11404,
+   "sha256": "46717b6eaccb7054b33819e7680840b228cc04d1685989754dc5a802d1e15f41",
+   "extracao": {
+    "estado": "sem extração localizada",
+    "quadros": []
+   }
+  },
+  {
+   "arquivo": "15MAGWLK.CFA",
+   "familia": "MAG",
+   "variante": "feminina",
+   "direcao": 5,
+   "vista": "costas",
+   "estado": "caminhada",
+   "quadros": 6,
+   "largura": 41,
+   "altura": 101,
+   "origem": [
+    0,
+    1
+   ],
+   "bitsPorPixel": 7,
+   "coresNaTabela": 86,
+   "offsetNoBSA": "0xf525e",
+   "bytes": 14501,
+   "sha256": "995a1ffba8d02aa2af474e8e72834796c55f2a5d51ebb246fdcaa12f4b1a4f01",
+   "extracao": {
+    "estado": "completa",
+    "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  }
+ ],
+ "auxiliares": [
+  {
+   "arquivo": "BLOODEXP.CFA",
+   "uso": "efeito visual do golpe, não é quadro do personagem",
+   "quadros": 5,
+   "largura": 51,
+   "altura": 44,
+   "offsetNoBSA": "0x16e7a7",
+   "bytes": 1505,
+   "sha256": "b68357b423589d289d054cac60d2611cfd5a9d9dcb91f41836b306594da89caa",
+   "extracao": "nenhuma localizada"
+  },
+  {
+   "arquivo": "DEADBODY.IMG",
+   "uso": "corpo genérico dos humanos derrotados",
+   "quadros": 1,
+   "largura": 90,
+   "altura": 34,
+   "offsetNoBSA": "0x2acf69",
+   "bytes": 3072,
+   "sha256": "3617f1ff2f2c9246f9c0ac8ef2921ef12bba0c4bc723087ae9658d81266b21ac",
+   "extracao": "D:/RPG Maker MV/Projects/Arena/tmp/fang-final-props/DEADBODY.IMG.png"
+  }
+ ],
+ "usoInferido": [
+  {
+   "nivel": 2,
+   "tema": "Variante feminina",
+   "leitura": "Escolhida quando rand % 100 < 25. É a condição do código, não uma frequência observada",
+   "fonte": "doc/MAGE_HAMMERFELL39_PESQUISA.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "Arquivo de ataque do Mage",
+   "leitura": "MAGSWD com adaga, MAGSTF com cajado, MAGATT somente sem arma",
+   "fonte": "doc/MAGE_ESTADOS_ATAQUE_CONJURACAO.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "MAGSPL",
+   "leitura": "O arquivo e o nome no executável existem, mas nenhum uso foi encontrado. A existência não comprova o uso",
+   "fonte": "doc/MAGE_ESTADOS_ATAQUE_CONJURACAO.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "Conjuração",
+   "leitura": "O corpo ficaria no quadro 0 da caminhada, com o efeito mágico separado",
+   "fonte": "doc/MAGE_ESTADOS_ATAQUE_CONJURACAO.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "Magias do Mage",
+   "leitura": "Nenhuma é atribuída na criação; a escolha ocorre no lançamento, em uma lista de 16. Com os pontos iniciais e nível bruto 2, cabem no máximo cinco",
+   "fonte": "doc/MAGE_MAGIAS_ORIGINAL.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "Recuperação de magia",
+   "leitura": "Recuperação espontânea não encontrada nos caminhos examinados",
+   "fonte": "doc/MAGE_RECUPERACAO_MAGIA_ORIGINAL.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "Shield e Spell Shield",
+   "leitura": "As duas se aplicam ao próprio Mage. Shield absorve dano de magia, mas não foi consultado no golpe de arma do jogador",
+   "fonte": "doc/MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "Defesas após carregar",
+   "leitura": "Shield é gravado por inteiro. A chance e o contador de Spell Shield só são gravados da 1ª à 3ª vaga de inimigo",
+   "fonte": "doc/MAGE_DEFESAS_SAVE_ORIGINAL.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "Dano mágico",
+   "leitura": "Mostra o efeito da magia, sem BLOODEXP. Nenhuma interrupção da ação foi encontrada nos caminhos examinados",
+   "fonte": "doc/MAGE_DANO_MAGICO_ORIGINAL.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "Camada de arma em LTR e CHN",
+   "leitura": "Ids 2–10 usam SWORD, 11–12 MACE, 13–15 AXE. Short Bow usa LTRBOW ou CHNBOW, sem camada",
+   "fonte": "doc/SPELLSWORD_ARMA_ORIGINAL.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "Momento da arma",
+   "leitura": "A camada só é desenhada no ataque frontal, quadros 6 a 8. Espera e caminhada ficam de mãos vazias",
+   "fonte": "doc/SPELLSWORD_ARMA_ORIGINAL.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "Escudo do Spellsword",
+   "leitura": "SHIELD é preparada, mas um salto incondicional pula o desenho. A ausência visual não comprova ausência de equipamento",
+   "fonte": "doc/HUMANOS_ESCUDO_ORIGINAL.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "Escudo do Mage",
+   "leitura": "O broquel pode ser equipado, mas MAG não recebe camada",
+   "fonte": "doc/HUMANOS_ESCUDO_ORIGINAL.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "Dano e derrota",
+   "leitura": "Sem quadros próprios: efeito BLOODEXP no golpe de arma e DEADBODY após a derrota",
+   "fonte": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md"
+  }
+ ],
+ "outraImplementacao": {
+  "nivel": 3,
+  "projeto": "OpenTESArena",
+  "commit": "db340fcd27dd3725d924606015a5923f7391a94b",
+  "itens": [
+   "Escolhe a família pela armadura permitida à classe; o Spellsword sai sempre em CHN",
+   "Usa sempre o ataque genérico, como MAGATT para o Mage",
+   "Trata o quadro 0 da caminhada como espera",
+   "Completa as outras três direções por espelhamento",
+   "Define DEADBODY diretamente no código"
+  ],
+  "fontes": [
+   "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+   "doc/SPELLSWORD_FAMILIA_LTR_CHN.md",
+   "doc/MAGE_ESTADOS_ATAQUE_CONJURACAO.md",
+   "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md"
+  ]
+ },
+ "observadoNoOriginal": {
+  "nivel": 4,
+  "itens": [],
+  "nota": "Nenhuma captura, vídeo ou sessão registrada do Mage ou do Spellsword"
+ },
+ "projeto": {
+  "nivel": 5,
+  "decisoes": [
+   {
+    "tema": "Gesto próprio de conjuração do Mage",
+    "estado": "decidido em 22/12/2026; animação produzida e aprovada visualmente; implementação não concluída",
+    "fonte": "doc/MAGE_ESTADOS_ATAQUE_CONJURACAO.md"
+   },
+   {
+    "tema": "Reação ao dano e queda próprias",
+    "estado": "decididas em 22/12/2026 para todos os humanos; só as do Mage foram produzidas e aprovadas visualmente",
+    "fonte": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md"
+   },
+   {
+    "tema": "Corpo no mapa com loot",
+    "estado": "decidido em 22/12/2026; backlog HUM-F, sem marco. Não há imagem de corpo para o mapa",
+    "fonte": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md"
+   },
+   {
+    "tema": "Variante feminina do Mage",
+    "estado": "não autorizada nem planejada; depende de decisão",
+    "fonte": "doc/MAGE_HAMMERFELL39_PESQUISA.md"
+   }
+  ],
+  "assets": [
+   {
+    "classe": "Mage",
+    "asset": "Espera de combate v01",
+    "commit": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
+    "caminho": "art/candidates/mage-v01/Arena_Combat_mage_idle_v01.png",
+    "dimensoes": "192×160",
+    "sha256": "971a2f22df90e7015b553f3af7d8a8ad1f9393d450f0a5e6308c8eaf467e8a22",
+    "estado": "aprovada visualmente",
+    "alcance": "pose e identidade masculina",
+    "entregaDeOrigem": "40e93c609c6adb236abe4e55856239f02fa27c10",
+    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md"
+   },
+   {
+    "classe": "Mage",
+    "asset": "Pose de mapa ao sul v01",
+    "commit": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
+    "caminho": "art/candidates/mage-v01/$Arena_mage_south_v01.png",
+    "dimensoes": "64×80",
+    "sha256": "4624338e1ecc9c3d38b5783c554165131e4ae5466590020ad7021f4bbfcc0d43",
+    "estado": "aprovada visualmente",
+    "alcance": "pose parada",
+    "entregaDeOrigem": "0eb7f7e4300033609ee0944932a33d7586fa74f6",
+    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md"
+   },
+   {
+    "classe": "Mage",
+    "asset": "Caminhada v01",
+    "commit": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
+    "caminho": "art/candidates/mage-v01/$Arena_mage_walk_v01.png",
+    "dimensoes": "192×320",
+    "sha256": "2879c5e5048cb5c031932a59a14a82516798c62d84219a15ba1260dda6750e58",
+    "estado": "aprovada visualmente",
+    "alcance": "quatro direções no mapa",
+    "entregaDeOrigem": "a8ad2fb497c1f01eb08e776db93b9128866e9cf5",
+    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md"
+   },
+   {
+    "classe": "Mage",
+    "asset": "Ataque com cajado v01",
+    "commit": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
+    "caminho": "art/candidates/mage-v01/Arena_Combat_mage_staff_attack_v01.png",
+    "dimensoes": "768×160",
+    "sha256": "41995944fd4b5acc5445ef7c17bd93436893e30c7dae7cfb51227f5cbe8e41b7",
+    "estado": "aprovada visualmente",
+    "alcance": "quatro quadros; sem ataque com adaga",
+    "entregaDeOrigem": "75115c069f3ca87c0b896949b7440cf98a0ee2f3",
+    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md"
+   },
+   {
+    "classe": "Mage",
+    "asset": "Conjuração v01",
+    "commit": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
+    "caminho": "art/candidates/mage-v01/Arena_Combat_mage_cast_v01.png",
+    "dimensoes": "768×160",
+    "sha256": "e17967dd8d17d8f52c1e8a991c56f18a961925ce5dc246605200aad1f69baf02",
+    "estado": "aprovada visualmente",
+    "alcance": "quatro quadros; gesto criado pelo projeto",
+    "entregaDeOrigem": "a95c3673550be0c00c20300090a16ce9f9a968c9",
+    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md"
+   },
+   {
+    "classe": "Mage",
+    "asset": "Reação ao dano v01",
+    "commit": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
+    "caminho": "art/candidates/mage-v01/Arena_Combat_mage_hurt_v01.png",
+    "dimensoes": "768×160",
+    "sha256": "dbb3af3c8acd1be7a101cd18e339a3b2b0d8f03d2f590efd69d347b7f935cdaf",
+    "estado": "aprovada visualmente",
+    "alcance": "quatro quadros; criação do projeto",
+    "entregaDeOrigem": "ff04d69ebddfd2d8143fb4383388cfb84c8c8ce2",
+    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md"
+   },
+   {
+    "classe": "Mage",
+    "asset": "Queda v01",
+    "commit": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
+    "caminho": "art/candidates/mage-v01/Arena_Combat_mage_fall_v01.png",
+    "dimensoes": "1152×160",
+    "sha256": "017c0c3165d7faf7fd60a6543479988a1ba9aa52e8f0f74f572e6852f427de5e",
+    "estado": "aprovada visualmente",
+    "alcance": "seis quadros em combate; não é corpo para o mapa",
+    "entregaDeOrigem": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
+    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md"
+   },
+   {
+    "classe": "Spellsword",
+    "asset": "Espera de combate v02",
+    "commit": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+    "caminho": "art/candidates/spellsword-v02/Arena_Combat_spellsword_idle_v02.png",
+    "dimensoes": "192×160",
+    "sha256": "16194359ba0328d8fe3bff298f2e5e2f9486b7730489446a484bffbb06d452ef",
+    "estado": "candidata",
+    "alcance": "versão CHN; aguarda avaliação visual",
+    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/SPELLSWORD_HAMMERFELL39_AMOSTRA.md"
+   },
+   {
+    "classe": "Spellsword",
+    "asset": "Pose de mapa ao sul v02",
+    "commit": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+    "caminho": "art/candidates/spellsword-v02/$Arena_spellsword_south_v02.png",
+    "dimensoes": "64×80",
+    "sha256": "b1fc8007496f71484a85af22c2d1db0627494730c91f99cf9dad9f5c6d15dcb1",
+    "estado": "candidata",
+    "alcance": "versão CHN; aguarda avaliação visual",
+    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/SPELLSWORD_HAMMERFELL39_AMOSTRA.md"
+   },
+   {
+    "classe": "Spellsword",
+    "asset": "Amostra v01, combate e mapa",
+    "commit": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+    "caminho": "art/candidates/spellsword-v01/Arena_Combat_spellsword_idle_v01.png",
+    "dimensoes": "192×160 e 64×80",
+    "estado": "reprovada em 21/12/2026",
+    "alcance": "histórico; não usar como referência",
+    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/SPELLSWORD_HAMMERFELL39_AMOSTRA.md"
+   }
+  ],
+  "aprovacaoMage": {
+   "fonte": "Decisão explícita do responsável no pedido desta consolidação, 23/12/2026",
+   "alcance": "conjunto visual masculino, incluindo a queda",
+   "naoCobre": "aprovação funcional, variante feminina, ataque com adaga e corpo para o mapa",
+   "nota": "O documento em aa07867 ainda descreve a queda como candidata, por ser anterior à decisão"
+  },
+  "integracaoFuncional": {
+   "estado": "iniciada, não concluída",
+   "branch": "feature/integracao-hammerfell39-mage",
+   "commit": "1519640",
+   "publicada": false,
+   "observacao": "Branch local do Codex consultada em 23/12/2026. O único commit próprio reúne os assets; não havia cadastro nem mudança de runtime"
+  }
+ },
+ "duvidas": [
+  "Observar no DOS a camada de arma, a falta do escudo, a conjuração, as defesas e o dano mágico",
+  "Uso de MAGSPL por um caminho não localizado",
+  "Gênero, raça, arma, escudo e família de cada indivíduo do piloto",
+  "Aparência completa de LTR, sobretudo a feminina, ainda não decodificada",
+  "Como o projeto tratará couro e malha entre os cinco Spellswords"
+ ]
+}
