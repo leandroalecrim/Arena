@@ -1,0 +1,500 @@
+{
+ "date": "2026-12-22",
+ "base": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
+ "method": "Leitura estática do ACD.EXE descompactado e leitura do GLOBAL.BSA. \"at\" = posição no arquivo descompactado; segmento de dados em 0x3BA00. No arquivo BSA, \"offset\" = posição em GLOBAL.BSA. Nenhuma execução do jogo.",
+ "paths": {
+  "ACD.EXE descompactado": "D:/RPG Maker MV/Projects/Arena/tmp/warrior/exe-unpacked.bin",
+  "instalação (somente leitura)": "D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/ARENA"
+ },
+ "files": {
+  "ACD.EXE descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "GLOBAL.BSA": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+  "PAL.COL": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a"
+ },
+ "pilot": {
+  "file": "data/ArenaHammerfellDungeon39.json",
+  "sampleIndexField": [
+   1,
+   3,
+   4,
+   5,
+   6
+  ],
+  "tableRow": 2,
+  "original": {
+   "count": 1,
+   "id": 25,
+   "level": 2
+  },
+  "weaponRecorded": false,
+  "canonical": false
+ },
+ "executable": [
+  {
+   "at": "0x36385",
+   "kind": "dado",
+   "certainty": "comprovado por arquivo",
+   "reading": "Ponteiros de armas permitidas, 18 classes, 16 bits. Classe 1 (Spellsword) = 0; Mage = 3C49",
+   "hex": "493c0000000000004c3c513c573c5f3c0000643c6a3c0000000000000000000000000000"
+  },
+  {
+   "at": "0x3dc04",
+   "kind": "dado",
+   "certainty": "comprovado por arquivo",
+   "reading": "Nomes das 18 armas, ids 0 a 17: Staff, Dagger, Shortsword, Broadsword, Saber, Longsword, Claymore, Tanto, Wakizashi, Katana, Dai-Katana, Mace, Flail, War Hammer, War Axe, Battle Axe, Short Bow, Long Bow",
+   "hex": "5374616666004461676765720053686f727473776f72640042726f616473776f7264005361626572004c6f6e6773776f726400436c61796d6f72650054616e746f0057616b697a61736869004b6174616e61004461692d4b6174616e61004d61636500466c61696c005761722048616d6d6572005761722041786500426174746c65204178650053686f727420426f77004c6f6e6720426f7700"
+  },
+  {
+   "at": "0x3dc9e",
+   "kind": "dado",
+   "certainty": "comprovado por arquivo",
+   "reading": "Mãos por arma: 2 nos ids 0, 6, 10 e 12 a 17; 1 nos demais",
+   "hex": "020101010101020101010201020202020202"
+  },
+  {
+   "at": "0x3dce6",
+   "kind": "dado",
+   "certainty": "comprovado por arquivo",
+   "reading": "Qualidade por arma; máximo 10, abaixo do limite 0x14 usado no sorteio",
+   "hex": "010102030405060708090a03040504060306"
+  },
+  {
+   "at": "0x42397",
+   "kind": "dado",
+   "certainty": "comprovado por arquivo",
+   "reading": "Tipos aceitos como camada, na ordem dos nomes: 1, 5, 2",
+   "hex": "010502"
+  },
+  {
+   "at": "0x42411",
+   "kind": "dado",
+   "certainty": "comprovado por arquivo",
+   "reading": "Nomes de camada: 0@sword, 0@axe, 0@mace, 0@psword, 0@paxe, 0@pmace",
+   "hex": "304073776f72642e6366610030406178652e6366610030406d6163652e6366610030407073776f72642e636661003040706178652e636661003040706d6163652e63666100"
+  },
+  {
+   "at": "0x2532e",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Todo humano vai ao sorteio de arma; id 0 é sorteado de novo se a classe não é 0; depois segue para o escudo",
+   "hex": "5be8180083fb00750c3d000074078bd883ef13ebece85f00075e1fcb"
+  },
+  {
+   "at": "0x2534a",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Sorteio: classe = byte & 0x1F; classe 13 fixa 0x11; ponteiro 0 leva a sorteio(15) + 2; ponteiro diferente de 0 usa a lista. rand % 100 <= 2 vai para o ramo mágico; os demais, para o comum. A peça é equipada em ambos",
+   "hex": "83e31f5357b8a03b8ed88ec0b8110083fb0d7420b876328ee803db658bb7253c23f6750db80f009aa3559411050200eb03e85600a394129a6e5594113d02008b1e941277079a22e99411eb059ab2e894115fe87400588b1e9412c3"
+  },
+  {
+   "at": "0x16eb2",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "rand % 100",
+   "hex": "52519aa46e000033d2b96400f7f18bc2595ac3"
+  },
+  {
+   "at": "0x6eee",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Sorteio no intervalo: AX + rand % (BX - AX). Com AX = 0 e BX = 15, resultado de 0 a 14",
+   "hex": "51528bc8e8b3ff2bd933d2f7f38bc203c15a59c3"
+  },
+  {
+   "at": "0x201f2",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Ramo comum: com id informado e limite 0x14, mantém o id em DS:13F8",
+   "hex": "881eb086a2cc13e8bf00e8b10033c033db803eb086ff750cbb12009aea6e00008bd8eb0a0fb61eb086c606cc131453c606f51301bfe62203fba0cc13263a057215881ef81366260fb687d42266a3fa1366a39113eb05465b43ebb25bbeda1366a1fa1366a39113c606ef1301e81007cb"
+  },
+  {
+   "at": "0x20262",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Ramo mágico: limite 0x14 e marca DS:13F0 = 1",
+   "hex": "a2cc13e85300c606f0130183fbff7405c606cc1314e8c802beda1366a1fa1366a39113e8e906c606f01300cb"
+  },
+  {
+   "at": "0x20542",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Ramo mágico: com id informado, grava o próprio id em DS:13F8",
+   "hex": "ff369412c70694120000e861fdbef313c6440201f606f013ff740983fbff74048bc3eb0fc606d0120a33c0bb12009aea6e0000"
+  },
+  {
+   "at": "0x205c8",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Ramo mágico: DS:13F0 = 1 encerra sem novo sorteio de arma",
+   "hex": "803ef013017451"
+  },
+  {
+   "at": "0x20971",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Cria o registro da arma, categoria 1",
+   "hex": "bfda13b9130032c09ac8770000804c0e40b80100c1e00208440ee88c00"
+  },
+  {
+   "at": "0x20a05",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Grava o id da arma no primeiro byte do registro",
+   "hex": "0fb61ef813881c03db268b87b02289"
+  },
+  {
+   "at": "0x25413",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Marca a peça como equipada (0x80) e copia para o inimigo",
+   "hex": "068e064210beda13804c0e80b913009a02770000"
+  },
+  {
+   "at": "0x18e67",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Procura a primeira peça equipada de categoria 1 (arma)",
+   "hex": "640fb60e9d12e31533dbf6440e807408e854ff3d0100740883c613e2edbeffffc3"
+  },
+  {
+   "at": "0x18c5a",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Id em tipo: 0 dá 0; 1 a 10 dão 1; 11 dá 2; 12 dá 3; 13 dá 4; 14 e 15 dão 5; 16 e 17 dão 6",
+   "hex": "68a03b0fa1560ee8ec0183feff750eb80300bb0100e83d00050700eb32837c06ff742c0fb604e853028bd833c083fb00741d4083fb0b721783fb0f770f740883eb0b03c340eb08b80500eb03b8060064a2490d5ec3"
+  },
+  {
+   "at": "0x1a59d",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Criação do humano chama o gerador de equipamento",
+   "hex": "9a1303fa24"
+  },
+  {
+   "at": "0x1a47a",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Depois da criação, chamada ao montador de nomes 0x26C83",
+   "hex": "9a23048626"
+  },
+  {
+   "at": "0x26cca",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Monta, em ordem, caminhada, ataque e camada de arma",
+   "hex": "1e0fa01fbeb669e86f01a138a8e823018b3e40a8c605008b0e38a883f90c7406be116ae88e018b3e40a8c605008b0e3ca8e30749be7a6ae87a011f"
+  },
+  {
+   "at": "0x26da1",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Escolhe a camada pelo tipo. Famílias 1 e 2 usam os índices 0 a 2 sem soma; família 0 soma 3. Tipo sem camada limpa o sinal 0x400",
+   "hex": "1e569a167394115e1f3c077318818c0d040004e83900b9030033db643a879769740a43e2f681a40d04fffbc38bc364833e36a8007504050300c364833e36a8067504050600c364833e36a80377d7c3"
+  },
+  {
+   "at": "0x26df0",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Tipo 3 (mangual) passa a 2; tipo 4 (martelo) passa a 5",
+   "hex": "3c037502b0023c047502b005c3"
+  },
+  {
+   "at": "0x26dfd",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Nome do ataque: arco se o tipo é 6; senão ataque genérico",
+   "hex": "bec369e81000720a803e490d067503bed069e83100c3"
+  },
+  {
+   "at": "0x26e7e",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Nome da camada; gênero feminino troca o primeiro caractere por 1 fora da família 0",
+   "hex": "9a9f5594118b3e40a8579aa09c0000893e40a85f833e36a800740bf70642a8ffff7403c60531c3"
+  },
+  {
+   "at": "0x1c9a",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Desenho: humano (sem 0x1000) entra na rotina de camadas",
+   "hex": "8e2e42108b7c1265f7850d0400100f84e7fe"
+  },
+  {
+   "at": "0x1b93",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Desenho: quadro menor que 6 sai antes de qualquer camada",
+   "hex": "807c0d060f8c1101"
+  },
+  {
+   "at": "0x1bd1",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Desenho: só há camada de arma com o sinal 0x400",
+   "hex": "8b7c1265f7850d0400047458"
+  },
+  {
+   "at": "0x1ce5",
+   "kind": "código, leitura estática",
+   "certainty": "interpretação estática sólida",
+   "reading": "Quadro usado = quadro - 6, para o corpo e para a arma",
+   "hex": "8a440d2c068845f1c3"
+  }
+ ],
+ "weaponToLayer": {
+  "certainty": "interpretação estática sólida",
+  "scope": "Spellsword, famílias LTR e CHN",
+  "rows": [
+   {
+    "ids": "2-10",
+    "type": 1,
+    "attack": "ATT",
+    "layer": "SWORD"
+   },
+   {
+    "ids": "11-12",
+    "type": "2, 3",
+    "attack": "ATT",
+    "layer": "MACE"
+   },
+   {
+    "ids": "13-15",
+    "type": "4, 5",
+    "attack": "ATT",
+    "layer": "AXE"
+   },
+   {
+    "ids": "16",
+    "type": 6,
+    "attack": "BOW",
+    "layer": null
+   }
+  ]
+ },
+ "archive": {
+  "01SWORD.CFA": {
+   "offset": "0x2e66f",
+   "bytes": 754,
+   "sha256": "c39b4d38be01b7aa4edb9a0930626b1555f763fb14a4afdc98627c452219b129",
+   "size": [
+    72,
+    61
+   ],
+   "frames": 3
+  },
+  "11SWORD.CFA": {
+   "offset": "0xb207e",
+   "bytes": 761,
+   "sha256": "34ac2a95d6ed4a52f032d61488ac0809d29d005cbc2bf0e0f44671cac4fb08ec",
+   "size": [
+    44,
+    78
+   ],
+   "frames": 3
+  },
+  "01AXE.CFA": {
+   "offset": "0x2",
+   "bytes": 737,
+   "sha256": "50f9253a617238dbe01f381d17bdcf72a5e110fc993fa5631116b0609eab6adb",
+   "size": [
+    89,
+    58
+   ],
+   "frames": 3
+  },
+  "11AXE.CFA": {
+   "offset": "0x8e71b",
+   "bytes": 762,
+   "sha256": "df74a1d5d1411da5a80a3ace62105bddb43bbb1832edbd363cc028e8b810dc80",
+   "size": [
+    34,
+    70
+   ],
+   "frames": 3
+  },
+  "01MACE.CFA": {
+   "offset": "0x119cd",
+   "bytes": 714,
+   "sha256": "bd02f84e38014d40722f4ba699fb8aa9903accca5c7730c7a09c9ebcdeda9266",
+   "size": [
+    86,
+    57
+   ],
+   "frames": 3
+  },
+  "11MACE.CFA": {
+   "offset": "0xa056e",
+   "bytes": 593,
+   "sha256": "9b440f4b3abc2105c1735cca0686af586d7143a1aa3e9c2bdf5062108ed9d932",
+   "size": [
+    33,
+    57
+   ],
+   "frames": 3
+  },
+  "01LTRATT.CFA": {
+   "offset": "0xb371",
+   "bytes": 6199,
+   "sha256": "45870f126f8b80ca0b382b54fe3c65f28996ae6754bcc92125116bf4c81b13f2",
+   "size": [
+    60,
+    103
+   ],
+   "frames": 3
+  },
+  "11LTRATT.CFA": {
+   "offset": "0x9ad55",
+   "bytes": 5016,
+   "sha256": "5c730d741fbdc9f547fc5dcbfc2a6b51556ee9990f9229cdfad765371041fb5a",
+   "size": [
+    57,
+    105
+   ],
+   "frames": 3
+  },
+  "01CHNATT.CFA": {
+   "offset": "0x4f95",
+   "bytes": 6052,
+   "sha256": "07238bb87b3560cc68fefbd13ebe3a4d3f72740a57b8d4bf65f62127cb29a349",
+   "size": [
+    60,
+    103
+   ],
+   "frames": 3
+  },
+  "11CHNATT.CFA": {
+   "offset": "0x940ce",
+   "bytes": 6811,
+   "sha256": "099d92eb01eaf3637bc520d161f774fe2f269337a05b0770e64cf36e9e91c650",
+   "size": [
+    56,
+    106
+   ],
+   "frames": 3
+  },
+  "01LTRBOW.CFA": {
+   "offset": "0xcba8",
+   "bytes": 7036,
+   "sha256": "86994b08f6894038130808b64b3c26b12ce1e24a0fcb1156ce89413c78045dda",
+   "size": [
+    58,
+    120
+   ],
+   "frames": 3
+  },
+  "11LTRBOW.CFA": {
+   "offset": "0x9c0ed",
+   "bytes": 5955,
+   "sha256": "396105ceca4b5595389ba1300161a955bd668fb265ad1d48223648cd9a43b61b",
+   "size": [
+    51,
+    127
+   ],
+   "frames": 3
+  },
+  "01CHNBOW.CFA": {
+   "offset": "0x6739",
+   "bytes": 6931,
+   "sha256": "4d33ad4f7be7e18625d6e6c9aad353ea3a1afe2dfd46bba196d251e703ea7840",
+   "size": [
+    58,
+    120
+   ],
+   "frames": 3
+  },
+  "11CHNBOW.CFA": {
+   "offset": "0x95b69",
+   "bytes": 6735,
+   "sha256": "7bc04a45902d7ec72daaa0232c1ab9aca535216f09ee1fe417c0664206866d92",
+   "size": [
+    51,
+    128
+   ],
+   "frames": 3
+  },
+  "01LTRWLK.CFA": {
+   "offset": "0xe724",
+   "bytes": 12969,
+   "sha256": "d7014534959a10179177158189ddeb6f5e422f414704f25cb03baa242fa699d7",
+   "size": [
+    40,
+    104
+   ],
+   "frames": 6
+  },
+  "11LTRWLK.CFA": {
+   "offset": "0x9d830",
+   "bytes": 11582,
+   "sha256": "f48d70abb6f2dd58f94e5c9b7ea4f960ee6439e9200b17634b6d6fabd45b4a53",
+   "size": [
+    42,
+    105
+   ],
+   "frames": 6
+  },
+  "01CHNWLK.CFA": {
+   "offset": "0x824c",
+   "bytes": 12581,
+   "sha256": "7ce06ef7473e6364ab3e5916fbebbc668a93c887fc7c30f1c712c8d0d00311e6",
+   "size": [
+    40,
+    102
+   ],
+   "frames": 6
+  },
+  "11CHNWLK.CFA": {
+   "offset": "0x975b8",
+   "bytes": 14237,
+   "sha256": "9240ecf06771da0891fc4b4a835cf26604e14ccdb7522159ed17fbd4640fa924",
+   "size": [
+    44,
+    105
+   ],
+   "frames": 6
+  }
+ },
+ "openTESArena": {
+  "commit": "db340fcd27dd3725d924606015a5923f7391a94b",
+  "blobs": {
+   "OpenTESArena/src/Entities/ArenaEntityUtils.cpp": "3dd6bbbc026ef4983921f3f43abd036066c4051d",
+   "OpenTESArena/src/Entities/ArenaAnimUtils.cpp": "0d4b6995a07d5000639edb78f44b903ebb683988",
+   "OpenTESArena/src/Entities/EntityChunkManager.cpp": "b281894ebfadbf4649544e99d224e8a1cdbb83f7",
+   "data/exe/acdExeStrings.txt": "7721b4b9905d3724788939bf922136c065b617d1"
+  },
+  "kind": "reimplementação; não prova o original"
+ },
+ "wiki": [
+  "doc/wiki/Arena_Classes - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf: Spellsword, armas \"All\"",
+  "doc/wiki/Arena_Monsters - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf, p.26: \"random weapon\""
+ ],
+ "conclusions": [
+  {
+   "claim": "O Spellsword não tem lista restrita de armas",
+   "certainty": "comprovado por arquivo"
+  },
+  {
+   "claim": "O encontro sorteia ids 2 a 16 e equipa a arma",
+   "certainty": "interpretação estática sólida"
+  },
+  {
+   "claim": "Ids 2 a 10 usam a camada SWORD em LTR e CHN",
+   "certainty": "interpretação estática sólida"
+  },
+  {
+   "claim": "A camada só é desenhada nos quadros de ataque",
+   "certainty": "interpretação estática sólida"
+  },
+  {
+   "claim": "Espada reta é representação compatível",
+   "certainty": "interpretação estática sólida"
+  },
+  {
+   "claim": "Arma específica de cada encontro do piloto",
+   "certainty": "desconhecida"
+  },
+  {
+   "claim": "Espada empunhada em espera ou no mapa",
+   "certainty": "adaptação do projeto"
+  }
+ ]
+}

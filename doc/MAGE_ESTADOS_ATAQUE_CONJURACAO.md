@@ -1,5 +1,7 @@
 # Mage — estados de ataque e conjuração
 
+**Consolidação documental vigente:** [sete pesquisas, catálogo e inventário](referencias/CONSOLIDACAO_PESQUISAS_MAGE.md) atualizam as dúvidas históricas sobre arma/escudo, repertório, recuperação, defesas, dano mágico e save. Resultados estáticos registrados pelo autor, sem observação de gameplay no original; não são regras do piloto. Mage tecnicamente integrado em `main f33588f`/`develop 000bb24`, somente debug/RAM; teste manual e balanceamento pendentes. Corpos/loot e reset permanecem no backlog futuro.
+
 22/12/2026. Branch `feature/opcional-hammerfell39-mage-estados`, base `5664fde03cf5bf9334fd175becf820e4d3b22363` (origin/develop). Complementa a [pesquisa do Mage](MAGE_HAMMERFELL39_PESQUISA.md), consultada originalmente em `5d7a847` e consolidada com este documento na integração. O histórico autoral permanece nesse commit. Entrega somente documental.
 
 Nesta revisão foram conferidas consistência e proveniência dos registros do autor; não se repetiu a leitura do executável nem se observou gameplay. Os endereços referem-se ao ACD.EXE descompactado de hash `8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca`, conforme o anexo. O [backlog único de adaptações](HUMANOS_DANO_DERROTA_ORIGINAL.md#backlog-futuro-das-adaptações--sem-marco-atribuído) reúne as decisões confirmadas sem convertê-las em comportamento ativo.

@@ -1,0 +1,321 @@
+{
+ "date": "2026-12-23",
+ "method": "Leitura estática do ACD.EXE descompactado. Endereço = posição no arquivo; dados em 0x3BA00. Busca pelas gravações com deslocamento +66 (pontos atuais) e pelos acessos diretos a 0x20A (pontos do jogador). Acessos por ponteiro calculado podem escapar à busca. Nenhuma execução do jogo.",
+ "files": {
+  "ACD.EXE descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "SPELLSG.65": "25f50131451eb406ef7222a1839da9e1ba3326db17370a1ea2cfabd7052db364"
+ },
+ "secondary": {
+  "OpenTESArena": {
+   "commit": "db340fcd27dd3725d924606015a5923f7391a94b",
+   "ArenaTypes.h": "b6fc3a8fda679468f0c7fd34ca9067ed876487c8d2da7dbf6a8c8f475751e9dc",
+   "EntityChunkManager.cpp": "08625210a075bfcc5cd8f538c3e8a3c1881c62db2df152e25c99baef065fd5a7"
+  },
+  "wiki local": [
+   "Arena_Combat",
+   "Arena_Monsters",
+   "Arena_Classes"
+  ]
+ },
+ "previousResearch": {
+  "branch": "feature/opcional-hammerfell39-mage-magias",
+  "commit": "b64ea7c"
+ },
+ "currentPointWrites": [
+  {
+   "at": "0x1f2e",
+   "reading": "desconta o custo do lançamento",
+   "effectOnHuman": "diminui; humano"
+  },
+  {
+   "at": "0x12d64",
+   "reading": "criação ou ajuste do jogador",
+   "effectOnHuman": "não se aplica"
+  },
+  {
+   "at": "0x150f4",
+   "reading": "cálculo na criação",
+   "effectOnHuman": "define o valor inicial"
+  },
+  {
+   "at": "0x1a62a",
+   "reading": "correção da classe 0x23",
+   "effectOnHuman": "não se aplica ao Mage"
+  },
+  {
+   "at": "0x2d0d4",
+   "reading": "efeito Damage, Spell Points",
+   "effectOnHuman": "diminui o alvo"
+  },
+  {
+   "at": "0x2d350",
+   "reading": "efeito Heal, Spell Points",
+   "effectOnHuman": "aumenta o alvo, até o máximo"
+  },
+  {
+   "at": "0x2d43b",
+   "reading": "efeito Transfer, Spell Points",
+   "effectOnHuman": "diminui o alvo; o ganho vai para o jogador"
+  },
+  {
+   "at": "0x2d841",
+   "reading": "absorção da classe 0x23",
+   "effectOnHuman": "não se aplica ao Mage"
+  },
+  {
+   "at": "0x2d8ae",
+   "reading": "efeito Spell Absorption ativo",
+   "effectOnHuman": "aumenta quem estiver com o efeito"
+  },
+  {
+   "at": "0x2ef73",
+   "reading": "efeito com duração",
+   "effectOnHuman": "aplica variação periódica; único preenchimento localizado é negativo (0x2CF7F)"
+  }
+ ],
+ "standardSpellsThatCouldRaisePoints": {
+  "rule": "Heal/Spell Points (12/2), Transfer/Spell Points (13/12) ou Spell Absorption (22) entre os 128 registros",
+  "found": [
+   {
+    "id": 51,
+    "name": "Staff of Magnus",
+    "slot": 1,
+    "effect": 22,
+    "sub": 0,
+    "targetType": 0
+   },
+   {
+    "id": 58,
+    "name": "Necromancer's Amulet",
+    "slot": 0,
+    "effect": 22,
+    "sub": 0,
+    "targetType": 0
+   }
+  ]
+ },
+ "executable": [
+  {
+   "at": "0x1f2e",
+   "kind": "código, leitura estática",
+   "reading": "Lançamento: desconta o custo de [+66]",
+   "hex": "64294f66"
+  },
+  {
+   "at": "0x1fa9",
+   "kind": "código, leitura estática",
+   "reading": "Mínimo de pontos para conjurar: 200/(nível+1)",
+   "hex": "b8c800640fb64f064133d2f7f1643947667231"
+  },
+  {
+   "at": "0x150df",
+   "kind": "código, leitura estática",
+   "reading": "Criação: grava pontos atuais e máximos",
+   "hex": "569ac90386265e560fb6442a900ee88023e820005e894466895c68"
+  },
+  {
+   "at": "0x14e6f",
+   "kind": "código, leitura estática",
+   "reading": "Criação: zera o registro e copia oito bytes",
+   "hex": "b91e0433c006579ac87700005f075657b90200f366a5"
+  },
+  {
+   "at": "0x14f7d",
+   "kind": "código, leitura estática",
+   "reading": "Recálculo de atributos: altera só o máximo [+68]",
+   "hex": "0fb6442a900ee8ea24e88a01895c68895c3d"
+  },
+  {
+   "at": "0x1644",
+   "kind": "código, leitura estática",
+   "reading": "Atualizações periódicas chamadas em sequência, inclusive efeitos com duração",
+   "hex": "9a810ccf299a6409dd2c9a6802bd2e9a040086269a6abc9411"
+  },
+  {
+   "at": "0x2ee38",
+   "kind": "código, leitura estática",
+   "reading": "Percorre os 16 efeitos com duração",
+   "hex": "0fa01eb91000b8a03b8ed88ee0be6006511e56e80c005e1f5983c63ce2f21f0fa1cb"
+  },
+  {
+   "at": "0x2ef52",
+   "kind": "código, leitura estática",
+   "reading": "Efeito com duração: soma variação aos pontos atuais, se houver",
+   "hex": "57660fbf45108b7c28268b556823c07414790233d266260fb75d666603d8e8080126895d66"
+  },
+  {
+   "at": "0x2cf6b",
+   "kind": "código, leitura estática",
+   "reading": "Cria efeito com duração sobre pontos; quantidade negativa",
+   "hex": "0fa052e8360a5e1f50b800029a0201bd2e587203894410c3"
+  },
+  {
+   "at": "0x2d9a7",
+   "kind": "código, leitura estática",
+   "reading": "Quantidade com sinal invertido usada pelo efeito acima",
+   "hex": "e8ccff50e8d6ff5b03c3f7d8658b4c1ebb0100bdfdffc3"
+  },
+  {
+   "at": "0x2d573",
+   "kind": "código, leitura estática",
+   "reading": "Efeito Regenerate: preenche variação de vida [+E], não de pontos",
+   "hex": "1e55520fa0b8a03b8ed8658b4418f72692128bc8658b04658b5c061f5e50ba0100b88000bdfdff9a0201bd2e58720389440e"
+  },
+  {
+   "at": "0x2d0cc",
+   "kind": "código, leitura estática",
+   "reading": "Damage, Spell Points: reduz o alvo, mínimo zero",
+   "hex": "0fa052e8c8085e1f0144667905c744660000c3"
+  },
+  {
+   "at": "0x2d341",
+   "kind": "código, leitura estática",
+   "reading": "Heal, Spell Points: soma ao alvo até o máximo",
+   "hex": "0fa052e82f0650e839065b03c35e1f0144668b44683944667603894466c3"
+  },
+  {
+   "at": "0x2d428",
+   "kind": "código, leitura estática",
+   "reading": "Transfer, Spell Points: aplica ao alvo com sinal negativo e depois ao jogador",
+   "hex": "f7840d040010752ff74466ffff7428b1021e50014466837c66007d07c744660000eb0b8b44683944667e0389446858e87c0075de1ff8c3"
+  },
+  {
+   "at": "0x2d808",
+   "kind": "código, leitura estática",
+   "reading": "Absorção própria da classe 0x23",
+   "hex": "6467807a0523754c64670fb65a2a64670fb64a2b03d9d1eb80fbc07202b3c09aa46e00003ac3732c658b443264670fb64a06415233d2f7f15a646701426664678b426864673942660f86be006467894266e9b600"
+  },
+  {
+   "at": "0x2d88e",
+   "kind": "código, leitura estática",
+   "reading": "Absorção por efeito ativo 0x400",
+   "hex": "6467f7821a0400000004742cbb2800e87600732452658b443233d2f73692125a646701426664678b4268646739426676536467894266eb4c"
+  },
+  {
+   "at": "0x2d5f2",
+   "kind": "código, leitura estática",
+   "reading": "O efeito Spell Absorption liga o sinal 0x400",
+   "hex": "6467818a1a0400000004"
+  },
+  {
+   "at": "0x2917c",
+   "kind": "código, leitura estática",
+   "reading": "Início da recuperação por hora do descanso",
+   "hex": "50e8fe00c70688a80000803ea901247506c70688a814008f0686a8"
+  },
+  {
+   "at": "0x2924a",
+   "kind": "código, leitura estática",
+   "reading": "Descanso: soma pontos em 0x20A, endereço fixo do jogador",
+   "hex": "f606a90120742c803ea901237425a10a023b060c02731ca10c028b1e86a8f7e3c1e80303060a023b060c027603a10c02a30a02cb"
+  },
+  {
+   "at": "0x25625",
+   "kind": "código, leitura estática",
+   "reading": "Acampar: recusa se houver inimigo ativo",
+   "hex": "f706fb0fffff7545"
+  },
+  {
+   "at": "0x25672",
+   "kind": "código, leitura estática",
+   "reading": "Mensagem da recusa",
+   "hex": "a12610e89affbed25ceb09"
+  },
+  {
+   "at": "0x416d2",
+   "kind": "dado",
+   "reading": "Texto: You can't camp. Enemies are nearby!!!",
+   "hex": "596f752063616e27742063616d702e20456e656d69657320617265206e656172627921212100"
+  },
+  {
+   "at": "0x15ba8",
+   "kind": "código, leitura estática",
+   "reading": "Uma das opções de acampar: limpa os inimigos",
+   "hex": "e84e00"
+  },
+  {
+   "at": "0x15bd1",
+   "kind": "código, leitura estática",
+   "reading": "Outra opção de acampar: limpa os inimigos",
+   "hex": "e82500"
+  },
+  {
+   "at": "0x15bf9",
+   "kind": "código, leitura estática",
+   "reading": "Libera todas as posições de inimigo",
+   "hex": "c706f90f0000c706fb0f0000b91700beb30a81fe570c720ef7440f0040750c519a9e26000059814c0f004083c61ce2e2c3"
+  },
+  {
+   "at": "0x18d4",
+   "kind": "código, leitura estática",
+   "reading": "Laço principal: verifica distância e libera a posição de inimigo afastado",
+   "hex": "f7440f00400f853c01bbf70f81fe570c7203bbf90fff07515657c705ffffe84704e81b0a725a0fb60636c903068ec338440c7510c6440cc0814c0f00400ee8890de9cc00814c0f0040f7440f04007520f70698c300800f84b600f7069ac3000274099a58007b210f82a500e81207eb1081fe570c0f82980056e87e0c5ee99000"
+  },
+  {
+   "at": "0x2313",
+   "kind": "código, leitura estática",
+   "reading": "Limite de distância: 0x320 para inimigos",
+   "hex": "a1d0c38b1ed4c38b0c8b54042bc12bda900ee81aef81fe570c72043d2003c33d000cc3"
+  },
+  {
+   "at": "0x122a",
+   "kind": "código, leitura estática",
+   "reading": "Medida de distância: maior eixo + 1/4 do menor",
+   "hex": "529933c22bc25a23db7902f7db3bc3720193c1e80203c3c3"
+  },
+  {
+   "at": "0x25ce",
+   "kind": "código, leitura estática",
+   "reading": "Inimigo afastado: com o sinal 0x1000, deixa marcador no mapa; sem ele, não deixa",
+   "hex": "f706c80500107456807c0cc57450e8ceff56a0e2058b5c04c1eb07c1e3088b0cc1e90702c95157b90800bf22063b35740983c706e2f75f59eb13c705ffff8b7d02d0e9888d66c788bd67c75f598ad98e2606d8b482e84f0072036489075e0ee86e00c3"
+  },
+  {
+   "at": "0x269e",
+   "kind": "código, leitura estática",
+   "reading": "Encerra os efeitos do inimigo liberado",
+   "hex": "561e518b74128e1e42109a8400bd2e591f5ecb"
+  },
+  {
+   "at": "0x1a204",
+   "kind": "código, leitura estática",
+   "reading": "Encontro aleatório: desliga o sinal 0x1000",
+   "hex": "8126c805ffefc7069412010083fb0c7703"
+  },
+  {
+   "at": "0x1a164",
+   "kind": "código, leitura estática",
+   "reading": "Outro caminho de encontro: desliga o sinal 0x1000",
+   "hex": "8126c805ffef"
+  },
+  {
+   "at": "0x25f97",
+   "kind": "código, leitura estática",
+   "reading": "Inimigo vindo de marcador: liga o sinal 0x1000",
+   "hex": "810ec8050010"
+  },
+  {
+   "at": "0x1a56d",
+   "kind": "código, leitura estática",
+   "reading": "Criação do humano: novo registro e novos sorteios",
+   "hex": "2d18008bd80fb687502a5be88aa9e86700"
+  },
+  {
+   "at": "0x44e2",
+   "kind": "código, leitura estática",
+   "reading": "Rotina de cenário: libera as oito posições de inimigo",
+   "hex": "be570cb90800f7440f0040750a900ee8aae1814c0f004083c61ce2ea"
+  },
+  {
+   "at": "0x26158",
+   "kind": "código, leitura estática",
+   "reading": "Salvar: grava 0x20F0 bytes, os oito registros completos",
+   "hex": "1eb9f0208e1e421033f69adc6d00001f"
+  },
+  {
+   "at": "0x2635e",
+   "kind": "código, leitura estática",
+   "reading": "Carregar: lê os mesmos 0x20F0 bytes",
+   "hex": "1eb9f0208e1e421033f69aec6b00001f"
+  }
+ ]
+}
