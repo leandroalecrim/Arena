@@ -1,0 +1,985 @@
+{
+ "date": "2026-12-23",
+ "method": "Leitura estática do ACD.EXE descompactado e leitura direta do SPELLSG.65. Endereço = posição no arquivo descompactado; dados em 0x3BA00. Nenhuma execução do jogo.",
+ "files": {
+  "ACD.EXE descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "SPELLSG.65": "25f50131451eb406ef7222a1839da9e1ba3326db17370a1ea2cfabd7052db364",
+  "SPELLS.LST": "25f50131451eb406ef7222a1839da9e1ba3326db17370a1ea2cfabd7052db364",
+  "SPELLMKR.TXT": "c4b3372a1ef20e394b2a9c4588337fd0d86832117f3b4b55822025188177f648"
+ },
+ "secondary": {
+  "OpenTESArena": {
+   "commit": "db340fcd27dd3725d924606015a5923f7391a94b",
+   "ArenaTypes.h": "b6fc3a8fda679468f0c7fd34ca9067ed876487c8d2da7dbf6a8c8f475751e9dc",
+   "ArenaTypes.cpp": "aef7357dd6670845f57f27ca4b782e88b6df7fcb4a32ed7defd78b3d62d061d8"
+  },
+  "wiki local": [
+   "Arena_The Known Spellbook",
+   "Arena_Classes",
+   "Arena_Monsters"
+  ]
+ },
+ "executable": [
+  {
+   "at": "0x36cca",
+   "kind": "dado",
+   "reading": "Tabela de encontros, linha 4: quantidade 1, id 24, nível 2",
+   "hex": "011802"
+  },
+  {
+   "at": "0x3e450",
+   "kind": "dado",
+   "reading": "Byte da classe Mage: 0x20",
+   "hex": "20"
+  },
+  {
+   "at": "0x388b0",
+   "kind": "dado",
+   "reading": "Multiplicador de pontos de magia do Mage: 2",
+   "hex": "02"
+  },
+  {
+   "at": "0x361c3",
+   "kind": "dado",
+   "reading": "Atributos-base por raça e gênero, oito bytes cada; inteligência é o segundo",
+   "hex": "4d808066664d66664d808066664d6666664d4d66808066664d4d4d8080806666804d4d4d66806666664d66666666668080804d808066666666804d66666666664d808066664d66664d806666664d806666666680804d664d666666666666666666664d80664d668066664d66804d668066666680804d664d6666666666666666"
+  },
+  {
+   "at": "0x41c59",
+   "kind": "dado",
+   "reading": "Lista dos 16 identificadores usados por conjuradores humanos",
+   "hex": "06070a0c101314161a1b2024282a2b2c"
+  },
+  {
+   "at": "0x40cc1",
+   "kind": "dado",
+   "reading": "Nomes dos 25 tipos de efeito, na ordem dos números",
+   "hex": "436175736500436f6e74696e756f75732044616d6167650043726561746500437572650044616d6167650044657369676e617465206173204e6f6e2d5461726765740044657374726f7900446973696e746567726174650044697370656c00447261696e2041747472696275746500456c656d656e74616c20526573697374616e636500466f727469667920417474726962757465004865616c005472616e7366657200496d707269736f6e00496e7669736962696c697479004c65766974617465004c69676874004c6f636b004f70656e00526567656e65726174650053696c656e6365005370656c6c204162736f727074696f6e005370656c6c205265666c656374696f6e005370656c6c20526573697374616e6365"
+  },
+  {
+   "at": "0x40f20",
+   "kind": "dado",
+   "reading": "Nomes dos subtipos do efeito Cause",
+   "hex": "4469736561736500506f69736f6e00506172616c797a6174696f6e00437572736500"
+  },
+  {
+   "at": "0x40f61",
+   "kind": "dado",
+   "reading": "Nomes dos subtipos do efeito Damage",
+   "hex": "4865616c74680046617469677565005370656c6c20506f696e747300"
+  },
+  {
+   "at": "0x40f90",
+   "kind": "dado",
+   "reading": "Primeiro subtipo do efeito Create: Shield",
+   "hex": "536869656c6400"
+  },
+  {
+   "at": "0x1a4ee",
+   "kind": "código, leitura estática",
+   "reading": "Encontro: lê id e nível da linha da tabela",
+   "hex": "260fb64401518326c805f73d1800720f3d2a00740a260fb65c02830ec80508e80800580783"
+  },
+  {
+   "at": "0x1a56d",
+   "kind": "código, leitura estática",
+   "reading": "Criação do humano: classe = id - 24; nível sem ajuste",
+   "hex": "2d18008bd80fb687502a5be88aa9e86700"
+  },
+  {
+   "at": "0x151f9",
+   "kind": "código, leitura estática",
+   "reading": "Nível diferente de zero gravado como veio em [+6]",
+   "hex": "23db740f26885d063dffff740d26884505eb0e"
+  },
+  {
+   "at": "0x14e6f",
+   "kind": "código, leitura estática",
+   "reading": "Zera o registro do inimigo e copia só os oito primeiros bytes do modelo",
+   "hex": "b91e0433c006579ac87700005f075657b90200f366a5"
+  },
+  {
+   "at": "0x15238",
+   "kind": "código, leitura estática",
+   "reading": "Sorteia a inteligência a partir da raça",
+   "hex": "268a4504268a5d07e8700026884508"
+  },
+  {
+   "at": "0x152b3",
+   "kind": "código, leitura estática",
+   "reading": "Inteligência: base da raça mais sorteio limitado a 20",
+   "hex": "0fa051b976328ee1be633ac1e00403f022db740383c608b014e8030fe8a22164024401590fa1c3"
+  },
+  {
+   "at": "0x161d2",
+   "kind": "código, leitura estática",
+   "reading": "Sorteio por soma, repetido se passar do limite; resultado de 0 a 20",
+   "hex": "503d08007705e80c0deb06e80d00e826005b3bc376048bc3ebe6c3bb06005033d2f7f323d2740a584b83fb0475f040ebea598bcb9140c35333db5051e8d60c03d85958e2f58bc35bc3"
+  },
+  {
+   "at": "0x150df",
+   "kind": "código, leitura estática",
+   "reading": "Grava os pontos de magia atuais em [+66] e máximos em [+68]",
+   "hex": "569ac90386265e560fb6442a900ee88023e820005e894466895c68"
+  },
+  {
+   "at": "0x15113",
+   "kind": "código, leitura estática",
+   "reading": "Pontos de magia: inteligência pelo multiplicador da classe",
+   "hex": "0fa05650bb76328ee30fb65c0533d2f7c32000742b83fb2374268bd081fbe600741e83e31f6480bf506102741164f6875061ff740750c1e80203d058d1e803d0585e8bda52807c05237507bb0300f7e38bd8580fa1c3"
+  },
+  {
+   "at": "0x1a5e5",
+   "kind": "código, leitura estática",
+   "reading": "Ajuste de atributos com nível + 1; recalcula derivados depois de [+66] já gravado",
+   "hex": "0656260fb6440640bb0a0003c3900ee875ceb9080033db260fb6502903d081faff007603baff002688502943e2e91e061f900ee842a91f5e07c3"
+  },
+  {
+   "at": "0x14f7d",
+   "kind": "código, leitura estática",
+   "reading": "O recálculo altera o máximo [+68], não o atual [+66]",
+   "hex": "0fb6442a900ee8ea24e88a01895c68895c3d"
+  },
+  {
+   "at": "0x1a61f",
+   "kind": "código, leitura estática",
+   "reading": "Correção dos pontos atuais só para a classe 0x23; não atinge o Mage",
+   "hex": "807c052375088b4468d1e8894466c3"
+  },
+  {
+   "at": "0x1ef4",
+   "kind": "código, leitura estática",
+   "reading": "Humano com sinal de conjurador: verifica visada, escolhe a magia e lança; desconta [+66]",
+   "hex": "64f7870d040010754664f6470520743a0fa05356e840045e5b0fa1722d56e88d005e73265051834c0f01e8874f33d2b91600f7f123d25958757364294f66568bfe8bf39a4501cf295ec383640ffec3"
+  },
+  {
+   "at": "0x1fa2",
+   "kind": "código, leitura estática",
+   "reading": "Escolha: exige 200/(nível+1) pontos; sorteia 1 de 16; aceita se custo/(nível+1) couber nos pontos; senão repete",
+   "hex": "64f64705207444b8c800640fb64f064133d2f7f16439476672315333c0bb1000900ee8234f8bd88a8759625b509a7506cf29658b4432640fb64f064133d2f7f1643947668bc85872d1f9c3f8c3"
+  },
+  {
+   "at": "0x6ee9",
+   "kind": "código, leitura estática",
+   "reading": "Sorteio em intervalo: rand % (limite - início)",
+   "hex": "00e80100cb51528bc8e8b3ff2bd933d2f7f38bc203c15a59c3"
+  },
+  {
+   "at": "0x2a365",
+   "kind": "código, leitura estática",
+   "reading": "Localiza o registro: identificador x 85 bytes",
+   "hex": "e80100cbbe000022c07905be802a247fb155f6e103f0b876328ee8c3"
+  },
+  {
+   "at": "0x2a381",
+   "kind": "código, leitura estática",
+   "reading": "Carrega SPELLSG e SPELLS com a extensão da partida",
+   "hex": "0fb6066c1ab10af6f1053030a31e7fa3147f06b876328ec0be0c7fbf00009a4408fd259a28740000be177fbf802a9a4408fd259a2874000007cb"
+  },
+  {
+   "at": "0x29e35",
+   "kind": "código, leitura estática",
+   "reading": "Lançamento: nível do conjurador = nível + 1; alvo 0 aplica em si, os demais criam projétil",
+   "hex": "64f7841a040002757557e87200640fb64c0641894f08e8b70b8977048c6706e8120589378c6f0265807c24007e30834f0a20c74714feff8bf35f8b058b5d048b0ed0c38b16d4c39a26120000ff750a5789450a8bdf0ee844015f8f450acb0fb4770489365c0d8c265e0dc7065a0d01008bf3e887075eb819009ae5270000cb"
+  },
+  {
+   "at": "0x2cddc",
+   "kind": "código, leitura estática",
+   "reading": "Aplica até três efeitos do registro",
+   "hex": "891e9212b9030033db510fa85653650fb6682f650fb6482c650fb6782903db03f3d1eb83ff197d1281ffff00740c03ff0fa052ff95e2835a0fa15b5e0fa95943e2c7cb"
+  },
+  {
+   "at": "0x1281d",
+   "kind": "código, leitura estática",
+   "reading": "Ficha do jogador: mostra nível + 1",
+   "hex": "b82d00bba7000fb64c0641e84947"
+  }
+ ],
+ "spells": [
+  {
+   "listPosition": 0,
+   "id": 6,
+   "name": "Wizard's Fire",
+   "fileOffset": "0x1fe",
+   "targetType": 2,
+   "element": 0,
+   "effects": [
+    {
+     "slot": 0,
+     "effect": 4,
+     "name": "Damage",
+     "sub": 0,
+     "subName": "Health"
+    }
+   ],
+   "rawParams": [
+    1,
+    0,
+    0,
+    15,
+    0,
+    0,
+    1,
+    0,
+    0,
+    6,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "rawCost": 187,
+   "costDividedBy3": 62,
+   "recordSha256": "847499dea434ee6951186da13d2ba04ad3fc364c872c192590069da170596612"
+  },
+  {
+   "listPosition": 1,
+   "id": 7,
+   "name": "Shield",
+   "fileOffset": "0x253",
+   "targetType": 0,
+   "element": 5,
+   "effects": [
+    {
+     "slot": 0,
+     "effect": 2,
+     "name": "Create",
+     "sub": 0,
+     "subName": "Shield"
+    }
+   ],
+   "rawParams": [
+    15,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "rawCost": 250,
+   "costDividedBy3": 83,
+   "recordSha256": "55b1ae43b81c5ac814b81d1499e857bd02b625ee6635a71f5fc197c75e6d8e6a"
+  },
+  {
+   "listPosition": 2,
+   "id": 10,
+   "name": "Wizard Rend",
+   "fileOffset": "0x352",
+   "targetType": 1,
+   "element": 4,
+   "effects": [
+    {
+     "slot": 0,
+     "effect": 0,
+     "name": "Cause",
+     "sub": 2,
+     "subName": "Paralyzation"
+    },
+    {
+     "slot": 1,
+     "effect": 21,
+     "name": "Silence",
+     "sub": 0,
+     "subName": null
+    },
+    {
+     "slot": 2,
+     "effect": 4,
+     "name": "Damage",
+     "sub": 2,
+     "subName": "Spell Points"
+    }
+   ],
+   "rawParams": [
+    5,
+    5,
+    1,
+    5,
+    5,
+    1,
+    1,
+    1,
+    15,
+    0,
+    0,
+    15,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "rawCost": 740,
+   "costDividedBy3": 246,
+   "recordSha256": "fbc61b25a55ff616fa6d8f98b3bcfc4c63ca0ab2b45fe6d77e5be4a82aba6196"
+  },
+  {
+   "listPosition": 3,
+   "id": 12,
+   "name": "Ice Bolt",
+   "fileOffset": "0x3fc",
+   "targetType": 2,
+   "element": 1,
+   "effects": [
+    {
+     "slot": 0,
+     "effect": 4,
+     "name": "Damage",
+     "sub": 0,
+     "subName": "Health"
+    }
+   ],
+   "rawParams": [
+    5,
+    0,
+    0,
+    35,
+    0,
+    0,
+    1,
+    0,
+    0,
+    5,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "rawCost": 367,
+   "costDividedBy3": 122,
+   "recordSha256": "1350085dd30c8b64500a604e1e19d7acbb215340a19a33a1216863e05e747e75"
+  },
+  {
+   "listPosition": 4,
+   "id": 16,
+   "name": "Fireball",
+   "fileOffset": "0x550",
+   "targetType": 4,
+   "element": 0,
+   "effects": [
+    {
+     "slot": 0,
+     "effect": 4,
+     "name": "Damage",
+     "sub": 0,
+     "subName": "Health"
+    }
+   ],
+   "rawParams": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    4,
+    0,
+    0,
+    12,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "rawCost": 325,
+   "costDividedBy3": 108,
+   "recordSha256": "f305169e5b0065a097a60f018c86fcabd7059e3714e55b5d05ccd3381ecd605c"
+  },
+  {
+   "listPosition": 5,
+   "id": 19,
+   "name": "Witch's Curse",
+   "fileOffset": "0x64f",
+   "targetType": 1,
+   "element": 2,
+   "effects": [
+    {
+     "slot": 0,
+     "effect": 0,
+     "name": "Cause",
+     "sub": 3,
+     "subName": "Curse"
+    }
+   ],
+   "rawParams": [
+    30,
+    0,
+    0,
+    3,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "rawCost": 450,
+   "costDividedBy3": 150,
+   "recordSha256": "70c94a464f8e4b2a2f004a664f92610fa8a322403dec1c7f1258b5439adafa3d"
+  },
+  {
+   "listPosition": 6,
+   "id": 20,
+   "name": "Wyvern's Sting",
+   "fileOffset": "0x6a4",
+   "targetType": 2,
+   "element": 2,
+   "effects": [
+    {
+     "slot": 0,
+     "effect": 0,
+     "name": "Cause",
+     "sub": 1,
+     "subName": "Poison"
+    }
+   ],
+   "rawParams": [
+    30,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    5,
+    0,
+    0
+   ],
+   "rawCost": 525,
+   "costDividedBy3": 175,
+   "recordSha256": "05f6a1a58a524f3cdb92499c348a60107d7b4b51a4ed4c4427957fa2fc45717b"
+  },
+  {
+   "listPosition": 7,
+   "id": 22,
+   "name": "Force Bolt",
+   "fileOffset": "0x74e",
+   "targetType": 2,
+   "element": 3,
+   "effects": [
+    {
+     "slot": 0,
+     "effect": 4,
+     "name": "Damage",
+     "sub": 0,
+     "subName": "Health"
+    },
+    {
+     "slot": 2,
+     "effect": 0,
+     "name": "Cause",
+     "sub": 2,
+     "subName": "Paralyzation"
+    }
+   ],
+   "rawParams": [
+    10,
+    0,
+    10,
+    30,
+    0,
+    5,
+    1,
+    0,
+    1,
+    10,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "rawCost": 1050,
+   "costDividedBy3": 350,
+   "recordSha256": "2b2299afdbaebf9f94763df4b345864b3e4c8bb84ab9094ca332f3043e36cbab"
+  },
+  {
+   "listPosition": 8,
+   "id": 26,
+   "name": "Ice Storm",
+   "fileOffset": "0x8a2",
+   "targetType": 4,
+   "element": 1,
+   "effects": [
+    {
+     "slot": 0,
+     "effect": 4,
+     "name": "Damage",
+     "sub": 0,
+     "subName": "Health"
+    }
+   ],
+   "rawParams": [
+    1,
+    0,
+    0,
+    30,
+    0,
+    0,
+    1,
+    0,
+    0,
+    5,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "rawCost": 487,
+   "costDividedBy3": 162,
+   "recordSha256": "74b2212c0432c5d5d6b261a1c9951f869506e75b6c6f628f2351d69f1a10fdd5"
+  },
+  {
+   "listPosition": 9,
+   "id": 27,
+   "name": "Force Wall",
+   "fileOffset": "0x8f7",
+   "targetType": 0,
+   "element": 5,
+   "effects": [
+    {
+     "slot": 0,
+     "effect": 2,
+     "name": "Create",
+     "sub": 0,
+     "subName": "Shield"
+    }
+   ],
+   "rawParams": [
+    50,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "rawCost": 600,
+   "costDividedBy3": 200,
+   "recordSha256": "28094e5320b5393b92acc200952206ba3470d176867788a1e4c91e95582d6685"
+  },
+  {
+   "listPosition": 10,
+   "id": 32,
+   "name": "Far Silence",
+   "fileOffset": "0xaa0",
+   "targetType": 2,
+   "element": 4,
+   "effects": [
+    {
+     "slot": 1,
+     "effect": 21,
+     "name": "Silence",
+     "sub": 0,
+     "subName": null
+    }
+   ],
+   "rawParams": [
+    0,
+    35,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "rawCost": 675,
+   "costDividedBy3": 225,
+   "recordSha256": "83133d1f4f5476a2b890e6ccfbcdddee4f14a03efe339f7400f8339bdef5d99b"
+  },
+  {
+   "listPosition": 11,
+   "id": 36,
+   "name": "Spell Shield",
+   "fileOffset": "0xbf4",
+   "targetType": 0,
+   "element": 5,
+   "effects": [
+    {
+     "slot": 1,
+     "effect": 24,
+     "name": "Spell Resistance",
+     "sub": 0,
+     "subName": null
+    }
+   ],
+   "rawParams": [
+    0,
+    50,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "rawCost": 400,
+   "costDividedBy3": 133,
+   "recordSha256": "cd00a1420cdacd7bf2aa9885761cee36f5adecfa5a6729fbd42232ccd4b84cc7"
+  },
+  {
+   "listPosition": 12,
+   "id": 40,
+   "name": "Toxic Cloud",
+   "fileOffset": "0xd48",
+   "targetType": 2,
+   "element": 2,
+   "effects": [
+    {
+     "slot": 0,
+     "effect": 4,
+     "name": "Damage",
+     "sub": 0,
+     "subName": "Health"
+    },
+    {
+     "slot": 1,
+     "effect": 4,
+     "name": "Damage",
+     "sub": 1,
+     "subName": "Fatigue"
+    }
+   ],
+   "rawParams": [
+    1,
+    1,
+    0,
+    25,
+    25,
+    0,
+    1,
+    1,
+    0,
+    5,
+    5,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "rawCost": 700,
+   "costDividedBy3": 233,
+   "recordSha256": "40f05c12d7c84e0017aa6937cd620d1060ff2a64f7859b4fb7f3ee8a5eceeaba"
+  },
+  {
+   "listPosition": 13,
+   "id": 42,
+   "name": "Medusa's Gaze",
+   "fileOffset": "0xdf2",
+   "targetType": 2,
+   "element": 4,
+   "effects": [
+    {
+     "slot": 0,
+     "effect": 0,
+     "name": "Cause",
+     "sub": 2,
+     "subName": "Paralyzation"
+    }
+   ],
+   "rawParams": [
+    50,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "rawCost": 840,
+   "costDividedBy3": 280,
+   "recordSha256": "8e21b4883453f38d8de4408def7137a1a9d98060d0bf9905d57d645900ff9f87"
+  },
+  {
+   "listPosition": 14,
+   "id": 43,
+   "name": "Spell Drain",
+   "fileOffset": "0xe47",
+   "targetType": 2,
+   "element": 4,
+   "effects": [
+    {
+     "slot": 1,
+     "effect": 4,
+     "name": "Damage",
+     "sub": 2,
+     "subName": "Spell Points"
+    }
+   ],
+   "rawParams": [
+    0,
+    1,
+    0,
+    0,
+    50,
+    0,
+    0,
+    1,
+    0,
+    0,
+    5,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "rawCost": 630,
+   "costDividedBy3": 210,
+   "recordSha256": "765733bf57dfaaedebd1ee182ad86647fc8f8cc28e12fae291435ae1d55d6a79"
+  },
+  {
+   "listPosition": 15,
+   "id": 44,
+   "name": "Shalidor's Mirror",
+   "fileOffset": "0xe9c",
+   "targetType": 0,
+   "element": 5,
+   "effects": [
+    {
+     "slot": 1,
+     "effect": 23,
+     "name": "Spell Reflection",
+     "sub": 0,
+     "subName": null
+    }
+   ],
+   "rawParams": [
+    0,
+    40,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "rawCost": 775,
+   "costDividedBy3": 258,
+   "recordSha256": "8135e5f6d3d2dd06c570363d1024475a152580b5394647570e3a237fef4b1e04"
+  }
+ ],
+ "initialPoints": {
+  "note": "Limites aritméticos por raça e gênero, sem frequência",
+  "ranges": [
+   {
+    "race": 0,
+    "female": false,
+    "intBase": 128,
+    "pointsMin": 100,
+    "pointsMax": 140
+   },
+   {
+    "race": 0,
+    "female": true,
+    "intBase": 128,
+    "pointsMin": 100,
+    "pointsMax": 140
+   },
+   {
+    "race": 1,
+    "female": false,
+    "intBase": 77,
+    "pointsMin": 60,
+    "pointsMax": 100
+   },
+   {
+    "race": 1,
+    "female": true,
+    "intBase": 77,
+    "pointsMin": 60,
+    "pointsMax": 100
+   },
+   {
+    "race": 2,
+    "female": false,
+    "intBase": 77,
+    "pointsMin": 60,
+    "pointsMax": 100
+   },
+   {
+    "race": 2,
+    "female": true,
+    "intBase": 77,
+    "pointsMin": 60,
+    "pointsMax": 100
+   },
+   {
+    "race": 3,
+    "female": false,
+    "intBase": 128,
+    "pointsMin": 100,
+    "pointsMax": 140
+   },
+   {
+    "race": 3,
+    "female": true,
+    "intBase": 128,
+    "pointsMin": 100,
+    "pointsMax": 140
+   },
+   {
+    "race": 4,
+    "female": false,
+    "intBase": 128,
+    "pointsMin": 100,
+    "pointsMax": 140
+   },
+   {
+    "race": 4,
+    "female": true,
+    "intBase": 128,
+    "pointsMin": 100,
+    "pointsMax": 140
+   },
+   {
+    "race": 5,
+    "female": false,
+    "intBase": 102,
+    "pointsMin": 80,
+    "pointsMax": 120
+   },
+   {
+    "race": 5,
+    "female": true,
+    "intBase": 102,
+    "pointsMin": 80,
+    "pointsMax": 120
+   },
+   {
+    "race": 6,
+    "female": false,
+    "intBase": 102,
+    "pointsMin": 80,
+    "pointsMax": 120
+   },
+   {
+    "race": 6,
+    "female": true,
+    "intBase": 102,
+    "pointsMin": 80,
+    "pointsMax": 120
+   },
+   {
+    "race": 7,
+    "female": false,
+    "intBase": 102,
+    "pointsMin": 80,
+    "pointsMax": 120
+   },
+   {
+    "race": 7,
+    "female": true,
+    "intBase": 102,
+    "pointsMin": 80,
+    "pointsMax": 120
+   }
+  ]
+ }
+}

@@ -6,6 +6,8 @@ Esta seção prevalece sobre as contagens históricas abaixo. Integração em `f
 
 **Cobertura atual:** nove exemplares ativos (quatro ratos, quatro goblins e um Mage), dez sorteios preservados; cinco ocorrências de Spellsword continuam pendentes. O Mage ocupa a origem já sorteada `hammerfell39.sample.8.1`, MIF **(59,28)**, Map026 **(15,87)**; o ponto de referência do sorteio é MIF(60,27), não sua posição de spawn. Foi acrescentado depois dos oito eventos existentes para preservar seus IDs. Não houve novo sorteio, deslocamento de inimigos, alteração de geometria, porta, água, tesouro, encontro da campanha ou mapa mundial.
 
+**Pesquisa consolidada:** [índice vigente do Mage](referencias/CONSOLIDACAO_PESQUISAS_MAGE.md), catálogo e inventário reunidos de `feature/opcional-referencia-mage-consolidacao` (`d6e87ad`). Revisão somente documental; integração técnica do Mage já publicada no Git em `main f33588f`/`develop 000bb24`. Nenhuma regra original pesquisada substitui os parâmetros abaixo. Testes manuais e balanceamento permanecem pendentes.
+
 ### Cadastro e limites provisórios
 
 | Contrato | Configuração ativa somente no piloto |

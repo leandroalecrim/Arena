@@ -1,0 +1,1158 @@
+{
+ "avisoFerramentas": "As ferramentas versionadas de verificação regravam arquivos em doc/. Rode-as somente em worktree própria.",
+ "conferenciaDeHashes": {
+  "escopo": "33 arquivos sources*.json de doc/arte comparados com GLOBAL.BSA e a instalação",
+  "resultado": "455 hashes de recursos originais conferem; nenhuma divergência",
+  "reverificadoNestaIntegracao": false,
+  "atribuicao": "resultado registrado pelo autor do inventário"
+ },
+ "data": "2026-12-23",
+ "base": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
+ "metodo": "Leitura de pastas, manifestos, hashes e branches. Nenhuma imagem foi decodificada e nenhuma extração foi refeita. Contagens incluem subpastas e material do próprio projeto guardado junto. \"disponivel\" vale para esta data e esta máquina.",
+ "originais": [
+  {
+   "arquivo": "ACD.EXE",
+   "caminho": "D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/ARENA/ACD.EXE",
+   "bytes": 174429,
+   "sha256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+   "descricao": "Executável; versão gravada: ARENA CD-ROM V1.07"
+  },
+  {
+   "arquivo": "GLOBAL.BSA",
+   "caminho": "D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/ARENA/GLOBAL.BSA",
+   "bytes": 16802136,
+   "sha256": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+   "descricao": "Arquivo com 2.441 recursos"
+  },
+  {
+   "arquivo": "PAL.COL",
+   "caminho": "D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/ARENA/PAL.COL",
+   "bytes": 776,
+   "sha256": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a",
+   "descricao": "Paleta usada nas decodificações"
+  },
+  {
+   "arquivo": "SPELLSG.65",
+   "caminho": "D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/ARENA/SPELLSG.65",
+   "bytes": 10880,
+   "sha256": "25f50131451eb406ef7222a1839da9e1ba3326db17370a1ea2cfabd7052db364",
+   "descricao": "Registros de magias"
+  },
+  {
+   "arquivo": "SPELLS.LST",
+   "caminho": "D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/ARENA/SPELLS.LST",
+   "bytes": 10880,
+   "sha256": "25f50131451eb406ef7222a1839da9e1ba3326db17370a1ea2cfabd7052db364",
+   "descricao": "Idêntico a SPELLSG.65 nesta instalação"
+  },
+  {
+   "arquivo": "SPELLMKR.TXT",
+   "caminho": "D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/ARENA/SPELLMKR.TXT",
+   "bytes": 3942,
+   "sha256": "c4b3372a1ef20e394b2a9c4588337fd0d86832117f3b4b55822025188177f648",
+   "descricao": "Texto da criação de magias"
+  }
+ ],
+ "derivado": {
+  "arquivo": "D:/RPG Maker MV/Projects/Arena/tmp/warrior/exe-unpacked.bin",
+  "bytes": 305520,
+  "sha256": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "origem": "ACD.EXE"
+ },
+ "openTESArena": {
+  "pesquisasHumanos": "db340fcd27dd3725d924606015a5923f7391a94b (commit)",
+  "copiasLocais": "4f11a858f401ea23b2211e2d0485cadb58b32296 (árvore)",
+  "blobsLocais": {
+   "ArenaAnimUtils.cpp": "4d8556bc5ebe3779f156e60a27eb9e6f13a9ad8a",
+   "ArenaEntityUtils.cpp": "ffaf5fdc1a1eba9e050590c6bf8b130eb0cd3aad"
+  },
+  "blobsDasPesquisas": {
+   "ArenaAnimUtils.cpp": "0d4b6995a07d5000639edb78f44b903ebb683988",
+   "ArenaEntityUtils.cpp": "3dd6bbbc026ef4983921f3f43abd036066c4051d"
+  }
+ },
+ "conjuntos": [
+  {
+   "id": "acd-exe-descompactado",
+   "grupo": "humanos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/warrior",
+   "disponivel": true,
+   "arquivos": 88,
+   "bytes": 3751156,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "ACD.EXE; GLOBAL.BSA; PAL.COL; 42110737.MIF",
+   "conteudo": "exe-unpacked.bin (305.520 bytes, base de toda a leitura de código) e quadros PLT do Warrior; quadros de vídeo do projeto",
+   "reproducao": "script local ignorado pelo Git",
+   "comando": "identify.py grava exe-unpacked.bin; decode-reference.py decodifica PLT. Dependem de tmp/stonekeep-review, tmp/rihad-review e tmp/original-review. A ferramenta versionada tools/check-ref05-creature-loot-source.cjs refaz a descompactação em memória e confirma o mesmo hash, mas não grava o binário",
+   "manifestos": [
+    "doc/arte/warrior-v01/sources.json"
+   ],
+   "limitacoes": "PLT fica fora do catálogo de Mage e Spellsword. exe-unpacked.bin não é distribuível"
+  },
+  {
+   "id": "mag-decodificada",
+   "grupo": "humanos",
+   "localizacao": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
+   "disponivel": true,
+   "arquivos": 113,
+   "bytes": 675330,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA + PAL.COL",
+   "conteudo": "84 quadros MAG (18 arquivos, dois gêneros); SWORD, AXE e MACE nos dois gêneros; pranchas consulta-identidade, consulta-masculina, consulta-feminina, front, weapons, m-*, f-*",
+   "reproducao": "ferramenta versionada",
+   "comando": "python tools/check-mage-hammerfell39-sources.py --exe \"D:/RPG Maker MV/Projects/Arena/tmp/warrior/exe-unpacked.bin\"",
+   "manifestos": [
+    "doc/arte/mage-v01/sources.json"
+   ],
+   "limitacoes": "A ferramenta versionada recria os quadros MAG e as três pranchas consulta-*. As camadas de arma e as pranchas front, weapons, m-* e f-* vieram do decode.py local. Some se a worktree for removida"
+  },
+  {
+   "id": "chn-decodificada",
+   "grupo": "humanos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra",
+   "disponivel": true,
+   "arquivos": 14,
+   "bytes": 1834629,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA + PAL.COL",
+   "conteudo": "11 quadros: 01CHNATT 0–2, 01SWORD 0–2 e o quadro 0 de 01 a 05CHNWLK. A prancha ref/consulta-CHN.png acrescenta 01CHNWLK 2, 11, 13 e 15CHNWLK 0, 11CHNATT 1, 01CHNBOW 0, 01AXE 1, 01MACE 1 e um único quadro LTR (01LTRWLK 0). Dois patches da branch da amostra",
+   "reproducao": "sem script localizado",
+   "comando": "Não registrado. O formato é o mesmo de tools/check-mage-hammerfell39-sources.py",
+   "manifestos": [
+    "https://github.com/tjsp-lalecrim/Arena/blob/17f5a1bac5c9a7349ed0747064cae477f42458e9/doc/arte/spellsword-v01/sources.json"
+   ],
+   "limitacoes": "Cobertura parcial: faltam os quadros 1–5 da caminhada e a maior parte da variante feminina. LTR não tem extração própria"
+  },
+  {
+   "id": "referencias-geracao-spellsword-v02",
+   "grupo": "humanos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena-worktrees/spellsword-v02/tmp",
+   "disponivel": true,
+   "arquivos": 4,
+   "bytes": 91453,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "Decodificações de tmp/spellsword-amostra e sprites ativos do projeto",
+   "conteudo": "Quatro montagens usadas como entrada da geração da v02: original-identity, battle-style, map-camera e battle-export-review",
+   "reproducao": "sem script localizado",
+   "comando": "Entradas e hashes em generation.json",
+   "manifestos": [
+    "https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/arte/spellsword-v02/generation.json"
+   ],
+   "limitacoes": "Só original-identity contém pixels do original; as demais usam arte do projeto. Worktree do Codex: somente leitura"
+  },
+  {
+   "id": "referencias-geracao-mage-poses",
+   "grupo": "humanos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena-worktrees/mage-amostra-v01/tmp",
+   "disponivel": true,
+   "arquivos": 3,
+   "bytes": 55786,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "Sprites ativos do projeto",
+   "conteudo": "acabamento-ativo.png e map-camera.png, entradas de estilo e câmera",
+   "reproducao": "sem script localizado",
+   "comando": "Entradas e hashes em generation.json e map-generation.json",
+   "manifestos": [
+    "https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/arte/mage-v01/generation.json",
+    "https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/arte/mage-v01/map-generation.json"
+   ],
+   "limitacoes": "Não contém original. Worktree do Codex: somente leitura"
+  },
+  {
+   "id": "referencias-geracao-mage-caminhada",
+   "grupo": "humanos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena-worktrees/mage-caminhada-v01/tmp",
+   "disponivel": true,
+   "arquivos": 1,
+   "bytes": 72221,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "Folha ativa do Warrior",
+   "conteudo": "camera-layout.png; cópia versionada em walk-camera-reference.png",
+   "reproducao": "sem script localizado",
+   "comando": "Entradas e hashes em walk-generation.json",
+   "manifestos": [
+    "https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/arte/mage-v01/walk-generation.json"
+   ],
+   "limitacoes": "Não contém original. Worktree do Codex: somente leitura"
+  },
+  {
+   "id": "referencias-geracao-mage-ataque",
+   "grupo": "humanos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena-worktrees/mage-ataque-cajado-v01/tmp",
+   "disponivel": true,
+   "arquivos": 4,
+   "bytes": 359594,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "01MAGSTF.CFA já decodificado e sprites do projeto",
+   "conteudo": "MAGSTF-consulta.png, com os três quadros masculinos do ataque com cajado; entradas de acabamento e contato",
+   "reproducao": "sem script localizado",
+   "comando": "Entradas e hashes no manifesto de geração",
+   "manifestos": [
+    "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/staff-attack-generation.json",
+    "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/staff-attack-original-check.json"
+   ],
+   "limitacoes": "Só MAGSTF-consulta.png contém pixels do original. Worktree do Codex: somente leitura"
+  },
+  {
+   "id": "referencias-geracao-mage-conjuracao",
+   "grupo": "humanos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena-worktrees/mage-conjuracao-v01/tmp",
+   "disponivel": true,
+   "arquivos": 4,
+   "bytes": 274297,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "01MAGSPL.CFA já decodificado e sprites do projeto",
+   "conteudo": "MAGSPL-consulta.png, com os três quadros masculinos; entradas de apoio e pega",
+   "reproducao": "sem script localizado",
+   "comando": "Entradas e hashes no manifesto de geração",
+   "manifestos": [
+    "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/cast-generation.json",
+    "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/cast-original-check.json"
+   ],
+   "limitacoes": "Só MAGSPL-consulta.png contém pixels do original. Usá-la como referência não comprova que o original usava MAGSPL. Worktree do Codex: somente leitura"
+  },
+  {
+   "id": "referencias-geracao-mage-dano",
+   "grupo": "humanos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena-worktrees/mage-dano-v01/tmp",
+   "disponivel": true,
+   "arquivos": 4,
+   "bytes": 357925,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "Sprites aprovados do projeto",
+   "conteudo": "Entradas de continuidade da reação ao dano",
+   "reproducao": "sem script localizado",
+   "comando": "Entradas e hashes no manifesto de geração",
+   "manifestos": [
+    "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/hurt-generation.json"
+   ],
+   "limitacoes": "Não contém original. Worktree do Codex: somente leitura"
+  },
+  {
+   "id": "referencias-geracao-mage-queda",
+   "grupo": "humanos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena-worktrees/mage-queda-v01/tmp",
+   "disponivel": true,
+   "arquivos": 5,
+   "bytes": 2554714,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "Sprites aprovados do projeto",
+   "conteudo": "Entradas de continuidade e guia técnica do cajado",
+   "reproducao": "sem script localizado",
+   "comando": "Entradas e hashes no manifesto de geração",
+   "manifestos": [
+    "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/fall-generation.json"
+   ],
+   "limitacoes": "Não contém original. Worktree do Codex: somente leitura"
+  },
+  {
+   "id": "leitores-e-indice-bsa",
+   "grupo": "leitores",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/original-review",
+   "disponivel": true,
+   "arquivos": 151,
+   "bytes": 3793841,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA; START.MIF; PAL.COL; fontes do OpenTESArena",
+   "conteudo": "index.json com nome, posição e tamanho das 2.441 entradas do GLOBAL.BSA; decode-consult.py (RLE, CFA, DFA, IMG, SET); decode-map.py (MIF); rato, texturas e textos do início",
+   "reproducao": "script local ignorado pelo Git",
+   "comando": "decode-consult.py e decode-map.py, a partir da raiz do repositório principal",
+   "manifestos": [
+    "doc/evidencias/m01-14/fontes-e-topologia.json"
+   ],
+   "limitacoes": "Vários verificadores versionados dependem desta pasta. opentes-tree.json é a árvore 4f11a858, não o commit db340fcd citado nas pesquisas"
+  },
+  {
+   "id": "leitor-exe-e-stonekeep",
+   "grupo": "leitores",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/stonekeep-review",
+   "disponivel": true,
+   "arquivos": 72,
+   "bytes": 6170950,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "ACD.EXE; GLOBAL.BSA; MIF dos blocos; ExeUnpacker.cpp do OpenTESArena",
+   "conteudo": "read-exe-tables.py e ExeUnpacker.cpp (descompactação do ACD.EXE); camadas decodificadas de 16 MIF; texturas de Stonekeep; acdExeStrings.txt",
+   "reproducao": "script local ignorado pelo Git",
+   "comando": "read-exe-tables.py",
+   "manifestos": [
+    "doc/evidencias/ref05-dados-originais/README.md"
+   ],
+   "limitacoes": "ExeUnpacker.cpp é insumo da ferramenta versionada de REF05 e do extrator da dungeon 39"
+  },
+  {
+   "id": "leitor-inf-mif",
+   "grupo": "leitores",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/rihad-review",
+   "disponivel": true,
+   "arquivos": 25,
+   "bytes": 860569,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA; fontes do OpenTESArena",
+   "conteudo": "inspect.py (leitor de BSA, INF e MIF reutilizado por outras pastas); 13 INF e um IMG extraídos",
+   "reproducao": "script local ignorado pelo Git",
+   "comando": "inspect.py",
+   "manifestos": [
+    "doc/arte/m02-tilesets/sources-rihad.json"
+   ],
+   "limitacoes": "Vários verificadores versionados dependem de inspect.py"
+  },
+  {
+   "id": "fontes-opentesarena-humanos",
+   "grupo": "leitores",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/ogre-review",
+   "disponivel": true,
+   "arquivos": 202,
+   "bytes": 53138367,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "OpenTESArena; GLOBAL.BSA + PAL.COL",
+   "conteudo": "ArenaAnimUtils.cpp e ArenaEntityUtils.cpp; quadros PAT1, 3, 5 e 6 do Minotauro; vídeos do projeto",
+   "reproducao": "sem script localizado",
+   "comando": "Não registrado na pasta",
+   "manifestos": [
+    "doc/arte/minotaur-v01/sources.json"
+   ],
+   "limitacoes": "As cópias .cpp pertencem à árvore 4f11a858. Os blobs diferem dos citados nas pesquisas de humanos (db340fcd): não usar como se fossem a mesma versão"
+  },
+  {
+   "id": "lobo-da-neve",
+   "grupo": "criaturas",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/assets-m02-m03",
+   "disponivel": true,
+   "arquivos": 54,
+   "bytes": 3699949,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA + PAL.COL",
+   "conteudo": "SWOLF01–06, quadro 0, e prancha; quadros de vídeo do projeto",
+   "reproducao": "script local ignorado pelo Git",
+   "comando": "references.py",
+   "manifestos": [
+    "doc/arte/snow-wolf-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual. Consulta de identidade, sem observação no DOS"
+  },
+  {
+   "id": "fantasma",
+   "grupo": "criaturas",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/ghost",
+   "disponivel": true,
+   "arquivos": 17,
+   "bytes": 178386,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA + PAL.COL",
+   "conteudo": "GHOST1–6, folhas decodificadas",
+   "reproducao": "sem script localizado",
+   "comando": "Não registrado na pasta",
+   "manifestos": [
+    "doc/arte/ghost-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual. Consulta de identidade, sem observação no DOS"
+  },
+  {
+   "id": "ghoul",
+   "grupo": "criaturas",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/ghoul-review",
+   "disponivel": true,
+   "arquivos": 138,
+   "bytes": 12187851,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA + PAL.COL",
+   "conteudo": "GHOUL1, 3 e 6; vídeos do projeto",
+   "reproducao": "sem script localizado",
+   "comando": "Não registrado na pasta",
+   "manifestos": [
+    "doc/arte/ghoul-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual. Consulta de identidade, sem observação no DOS"
+  },
+  {
+   "id": "cao-infernal",
+   "grupo": "criaturas",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/hell-hound",
+   "disponivel": true,
+   "arquivos": 9,
+   "bytes": 319017,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA + PAL.COL",
+   "conteudo": "HOUND1–6",
+   "reproducao": "sem script localizado",
+   "comando": "Não registrado na pasta",
+   "manifestos": [
+    "doc/arte/hell-hound-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual. Consulta de identidade, sem observação no DOS"
+  },
+  {
+   "id": "golem-gelo",
+   "grupo": "criaturas",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/ice-golem",
+   "disponivel": true,
+   "arquivos": 56,
+   "bytes": 3566753,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA + PAL.COL",
+   "conteudo": "ICE e ICE1–6, quadro 0, e pranchas",
+   "reproducao": "script local ignorado pelo Git",
+   "comando": "references.py",
+   "manifestos": [
+    "doc/arte/ice-golem-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual. Consulta de identidade, sem observação no DOS"
+  },
+  {
+   "id": "golem-ferro",
+   "grupo": "criaturas",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/iron-golem",
+   "disponivel": true,
+   "arquivos": 148,
+   "bytes": 4467433,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA + PAL.COL",
+   "conteudo": "IRON1–6 e ICE1–6, quadros completos",
+   "reproducao": "script local ignorado pelo Git",
+   "comando": "read-references.py",
+   "manifestos": [
+    "doc/arte/iron-golem-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual. Consulta de identidade, sem observação no DOS"
+  },
+  {
+   "id": "homem-lagarto",
+   "grupo": "criaturas",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/lizard-walk-review",
+   "disponivel": true,
+   "arquivos": 51,
+   "bytes": 36788223,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA + PAL.COL",
+   "conteudo": "LIZARD1–5, quadro 0; vídeos do projeto",
+   "reproducao": "sem script localizado",
+   "comando": "Não registrado na pasta",
+   "manifestos": [
+    "doc/arte/lizard-walk-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual. Consulta de identidade, sem observação no DOS"
+  },
+  {
+   "id": "orc-combate",
+   "grupo": "criaturas",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/orc-review",
+   "disponivel": true,
+   "arquivos": 124,
+   "bytes": 11408507,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA + PAL.COL",
+   "conteudo": "ORC1, 3 e 6; vídeos do projeto",
+   "reproducao": "sem script localizado",
+   "comando": "Não registrado na pasta",
+   "manifestos": [
+    "doc/arte/orc-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual. Consulta de identidade, sem observação no DOS"
+  },
+  {
+   "id": "orc-caminhada",
+   "grupo": "criaturas",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/orc-walk-review",
+   "disponivel": true,
+   "arquivos": 50,
+   "bytes": 34933316,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA + PAL.COL",
+   "conteudo": "ORC1–5, quadro 0; vídeos do projeto",
+   "reproducao": "sem script localizado",
+   "comando": "Não registrado na pasta",
+   "manifestos": [
+    "doc/arte/orc-walk-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual. Consulta de identidade, sem observação no DOS"
+  },
+  {
+   "id": "aranha",
+   "grupo": "criaturas",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/spider-review",
+   "disponivel": true,
+   "arquivos": 225,
+   "bytes": 56212378,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA + PAL.COL",
+   "conteudo": "SPIDER1–6; vídeos do projeto",
+   "reproducao": "sem script localizado",
+   "comando": "Não registrado na pasta",
+   "manifestos": [
+    "doc/arte/spider-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual. Consulta de identidade, sem observação no DOS"
+  },
+  {
+   "id": "troll",
+   "grupo": "criaturas",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/troll",
+   "disponivel": true,
+   "arquivos": 104,
+   "bytes": 4154484,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA + PAL.COL",
+   "conteudo": "TROLL1–6, quadros completos",
+   "reproducao": "script local ignorado pelo Git",
+   "comando": "read-references.py",
+   "manifestos": [
+    "doc/arte/troll-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual. Consulta de identidade, sem observação no DOS"
+  },
+  {
+   "id": "lobo-combate",
+   "grupo": "criaturas",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/wolf-review",
+   "disponivel": true,
+   "arquivos": 139,
+   "bytes": 11900620,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA + PAL.COL",
+   "conteudo": "WOLF01, 03 e 06; vídeos do projeto",
+   "reproducao": "sem script localizado",
+   "comando": "Não registrado na pasta",
+   "manifestos": [
+    "doc/arte/wolf-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual. Consulta de identidade, sem observação no DOS"
+  },
+  {
+   "id": "lobo-caminhada",
+   "grupo": "criaturas",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/wolf-walk-review",
+   "disponivel": true,
+   "arquivos": 148,
+   "bytes": 39000351,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA + PAL.COL",
+   "conteudo": "Prancha original-angles.png; vídeos do projeto",
+   "reproducao": "sem script localizado",
+   "comando": "Não registrado na pasta",
+   "manifestos": [
+    "doc/arte/wolf-walk-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual. Consulta de identidade, sem observação no DOS"
+  },
+  {
+   "id": "wraith",
+   "grupo": "criaturas",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/wraith",
+   "disponivel": true,
+   "arquivos": 156,
+   "bytes": 3801233,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA + PAL.COL",
+   "conteudo": "WRAITH1–6 e GHOST1–6, quadros completos",
+   "reproducao": "script local ignorado pelo Git",
+   "comando": "inspect.py",
+   "manifestos": [
+    "doc/arte/wraith-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual. Consulta de identidade, sem observação no DOS"
+  },
+  {
+   "id": "zumbi",
+   "grupo": "criaturas",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/zombie",
+   "disponivel": true,
+   "arquivos": 148,
+   "bytes": 4063534,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA + PAL.COL",
+   "conteudo": "ZOMBIE1–6 e GHOUL1–6, quadros completos",
+   "reproducao": "script local ignorado pelo Git",
+   "comando": "read-references.py",
+   "manifestos": [
+    "doc/arte/zombie-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual. Consulta de identidade, sem observação no DOS"
+  },
+  {
+   "id": "fang-texto-e-camadas",
+   "grupo": "cenários e objetos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/fang-review",
+   "disponivel": true,
+   "arquivos": 16,
+   "bytes": 2775602,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA, MIF, INF e PAL.COL",
+   "conteudo": "FANG1 decodificado, camadas e recortes da wiki",
+   "reproducao": "sem script localizado",
+   "comando": "Não registrado na pasta",
+   "manifestos": [
+    "doc/arte/fang-entry-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual"
+  },
+  {
+   "id": "fang-lava",
+   "grupo": "cenários e objetos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/fang-lava",
+   "disponivel": true,
+   "arquivos": 10,
+   "bytes": 692821,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA, MIF, INF e PAL.COL",
+   "conteudo": "Seis texturas de lava",
+   "reproducao": "sem script localizado",
+   "comando": "Não registrado na pasta",
+   "manifestos": [
+    "doc/arte/fang-lava-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual"
+  },
+  {
+   "id": "fang-aderecos",
+   "grupo": "cenários e objetos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/fang-final-props",
+   "disponivel": true,
+   "arquivos": 32,
+   "bytes": 239709,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA, MIF, INF e PAL.COL",
+   "conteudo": "24 IMG e DFA decodificados, inclui DEADBODY.IMG.png",
+   "reproducao": "ferramenta versionada só confere; imagens sem script localizado",
+   "comando": "python tools/check-fang-props-source.py",
+   "manifestos": [
+    "doc/arte/fang-props-v02/sources.json"
+   ],
+   "limitacoes": "DEADBODY.IMG.png é a única decodificação do corpo humano localizada"
+  },
+  {
+   "id": "objetos-m02",
+   "grupo": "cenários e objetos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/m02-objects",
+   "disponivel": true,
+   "arquivos": 38,
+   "bytes": 5023480,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA, MIF, INF e PAL.COL",
+   "conteudo": "Portas, pisos, portões, INF e camadas MIF",
+   "reproducao": "script local ignorado pelo Git",
+   "comando": "inspect.py e pixels.py",
+   "manifestos": [
+    "doc/arte/m02-dungeon-objects-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual"
+  },
+  {
+   "id": "cenario-m02",
+   "grupo": "cenários e objetos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/m02-scenery",
+   "disponivel": true,
+   "arquivos": 17,
+   "bytes": 155537,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA, MIF, INF e PAL.COL",
+   "conteudo": "Cactos, poços, palmeiras, painéis, chave e fragmento",
+   "reproducao": "sem script localizado",
+   "comando": "Não registrado na pasta",
+   "manifestos": [
+    "doc/arte/m02-scenery-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual"
+  },
+  {
+   "id": "fortress-materiais",
+   "grupo": "cenários e objetos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/fortress-materials",
+   "disponivel": true,
+   "arquivos": 89,
+   "bytes": 2588978,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA, MIF, INF e PAL.COL",
+   "conteudo": "62 texturas e comparação",
+   "reproducao": "ferramenta versionada só confere; imagens sem script localizado",
+   "comando": "python tools/check-fortress-material-sources.py",
+   "manifestos": [
+    "doc/arte/fortress-ice-v01/sources.json"
+   ],
+   "limitacoes": "A ferramenta depende dos leitores locais"
+  },
+  {
+   "id": "fortress-portas",
+   "grupo": "cenários e objetos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/fortress-fittings",
+   "disponivel": true,
+   "arquivos": 4,
+   "bytes": 1245589,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA, MIF, INF e PAL.COL",
+   "conteudo": "Pranchas de portas e ornamentos",
+   "reproducao": "sem script localizado",
+   "comando": "Não registrado na pasta",
+   "manifestos": [
+    "doc/arte/fortress-fittings-v01/sources.json"
+   ],
+   "limitacoes": "Fora do catálogo atual"
+  },
+  {
+   "id": "labyrinthian",
+   "grupo": "cenários e objetos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/labyrinthian-materials",
+   "disponivel": true,
+   "arquivos": 80,
+   "bytes": 1942100,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA, MIF, INF e PAL.COL",
+   "conteudo": "64 texturas e comparação",
+   "reproducao": "ferramenta versionada só confere; imagens sem script localizado",
+   "comando": "python tools/check-labyrinthian-material-sources.py",
+   "manifestos": [
+    "doc/arte/labyrinthian-v01/sources.json"
+   ],
+   "limitacoes": "A ferramenta depende dos leitores locais"
+  },
+  {
+   "id": "circulacao-m03",
+   "grupo": "cenários e objetos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/m03-circulation",
+   "disponivel": true,
+   "arquivos": 2,
+   "bytes": 51594,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA, MIF, INF e PAL.COL",
+   "conteudo": "Prancha de referência",
+   "reproducao": "ferramenta versionada",
+   "comando": "python tools/check-m03-circulation-sources.py",
+   "manifestos": [
+    "doc/arte/m03-circulation-v01/sources.json"
+   ],
+   "limitacoes": "A ferramenta depende dos leitores locais"
+  },
+  {
+   "id": "objetos-m03",
+   "grupo": "cenários e objetos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/m03-small-assets",
+   "disponivel": true,
+   "arquivos": 20,
+   "bytes": 80631,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA, MIF, INF e PAL.COL",
+   "conteudo": "Vela, fragmentos, chave, tabuleta e janela",
+   "reproducao": "ferramenta versionada só confere; imagens sem script localizado",
+   "comando": "python tools/check-m03-small-sources.py",
+   "manifestos": [
+    "doc/arte/m03-small-assets-v01/sources.json"
+   ],
+   "limitacoes": "A ferramenta depende dos leitores locais"
+  },
+  {
+   "id": "stonekeep-reuso",
+   "grupo": "cenários e objetos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/stonekeep-reuse",
+   "disponivel": true,
+   "arquivos": 12,
+   "bytes": 297876,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA, MIF, INF e PAL.COL",
+   "conteudo": "Sete INF em texto",
+   "reproducao": "script local ignorado pelo Git",
+   "comando": "scan.cjs",
+   "manifestos": [],
+   "limitacoes": "Sem manifesto próprio localizado"
+  },
+  {
+   "id": "winterhold-exterior",
+   "grupo": "cenários e objetos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/winterhold-exterior",
+   "disponivel": true,
+   "arquivos": 118,
+   "bytes": 1442142,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA, MIF, INF e PAL.COL",
+   "conteudo": "105 texturas e INF",
+   "reproducao": "ferramenta versionada só confere; imagens sem script localizado",
+   "comando": "python tools/check-winterhold-sources.py",
+   "manifestos": [
+    "doc/arte/winterhold-exterior-v01/sources.json"
+   ],
+   "limitacoes": "A ferramenta depende dos leitores locais"
+  },
+  {
+   "id": "winterhold-guilda",
+   "grupo": "cenários e objetos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/winterhold-guild",
+   "disponivel": true,
+   "arquivos": 22,
+   "bytes": 643619,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA, MIF, INF e PAL.COL",
+   "conteudo": "Mobiliário e WIZZ1.DFA, personagem da guilda",
+   "reproducao": "ferramenta versionada só confere; imagens sem script localizado",
+   "comando": "python tools/check-winterhold-guild-sources.py",
+   "manifestos": [
+    "doc/arte/winterhold-guild-v01/sources.json"
+   ],
+   "limitacoes": "WIZZ1.DFA é o mago NPC da guilda, não o inimigo Mage"
+  },
+  {
+   "id": "winterhold-npcs",
+   "grupo": "cenários e objetos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/winterhold-npcs",
+   "disponivel": true,
+   "arquivos": 29,
+   "bytes": 116839,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA, MIF, INF e PAL.COL",
+   "conteudo": "Guarda e cidadãos GUARD, MLGEN e FMGEN",
+   "reproducao": "ferramenta versionada",
+   "comando": "python tools/check-winterhold-npc-sources.py",
+   "manifestos": [
+    "doc/arte/winterhold-npcs-v01/sources.json"
+   ],
+   "limitacoes": "Cidadãos e guarda, não inimigos humanos de dungeon"
+  },
+  {
+   "id": "rihad-interiores",
+   "grupo": "cenários e objetos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/rihad-interiors",
+   "disponivel": true,
+   "arquivos": 4,
+   "bytes": 883881,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA, MIF, INF e PAL.COL",
+   "conteudo": "PALACE2.MIF e TAVERN4.MIF em JSON",
+   "reproducao": "sem script localizado",
+   "comando": "Não registrado na pasta",
+   "manifestos": [],
+   "limitacoes": "Sem manifesto próprio localizado"
+  },
+  {
+   "id": "mapa-mundi",
+   "grupo": "cenários e objetos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/world-map",
+   "disponivel": true,
+   "arquivos": 26,
+   "bytes": 5690454,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA, MIF, INF e PAL.COL",
+   "conteudo": "Mapas de província decodificados",
+   "reproducao": "script local ignorado pelo Git",
+   "comando": "build-data.py",
+   "manifestos": [],
+   "limitacoes": "Sem manifesto próprio localizado"
+  },
+  {
+   "id": "titulo",
+   "grupo": "cenários e objetos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/title-review",
+   "disponivel": true,
+   "arquivos": 11,
+   "bytes": 192108,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "GLOBAL.BSA, MIF, INF e PAL.COL",
+   "conteudo": "Título e menu originais, máscaras do logotipo",
+   "reproducao": "sem script localizado",
+   "comando": "Não registrado na pasta",
+   "manifestos": [],
+   "limitacoes": "source.json local; sem manifesto próprio versionado localizado"
+  },
+  {
+   "id": "copia-dosbox-natacao",
+   "grupo": "cópias do jogo",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/swimming-review",
+   "disponivel": true,
+   "arquivos": 503,
+   "bytes": 60704555,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "Instalação original e DOSBox 0.74",
+   "conteudo": "Cópia do jogo e do emulador, configuração e textos. A pasta captures está vazia",
+   "reproducao": "sem script localizado",
+   "comando": "Configuração em research.conf",
+   "manifestos": [
+    "doc/evidencias/m01-14/aprovacao-natacao/fontes-e-condicoes.json"
+   ],
+   "limitacoes": "A tentativa de observação não teve janela controlável. Não há captura do jogo em execução"
+  },
+  {
+   "id": "copia-dosbox-fang",
+   "grupo": "cópias do jogo",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/fang-lava-study",
+   "disponivel": true,
+   "arquivos": 487,
+   "bytes": 55051815,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "Instalação original",
+   "conteudo": "original-sandbox com cópia do jogo e textos de consulta de Fang Lair",
+   "reproducao": "ferramenta versionada só confere; imagens sem script localizado",
+   "comando": "python tools/check-fang-lava-study-source.py",
+   "manifestos": [],
+   "limitacoes": "A ferramenta confere a cópia, não a recria. ACD.EXE e GLOBAL.BSA idênticos à instalação. Sem captura do jogo em execução"
+  },
+  {
+   "id": "wiki-pdf",
+   "grupo": "documentação secundária",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/doc/wiki",
+   "disponivel": true,
+   "arquivos": 84,
+   "bytes": 48658344,
+   "persistencia": "local e ignorada pelo Git; não acompanha clones",
+   "reproducao": "reposição manual pelo índice",
+   "comando": "—",
+   "origem": "UESP, cópias em PDF",
+   "conteudo": "Classes p.3, 12–13 e 15; Monsters p.26–27; Base Weapons; Base Shields; The Known Spellbook",
+   "manifestos": [
+    "doc/FONTES_LOCAIS.md"
+   ],
+   "limitacoes": "O índice versionado lista menos arquivos que a pasta atual. A galeria de humanos (Monsters p.27) traz só a imagem de um humano em placas. A UESP recusou acesso automatizado em tentativas anteriores"
+  },
+  {
+   "id": "capturas-terceiros",
+   "grupo": "documentação secundária",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/doc/prints",
+   "disponivel": true,
+   "arquivos": 70,
+   "bytes": 30488523,
+   "persistencia": "local e ignorada pelo Git; não acompanha clones",
+   "reproducao": "reposição manual pelo índice",
+   "comando": "—",
+   "origem": "Capturas fornecidas ou coletadas; autoria e versão do jogo não registradas",
+   "conteudo": "Capturas do original: Imperial Dungeons, rato, Ria Silmane e seis de Stonekeep. O restante é interface de outros jogos ou revisão do projeto",
+   "manifestos": [
+    "doc/FONTES_LOCAIS.md",
+    "doc/arte/REVISAO_IDENTIDADE_R02.md",
+    "doc/arte/STONEKEEP_REFERENCIAS_M02_04.md"
+   ],
+   "limitacoes": "Nenhum registro consultado aponta Mage ou Spellsword inimigo nelas. As seis de Stonekeep foram vistas neste inventário e não mostram humanos; as demais seguem a descrição dos registros"
+  },
+  {
+   "id": "textos-wiki-dados",
+   "grupo": "documentação secundária",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/research",
+   "disponivel": true,
+   "arquivos": 15,
+   "bytes": 1618537,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "reproducao": "reposição manual pelo índice",
+   "comando": "Script não localizado",
+   "origem": "Texto extraído dos PDFs locais",
+   "conteudo": "Monsters, Races, Base Armor, Base Weapons, The Known Spellbook e outros",
+   "manifestos": [
+    "doc/FONTES_LOCAIS.md"
+   ],
+   "limitacoes": "Conveniência de busca; a fonte continua sendo o PDF"
+  },
+  {
+   "id": "textos-equipamento",
+   "grupo": "documentação secundária",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/m01-20-equip-fontes",
+   "disponivel": true,
+   "arquivos": 8,
+   "bytes": 314912,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "reproducao": "reposição manual pelo índice",
+   "comando": "Script não localizado",
+   "origem": "Texto dos PDFs locais e dos manuais instalados",
+   "conteudo": "Manual, Player Guide, Codex Scientia, armas, armaduras e itens",
+   "manifestos": [
+    "doc/FONTES_LOCAIS.md"
+   ],
+   "limitacoes": "Conveniência de busca"
+  }
+ ],
+ "pesquisas": [
+  {
+   "tema": "Mage: identidade, família e fontes",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": false,
+   "ref": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
+   "documento": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+   "manifesto": "doc/arte/mage-v01/sources.json"
+  },
+  {
+   "tema": "Mage: ataque e conjuração",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": false,
+   "ref": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
+   "documento": "doc/MAGE_ESTADOS_ATAQUE_CONJURACAO.md",
+   "manifesto": "doc/evidencias/mage-estados-ataque.json"
+  },
+  {
+   "tema": "Humanos: dano e derrota",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": false,
+   "ref": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
+   "documento": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md",
+   "manifesto": "doc/evidencias/humanos-dano-derrota.json"
+  },
+  {
+   "tema": "Spellsword: couro ou malha",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": false,
+   "ref": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
+   "documento": "doc/SPELLSWORD_FAMILIA_LTR_CHN.md",
+   "manifesto": "doc/evidencias/spellsword-familia-ltr-chn.json"
+  },
+  {
+   "tema": "Spellsword: arma",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": true,
+   "ref": "97e21e4d3d84bc0b1ec5b9056796339ab4080f38",
+   "documento": "doc/SPELLSWORD_ARMA_ORIGINAL.md",
+   "manifesto": "doc/evidencias/spellsword-arma-camadas.json"
+  },
+  {
+   "tema": "Mage e Spellsword: escudo",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": true,
+   "ref": "97e21e4d3d84bc0b1ec5b9056796339ab4080f38",
+   "documento": "doc/HUMANOS_ESCUDO_ORIGINAL.md",
+   "manifesto": "doc/evidencias/humanos-escudo-camadas.json"
+  },
+  {
+   "tema": "Mage: magias",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": true,
+   "ref": "b64ea7cd3917e0676d5b9bffbfce4e1ad433303e",
+   "documento": "doc/MAGE_MAGIAS_ORIGINAL.md",
+   "manifesto": "doc/evidencias/mage-magias-original.json"
+  },
+  {
+   "tema": "Spellsword: amostra v01 e conferência inicial",
+   "integradaAoDevelop": false,
+   "reunidaNaConsolidacao": false,
+   "ref": "17f5a1bac5c9a7349ed0747064cae477f42458e9",
+   "documento": "doc/SPELLSWORD_HAMMERFELL39_AMOSTRA.md",
+   "manifesto": "doc/arte/spellsword-v02/familia-por-armadura.json"
+  },
+  {
+   "tema": "Spellsword: produção da v02",
+   "integradaAoDevelop": false,
+   "reunidaNaConsolidacao": false,
+   "ref": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+   "documento": "doc/SPELLSWORD_HAMMERFELL39_AMOSTRA.md",
+   "manifesto": "doc/arte/spellsword-v02/exports.json"
+  },
+  {
+   "tema": "Mage: recuperação de pontos de magia",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": true,
+   "ref": "9467eb2b8dead663aace8034a1adf1d06806854a",
+   "documento": "doc/MAGE_RECUPERACAO_MAGIA_ORIGINAL.md",
+   "manifesto": "doc/evidencias/mage-recuperacao-magia.json"
+  },
+  {
+   "tema": "Mage: Shield e Spell Shield",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": true,
+   "ref": "adb86c57059b859430ada9e41676ea68f1238e41",
+   "documento": "doc/MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md",
+   "manifesto": "doc/evidencias/mage-magias-defensivas.json"
+  },
+  {
+   "tema": "Mage: dano mágico e interrupção",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": true,
+   "ref": "e057d533b09704f8c15e0540d97a776b55362616",
+   "documento": "doc/MAGE_DANO_MAGICO_ORIGINAL.md",
+   "manifesto": "doc/evidencias/mage-dano-magico.json"
+  },
+  {
+   "tema": "Mage: defesas ao salvar e carregar",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": true,
+   "ref": "32496562cfa0b7a2d44962f19f0b2f57d05e9fa1",
+   "documento": "doc/MAGE_DEFESAS_SAVE_ORIGINAL.md",
+   "manifesto": "doc/evidencias/mage-defesas-save.json"
+  },
+  {
+   "tema": "Mage: produção das poses e animações",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": false,
+   "ref": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
+   "documento": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+   "manifesto": "doc/arte/mage-v01/fall-exports.json"
+  },
+  {
+   "tema": "Encontros do piloto",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": false,
+   "ref": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
+   "documento": "doc/HAMMERFELL_DUNGEON39_PILOTO.md",
+   "manifesto": "doc/mapas/HAMMERFELL_DUNGEON39_SOURCE.json"
+  },
+  {
+   "tema": "Tabelas de criaturas e descompactação",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": false,
+   "ref": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
+   "documento": "doc/evidencias/ref05-dados-originais/README.md",
+   "manifesto": "doc/evidencias/ref05-dados-originais/tabelas.json"
+  }
+ ],
+ "ferramentas": [
+  {
+   "arquivo": "tools/check-mage-hammerfell39-sources.py",
+   "funcao": "Confere hashes e bytes do Mage e decodifica a família MAG",
+   "insumos": "ACD.EXE descompactado, GLOBAL.BSA, PAL.COL; Pillow",
+   "nota": "Grava quadros e pranchas em tmp/mage-amostra. Não foi executada neste inventário"
+  },
+  {
+   "arquivo": "tools/check-ref05-creature-loot-source.cjs",
+   "funcao": "Descompacta o ACD.EXE em memória e confere tabelas de criaturas",
+   "insumos": "ACD.EXE e ExeUnpacker.cpp",
+   "nota": "Executada neste inventário, sem arquivo de saída: hash descompactado confere"
+  },
+  {
+   "arquivo": "tools/extract-hammerfell-dungeon39.cjs",
+   "funcao": "Extrai a dungeon procedural 39 e seus encontros",
+   "insumos": "Instalação e ExeUnpacker.cpp",
+   "nota": "Regrava doc/mapas/HAMMERFELL_DUNGEON39_SOURCE.json. Não foi executada"
+  },
+  {
+   "arquivo": "tools/check-winterhold-npc-sources.py",
+   "funcao": "Decodifica guarda e cidadãos",
+   "insumos": "Leitores locais em tmp",
+   "nota": "Referência de método; não cobre inimigos"
+  }
+ ],
+ "lacunas": [
+  {
+   "lacuna": "LTR sem extração própria",
+   "situacao": "Só há o quadro 0 de 01LTRWLK, dentro de consulta-CHN.png. Faltam 71 dos 72 quadros",
+   "encaminhamento": "Extração focal futura, se LTR for produzida"
+  },
+  {
+   "lacuna": "CHN incompleta",
+   "situacao": "Existem 14 de 72 quadros. Falta a maior parte da caminhada, da variante feminina e do arco",
+   "encaminhamento": "Extração focal futura, se a v02 avançar para animação"
+  },
+  {
+   "lacuna": "SHIELD sem imagem localizada",
+   "situacao": "A pesquisa descreve os nove quadros, mas a decodificação não foi encontrada",
+   "encaminhamento": "Só necessária se um escudo visível for proposto como adaptação"
+  },
+  {
+   "lacuna": "Sem observação própria no DOS",
+   "situacao": "Nenhuma captura ou vídeo do Mage ou do Spellsword em execução",
+   "encaminhamento": "Sessão controlada em DOSBox, com cópia do jogo"
+  },
+  {
+   "lacuna": "Extrações dependem de uma máquina",
+   "situacao": "Todas as decodificações estão em pastas ignoradas pelo Git",
+   "encaminhamento": "Manter hashes e comandos versionados; não versionar os pixels"
+  },
+  {
+   "lacuna": "Leitores básicos não versionados",
+   "situacao": "decode-consult.py, decode-map.py, inspect.py, read-exe-tables.py e ExeUnpacker.cpp só existem em tmp",
+   "encaminhamento": "Decidir em tarefa própria se devem virar ferramenta versionada"
+  },
+  {
+   "lacuna": "Duas versões do OpenTESArena",
+   "situacao": "As cópias locais são da árvore 4f11a858; as pesquisas de humanos citam o commit db340fcd",
+   "encaminhamento": "Citar sempre a versão consultada; não há cópia local de db340fcd localizada"
+  }
+ ],
+ "revisaoDocumental": {
+  "origem": "d6e87ad60e44b480bf4a0c320e7930b69464f8b2",
+  "baseDevelop": "000bb247e20ce8992fc95049620b5b569148ab13",
+  "consolidacaoIntegrada": "sete pesquisas reunidas, catálogo e inventário, preservando os refs de autoria",
+  "estadoMageRuntime": "f33588faa7e7562a846979a227bc4e8acad8cad2",
+  "disponibilidadeTemporarios": "fotografia do autor de23/12/2026; não reconferida nesta revisão",
+  "reproducao": "nenhuma extração, execução de ferramenta de pesquisa ou leitura de saves/instalação foi repetida",
+  "contagens": "52 conjuntos,455 hashes/33sources e disponibilidade são resultados registrados pelo autor, não nova medição",
+  "lacunas": "limitações e encaminhamentos condicionais, sem criação automática de tarefas"
+ }
+}

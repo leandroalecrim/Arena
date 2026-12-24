@@ -1,0 +1,347 @@
+{
+ "date": "2026-12-23",
+ "method": "Leitura estática do ACD.EXE descompactado e leitura direta do SPELLSG.65. Endereço = posição no arquivo descompactado; dados em 0x3BA00. Nenhuma execução do jogo.",
+ "files": {
+  "ACD.EXE descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "SPELLSG.65": "25f50131451eb406ef7222a1839da9e1ba3326db17370a1ea2cfabd7052db364"
+ },
+ "secondary": {
+  "OpenTESArena": {
+   "commit": "db340fcd27dd3725d924606015a5923f7391a94b",
+   "EntityChunkManager.cpp": "08625210a075bfcc5cd8f538c3e8a3c1881c62db2df152e25c99baef065fd5a7"
+  },
+  "wiki local": [
+   "Arena_The Known Spellbook",
+   "Arena_Magical Effects"
+  ]
+ },
+ "previousResearch": {
+  "magias": "b64ea7c",
+  "recuperacao": "9467eb2",
+  "estados": "doc/MAGE_ESTADOS_ATAQUE_CONJURACAO.md"
+ },
+ "spells": [
+  {
+   "id": 7,
+   "name": "Shield",
+   "fileOffset": "0x253",
+   "targetType": 0,
+   "effects": [
+    2,
+    255,
+    255
+   ],
+   "subEffects": [
+    0,
+    0,
+    0
+   ],
+   "rawParams": [
+    15,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "recordSha256": "55b1ae43b81c5ac814b81d1499e857bd02b625ee6635a71f5fc197c75e6d8e6a"
+  },
+  {
+   "id": 36,
+   "name": "Spell Shield",
+   "fileOffset": "0xbf4",
+   "targetType": 0,
+   "effects": [
+    255,
+    24,
+    255
+   ],
+   "subEffects": [
+    0,
+    0,
+    0
+   ],
+   "rawParams": [
+    0,
+    50,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "recordSha256": "cd00a1420cdacd7bf2aa9885761cee36f5adecfa5a6729fbd42232ccd4b84cc7"
+  }
+ ],
+ "derived": {
+  "note": "Aritmética do código para nível bruto 2 (nível do conjurador 3). Não é observação nem valor proposto.",
+  "shieldPoints": 30,
+  "spellShieldChanceBase": 56,
+  "spellShieldMinutes": 4
+ },
+ "shieldFieldAccesses": [
+  {
+   "at": "0x2cf92",
+   "reading": "grava o valor, substituindo o anterior"
+  },
+  {
+   "at": "0x2a952",
+   "reading": "verifica se há escudo antes de um dano"
+  },
+  {
+   "at": "0x2a95c",
+   "reading": "desconta o dano do escudo"
+  },
+  {
+   "at": "0x2a962",
+   "reading": "zera o escudo e devolve o excedente"
+  },
+  {
+   "at": "0x2efc5",
+   "reading": "verifica escudo antes de dano com duração"
+  },
+  {
+   "at": "0x2699b",
+   "reading": "texto de condição do personagem"
+  },
+  {
+   "at": "0x26b08",
+   "reading": "indicador de condição do personagem"
+  }
+ ],
+ "shieldRoutineCallers": [
+  {
+   "at": "0x2ab66",
+   "reading": "golpe do inimigo no jogador"
+  },
+  {
+   "at": "0x2d06c",
+   "reading": "efeito Damage, Health, em qualquer alvo"
+  },
+  {
+   "at": "0x2cf32",
+   "reading": "efeito Continuous Damage, em qualquer alvo"
+  },
+  {
+   "at": "0x2efd8",
+   "reading": "dano periódico de efeito com duração"
+  }
+ ],
+ "executable": [
+  {
+   "at": "0x1f2e",
+   "kind": "código, leitura estática",
+   "reading": "Mage lança: desconta pontos e chama o lançamento",
+   "hex": "64294f66568bfe8bf39a4501cf295ec3"
+  },
+  {
+   "at": "0x29e35",
+   "kind": "código, leitura estática",
+   "reading": "Lançamento: guarda nível+1, conjurador e magia; alvo 0 segue para aplicação direta",
+   "hex": "64f7841a040002757557e87200640fb64c0641894f08e8b70b8977048c6706e8120589378c6f0265807c24007e30"
+  },
+  {
+   "at": "0x29e93",
+   "kind": "código, leitura estática",
+   "reading": "Alvo 0: alvo único = registro do conjurador; aplica e mostra o efeito 0x19",
+   "hex": "0fb4770489365c0d8c265e0dc7065a0d01008bf3e887075eb819009ae5270000cb"
+  },
+  {
+   "at": "0x2a631",
+   "kind": "código, leitura estática",
+   "reading": "Percorre os alvos; se o alvo é o próprio conjurador e o tipo é 0, pula o teste de resistência",
+   "hex": "83640afe8b0e5a0de36c893686a80fb534bf5c0d658b4427a34f84c7067612000057510fa856568b3686a88b5c08668b05663b44045e750e65807c2403742365807c24007e116633d20fb41553579a380add2c5f5b720b6633d20fb4159a0c00dd2c5e0fa9595f83c704030e7612c70676120000e2abc3"
+  },
+  {
+   "at": "0x2cddc",
+   "kind": "código, leitura estática",
+   "reading": "Aplica até três efeitos do registro ao alvo",
+   "hex": "891e9212b9030033db510fa85653650fb6682f650fb6482c650fb6782903db03f3d1eb83ff197d1281ffff00740c03ff0fa052ff95e2835a0fa15b5e0fa95943e2c7cb"
+  },
+  {
+   "at": "0x2cf83",
+   "kind": "código, leitura estática",
+   "reading": "Efeito Create: escolhe o subtipo",
+   "hex": "8bf903ffff952484c3"
+  },
+  {
+   "at": "0x2cf8c",
+   "kind": "código, leitura estática",
+   "reading": "Create Shield: grava o valor em [+41C]; som ou aviso só se o alvo for o jogador",
+   "hex": "e8f806650304646789821c04000081faa40175059a69042b29c3"
+  },
+  {
+   "at": "0x2d66a",
+   "kind": "código, leitura estática",
+   "reading": "Nível do conjurador dividido pelo parâmetro do registro",
+   "hex": "52a1921233d265f774185ac3"
+  },
+  {
+   "at": "0x2d687",
+   "kind": "código, leitura estática",
+   "reading": "Parcela por nível",
+   "hex": "6652e8deff65f76406665ac3"
+  },
+  {
+   "at": "0x2a93f",
+   "kind": "código, leitura estática",
+   "reading": "Escudo: ignora se o alvo é criatura; senão absorve o dano e devolve o excedente",
+   "hex": "33c923c0790349f7d88bd8f7840d0400107516f7841c04ffff740e33db29841c047906879c1c04f7db8bc323c97902f7d8cb"
+  },
+  {
+   "at": "0x1a678",
+   "kind": "código, leitura estática",
+   "reading": "Criação de criatura: liga o sinal 0x1000 em [+40D]",
+   "hex": "26818d0d040010"
+  },
+  {
+   "at": "0x2d06b",
+   "kind": "código, leitura estática",
+   "reading": "Dano de magia à vida: passa primeiro pelo escudo",
+   "hex": "539a4f0ccf295b9a350bcf29"
+  },
+  {
+   "at": "0x2efc5",
+   "kind": "código, leitura estática",
+   "reading": "Dano periódico: passa pelo escudo",
+   "hex": "26f7851c04ffff741506571e5606575e1ff7d89a4f0ccf29f7d85e1f5f07"
+  },
+  {
+   "at": "0x2ab63",
+   "kind": "código, leitura estática",
+   "reading": "Golpe no jogador: passa pelo escudo do jogador",
+   "hex": "bea4019a4f0ccf292906fd01"
+  },
+  {
+   "at": "0x2aa8e",
+   "kind": "código, leitura estática",
+   "reading": "Golpe de arma do jogador no inimigo: desconta direto da vida [+59], sem chamar o escudo",
+   "hex": "8b360014a19812e8ca07e81a04e89702508b3602141e8e1e4210e8d3031f58e83c088b3602148e1e4210294459e8a8080ee8ee05"
+  },
+  {
+   "at": "0x2ae7e",
+   "kind": "código, leitura estática",
+   "reading": "Rotina intermediária do golpe: desgaste de equipamento, sem escudo de magia",
+   "hex": "50b8a03b8ee064a19a128d746e9ada7494115878105026a19a12bb00009a49749411587303e8e6fcc3"
+  },
+  {
+   "at": "0x2ad35",
+   "kind": "código, leitura estática",
+   "reading": "Rotina intermediária do golpe: ajuste de criatura, sem escudo de magia",
+   "hex": "1e56bba03b8edb8e1e421033f6f7840d0400100fb65c045e1f741c83fb077517803e490d01740e803e490d057407803e490d067502d1e8c3"
+  },
+  {
+   "at": "0x2b2ec",
+   "kind": "código, leitura estática",
+   "reading": "Rotina intermediária do golpe: golpe especial, sem escudo de magia",
+   "hex": "50be1202b885009a697c94117265b88800be12029a697c941173561e568b3602148e1e42108b9c0d04807c05115e1f7506f7c30010743c9a6e5594113a06080273311e568b3602148e1e4210b84000bb0100b90a00ba0100bdfdff9a0201bd2e5e1f816c062003740279080ee8d0f8eb0258c358bb0300f7e3c3"
+  },
+  {
+   "at": "0x2d633",
+   "kind": "código, leitura estática",
+   "reading": "Spell Resistance: liga o sinal 0x1000 em [+41A] e grava chance e duração",
+   "hex": "6467818a1a0400000010e84700e86d0165030464894532e8460064894530e85001c3"
+  },
+  {
+   "at": "0x2d693",
+   "kind": "código, leitura estática",
+   "reading": "Duração: parcela por nível mais a base",
+   "hex": "6652a1921233d265f7740c65f7641e6503441e665ac3"
+  },
+  {
+   "at": "0x2d7b0",
+   "kind": "código, leitura estática",
+   "reading": "Localiza a linha de tempos do alvo: a primeira é do jogador, as seguintes dos oito inimigos",
+   "hex": "508ce03da03b750d81faa40175070fb43e201058c3bf570cb90800395512751683f90876098ce03da03b7412eb088ce03b064210740883c71ce2e0cc58c38bc72d570cb11cf6f132e4c1e0060540000fb43e201003f858c3"
+  },
+  {
+   "at": "0x2d85c",
+   "kind": "código, leitura estática",
+   "reading": "Magia hostil: testa o sinal 0x1000",
+   "hex": "6467f7821a0400007c1c0f84aa006467f7821a040000001c0f849c006467f7821a0400000010740abb3000e88c000f828400"
+  },
+  {
+   "at": "0x2d916",
+   "kind": "código, leitura estática",
+   "reading": "Chance ajustada em 5 por nível de diferença; sorteio de 0 a 99",
+   "hex": "64670fb64206402b069212b105f6e9500fa066520fa856e880fe648b59025e0fa9665a0fa15803d89a6e559411433bc3c3"
+  },
+  {
+   "at": "0x16eb2",
+   "kind": "código, leitura estática",
+   "reading": "Sorteio usado na chance",
+   "hex": "52519aa46e000033d2b96400f7f18bc2595ac3"
+  },
+  {
+   "at": "0x2a67f",
+   "kind": "código, leitura estática",
+   "reading": "Se resistida, a magia inteira não é aplicada a esse alvo",
+   "hex": "9a380add2c5f5b720b6633d20fb4159a0c00dd2c"
+  },
+  {
+   "at": "0x15ef",
+   "kind": "código, leitura estática",
+   "reading": "Atualização chamada quando muda o minuto do relógio do jogo",
+   "hex": "3916d8058916d8057406bf4416e80100"
+  },
+  {
+   "at": "0x1644",
+   "kind": "código, leitura estática",
+   "reading": "A atualização por minuto chama a contagem de efeitos",
+   "hex": "9a810ccf299a6409dd2c"
+  },
+  {
+   "at": "0x3b78",
+   "kind": "código, leitura estática",
+   "reading": "Golpe ou projétil de arma do jogador: chama a rotina de dano no inimigo",
+   "hex": "bfa401893e00148bd68b7412893602149a0000a12acb"
+  },
+  {
+   "at": "0x2d734",
+   "kind": "código, leitura estática",
+   "reading": "Contagem: jogador e oito inimigos; ao chegar a zero, desliga o sinal",
+   "hex": "8cd88ee0bea4010fb53e2010e82600b90800be570c515657f7440f0040750a8e2642108b7412e80c005f5e5983c61c83c740e2e1cb64f7841a04ffff7431b91000648b9c1a04bafeffd1db731665f705ffff740565ff0d750f6421941a04e80f00eb0565c7050000d1c283c704e2dac3"
+  },
+  {
+   "at": "0x27e5",
+   "kind": "código, leitura estática",
+   "reading": "Mostra um efeito visual na posição do inimigo",
+   "hex": "0fa056578b1cb9e2ff8b540481eeb30a81c66a5f891c894c0289540488440cc7440f0000988bd8c1e302ffb7b8d08b9fbad0e870345b8e263090640fb6470b0c8088440ec6440d00814c0f00015f5e0fa1cb"
+  },
+  {
+   "at": "0x3f503",
+   "kind": "dado",
+   "reading": "Lista de arquivos de efeito; posição 25 (0x19) = sparkle.cfa",
+   "hex": "2e242a00006578705f61622e636661006578705f61642e636661006578705f65622e636661006578705f65642e636661006578705f66622e636661006578705f66642e636661006578705f67622e636661006578705f67642e636661006578705f69622e636661006578705f69642e636661006578705f6d622e636661006578705f6d642e6366610066785f61622e6366610066785f61642e6366610066785f65622e6366610066785f65642e6366610066785f66622e6366610066785f66642e6366610066785f67622e6366610066785f67642e6366610066785f69622e6366610066785f69642e6366610066785f6d622e6366610066785f6d642e63666100626c6f6f646578702e63666100737061726b6c652e63666100647573742e636661006172"
+  },
+  {
+   "at": "0x42253",
+   "kind": "dado",
+   "reading": "Textos de condição, inclusive \"resistant to spells\" e \"shielded\"",
+   "hex": "0d00596f75206172652025732e0d006865616c74687900646973656173656400706f69736f6e656400696e20637269746963616c20636f6e646974696f6e006472756e6b00696e76697369626c650061206e6f6e2d74617267657400726573697374616e7420746f206669726500726573697374616e7420746f20636f6c6400726573697374616e7420746f2073686f636b00726573697374616e7420746f206163696400726573697374616e7420746f20706f69736f6e006c657669746174696e67000073696c656e6365640061626c6520746f206162736f7262207370656c6c730061626c6520746f207265666c656374207370656c6c7300726573697374616e7420746f207370656c6c7300736869656c64656400726567656e"
+  }
+ ]
+}
