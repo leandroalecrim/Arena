@@ -48,7 +48,8 @@ A partir da raiz do repositório, com Python e Pillow:
 - **Instalação em outro local:** defina `ARENA_ORIGINAL` com a pasta `ARENA`.
 - **Outra pasta de saída:** use `--out`. A ferramenta recusa a instalação original e, dentro do repositório, qualquer pasta fora de `tmp/`.
 - **Diferença em relação ao manifesto:** a ferramenta para antes de gravar os quadros.
-- **`--write`:** regrava somente o manifesto desta extração. Não é necessário para consultar os quadros.
+- **`--write`:** regrava somente o manifesto desta extração. Não é necessário para consultar os quadros. Todos os alvos de saída são conferidos antes dessa gravação.
+- **Arquivos de saída ligados:** symlinks, hardlinks e alvos não regulares são recusados, antes de escrever qualquer quadro ou manifesto.
 
 ## Como foi feita
 
@@ -57,7 +58,7 @@ A [ferramenta](../tools/extract-spellsword-chn.py) usa o decodificador já exist
 - **Paleta:** cada arquivo traz uma tabela própria de cores, que aponta para `PAL.COL`. O índice 0 fica transparente.
 - **Aparência:** os quadros mantêm tamanho, cores e ordem do arquivo. Nada foi espelhado, redimensionado ou retocado.
 
-## Verificação
+## Verificação autoral
 
 - A busca percorreu os 2.441 recursos do `GLOBAL.BSA`, sem partir da lista do catálogo. Não há CFA da família solto na instalação.
 - Nenhum dado sobra depois do último quadro declarado em cada arquivo.
@@ -76,3 +77,15 @@ A [ferramenta](../tools/extract-spellsword-chn.py) usa o decodificador já exist
 - **CHN não é a única aparência do Spellsword.** A versão em couro, LTR, não foi extraída.
 
 Nenhum teste de jogo foi executado. Os testes manuais continuam adiados.
+
+## Revisão técnica da integração
+
+Origem remota confirmada: `aab9461d070cd28479d3fd00e11686f44909373b`. Revisão em `feature/integracao-referencia-chn`, baseada em `origin/develop 916d083988eb3ef15e806640205122a6db781e4e`. O leitor compartilhado e o manifesto autoral permaneceram intactos; a importação não executa `main()` nem cria as saídas do Mage.
+
+Foi reproduzida uma falha limitada à proteção de saída: um PNG pré-existente ligado por hardlink fazia `im.save()` escrever no alvo. A reprodução usou somente uma sentinela própria descartável em `tmp/`, nunca arquivos originais ou pessoais. O extrator agora verifica todos os alvos, inclusive o manifesto de `--write`, antes da primeira gravação; recusa links e arquivos não regulares.
+
+Verificações automáticas focais em [revisao-extracao-chn.json](evidencias/revisao-extracao-chn.json): duas saídas locais reproduziram72 PNGs idênticos; hashes RGBA, dimensões e caixas ocupadas coincidem com o manifesto. Leitura independente do índice/cabeçalhos conferiu os14 recursos/72 quadros e hashes brutos, sem novo decodificador. Foram recusados caminhos em `img/`, `doc/`, na instalação e com escape `..`; hardlink, arquivo não regular e paleta alterada em cópia controlada falharam antes de produzir saída. Bytes, mtimes e listagem da instalação, assim como o manifesto registrado, permaneceram iguais. Os pixels estão somente em `tmp/` ignorado pelo Git, sem executáveis ou dumps no commit.
+
+As verificações visuais e a comparação dos oito quadros antigos na seção autoral são resultados registrados por seu autor, não uma nova avaliação visual nesta integração. Não foram executados testes do jogo. Extração CHN completa não aprova Spellsword v02, não produz animações do projeto e não amplia o piloto; demais propostas, testes manuais e balanceamento continuam pendentes. Sem Pages, tag ou release.
+
+O teste dinâmico com symlink não pôde ser executado por falta de privilégio no Windows; esse ramo foi revisado no código. O caso de hardlink e os demais bloqueios descritos foram executados em fixtures descartáveis.
