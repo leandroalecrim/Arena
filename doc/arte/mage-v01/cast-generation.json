@@ -1,0 +1,96 @@
+{
+  "status": "candidata aguardando avaliação visual",
+  "base": "75115c069f3ca87c0b896949b7440cf98a0ee2f3",
+  "branch": "feature/opcional-hammerfell39-mage-conjuracao",
+  "tool": "built-in image_gen",
+  "model": "not exposed",
+  "seed": "not exposed",
+  "approvals": {
+    "idle": "40e93c6",
+    "southMap": "0eb7f7e",
+    "walk": "a8ad2fb",
+    "staffAttack": "75115c0; explicitly approved by owner in this request"
+  },
+  "prompt": "Create ONE continuous hand-painted dark fantasy CASTING GESTURE animation source of the SAME elderly MALE Mage as approved reference1, all LEFT-FACING in the SAME side battle camera. Exactly FOUR full-body sequential keyframes in a TWO BY TWO layout, reading order. Not alternatives, not different characters. PRIMARY reference1 is the approved battle master: identical weathered stern aged face, short full white beard/moustache, white hair visible at hood rim, normal adult long-body proportions, worn petrol-blue raised hood continuous with the long open petrol-blue cloak, dark navy lining, dark-red floor-length robe, blue V chest bands plus two long front strips, plain narrow dark belt, small red-brown shoes, bare hands, ONE plain straight thin dark wooden staff. Reference2 is original MAGSPL ONLY for the idea of a modest preparatory hand raise and outward open-palm release; its FRONT camera is NOT copied and its green/yellow magic effects must NEVER be included. Original use of that resource is unconfirmed. Reference3 shows the EXACT APPROVED idle export at native scale and4x only to anchor silhouette, staff grip, body proportions and support, NOT pixel style. This is a deliberately adapted single LEFT-hand gesture, not a specific spell or original gameplay recreation.\nCRITICAL HANDEDNESS AND STAFF CONTINUITY: keep the same RIGHT ANATOMICAL HAND firmly closed around the staff in ALL FOUR frames, at the SAME shaft segment and same approved slightly slanted almost-vertical rest position ahead of the body on image-LEFT. With this left-facing three-quarter side camera, the staff-holding right forearm is the FAR arm. The NEAR-side LEFT arm is FREE, without any object, and alone performs the casting gesture. Do not swap arms, do not transfer staff to left hand, do not gesture with the staff hand, no two-handed staff action and no staff swing. Staff length/thickness/ground tip and fixed right-hand grip remain constant throughout. Exactly two arms/two hands; articulate shoulder, elbow, wrist and fingers coherently; no dislocated wrist, extra fingers, fused palm, rod through hand or detached hand. Left hand may naturally pass IN FRONT of the far staff/arm, clearly separated. The staff keeps contact with the floor as in approved rest, tip not below the foot support.\nFOUR phases: TOP-LEFT phase0 PREPARE: from approved rest lift the free LEFT forearm slightly inward to chest height, elbow bent, hand relaxed/cupped, fingers visible and not a clenched attack fist. TOP-RIGHT phase1 FOCUS: raise that same free left hand close to shoulder/face height, elbow still bent, wrist turns palm toward image-left, small restrained movement. BOTTOM-LEFT phase2 VISUAL RELEASE: extend that free LEFT forearm toward image-left at upper-chest height, open bare palm oriented out toward the left target, fingers naturally separated/relaxed, firm believable anatomy; this is the one readable release gesture. Right hand/staff remain completely at rest, not casting. BOTTOM-RIGHT phase3 RECOVER: lower and draw back free left hand toward its approved relaxed waist position with elbow easing down, near identical idle stance again. Head/torso gaze stays LEFT, no turn toward viewer, modest cloth/fold movement and breath only, no large cape flap or jump.\nMaintain same body density, adult proportions, hood/head size, footwear placement and support line across ALL panels, consistent camera and upper-left muted lighting, feet planted with stable base and no step. Final each cell192x160; standing body88px, support y152. Generate larger painted details and allow later uniform proportional downscale. Keep staff below hood crown, no extra long pole; do not shrink body because of staff. Full staff, fingers, hood, cape and feet inside each imaginary panel with generous fully empty transparent margins/gutters, no neighboring overlap. NO visible magic at all: no projectile, orb, glow, particles, flame, lightning, light rays, explosion, elemental paint, colored palm, spell symbol or emissive eyes. No shield, dagger, book, gems, ornaments or female variant. Worn figurative painted fabric/wood, not cartoon/vector/pixel art/glossy3D. TRUE transparent RGBA outside every figure, no floor, cast shadows, haze/vignette, background, labels, text, grid or frame.",
+  "references": [
+    {
+      "path": "art/masters/mage-v01/battle-source.png",
+      "role": "approved PRIMARY identity, camera, proportions and finish",
+      "sha256": "3b0f8e0d6ab2017b47d6680d7edef9e37e53f750373e01950319ca9a708d71ea",
+      "size": [
+        1183,
+        1329
+      ]
+    },
+    {
+      "path": "tmp/mage-cast-ref/MAGSPL-consulta.png",
+      "role": "specific original01MAGSPL gesture only; original use unconfirmed; no frontal camera or effects transferred; ignored original pixels",
+      "sha256": "0c94b9f6b05f59222f9aa969b129b131da6d20784ffb57c7336c83f90dfbb9be",
+      "size": [
+        834,
+        446
+      ],
+      "derivation": "3 existing decoded01MAGSPL frames enlarged3x with labels; original pixels ignored/non-distributable; specific resource/palette verified read-only",
+      "originalCheck": "doc/arte/mage-v01/cast-original-check.json"
+    },
+    {
+      "path": "tmp/mage-cast-ref/idle-contrato.png",
+      "role": "approved idle export at1x/4x: support, grip, proportions only; no newly painted art",
+      "sha256": "37744f87d130aed27309459bb0ca9bbf1c4e59ea5d3a7fb77d7ee1a10da9fde5",
+      "size": [
+        900,
+        730
+      ],
+      "source": "art/candidates/mage-v01/Arena_Combat_mage_idle_v01.png",
+      "sourceSha256": "971a2f22df90e7015b553f3af7d8a8ad1f9393d450f0a5e6308c8eaf467e8a22",
+      "derivation": "Approved idle unchanged at1x and4x NEAREST on neutral backdrop; source pixels reused only in technical reference board"
+    }
+  ],
+  "contract": {
+    "cell": [
+      192,
+      160
+    ],
+    "support": 152,
+    "bodyHeight": 88,
+    "frames": 4,
+    "sourceLayout": [
+      2,
+      2
+    ],
+    "sheetLayout": [
+      4,
+      1
+    ],
+    "timingTicks": [
+      10,
+      12,
+      10,
+      12
+    ],
+    "visualReleaseIndex": 2,
+    "visualReleaseTick": 22,
+    "impact": null,
+    "note": "Candidate presentation only; not original timing, spell selection, costs, damage, AI or runtime registration"
+  },
+  "transparent_background": true,
+  "calls": [
+    {
+      "number": 1,
+      "prompt": "prompt field in this record",
+      "references": "ordered references in this record",
+      "toolOutput": "C:\\Users\\hplea\\.codex\\generated_images\\01a174c8-fc02-7100-bd7c-ad4775302730\\exec-e880644e-0175-4e3e-b61d-43638717fddb.png",
+      "master": "art/masters/mage-v01/cast/source.png",
+      "sha256": "0862addb8822967053e005c0c326790215596e7d00c50774ca0de08c4b228e6e",
+      "copiedUnchanged": true,
+      "selectedFrames": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "exports": "doc/arte/mage-v01/cast-exports.json",
+  "originalObservation": "Specific CFA/palette re-read; no DOS observation or new executable research; original use of MAGSPL remains unconfirmed"
+}

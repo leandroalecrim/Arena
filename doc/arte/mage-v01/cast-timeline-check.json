@@ -1,0 +1,65 @@
+{
+  "scope": "existing pure timeline on candidate artifact only; no game registration, effects, cast launch or laboratory",
+  "totalTicks": 44,
+  "impactTick": null,
+  "visualRelease": {
+    "index": 2,
+    "tick": 22,
+    "cellPoint": [
+      69,
+      83
+    ],
+    "sourcePoint": [
+      262,
+      704
+    ],
+    "meaning": "proposed open LEFT-palm visual release only; no spell, projectile, elemental effect or launch"
+  },
+  "samples": [
+    {
+      "tick": 0,
+      "index": 0,
+      "done": false
+    },
+    {
+      "tick": 9,
+      "index": 0,
+      "done": false
+    },
+    {
+      "tick": 10,
+      "index": 1,
+      "done": false
+    },
+    {
+      "tick": 21,
+      "index": 1,
+      "done": false
+    },
+    {
+      "tick": 22,
+      "index": 2,
+      "done": false
+    },
+    {
+      "tick": 31,
+      "index": 2,
+      "done": false
+    },
+    {
+      "tick": 32,
+      "index": 3,
+      "done": false
+    },
+    {
+      "tick": 43,
+      "index": 3,
+      "done": false
+    },
+    {
+      "tick": 44,
+      "index": 3,
+      "done": true
+    }
+  ]
+}

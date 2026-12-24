@@ -1,0 +1,248 @@
+{
+  "status": "caminhada candidata aguardando avaliação visual",
+  "base": "0eb7f7e4300033609ee0944932a33d7586fa74f6",
+  "battleApprovalCommit": "40e93c609c6adb236abe4e55856239f02fa27c10",
+  "mapApprovalCommit": "0eb7f7e4300033609ee0944932a33d7586fa74f6",
+  "imageGenerationCallsThisDelivery": 7,
+  "approvedStaticFilesUnchanged": {
+    "art/masters/mage-v01/battle-source.png": "3b0f8e0d6ab2017b47d6680d7edef9e37e53f750373e01950319ca9a708d71ea",
+    "art/masters/mage-v01/map-source.png": "1badb3f8313e5e1658742f8517c004a6e9f0e776ac68a0d580340d912fc72bd4",
+    "art/candidates/mage-v01/Arena_Combat_mage_idle_v01.png": "971a2f22df90e7015b553f3af7d8a8ad1f9393d450f0a5e6308c8eaf467e8a22",
+    "art/candidates/mage-v01/$Arena_mage_south_v01.png": "4624338e1ecc9c3d38b5783c554165131e4ae5466590020ad7021f4bbfcc0d43",
+    "doc/arte/mage-v01/prancha-combate-1x1-2x.png": "98ff9d3533d00c047e99aff66a46c7949a54a988dec4f0975bfd49cd9a53afe5",
+    "doc/arte/mage-v01/prancha-mapa-1x1-2x.png": "ed2254311c177482cd65e710f84c13558f3d952444b2dd20b7749db6be9293ef",
+    "doc/arte/mage-v01/generation.json": "6e0f0060a628e274f33e1a1f0412a0a6e20fa7d0cbe207289b68a455a386cfb5",
+    "doc/arte/mage-v01/exports.json": "3f29e2b13a464aea7deebac8758f47b4d550c2a3cda43afd2c246ab0ec60c191",
+    "doc/arte/mage-v01/verificacao.json": "bede78417255e854f2e4a0a0edcf79bec7b0a4ca0c2a8146ed33745c041d384e",
+    "doc/arte/mage-v01/map-generation.json": "3df164cefa40841876bbc9681568113f4eb87e412a0e814c8cb76797ede0b1b9",
+    "doc/arte/mage-v01/map-exports.json": "415e7b815340599065acb3057bba9152cee4f9d3d1247eb8e01b7acdd5b9d1ce",
+    "doc/arte/mage-v01/map-verificacao.json": "c4e8a2928b62ab34023258da217195fdb82632932d8bc718221ca17f6836b899",
+    "tools/export-mage-amostra.py": "4c90e535dbd2521ff0256f93d0d0367059851a9b159ae848956d6ede15259617",
+    "tools/export-mage-map-amostra.py": "ebd8b96dbc575c6018aa6029e1ca29f6dfd72b262de91135dbff3f9392c52114"
+  },
+  "protectedComparison": "Git clean filters for CRLF text; exact bytes for PNG; old records not rewritten",
+  "runtime": {
+    "changed": [],
+    "untracked": [],
+    "trackedFilesCompared": 517,
+    "comparison": "git diff base against working tree; no untracked runtime files"
+  },
+  "sheet": {
+    "size": [
+      192,
+      320
+    ],
+    "cell": [
+      64,
+      80
+    ],
+    "rows": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "nativeCycle": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "occupiedBoxes": [
+      [
+        12,
+        24,
+        44,
+        76
+      ],
+      [
+        12,
+        24,
+        45,
+        76
+      ],
+      [
+        12,
+        24,
+        44,
+        76
+      ],
+      [
+        18,
+        24,
+        52,
+        76
+      ],
+      [
+        22,
+        24,
+        51,
+        76
+      ],
+      [
+        18,
+        24,
+        53,
+        76
+      ],
+      [
+        12,
+        24,
+        48,
+        76
+      ],
+      [
+        15,
+        24,
+        41,
+        76
+      ],
+      [
+        14,
+        24,
+        49,
+        76
+      ],
+      [
+        19,
+        24,
+        43,
+        76
+      ],
+      [
+        19,
+        25,
+        43,
+        76
+      ],
+      [
+        19,
+        24,
+        43,
+        76
+      ]
+    ],
+    "allSupport76": true,
+    "bodyHeightRange": [
+      51,
+      52
+    ],
+    "allTwelveDistinct": true,
+    "southPattern1PixelIdentical": true,
+    "eastNotReflectedWest": true
+  },
+  "twoExportsStable": true,
+  "exportHashes": {
+    "art/candidates/mage-v01/$Arena_mage_walk_v01.png": "2879c5e5048cb5c031932a59a14a82516798c62d84219a15ba1260dda6750e58",
+    "doc/arte/mage-v01/prancha-caminhada-1x1-3x.png": "deb7fe1ff1d50935caefc3417a92a2331642e52fd4b82f9f22c44e327225ccf5",
+    "doc/arte/mage-v01/walk-exports.json": "b1a7c27f226c24080defd56a2890575292705c1e58bfec90a2f0e69fdcd7db33",
+    "doc/arte/mage-v01/walk-preview/south.gif": "5624cfb5e1e383e4273b6bedc09d695ab7b4f6c149f0a3139bde3651e0d9824d",
+    "doc/arte/mage-v01/walk-preview/west.gif": "454fdf1a162abd5a3f2dd18ce0c9f0b42cfc2d1524346b7de0fd688704254c5e",
+    "doc/arte/mage-v01/walk-preview/east.gif": "dd414bd5e82ae2bce57408179e2239bf4043b74743c9fa48150e37ff8ad2ab78",
+    "doc/arte/mage-v01/walk-preview/north.gif": "2ada23b24d4907b7c72b3a2c9a255015ceff342ac5a735a8c31a04c950e45321"
+  },
+  "jsonParsed": true,
+  "pythonSyntax": true,
+  "localDocumentLinksChecked": 44,
+  "artifactInspection": [
+    "generated masters and labelled1:1/3x board inspected",
+    "separate leg/hem poses rather than rigid translations",
+    "right anatomical staff: south image-left, north image-right, west far arm, east near arm",
+    "rear cloak has no frontal face/beard/bands",
+    "thin staff and hands have limited1x contrast on gravel"
+  ],
+  "previewVerification": {
+    "files": [
+      {
+        "direction": 2,
+        "file": "doc/arte/mage-v01/walk-preview/south.gif",
+        "sha256": "5624cfb5e1e383e4273b6bedc09d695ab7b4f6c149f0a3139bde3651e0d9824d",
+        "frameCount": 4,
+        "cycle": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "durationsMs": [
+          200,
+          200,
+          200,
+          200
+        ],
+        "loopMs": 800,
+        "timing": "native moveSpeed3 equivalent at60fps; artifact only, not game execution"
+      },
+      {
+        "direction": 4,
+        "file": "doc/arte/mage-v01/walk-preview/west.gif",
+        "sha256": "454fdf1a162abd5a3f2dd18ce0c9f0b42cfc2d1524346b7de0fd688704254c5e",
+        "frameCount": 4,
+        "cycle": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "durationsMs": [
+          200,
+          200,
+          200,
+          200
+        ],
+        "loopMs": 800,
+        "timing": "native moveSpeed3 equivalent at60fps; artifact only, not game execution"
+      },
+      {
+        "direction": 6,
+        "file": "doc/arte/mage-v01/walk-preview/east.gif",
+        "sha256": "dd414bd5e82ae2bce57408179e2239bf4043b74743c9fa48150e37ff8ad2ab78",
+        "frameCount": 4,
+        "cycle": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "durationsMs": [
+          200,
+          200,
+          200,
+          200
+        ],
+        "loopMs": 800,
+        "timing": "native moveSpeed3 equivalent at60fps; artifact only, not game execution"
+      },
+      {
+        "direction": 8,
+        "file": "doc/arte/mage-v01/walk-preview/north.gif",
+        "sha256": "2ada23b24d4907b7c72b3a2c9a255015ceff342ac5a735a8c31a04c950e45321",
+        "frameCount": 4,
+        "cycle": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "durationsMs": [
+          200,
+          200,
+          200,
+          200
+        ],
+        "loopMs": 800,
+        "timing": "native moveSpeed3 equivalent at60fps; artifact only, not game execution"
+      }
+    ],
+    "scope": "frame count, sequence assembly and timing; in-place artifact previews only"
+  },
+  "gameTestsRun": false,
+  "personalSavesUsed": false,
+  "limits": [
+    "walking candidate not visually approved",
+    "north passing pose51px vs52px contact; common source-row scale, no per-frame resizing",
+    "three patterns/long cloak limit leg readability; fine details merge at52px",
+    "no runtime registration, moving map/collision/contact/save validation",
+    "manual tests deferred; M02 remains open; no Pages/release/merge"
+  ]
+}

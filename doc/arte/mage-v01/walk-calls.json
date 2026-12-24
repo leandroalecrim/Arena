@@ -1,0 +1,132 @@
+{
+  "calls": [
+    {
+      "number": 1,
+      "prompt": "prompts.south",
+      "output": "exec-0c03f3c3-a88c-40d9-a99c-82f624bdab14.png",
+      "archived": "art/masters/mage-v01/walk/south-source-v01.png",
+      "selected": false,
+      "reason": "Opposite leading feet insufficiently distinct.",
+      "sha256": "9c1ba516dacd6de3357d266ad12d0e3002c5536b6a4b466fd864d6c31d9f023d",
+      "size": [
+        1536,
+        1024
+      ],
+      "alphaRange": [
+        0,
+        254
+      ],
+      "matchesToolOutput": true
+    },
+    {
+      "number": 2,
+      "prompt": "corrections.south-opposite-contact.prompt",
+      "output": "exec-d20c8bbf-3aef-407a-8a7c-09c59aca9c4e.png",
+      "archived": "art/masters/mage-v01/walk/south-source-v02.png",
+      "selected": false,
+      "reason": "Opposite contact improved, but alpha>16 reached canvas borders; rejected for background.",
+      "sha256": "35d1953a72334701f81a2ee07f66bf9ad487901eada67235cc68b88ed7061c2f",
+      "size": [
+        1536,
+        1024
+      ],
+      "alphaRange": [
+        0,
+        254
+      ],
+      "matchesToolOutput": true
+    },
+    {
+      "number": 3,
+      "prompt": "prompts.west",
+      "output": "exec-7bb4337e-8784-40ab-aa61-40cd2ea6da84.png",
+      "archived": "art/masters/mage-v01/walk/west-source.png",
+      "selected": true,
+      "sha256": "fb1731ffbfec26277b3a2aef4bc4e61de4a0a81db9f4b270e89493a7602e991b",
+      "size": [
+        1881,
+        836
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "matchesToolOutput": true
+    },
+    {
+      "number": 4,
+      "prompt": "prompts.east",
+      "output": "exec-0632aaed-8b87-4168-bb61-3cf89c3e00a7.png",
+      "archived": "art/masters/mage-v01/walk/east-source.png",
+      "selected": true,
+      "sha256": "04a04b487e3cbcae8e4f349faa45a7aefbc20fc6ff013f6ff2c28bfdfda7d1d0",
+      "size": [
+        1881,
+        836
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "matchesToolOutput": true
+    },
+    {
+      "number": 5,
+      "prompt": "prompts.north",
+      "output": "exec-a5db2728-fa81-48e3-af38-86f64093d4f3.png",
+      "archived": "art/masters/mage-v01/walk/north-source.png",
+      "selected": true,
+      "sha256": "580cdad8986b66271b7e3baa145ac63cd7135bd11543b1b1040f26b6a36e28c5",
+      "size": [
+        1881,
+        836
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "matchesToolOutput": true
+    },
+    {
+      "number": 6,
+      "promptText": "Remove ONLY the residual backdrop/halo of this TWO-FIGURE south walking animation source. It must be a clean cutout with TRUE fully TRANSPARENT alpha around both figures, including BETWEEN figures, outside cloak edges and at all canvas borders; no opaque or translucent black, grey, brown haze, glow, vignette, floor or shadow. Preserve the two painted Mage figures, clothing, face, anatomy, staff in right anatomical hand (image-left), camera, exact leg poses and their opposite leading feet. Do not redesign the figures or change hands. Keep two separate full-body figures in one horizontal row with generous completely empty transparent margins. Background removal only. Do not add text or any content. This edits only generated walking frames, NOT either approved static pose.",
+      "references": [
+        "art/masters/mage-v01/walk/south-source-v02.png"
+      ],
+      "output": "exec-efe58b6e-4e69-4f4b-b415-27a02559b97f.png",
+      "archived": "art/masters/mage-v01/walk/south-source-v03.png",
+      "selected": false,
+      "reason": "Background correction attempt superseded by new source; not exported.",
+      "sha256": "2f91f7bd3a418957d4ec3a8ba567f37698ed1f12fa34aaedbeecfd1c1ae4c9a2",
+      "size": [
+        1536,
+        1024
+      ],
+      "alphaRange": [
+        0,
+        254
+      ],
+      "matchesToolOutput": true
+    },
+    {
+      "number": 7,
+      "promptText": "PROJETO: Arena RPG Maker MV. Dark medieval fantasy figurative PAINTED sprites, worn believable cloth/wood, subdued earthy color with restrained highlights. EXACT SAME elderly MALE Mage as approved map master: stern pale weathered face, short full white beard and moustache, raised worn PETROL-BLUE hood continuous with long open PETROL-BLUE cloak, dark navy lining, DARK RED floor-length robe, BLUE V chest bands extending as TWO long vertical front strips, plain dark belt, small reddish-brown shoes, bare hands, ONE plain straight dark wooden staff. No armor, pointed hat, ornaments, magic, gloves or other character. Main identity/camera/scale authority is image1 APPROVED south map master; image2 APPROVED battle master is identity/material detail only, never its battle camera. Image3 active Warrior sheet is ONLY a map camera and gait/layout reference; its visual evaluation is deferred; DO NOT import plate armor, shield, helmet, sword or face.\nThis is a walking-animation SOURCE, not an alternative design or standing character. True articulated LEG motion with knees/ankles, alternating visible shoes beneath modestly lifted robe hem, coordinated moderate cloth folds and weight shifts. Not a rigid standing figure moved/rotated across panels. No excessive cape flapping, changing height/build, growing staff, swapping hands, sliding poses or changing costume. Consistent elevated ORTHOGONAL map camera, visible hood crown/shoulder tops; not isometric or eye-level battle view. Same character density, identical hood size, crown height, body center and horizontal sole support line across the row. No ground, cast shadows, frames, labels, text, grid or scenery; true alpha. Entire character/staff inside every panel with generous transparent gutters, never touch adjacent figures. Generate large detailed painted art; final body height52px, each final cell64x80 with support76. Staff top below hood crown and bottom never lower than sole support.\n\nGenerate EXACTLY TWO full-body figures SIDE BY SIDE in ONE horizontal row, same SOUTH/down-screen direction. These are two opposite WALK CONTACT key poses: LEFT panel anatomical LEFT foot advances toward viewer and RIGHT foot trails; RIGHT panel anatomical RIGHT foot advances and LEFT foot trails. Make both shoes/ankles and opposing robe-fold rhythm legible, not merely different hands. Do NOT generate a neutral pose: the approved south standing map image will be reused unchanged as middle passing frame by the exporter. Staff in RIGHT anatomical hand = LEFT side of image in BOTH panels; free left hand on image-right. Keep same south camera as reference1. Cloth/feet actually articulate; head and waist stay at consistent scale/alignment.\nCRITICAL OUTPUT ALPHA: isolated two painted character cutouts, absolutely empty transparent background like a professional PNG sprite sheet. NO hazy gradients, dark/brown vignette, smoke, glow or shadows anywhere around the silhouettes. Keep wide completely empty margins. Opposite stride clarity: left figure viewer-LEFT shoe advanced toward viewer; right figure viewer-RIGHT shoe advanced toward viewer. This replaces only a rejected walking source with a defective backdrop. Both approved static source images stay untouched.",
+      "references": "same ordered references as initial south prompt",
+      "output": "exec-f735b604-57c0-4f5e-9f5d-16de50dfe6d6.png",
+      "archived": "art/masters/mage-v01/walk/south-source.png",
+      "selected": true,
+      "reason": "Two opposite contact phases, clean alpha extents; approved standing south cell reused unchanged as pattern1.",
+      "sha256": "e07d353fc1de0d07d046588fd0533b1fae8716145c10a99ffbe9da7327dc0b55",
+      "size": [
+        1536,
+        1024
+      ],
+      "alphaRange": [
+        0,
+        254
+      ],
+      "matchesToolOutput": true
+    }
+  ],
+  "note": "Prompt paths refer to walk-generation.json. Seven built-in calls; no CLI or procedural drawing. Rejected source attempts are historical and not exported. Model and seed not exposed."
+}

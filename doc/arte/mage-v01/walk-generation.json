@@ -1,0 +1,82 @@
+{
+  "baseApproved": "0eb7f7e4300033609ee0944932a33d7586fa74f6",
+  "battleApproved": "40e93c609c6adb236abe4e55856239f02fa27c10",
+  "status": "caminhada candidata aguardando avaliação visual",
+  "tool": "built-in image_gen",
+  "model": "not exposed",
+  "seed": "not exposed",
+  "contract": {
+    "sheet": [
+      192,
+      320
+    ],
+    "cell": [
+      64,
+      80
+    ],
+    "directions": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "nativePatternCycle": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "ground": 76,
+    "bodyHeight": 52,
+    "previewPatternMs": 200,
+    "previewMoveSpeedEquivalent": 3
+  },
+  "reuse": "South pattern1 is EXACT approved map candidate, not regenerated. South master supplies only patterns0 and2. Other rows three new walking phases.",
+  "references": [
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mage-caminhada-v01\\art\\masters\\mage-v01\\map-source.png",
+      "sha256": "1badb3f8313e5e1658742f8517c004a6e9f0e776ac68a0d580340d912fc72bd4",
+      "role": "approved map identity/camera primary"
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mage-caminhada-v01\\art\\masters\\mage-v01\\battle-source.png",
+      "sha256": "3b0f8e0d6ab2017b47d6680d7edef9e37e53f750373e01950319ca9a708d71ea",
+      "role": "approved battle details only"
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mage-caminhada-v01\\tmp\\mage-walk-ref\\camera-layout.png",
+      "sha256": "fb84b67c540bc80ccecaa49ad05441b954db7a3340487f8d4e845e689f06ebc3",
+      "role": "active Warrior camera/gait format only; visual evaluation deferred",
+      "archivedCopy": "doc/arte/mage-v01/walk-camera-reference.png",
+      "derivation": "Active Warrior sheet enlarged4x with pending-evaluation label; camera/layout only. Archived exact input, no original game pixels.",
+      "source": "img/characters/$Arena_warrior_walk_v01.png",
+      "sourceSha256": "fe1e004703b5b4fc77931f9ad20417c796e227dc46480e519613c0c65bae98e2"
+    }
+  ],
+  "prompts": {
+    "south": "PROJETO: Arena RPG Maker MV. Dark medieval fantasy figurative PAINTED sprites, worn believable cloth/wood, subdued earthy color with restrained highlights. EXACT SAME elderly MALE Mage as approved map master: stern pale weathered face, short full white beard and moustache, raised worn PETROL-BLUE hood continuous with long open PETROL-BLUE cloak, dark navy lining, DARK RED floor-length robe, BLUE V chest bands extending as TWO long vertical front strips, plain dark belt, small reddish-brown shoes, bare hands, ONE plain straight dark wooden staff. No armor, pointed hat, ornaments, magic, gloves or other character. Main identity/camera/scale authority is image1 APPROVED south map master; image2 APPROVED battle master is identity/material detail only, never its battle camera. Image3 active Warrior sheet is ONLY a map camera and gait/layout reference; its visual evaluation is deferred; DO NOT import plate armor, shield, helmet, sword or face.\nThis is a walking-animation SOURCE, not an alternative design or standing character. True articulated LEG motion with knees/ankles, alternating visible shoes beneath modestly lifted robe hem, coordinated moderate cloth folds and weight shifts. Not a rigid standing figure moved/rotated across panels. No excessive cape flapping, changing height/build, growing staff, swapping hands, sliding poses or changing costume. Consistent elevated ORTHOGONAL map camera, visible hood crown/shoulder tops; not isometric or eye-level battle view. Same character density, identical hood size, crown height, body center and horizontal sole support line across the row. No ground, cast shadows, frames, labels, text, grid or scenery; true alpha. Entire character/staff inside every panel with generous transparent gutters, never touch adjacent figures. Generate large detailed painted art; final body height52px, each final cell64x80 with support76. Staff top below hood crown and bottom never lower than sole support.\n\nGenerate EXACTLY TWO full-body figures SIDE BY SIDE in ONE horizontal row, same SOUTH/down-screen direction. These are two opposite WALK CONTACT key poses: LEFT panel anatomical LEFT foot advances toward viewer and RIGHT foot trails; RIGHT panel anatomical RIGHT foot advances and LEFT foot trails. Make both shoes/ankles and opposing robe-fold rhythm legible, not merely different hands. Do NOT generate a neutral pose: the approved south standing map image will be reused unchanged as middle passing frame by the exporter. Staff in RIGHT anatomical hand = LEFT side of image in BOTH panels; free left hand on image-right. Keep same south camera as reference1. Cloth/feet actually articulate; head and waist stay at consistent scale/alignment.",
+    "west": "PROJETO: Arena RPG Maker MV. Dark medieval fantasy figurative PAINTED sprites, worn believable cloth/wood, subdued earthy color with restrained highlights. EXACT SAME elderly MALE Mage as approved map master: stern pale weathered face, short full white beard and moustache, raised worn PETROL-BLUE hood continuous with long open PETROL-BLUE cloak, dark navy lining, DARK RED floor-length robe, BLUE V chest bands extending as TWO long vertical front strips, plain dark belt, small reddish-brown shoes, bare hands, ONE plain straight dark wooden staff. No armor, pointed hat, ornaments, magic, gloves or other character. Main identity/camera/scale authority is image1 APPROVED south map master; image2 APPROVED battle master is identity/material detail only, never its battle camera. Image3 active Warrior sheet is ONLY a map camera and gait/layout reference; its visual evaluation is deferred; DO NOT import plate armor, shield, helmet, sword or face.\nThis is a walking-animation SOURCE, not an alternative design or standing character. True articulated LEG motion with knees/ankles, alternating visible shoes beneath modestly lifted robe hem, coordinated moderate cloth folds and weight shifts. Not a rigid standing figure moved/rotated across panels. No excessive cape flapping, changing height/build, growing staff, swapping hands, sliding poses or changing costume. Consistent elevated ORTHOGONAL map camera, visible hood crown/shoulder tops; not isometric or eye-level battle view. Same character density, identical hood size, crown height, body center and horizontal sole support line across the row. No ground, cast shadows, frames, labels, text, grid or scenery; true alpha. Entire character/staff inside every panel with generous transparent gutters, never touch adjacent figures. Generate large detailed painted art; final body height52px, each final cell64x80 with support76. Staff top below hood crown and bottom never lower than sole support.\n\nGenerate EXACTLY THREE full-body walking figures SIDE BY SIDE in ONE horizontal row, ALL facing WEST/image-LEFT. Left panel: anatomical left leg forward, right leg behind. Middle panel: passing phase, legs under hips, lifted foot crossing support leg. Right panel: anatomical right leg forward, left behind. This is a modest old-man stride with distinct shoes/knees/robe folds, not three static translations. CRITICAL HANDEDNESS for the fixed map camera from south: facing WEST means RIGHT anatomical shoulder/arm is on the FAR/NORTH side of the body, away from camera; staff MUST be held by that FAR right hand, visible beyond the forward/upper contour, partly occluded naturally by body/cloak where appropriate. The NEAR/SOUTH left forearm/hand is visible in foreground and EMPTY. Do NOT put staff in the near left hand. Do NOT mirror an east sheet. Keep left-facing head, torso, feet coherent; elevated map camera, not the supplied battle camera.",
+    "east": "PROJETO: Arena RPG Maker MV. Dark medieval fantasy figurative PAINTED sprites, worn believable cloth/wood, subdued earthy color with restrained highlights. EXACT SAME elderly MALE Mage as approved map master: stern pale weathered face, short full white beard and moustache, raised worn PETROL-BLUE hood continuous with long open PETROL-BLUE cloak, dark navy lining, DARK RED floor-length robe, BLUE V chest bands extending as TWO long vertical front strips, plain dark belt, small reddish-brown shoes, bare hands, ONE plain straight dark wooden staff. No armor, pointed hat, ornaments, magic, gloves or other character. Main identity/camera/scale authority is image1 APPROVED south map master; image2 APPROVED battle master is identity/material detail only, never its battle camera. Image3 active Warrior sheet is ONLY a map camera and gait/layout reference; its visual evaluation is deferred; DO NOT import plate armor, shield, helmet, sword or face.\nThis is a walking-animation SOURCE, not an alternative design or standing character. True articulated LEG motion with knees/ankles, alternating visible shoes beneath modestly lifted robe hem, coordinated moderate cloth folds and weight shifts. Not a rigid standing figure moved/rotated across panels. No excessive cape flapping, changing height/build, growing staff, swapping hands, sliding poses or changing costume. Consistent elevated ORTHOGONAL map camera, visible hood crown/shoulder tops; not isometric or eye-level battle view. Same character density, identical hood size, crown height, body center and horizontal sole support line across the row. No ground, cast shadows, frames, labels, text, grid or scenery; true alpha. Entire character/staff inside every panel with generous transparent gutters, never touch adjacent figures. Generate large detailed painted art; final body height52px, each final cell64x80 with support76. Staff top below hood crown and bottom never lower than sole support.\n\nGenerate EXACTLY THREE full-body walking figures SIDE BY SIDE in ONE horizontal row, ALL facing EAST/image-RIGHT. Left panel: anatomical left leg forward, right behind. Middle: legs passing beneath hips with lifted foot. Right: anatomical right leg forward, left behind. Distinct articulated steps and moderate robe/cape folds, not static translations. RIGHT anatomical shoulder/arm is the NEAR/SOUTH side closest to the fixed map camera; grip staff with this NEAR RIGHT hand in the foreground, clear against the red sleeve. FAR/NORTH left hand is empty, partly occluded as appropriate. This is NOT a mirrored west sheet: correct near/far layering, hands and consistent upper-left lighting are required. Elevated map camera and natural proportions exactly matching approved map design.",
+    "north": "PROJETO: Arena RPG Maker MV. Dark medieval fantasy figurative PAINTED sprites, worn believable cloth/wood, subdued earthy color with restrained highlights. EXACT SAME elderly MALE Mage as approved map master: stern pale weathered face, short full white beard and moustache, raised worn PETROL-BLUE hood continuous with long open PETROL-BLUE cloak, dark navy lining, DARK RED floor-length robe, BLUE V chest bands extending as TWO long vertical front strips, plain dark belt, small reddish-brown shoes, bare hands, ONE plain straight dark wooden staff. No armor, pointed hat, ornaments, magic, gloves or other character. Main identity/camera/scale authority is image1 APPROVED south map master; image2 APPROVED battle master is identity/material detail only, never its battle camera. Image3 active Warrior sheet is ONLY a map camera and gait/layout reference; its visual evaluation is deferred; DO NOT import plate armor, shield, helmet, sword or face.\nThis is a walking-animation SOURCE, not an alternative design or standing character. True articulated LEG motion with knees/ankles, alternating visible shoes beneath modestly lifted robe hem, coordinated moderate cloth folds and weight shifts. Not a rigid standing figure moved/rotated across panels. No excessive cape flapping, changing height/build, growing staff, swapping hands, sliding poses or changing costume. Consistent elevated ORTHOGONAL map camera, visible hood crown/shoulder tops; not isometric or eye-level battle view. Same character density, identical hood size, crown height, body center and horizontal sole support line across the row. No ground, cast shadows, frames, labels, text, grid or scenery; true alpha. Entire character/staff inside every panel with generous transparent gutters, never touch adjacent figures. Generate large detailed painted art; final body height52px, each final cell64x80 with support76. Staff top below hood crown and bottom never lower than sole support.\n\nGenerate EXACTLY THREE full-body walking figures SIDE BY SIDE in ONE horizontal row, ALL facing NORTH/up-screen, BACK toward viewer. Left: anatomical left foot advances away/up and right foot trails toward viewer, rear shoe/heel visible. Middle: passing legs under hips, one lifted heel. Right: opposite anatomical right foot advances up, left trails down. REAL alternating articulated steps visible at hem/heels with moderate cloth motion, no three rigid translations. Keep the approved blue hood/CLOAK from behind, worn fabric, modest natural seam/folds, NO new decoration. Red robe visible only near lower hem/sleeves, NO face/beard or front V bands painted on the back. Staff in RIGHT anatomical hand = RIGHT side of image, visible outside right cloak edge, right fingers attached to shaft; left arm empty on image-left. No hand swap or south image flipped vertically. Elevated orthogonal view clearly sees hood top and back of shoulders."
+  },
+  "transparent_background": true,
+  "corrections": {
+    "south-opposite-contact": {
+      "prompt": "Edit this WALKING source only. Image1 has TWO south-facing walking Mage figures. Keep the LEFT figure unchanged. Correct ONLY the RIGHT figure to show the OPPOSITE LEG contact, with his anatomical LEFT foot clearly FORWARD on the VIEWER-RIGHT SIDE of his body, and his anatomical RIGHT foot trailing BEHIND on VIEWER-LEFT. The currently forward viewer-left boot must move BACK, and the viewer-right boot must advance visibly DOWN-SCREEN. Show distinct shoes, separated natural legs beneath lifted/draping red robe hem; no crossed legs. This must read as the opposite step of the left panel, not the same leg twice. Preserve exactly the same approved man, hood, white beard, petrol cloak, dark red robe, blue front bands and simple staff in RIGHT anatomical hand on IMAGE-LEFT of each figure, and preserve scale, camera and the shared sole support line. Change knee/ankle/robe folds naturally to support this opposite step, no static translation or mirrored character. Source is a walking animation, NOT the approved standing image; never alter the approved standing asset. Real alpha, no floor, cast shadow, labels or frame. Whole staff/feet/hood visible, one row with two figures; no other directions.",
+      "references": [
+        "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mage-caminhada-v01\\art\\masters\\mage-v01\\walk\\south-source-v01.png",
+        "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mage-caminhada-v01\\art\\masters\\mage-v01\\map-source.png"
+      ]
+    }
+  },
+  "mapApproval": "0eb7f7e4300033609ee0944932a33d7586fa74f6; explicit owner approval in walking request",
+  "productionBranch": "feature/opcional-hammerfell39-mage-caminhada",
+  "callRecord": "doc/arte/mage-v01/walk-calls.json",
+  "selectedMasters": [
+    "art/masters/mage-v01/walk/south-source.png",
+    "art/masters/mage-v01/walk/west-source.png",
+    "art/masters/mage-v01/walk/east-source.png",
+    "art/masters/mage-v01/walk/north-source.png"
+  ],
+  "transformationsRecord": "doc/arte/mage-v01/walk-exports.json"
+}
