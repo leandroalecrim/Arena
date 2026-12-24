@@ -1745,12 +1745,12 @@
   "decisoes": [
    {
     "tema": "Gesto próprio de conjuração do Mage",
-    "estado": "decidido em 22/12/2026; animação produzida e aprovada visualmente; implementação não concluída",
+    "estado": "decidido em22/12/2026; animação aprovada e integrada tecnicamente no piloto RAM em f33588f; teste manual e balanceamento pendentes",
     "fonte": "doc/MAGE_ESTADOS_ATAQUE_CONJURACAO.md"
    },
    {
     "tema": "Reação ao dano e queda próprias",
-    "estado": "decididas em 22/12/2026 para todos os humanos; só as do Mage foram produzidas e aprovadas visualmente",
+    "estado": "decididas para todos os humanos; somente o Mage possui reação e queda aprovadas e integradas no piloto RAM; não estender aos demais humanos",
     "fonte": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md"
    },
    {
@@ -1889,6 +1889,23 @@
    "nota": "O documento em aa07867 ainda descreve a queda como candidata, por ser anterior à decisão"
   },
   "integracaoFuncional": {
+   "estado": "integração técnica concluída e publicada no Git; teste manual e balanceamento pendentes",
+   "branch": "feature/integracao-hammerfell39-mage",
+   "commit": "f33588faa7e7562a846979a227bc4e8acad8cad2",
+   "publicada": true,
+   "meioDaPublicacao": "Git; sem nova publicação no Pages nesta revisão documental",
+   "developAposIntegracaoTecnica": "000bb247e20ce8992fc95049620b5b569148ab13",
+   "featureDaIntegracaoTecnica": "fd1fe0c911b2e4c0ec4f285b67dd0ee6cf23f664",
+   "implementacao": "0aaa5df4a7750191afcaaa05ce72778063929db7",
+   "fonteOperacional": "doc/HAMMERFELL_DUNGEON39_PILOTO.md",
+   "acesso": "Testes / Debug → Campanha e mapas → Hammerfell · dungeon 39 opcional (RAM)",
+   "isolamento": "somente debug; sessão descartável RAM; salvamento normal bloqueado; sem campanha ou mapa mundial",
+   "testesManuais": "adiados; não aprovados por esta integração",
+   "balanceamento": "pendente",
+   "aprovacaoVisual": "somente o conjunto masculino aprovado, incluindo a queda aa07867",
+   "detalhes": "doc/referencias/consolidacao-pesquisas-mage.json#integracaoFuncional"
+  },
+  "consultaHistoricaIntegracao": {
    "estado": "iniciada, não concluída",
    "branch": "feature/integracao-hammerfell39-mage",
    "commit": "1519640",
@@ -1902,5 +1919,12 @@
   "Gênero, raça, arma, escudo e família de cada indivíduo do piloto",
   "Aparência completa de LTR, sobretudo a feminina, ainda não decodificada",
   "Como o projeto tratará couro e malha entre os cinco Spellswords"
- ]
+ ],
+ "revisaoDocumental": {
+  "origem": "d6e87ad60e44b480bf4a0c320e7930b69464f8b2",
+  "baseDevelop": "000bb247e20ce8992fc95049620b5b569148ab13",
+  "metodo": "conferência de documentos, manifestos e blobs Git; sem nova leitura da instalação ou observação de gameplay",
+  "propostasVisuais": "links por commit são referências documentais; Spellsword v02 e demais propostas não incorporados",
+  "lacunas": "limitações e encaminhamentos condicionais, sem criação automática de tarefas"
+ }
 }

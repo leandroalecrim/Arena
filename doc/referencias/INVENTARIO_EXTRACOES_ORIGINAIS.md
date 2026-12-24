@@ -6,7 +6,7 @@ O manifesto completo, com caminho absoluto, origem, comando e limitações de ca
 
 ## Resumo
 
-- **52 conjuntos localizados**, todos disponíveis nesta data e nesta máquina.
+- **52 conjuntos localizados pelo autor em23/12/2026**, com disponibilidade registrada naquela máquina/data; os diretórios temporários não foram reconferidos nesta integração documental.
 - **Os pixels originais são temporários.** Ficam em pastas `tmp/` ignoradas pelo Git e não chegam a um clone. O que o Git guarda são hashes, manifestos, pesquisas e parte das ferramentas.
 - **MAG está completa:** 84 quadros. **CHN está parcial:** 14 de 72 quadros, 8 deles em arquivo próprio e 6 só dentro de uma prancha. **LTR quase não existe:** um único quadro, dentro de uma prancha.
 - **Não há captura nem vídeo do Mage ou do Spellsword** em execução no original.
@@ -25,7 +25,7 @@ Instalação somente leitura em `D:/SteamLibrary/steamapps/common/The Elder Scro
 | `SPELLMKR.TXT` | 3.942 | `c4b3372a1ef20e394b2a9c4588337fd0d86832117f3b4b55822025188177f648` | Texto da criação de magias |
 | `exe-unpacked.bin` | 305.520 | `8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca` | ACD.EXE descompactado, derivado local em `tmp/warrior` |
 
-Os 455 hashes de recursos registrados nos 33 arquivos `sources*.json` de `doc/arte` foram comparados com esta instalação. Todos conferem.
+No levantamento do autor, os455 hashes de recursos registrados nos33 arquivos `sources*.json` de `doc/arte` foram comparados com essa instalação e conferiram. Esta revisão preserva esse resultado e verifica a consistência dos manifestos, sem repetir a leitura da instalação ou alegar reprodução independente.
 
 ## Como ler as tabelas
 
@@ -131,20 +131,20 @@ Nenhuma das duas cópias produziu captura do jogo em execução.
 | Mage: ataque e conjuração | [MAGE_ESTADOS_ATAQUE_CONJURACAO.md](../MAGE_ESTADOS_ATAQUE_CONJURACAO.md) | [mage-estados-ataque.json](../evidencias/mage-estados-ataque.json) | develop |
 | Humanos: dano e derrota | [HUMANOS_DANO_DERROTA_ORIGINAL.md](../HUMANOS_DANO_DERROTA_ORIGINAL.md) | [humanos-dano-derrota.json](../evidencias/humanos-dano-derrota.json) | develop |
 | Spellsword: couro ou malha | [SPELLSWORD_FAMILIA_LTR_CHN.md](../SPELLSWORD_FAMILIA_LTR_CHN.md) | [spellsword-familia-ltr-chn.json](../evidencias/spellsword-familia-ltr-chn.json) | develop |
-| Spellsword: arma | [SPELLSWORD_ARMA_ORIGINAL.md](../SPELLSWORD_ARMA_ORIGINAL.md) | [spellsword-arma-camadas.json](../evidencias/spellsword-arma-camadas.json) | Reunida nesta branch, `97e21e4` |
-| Mage e Spellsword: escudo | [HUMANOS_ESCUDO_ORIGINAL.md](../HUMANOS_ESCUDO_ORIGINAL.md) | [humanos-escudo-camadas.json](../evidencias/humanos-escudo-camadas.json) | Reunida nesta branch, `97e21e4` |
-| Mage: magias | [MAGE_MAGIAS_ORIGINAL.md](../MAGE_MAGIAS_ORIGINAL.md) | [mage-magias-original.json](../evidencias/mage-magias-original.json) | Reunida nesta branch, `b64ea7c` |
+| Spellsword: arma | [SPELLSWORD_ARMA_ORIGINAL.md](../SPELLSWORD_ARMA_ORIGINAL.md) | [spellsword-arma-camadas.json](../evidencias/spellsword-arma-camadas.json) | Integrada documentalmente nesta consolidação, `97e21e4` |
+| Mage e Spellsword: escudo | [HUMANOS_ESCUDO_ORIGINAL.md](../HUMANOS_ESCUDO_ORIGINAL.md) | [humanos-escudo-camadas.json](../evidencias/humanos-escudo-camadas.json) | Integrada documentalmente nesta consolidação, `97e21e4` |
+| Mage: magias | [MAGE_MAGIAS_ORIGINAL.md](../MAGE_MAGIAS_ORIGINAL.md) | [mage-magias-original.json](../evidencias/mage-magias-original.json) | Integrada documentalmente nesta consolidação, `b64ea7c` |
 | Spellsword: amostra v01 e conferência inicial | [SPELLSWORD_HAMMERFELL39_AMOSTRA.md](https://github.com/tjsp-lalecrim/Arena/blob/17f5a1bac5c9a7349ed0747064cae477f42458e9/doc/SPELLSWORD_HAMMERFELL39_AMOSTRA.md) | [familia-por-armadura.json](https://github.com/tjsp-lalecrim/Arena/blob/17f5a1bac5c9a7349ed0747064cae477f42458e9/doc/arte/spellsword-v02/familia-por-armadura.json) | Outra branch, `17f5a1b` |
 | Spellsword: produção da v02 | [SPELLSWORD_HAMMERFELL39_AMOSTRA.md](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/SPELLSWORD_HAMMERFELL39_AMOSTRA.md) | [exports.json](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/arte/spellsword-v02/exports.json) | Outra branch, `c653c9d` |
-| Mage: recuperação de pontos de magia | [MAGE_RECUPERACAO_MAGIA_ORIGINAL.md](../MAGE_RECUPERACAO_MAGIA_ORIGINAL.md) | [mage-recuperacao-magia.json](../evidencias/mage-recuperacao-magia.json) | Reunida nesta branch, `9467eb2` |
-| Mage: Shield e Spell Shield | [MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md](../MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md) | [mage-magias-defensivas.json](../evidencias/mage-magias-defensivas.json) | Reunida nesta branch, `adb86c5` |
-| Mage: dano mágico e interrupção | [MAGE_DANO_MAGICO_ORIGINAL.md](../MAGE_DANO_MAGICO_ORIGINAL.md) | [mage-dano-magico.json](../evidencias/mage-dano-magico.json) | Reunida nesta branch, `e057d53` |
-| Mage: defesas ao salvar e carregar | [MAGE_DEFESAS_SAVE_ORIGINAL.md](../MAGE_DEFESAS_SAVE_ORIGINAL.md) | [mage-defesas-save.json](../evidencias/mage-defesas-save.json) | Reunida nesta branch, `3249656` |
-| Mage: produção das poses e animações | [MAGE_HAMMERFELL39_PESQUISA.md](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md) | [fall-exports.json](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/fall-exports.json) | Outra branch, `aa07867` |
+| Mage: recuperação de pontos de magia | [MAGE_RECUPERACAO_MAGIA_ORIGINAL.md](../MAGE_RECUPERACAO_MAGIA_ORIGINAL.md) | [mage-recuperacao-magia.json](../evidencias/mage-recuperacao-magia.json) | Integrada documentalmente nesta consolidação, `9467eb2` |
+| Mage: Shield e Spell Shield | [MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md](../MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md) | [mage-magias-defensivas.json](../evidencias/mage-magias-defensivas.json) | Integrada documentalmente nesta consolidação, `adb86c5` |
+| Mage: dano mágico e interrupção | [MAGE_DANO_MAGICO_ORIGINAL.md](../MAGE_DANO_MAGICO_ORIGINAL.md) | [mage-dano-magico.json](../evidencias/mage-dano-magico.json) | Integrada documentalmente nesta consolidação, `e057d53` |
+| Mage: defesas ao salvar e carregar | [MAGE_DEFESAS_SAVE_ORIGINAL.md](../MAGE_DEFESAS_SAVE_ORIGINAL.md) | [mage-defesas-save.json](../evidencias/mage-defesas-save.json) | Integrada documentalmente nesta consolidação, `3249656` |
+| Mage: produção das poses e animações | [MAGE_HAMMERFELL39_PESQUISA.md](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md) | [fall-exports.json](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/fall-exports.json) | Arte já integrada tecnicamente em `f33588f`; origem `aa07867` |
 | Encontros do piloto | [HAMMERFELL_DUNGEON39_PILOTO.md](../HAMMERFELL_DUNGEON39_PILOTO.md) | [HAMMERFELL_DUNGEON39_SOURCE.json](../mapas/HAMMERFELL_DUNGEON39_SOURCE.json) | develop |
 | Tabelas de criaturas e descompactação | [README.md](../evidencias/ref05-dados-originais/README.md) | [tabelas.json](../evidencias/ref05-dados-originais/tabelas.json) | develop |
 
-As pesquisas reunidas mantêm os commits originais no histórico e ainda não estão no develop. As de outras branches apontam para um commit fixo. A leitura conjunta está na [consolidação do Mage](CONSOLIDACAO_PESQUISAS_MAGE.md).
+As sete pesquisas reunidas são integradas documentalmente preservando seus commits de origem. A arte do Mage já pertence a develop/main desde a integração técnica `f33588f`/`000bb24`; os links de produção continuam fixados nas entregas autorais. As duas entradas do Spellsword seguem em branches separadas, com links por commit, sem importar candidatos. A leitura conjunta está na [consolidação do Mage](CONSOLIDACAO_PESQUISAS_MAGE.md).
 
 ## Ferramentas para consulta de humanos
 
@@ -156,6 +156,8 @@ As pesquisas reunidas mantêm os commits originais no histórico e ainda não es
 | [`check-winterhold-npc-sources.py`](../../tools/check-winterhold-npc-sources.py) | Decodifica guarda e cidadãos | Leitores locais em tmp | Referência de método; não cobre inimigos |
 
 ## Lacunas e proveniência pendente
+
+Os encaminhamentos abaixo são possibilidades condicionais, não tarefas iniciadas ou autorizadas por esta consolidação. As dúvidas e extrações parciais permanecem como limitações até que um escopo futuro precise resolvê-las.
 
 | Lacuna | Situação | Encaminhamento |
 | --- | --- | --- |

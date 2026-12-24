@@ -2,15 +2,15 @@
 
 23/12/2026. Reúne sete pesquisas em uma leitura única, sem investigação nova. Os documentos originais foram incorporados sem alteração e continuam sendo a fonte dos detalhes.
 
-Este documento descreve o jogo original. **Não define regras, valores nem magias do remake.** O manifesto está em [consolidacao-pesquisas-mage.json](consolidacao-pesquisas-mage.json).
+O núcleo de pesquisa descreve o jogo original e **não define regras, valores nem magias do remake**. A seção final registra separadamente a configuração técnica já ativa do projeto; esta revisão não a modifica. O manifesto está em [consolidacao-pesquisas-mage.json](consolidacao-pesquisas-mage.json).
 
 ## Resumo
 
 - **Nada foi observado no original.** As conclusões de comportamento são leitura estática do executável.
 - **Dúvidas antigas:** 4 respondidas pela leitura do código, 1 resolvida por decisão do projeto, 6 respondidas em parte e 10 abertas.
-- **Só três lacunas** impediriam uma decisão futura, e cada uma depende do que o projeto quiser fazer.
+- **Três dependências condicionais** foram listadas para possíveis decisões futuras; não bloqueiam a integração técnica já publicada nem criam tarefas nesta revisão.
 - **Arte do Mage:** conjunto masculino aprovado visualmente, incluindo a queda. Isso não é aprovação funcional.
-- **Integração funcional:** iniciada pelo Codex, não concluída.
+- **Integração técnica publicada no Git:** `main f33588f`, sincronizada em `develop 000bb24`. Mage somente no debug/RAM; testes manuais e balanceamento continuam pendentes. A consulta anterior ao merge `1519640` é histórica.
 
 ## Pesquisas reunidas
 
@@ -23,6 +23,8 @@ Este documento descreve o jogo original. **Não define regras, valores nem magia
 | [Defesas](../MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md) | [mage-magias-defensivas.json](../evidencias/mage-magias-defensivas.json) | `feature/opcional-hammerfell39-mage-magias-defensivas` | `adb86c5` |
 | [Dano mágico](../MAGE_DANO_MAGICO_ORIGINAL.md) | [mage-dano-magico.json](../evidencias/mage-dano-magico.json) | `feature/opcional-hammerfell39-mage-dano-magico` | `e057d53` |
 | [Defesas no save](../MAGE_DEFESAS_SAVE_ORIGINAL.md) | [mage-defesas-save.json](../evidencias/mage-defesas-save.json) | `feature/opcional-hammerfell39-mage-defesas-save` | `3249656` |
+
+**Proveniência:** origem desta consolidação `feature/opcional-referencia-mage-consolidacao`, `d6e87ad60e44b480bf4a0c320e7930b69464f8b2`; revisão em `feature/integracao-documental-mage-consolidacao`, baseada em `origin/develop 000bb247e20ce8992fc95049620b5b569148ab13`. Os sete documentos autorais e seus sete manifestos detalhados permanecem intactos. Leitura estática registrada pelo autor sobre ARENA CD-ROM V1.07: ACD.EXE SHA-256 `40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d`, derivado descompactado `8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca`. Esta integração confere consistência documental; não reproduz a leitura do executável nem observa o DOS.
 
 As pesquisas [Mage](../MAGE_HAMMERFELL39_PESQUISA.md), [Estados](../MAGE_ESTADOS_ATAQUE_CONJURACAO.md), [Dano e derrota](../HUMANOS_DANO_DERROTA_ORIGINAL.md), [Couro ou malha](../SPELLSWORD_FAMILIA_LTR_CHN.md) já estavam no develop.
 
@@ -52,6 +54,8 @@ As pesquisas [Mage](../MAGE_HAMMERFELL39_PESQUISA.md), [Estados](../MAGE_ESTADOS
 
 ## Dúvidas antigas
 
+As dúvidas abaixo tratam do **original**, inclusive o indivíduo hipotético que corresponde ao sorteio usado como referência pelo piloto. Não confundem as16 magias originais com os dois comandos provisórios do runtime. Este quadro atualiza as lacunas dos relatórios anteriores por referência, sem apagar seus registros datados.
+
 ### Respondidas por leitura estática
 
 A resposta encerra a dúvida documental, mas não substitui a observação no jogo.
@@ -73,7 +77,7 @@ A resposta encerra a dúvida documental, mas não substitui a observação no jo
 
 | Dúvida | Situação atual | Origem | Resposta |
 | --- | --- | --- | --- |
-| Quais magias o Mage do piloto lança? | O conjunto possível é conhecido; as lançadas por ele, não | [Mage](../MAGE_HAMMERFELL39_PESQUISA.md) | [Magias](../MAGE_MAGIAS_ORIGINAL.md), [Recuperação](../MAGE_RECUPERACAO_MAGIA_ORIGINAL.md) |
+| Quais magias o indivíduo original correspondente ao sorteio do piloto lançaria? | O conjunto possível é conhecido; as lançadas por ele, não | [Mage](../MAGE_HAMMERFELL39_PESQUISA.md) | [Magias](../MAGE_MAGIAS_ORIGINAL.md), [Recuperação](../MAGE_RECUPERACAO_MAGIA_ORIGINAL.md) |
 | O Mage recupera pontos? | Não encontrado por tempo, movimento, descanso ou save. Itens mágicos e efeitos do jogador não foram examinados | [Magias](../MAGE_MAGIAS_ORIGINAL.md) | [Recuperação](../MAGE_RECUPERACAO_MAGIA_ORIGINAL.md) |
 | As defesas funcionam no inimigo? | São aplicadas e consultadas no código; o que o jogador percebe não foi visto | [Magias](../MAGE_MAGIAS_ORIGINAL.md) | [Defesas](../MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md) |
 | O Spell Shield é preservado no save? | Depende da vaga ocupada; o resultado após carregar não foi observado | [Defesas](../MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md) | [Defesas no save](../MAGE_DEFESAS_SAVE_ORIGINAL.md) |
@@ -105,14 +109,14 @@ A maioria das dúvidas abertas não precisa virar tarefa.
 | Afirmar que um comportamento visível é fiel ao original | Conjuração parada, escudo oculto, defesas e efeitos de magia nunca foram vistos em jogo | Uma sessão controlada no DOS, com roteiro único |
 | Reproduzir números ou efeitos originais das magias | Só Shield e Spell Shield foram seguidas até o efeito; faltam as de dano e as outras da lista | Pesquisa das magias que forem escolhidas |
 
-Nenhuma dessas pesquisas foi iniciada. Fora desses casos, não identifiquei lacuna de pesquisa que impeça decidir a adaptação.
+São necessidades condicionais para eventuais decisões futuras, **não tarefas abertas automaticamente nem bloqueios da integração técnica já publicada**. A consolidação não inicia pesquisas ou implementação.
 
 ## Decisões que cabem ao responsável
 
-Estes pontos dependem de escolha, não de mais pesquisa:
+Estes pontos são escolhas futuras condicionais. Não alteram o exemplar técnico já autorizado nem iniciam tarefas nesta revisão:
 
-- Regra de escolha: lista completa, as cinco possíveis no nível do piloto ou conjunto próprio.
-- Recuperação de pontos do Mage no combate por turnos.
+- Configuração definitiva de repertório e escolha: avaliar em entrega futura. O piloto já usa Atacar e Dardo de fogo como configuração técnica provisória.
+- Regra definitiva de recuperação no combate por turnos; o exemplar técnico atual não recebeu regeneração.
 - Efeito de Shield contra golpes de arma no remake.
 - Pose de reação quando o dano for absorvido ou anulado.
 - Aparência do Spellsword: só malha ou também couro.
@@ -120,4 +124,22 @@ Estes pontos dependem de escolha, não de mais pesquisa:
 
 ## Estado da integração funcional
 
-Consulta de 23/12/2026: a branch `feature/integracao-hammerfell39-mage` do Codex existe só localmente, no commit `1519640`. Ele reúne os assets aprovados, sem cadastro nem mudança de runtime. O estado pode avançar depois desta data; confira a entrega do Codex antes de considerá-la concluída.
+**Estado vigente, conferido no Git e nos dados versionados:** integração técnica em `main f33588faa7e7562a846979a227bc4e8acad8cad2`, com sincronização em `develop 000bb247e20ce8992fc95049620b5b569148ab13`. Feature publicada `feature/integracao-hammerfell39-mage` em `fd1fe0c911b2e4c0ec4f285b67dd0ee6cf23f664`; implementação `0aaa5df4a7750191afcaaa05ce72778063929db7`. Esta revisão documental não muda a versão jogável nem publica novamente no Pages. Fonte operacional: [piloto](../HAMMERFELL_DUNGEON39_PILOTO.md#estado-operacional--mage-masculino-integrado-tecnicamente).
+
+| Item do projeto | Configuração técnica vigente |
+| --- | --- |
+| Cadastro/origem | Enemy19, Troop20; `hammerfell39.sample.8.1`; MIF(59,28), Map026(15,87). O id original24 não é o Enemy19 do runtime |
+| Atributos provisórios | Vida40, Mana24, ATQ10, DEF5, MAG4, MDF3, AGI8, SOR5; acerto90%. Base física Warrior/Orc técnico; Mana24 permite quatro usos e MAG4 é escolha técnica |
+| Ações provisórias | Skill1 `Atacar`, cajado visual, custo0; skill10 `Dardo de fogo`, Mana6. Ambas com condição sempre/rating5; seleção, restrição e custo nativos. O id10 do projeto não é o id10 da lista original |
+| Limite de fidelidade | Não é conversão da lista de16, de seus sorteios/custos ou dos números originais. Shield, Spell Shield, recuperação especial e nova IA não foram implementados |
+| Recompensas/fluxo | EXP0, ouro0, tabela técnica vazia; recibos por origem e coleta automática. Sem configuração de campanha para o Mage |
+| Acesso | Título → Testes / Debug → Campanha e mapas → Hammerfell · dungeon39 opcional (RAM). Sessão descartável, salvar/carregar somente em RAM, slots normais bloqueados; sem campanha ou mapa mundial |
+| Aprovação e pendências | Sete entregas visuais aprovadas, incluindo a queda `aa07867`. Integração verificada automaticamente em fixtures controladas; teste manual funcional e balanceamento adiados |
+
+**Adaptações futuras preservadas:** [backlog HUM-F](../HUMANOS_DANO_DERROTA_ORIGINAL.md). Corpo próprio no mapa, loot no corpo, coleta parcial, persistência e reset especial não foram implementados. O tratamento de corpo originalmente sem loot e a preservação de itens de quest no reset continuam sem decisão. Não estender automaticamente o gesto do Mage ao Spellsword. Spellsword v02 e `review/hammerfell39-visuais-combinados` continuam separados.
+
+**Consulta histórica preservada:** em23/12/2026, a consolidação autoral consultou a branch local em `1519640`, que naquele ponto só reunia os assets. Essa fotografia foi superada pelos commits acima e não descreve o estado atual. A mesma distinção consta nos manifestos JSON.
+
+## Verificação desta integração documental
+
+Foram conferidos escopo do diff, estrutura JSON, links internos, referências fixadas no Git, coerência entre os três índices e a configuração técnica existente. Não houve nova leitura da instalação, extração, teste funcional ou acesso a saves. As contagens locais e os455 hashes do inventário são resultados registrados pelo autor, sem nova medição. Evidência focal em [revisao-consolidacao-mage.json](../evidencias/revisao-consolidacao-mage.json). As limitações de observação, extração e interpretação permanecem; M02 e balanceamento não foram encerrados.

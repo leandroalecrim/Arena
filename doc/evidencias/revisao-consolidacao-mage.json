@@ -1,0 +1,161 @@
+{
+  "origem": "d6e87ad60e44b480bf4a0c320e7930b69464f8b2",
+  "baseDevelop": "000bb247e20ce8992fc95049620b5b569148ab13",
+  "mergeDeIncorporacao": "54c45ba1f393a3903e0ba14b1a11e9a4f114b8ac",
+  "escopo": "somente documentação; nenhuma investigação, extração ou teste funcional nesta tarefa",
+  "verificacoes": {
+    "arquivosNoDiffSomenteDoc": 25,
+    "jsonValidos": 11,
+    "sha256ComFormatoValido": 169,
+    "linksMarkdownLocais": 303,
+    "linksGitFixados": 32,
+    "recursosPorFamilia": {
+      "camada": 8,
+      "CHN": 14,
+      "LTR": 14,
+      "MAG": 18
+    },
+    "quadrosPorFamilia": {
+      "camada": 36,
+      "CHN": 72,
+      "LTR": 72,
+      "MAG": 84
+    },
+    "quadrosDecodificadosDeclarados": {
+      "camada": 18,
+      "CHN": 14,
+      "LTR": 1,
+      "MAG": 84
+    },
+    "conjuntosLocaisSegundoAutor": 52,
+    "duvidasOriginaisMantidas": 21,
+    "estadoEParametrosConferidosPorLeituraDosDadosAtivos": true,
+    "runtimeArtEToolsIntactos": true
+  },
+  "proveniencia": [
+    {
+      "tema": "arma",
+      "origem": "97e21e4d3d84bc0b1ec5b9056796339ab4080f38",
+      "files": [
+        {
+          "path": "doc/SPELLSWORD_ARMA_ORIGINAL.md",
+          "sha256GitBlobBytes": "3ee0415beb4a44592418a260df406fd919cbe74abeaa4e24e01900e91a721d0e",
+          "unchanged": true
+        },
+        {
+          "path": "doc/evidencias/spellsword-arma-camadas.json",
+          "sha256GitBlobBytes": "4e929bd12d961dcf82db10e741c1fdfaafcd9ce0c7fe7e6f1cfdf017265d86f1",
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "tema": "escudo",
+      "origem": "97e21e4d3d84bc0b1ec5b9056796339ab4080f38",
+      "files": [
+        {
+          "path": "doc/HUMANOS_ESCUDO_ORIGINAL.md",
+          "sha256GitBlobBytes": "be46a1633fab8bc0c2fe4ba452448adf29699b7a72646b84335768ad0018bd67",
+          "unchanged": true
+        },
+        {
+          "path": "doc/evidencias/humanos-escudo-camadas.json",
+          "sha256GitBlobBytes": "8e47923410a4fca528b6228be848d6bc47e2ac631a710fc2a9bbdba79c75a35f",
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "tema": "magias",
+      "origem": "b64ea7cd3917e0676d5b9bffbfce4e1ad433303e",
+      "files": [
+        {
+          "path": "doc/MAGE_MAGIAS_ORIGINAL.md",
+          "sha256GitBlobBytes": "b5ac79da0ce2909200fdec83f4ae85f8adcb0b3677cffebf0755f34116cd557c",
+          "unchanged": true
+        },
+        {
+          "path": "doc/evidencias/mage-magias-original.json",
+          "sha256GitBlobBytes": "e819c36486003f121bfeda16dff8c75569e5f90cf58eac6de7f7f47a6c1d6fd6",
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "tema": "rec",
+      "origem": "9467eb2b8dead663aace8034a1adf1d06806854a",
+      "files": [
+        {
+          "path": "doc/MAGE_RECUPERACAO_MAGIA_ORIGINAL.md",
+          "sha256GitBlobBytes": "bd05cf8a0c87ae936349b6cc570f002b87031b1776b79f174d9807096ea1e56f",
+          "unchanged": true
+        },
+        {
+          "path": "doc/evidencias/mage-recuperacao-magia.json",
+          "sha256GitBlobBytes": "b16d3e1aef51f93f672b1035c6c001c91b39c9e8e8ac37277944311482c6016a",
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "tema": "def",
+      "origem": "adb86c57059b859430ada9e41676ea68f1238e41",
+      "files": [
+        {
+          "path": "doc/MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md",
+          "sha256GitBlobBytes": "759a42aca3c2f84e2d6557886fab8922aa76e3de23ace55db1ecbda51383de7f",
+          "unchanged": true
+        },
+        {
+          "path": "doc/evidencias/mage-magias-defensivas.json",
+          "sha256GitBlobBytes": "5df155f0f4494b17989f83188c683796eb33eac214797c15621a2b9eadfc344b",
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "tema": "danomag",
+      "origem": "e057d533b09704f8c15e0540d97a776b55362616",
+      "files": [
+        {
+          "path": "doc/MAGE_DANO_MAGICO_ORIGINAL.md",
+          "sha256GitBlobBytes": "3a5400658bf4aca93cff747e8cb78356511ecda6d72bab50d78a22f27f869e26",
+          "unchanged": true
+        },
+        {
+          "path": "doc/evidencias/mage-dano-magico.json",
+          "sha256GitBlobBytes": "361a9a4a4b9f6c7f1d7a93829ff3d43b20121660abbbd29d4e84f82f78febaa9",
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "tema": "save",
+      "origem": "32496562cfa0b7a2d44962f19f0b2f57d05e9fa1",
+      "files": [
+        {
+          "path": "doc/MAGE_DEFESAS_SAVE_ORIGINAL.md",
+          "sha256GitBlobBytes": "053b616c8f06e6d23a5bb7b608b0b5ba54a917218b5c8b3b7caea91a1a19a602",
+          "unchanged": true
+        },
+        {
+          "path": "doc/evidencias/mage-defesas-save.json",
+          "sha256GitBlobBytes": "33f0de62a3784afe4246058c1bd69b115f1a1082d82752f0126af7b216db35bb",
+          "unchanged": true
+        }
+      ]
+    }
+  ],
+  "naoExecutado": [
+    "testes funcionais do piloto/campanha",
+    "leitura de instalação, executável ou saves",
+    "recontagem dos temporários/455 hashes do levantamento autoral",
+    "observação no DOS ou aprovação manual",
+    "validação HTTP de URLs externas; referências GitHub fixadas conferidas pelos objetos Git locais"
+  ],
+  "propostasSeparadas": [
+    "feature/opcional-hammerfell39-spellsword-v02",
+    "review/hammerfell39-visuais-combinados"
+  ],
+  "limites": "acesso somente debug/RAM; corpos/loot/reset no backlog; testes manuais, balanceamento e M02 pendentes; sem Pages, tag ou release"
+}

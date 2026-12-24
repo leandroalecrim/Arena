@@ -2,7 +2,9 @@
  "avisoFerramentas": "As ferramentas versionadas de verificação regravam arquivos em doc/. Rode-as somente em worktree própria.",
  "conferenciaDeHashes": {
   "escopo": "33 arquivos sources*.json de doc/arte comparados com GLOBAL.BSA e a instalação",
-  "resultado": "455 hashes de recursos originais conferem; nenhuma divergência"
+  "resultado": "455 hashes de recursos originais conferem; nenhuma divergência",
+  "reverificadoNestaIntegracao": false,
+  "atribuicao": "resultado registrado pelo autor do inventário"
  },
  "data": "2026-12-23",
  "base": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
@@ -985,7 +987,7 @@
   },
   {
    "tema": "Spellsword: arma",
-   "integradaAoDevelop": false,
+   "integradaAoDevelop": true,
    "reunidaNaConsolidacao": true,
    "ref": "97e21e4d3d84bc0b1ec5b9056796339ab4080f38",
    "documento": "doc/SPELLSWORD_ARMA_ORIGINAL.md",
@@ -993,7 +995,7 @@
   },
   {
    "tema": "Mage e Spellsword: escudo",
-   "integradaAoDevelop": false,
+   "integradaAoDevelop": true,
    "reunidaNaConsolidacao": true,
    "ref": "97e21e4d3d84bc0b1ec5b9056796339ab4080f38",
    "documento": "doc/HUMANOS_ESCUDO_ORIGINAL.md",
@@ -1001,7 +1003,7 @@
   },
   {
    "tema": "Mage: magias",
-   "integradaAoDevelop": false,
+   "integradaAoDevelop": true,
    "reunidaNaConsolidacao": true,
    "ref": "b64ea7cd3917e0676d5b9bffbfce4e1ad433303e",
    "documento": "doc/MAGE_MAGIAS_ORIGINAL.md",
@@ -1025,7 +1027,7 @@
   },
   {
    "tema": "Mage: recuperação de pontos de magia",
-   "integradaAoDevelop": false,
+   "integradaAoDevelop": true,
    "reunidaNaConsolidacao": true,
    "ref": "9467eb2b8dead663aace8034a1adf1d06806854a",
    "documento": "doc/MAGE_RECUPERACAO_MAGIA_ORIGINAL.md",
@@ -1033,7 +1035,7 @@
   },
   {
    "tema": "Mage: Shield e Spell Shield",
-   "integradaAoDevelop": false,
+   "integradaAoDevelop": true,
    "reunidaNaConsolidacao": true,
    "ref": "adb86c57059b859430ada9e41676ea68f1238e41",
    "documento": "doc/MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md",
@@ -1041,7 +1043,7 @@
   },
   {
    "tema": "Mage: dano mágico e interrupção",
-   "integradaAoDevelop": false,
+   "integradaAoDevelop": true,
    "reunidaNaConsolidacao": true,
    "ref": "e057d533b09704f8c15e0540d97a776b55362616",
    "documento": "doc/MAGE_DANO_MAGICO_ORIGINAL.md",
@@ -1049,7 +1051,7 @@
   },
   {
    "tema": "Mage: defesas ao salvar e carregar",
-   "integradaAoDevelop": false,
+   "integradaAoDevelop": true,
    "reunidaNaConsolidacao": true,
    "ref": "32496562cfa0b7a2d44962f19f0b2f57d05e9fa1",
    "documento": "doc/MAGE_DEFESAS_SAVE_ORIGINAL.md",
@@ -1057,7 +1059,7 @@
   },
   {
    "tema": "Mage: produção das poses e animações",
-   "integradaAoDevelop": false,
+   "integradaAoDevelop": true,
    "reunidaNaConsolidacao": false,
    "ref": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
    "documento": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
@@ -1142,5 +1144,15 @@
    "situacao": "As cópias locais são da árvore 4f11a858; as pesquisas de humanos citam o commit db340fcd",
    "encaminhamento": "Citar sempre a versão consultada; não há cópia local de db340fcd localizada"
   }
- ]
+ ],
+ "revisaoDocumental": {
+  "origem": "d6e87ad60e44b480bf4a0c320e7930b69464f8b2",
+  "baseDevelop": "000bb247e20ce8992fc95049620b5b569148ab13",
+  "consolidacaoIntegrada": "sete pesquisas reunidas, catálogo e inventário, preservando os refs de autoria",
+  "estadoMageRuntime": "f33588faa7e7562a846979a227bc4e8acad8cad2",
+  "disponibilidadeTemporarios": "fotografia do autor de23/12/2026; não reconferida nesta revisão",
+  "reproducao": "nenhuma extração, execução de ferramenta de pesquisa ou leitura de saves/instalação foi repetida",
+  "contagens": "52 conjuntos,455 hashes/33sources e disponibilidade são resultados registrados pelo autor, não nova medição",
+  "lacunas": "limitações e encaminhamentos condicionais, sem criação automática de tarefas"
+ }
 }

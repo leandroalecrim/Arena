@@ -208,7 +208,7 @@
   },
   {
    "situacao": "parcialmente respondida",
-   "duvida": "Quais magias o Mage do piloto lança?",
+   "duvida": "Quais magias o indivíduo original correspondente ao sorteio do piloto lançaria?",
    "resposta": "O conjunto possível é conhecido; as lançadas por ele, não",
    "origem": [
     "mage"
@@ -389,19 +389,91 @@
   }
  ],
  "decisoesDoResponsavel": [
-  "Regra de escolha: lista completa, as cinco possíveis no nível do piloto ou conjunto próprio.",
-  "Recuperação de pontos do Mage no combate por turnos.",
+  "Configuração definitiva de repertório e seleção: avaliar somente em tarefa futura; o piloto já usa Atacar e Dardo de fogo como configuração técnica provisória.",
+  "Regra definitiva de recuperação de pontos no combate por turnos: avaliação futura; o exemplar técnico atual não recebeu regeneração.",
   "Efeito de Shield contra golpes de arma no remake.",
   "Pose de reação quando o dano for absorvido ou anulado.",
   "Aparência do Spellsword: só malha ou também couro.",
   "Tratamento de corpo sem loot e de itens de quest no reset."
  ],
  "integracaoFuncional": {
+  "estado": "integração técnica concluída e publicada no Git; teste manual e balanceamento pendentes",
+  "branch": "feature/integracao-hammerfell39-mage",
+  "commit": "f33588faa7e7562a846979a227bc4e8acad8cad2",
+  "publicada": true,
+  "meioDaPublicacao": "Git; sem nova publicação no Pages nesta revisão documental",
+  "developAposIntegracaoTecnica": "000bb247e20ce8992fc95049620b5b569148ab13",
+  "featureDaIntegracaoTecnica": "fd1fe0c911b2e4c0ec4f285b67dd0ee6cf23f664",
+  "implementacao": "0aaa5df4a7750191afcaaa05ce72778063929db7",
+  "fonteOperacional": "doc/HAMMERFELL_DUNGEON39_PILOTO.md",
+  "acesso": "Testes / Debug → Campanha e mapas → Hammerfell · dungeon 39 opcional (RAM)",
+  "isolamento": "somente debug; sessão descartável RAM; salvamento normal bloqueado; sem campanha ou mapa mundial",
+  "testesManuais": "adiados; não aprovados por esta integração",
+  "balanceamento": "pendente",
+  "aprovacaoVisual": "somente o conjunto masculino aprovado, incluindo a queda aa07867",
+  "cadastroProvisorio": {
+   "enemyId": 19,
+   "troopId": 20,
+   "origem": "hammerfell39.sample.8.1",
+   "MIF": [
+    59,
+    28
+   ],
+   "Map026": [
+    15,
+    87
+   ],
+   "parametros": {
+    "Vida": 40,
+    "Mana": 24,
+    "ATQ": 10,
+    "DEF": 5,
+    "MAG": 4,
+    "MDF": 3,
+    "AGI": 8,
+    "SOR": 5
+   },
+   "acerto": 0.9,
+   "acoes": [
+    {
+     "skillId": 1,
+     "nome": "Atacar",
+     "custoMana": 0,
+     "apresentacao": "cajado visual"
+    },
+    {
+     "skillId": 10,
+     "nome": "Dardo de fogo",
+     "custoMana": 6,
+     "apresentacao": "gesto próprio de conjuração"
+    }
+   ],
+   "selecao": "condição sempre e rating5 em ambas; seleção, custo e restrição de Mana nativos",
+   "recompensas": "EXP0, ouro0 e tabela técnica vazia; recibo por origem; não é configuração de campanha",
+   "limite": "base física Warrior/Orc; Mana24 e MAG4 técnicas; sem equivalência aos números ou à lista original; nenhum novo sistema de magia, defesa, regeneração ou IA"
+  },
+  "backlogFuturo": {
+   "fonte": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md",
+   "estado": "corpos no mapa, loot no corpo, coleta parcial, persistência e reset especial não implementados; fluxo atual de remoção/coleta automática preservado",
+   "semDecisao": [
+    "tratamento de corpo originalmente sem loot",
+    "como preservar itens de quest durante reset"
+   ]
+  }
+ },
+ "consultaHistoricaIntegracao": {
   "estado": "iniciada, não concluída",
   "branch": "feature/integracao-hammerfell39-mage",
   "publicada": false,
   "commit": "1519640",
   "consultadoEm": "2026-12-23",
   "conteudo": "Commit de merge que reúne os assets aprovados; sem cadastro nem mudança de runtime no commit consultado"
+ },
+ "revisaoDocumental": {
+  "origem": "d6e87ad60e44b480bf4a0c320e7930b69464f8b2",
+  "baseDevelop": "000bb247e20ce8992fc95049620b5b569148ab13",
+  "escopo": "documentação somente; nenhuma execução do jogo ou reprodução da leitura do original; evidências detalhadas do autor preservadas",
+  "precedencia": "estado funcional vigente separado dos relatórios históricos; dúvidas do original não definem o runtime nem criam tarefas",
+  "ids": "IDs dos arquivos originais não são os IDs de Enemy/Skill do projeto"
  }
 }

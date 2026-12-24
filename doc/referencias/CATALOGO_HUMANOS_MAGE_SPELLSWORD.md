@@ -9,7 +9,8 @@ Os dados por arquivo (dimensões, quadros, cores, posição e hash) estão em [c
 | | Mage | Spellsword |
 | --- | --- | --- |
 | Id de encontro | 24 | 25 |
-| No piloto da dungeon 39 | 1 indivíduo | 5 indivíduos |
+| No sorteio de referência do piloto | 1 indivíduo | 5 indivíduos |
+| No runtime técnico do piloto | 1 Mage ativo | 5 ocorrências pendentes; sem cadastro funcional |
 | Família visual | `MAG` | `LTR` (couro) ou `CHN` (malha) |
 | Armas permitidas | Cajado ou adaga | De Shortsword a Short Bow |
 | Escudo | Broquel, só com adaga | Broquel, redondo ou kite, só com arma de uma mão |
@@ -128,7 +129,7 @@ Não use essas escolhas como prova do original. As comparações estão nas pesq
 
 ## 5. Adaptações e arte do projeto
 
-Nada nesta seção é fonte original. Nenhum destes arquivos está no develop.
+Nada nesta seção é fonte original. **O conjunto masculino aprovado do Mage já foi integrado tecnicamente em develop/main**, com acesso exclusivo pelo debug/RAM; o Spellsword v02 permanece em branch separada. Os links abaixo preservam a proveniência por commit, sem incorporar suas propostas.
 
 | Classe | Asset | Estado | Alcance |
 | --- | --- | --- | --- |
@@ -145,13 +146,13 @@ Nada nesta seção é fonte original. Nenhum destes arquivos está no develop.
 
 - **O conjunto masculino do Mage está aprovado visualmente, incluindo a queda.** A decisão é do responsável, em 23/12/2026. O [documento da queda](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md) ainda diz "candidata" porque é anterior a ela.
 - **Aprovação visual não é aprovação funcional.** Ela também não cobre variante feminina, ataque com adaga ou corpo para o mapa.
-- **Integração em andamento.** Em 23/12/2026, a branch local `feature/integracao-hammerfell39-mage` do Codex, em `1519640`, reunia os assets, sem cadastro nem mudança de runtime.
+- **Integração técnica publicada no Git:** `main f33588f`, `develop 000bb24`, feature `fd1fe0c`. Mage Enemy19/Troop20 disponível somente no piloto RAM, origem MIF(59,28). A consulta local a `1519640` é histórica e foi superada. [Cadastro, repertório provisório e limites](CONSOLIDACAO_PESQUISAS_MAGE.md#estado-da-integração-funcional).
 - **Arma na mão em repouso é adaptação**, tanto no cajado do Mage quanto na espada do Spellsword v02.
 
 Decisões e pendências do responsável:
 
-- **Gesto próprio de conjuração do Mage:** decidido em 22/12/2026; animação produzida e aprovada visualmente; implementação não concluída. [Registro](../MAGE_ESTADOS_ATAQUE_CONJURACAO.md).
-- **Reação ao dano e queda próprias:** decididas em 22/12/2026 para todos os humanos; só as do Mage foram produzidas e aprovadas visualmente. [Registro](../HUMANOS_DANO_DERROTA_ORIGINAL.md).
+- **Gesto próprio de conjuração do Mage:** decidido em 22/12/2026; animação aprovada e integrada tecnicamente no piloto RAM em `f33588f`; teste manual e balanceamento pendentes. [Registro](../MAGE_ESTADOS_ATAQUE_CONJURACAO.md).
+- **Reação ao dano e queda próprias:** decididas em 22/12/2026 para todos os humanos; somente as do Mage foram aprovadas e integradas no piloto RAM; não estender aos demais humanos. [Registro](../HUMANOS_DANO_DERROTA_ORIGINAL.md).
 - **Corpo no mapa com loot:** decidido em 22/12/2026; backlog HUM-F, sem marco. Não há imagem de corpo para o mapa. [Registro](../HUMANOS_DANO_DERROTA_ORIGINAL.md).
 - **Variante feminina do Mage:** não autorizada nem planejada; depende de decisão. [Registro](../MAGE_HAMMERFELL39_PESQUISA.md).
 
@@ -178,6 +179,8 @@ Regras de consulta:
 
 ## Dúvidas abertas
 
+Tratam do original ou de escolhas futuras condicionais, não de lacunas automaticamente convertidas em tarefas. O repertório ativo do piloto é a adaptação provisória registrada na consolidação.
+
 - Observar no DOS a camada de arma, a falta do escudo, a conjuração, as defesas e o dano mágico.
 - Uso de MAGSPL por um caminho não localizado.
 - Gênero, raça, arma, escudo e família de cada indivíduo do piloto.
@@ -200,4 +203,4 @@ Para conferir os hashes contra a instalação, somente leitura:
 node -e "const f=require('fs'),h=require('crypto'),c=require('./doc/referencias/catalogo-humanos.json'),b=f.readFileSync('D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/ARENA/GLOBAL.BSA');const r=[...c.recursos,...c.auxiliares],e=r.filter(x=>h.createHash('sha256').update(b.subarray(+x.offsetNoBSA,+x.offsetNoBSA+x.bytes)).digest('hex')!==x.sha256);console.log(r.length,'conferidos;',e.length,'divergentes')"
 ```
 
-Os quadros `MAG` podem ser recriados com `tools/check-mage-hammerfell39-sources.py`, em worktree própria. Não há ferramenta versionada para `LTR`, `CHN` ou `SHIELD`. Uma extração focal dessas três fica como pendência, sem execução nesta entrega.
+Os quadros `MAG` podem ser recriados com `tools/check-mage-hammerfell39-sources.py`, em worktree própria. Não há ferramenta versionada para `LTR`, `CHN` ou `SHIELD`. Essa limitação só exigirá extração focal se uma produção futura autorizada precisar dela; nenhuma extração ou nova tarefa é iniciada nesta entrega.
