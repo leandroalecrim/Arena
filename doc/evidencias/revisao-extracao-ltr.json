@@ -1,0 +1,88 @@
+{
+  "sourceCommit": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+  "baseDevelop": "38cca0036ad5faf2e942c8966e463a5d585fe6d2",
+  "checks": [
+    "two local extractions:72 byte-identical PNGs; every RGBA hash, dimension and occupied bound matches author manifest;72 unique frames",
+    "independent directory/header verification:2441 entries;14 LTR/72 frames;60 walk,6 attack,6 bow;five views/two genders;front-only attacks/bow;raw/palette hashes match",
+    "original installation, tracked img/doc folders and dot-dot escape rejected before output creation",
+    "hardlinked first and last PNG targets rejected; whole batch and opt-in manifest remain unwritten; controlled sentinels unchanged",
+    "non-regular destination rejected before writing frames",
+    "missing/changed manifest fixtures stop before any output; tracked manifest never edited; fixture imports disable bytecode before loading",
+    "source bytes/mtimes/listing and author manifest unchanged; no CHN/Mage side outputs or bytecode; default tmp ignored; no tracked extracted pixels"
+  ],
+  "linkChecks": [
+    "dynamic symlink fixture not executed: Windows privilege unavailable; shared guard reviewed and hardlink fixtures executed"
+  ],
+  "totals": {
+    "files": 14,
+    "frames": 72,
+    "byState": {
+      "caminhada": {
+        "files": 10,
+        "frames": 60
+      },
+      "ataque": {
+        "files": 2,
+        "frames": 6
+      },
+      "arco": {
+        "files": 2,
+        "frames": 6
+      }
+    }
+  },
+  "sourceInputsUnchanged": true,
+  "authorManifestUnchanged": true,
+  "outputs": {
+    "default": "tmp/spellsword-ltr",
+    "second": "tmp/ltr-revisao-final/segunda-extracao",
+    "pngBytes": 159553
+  },
+  "reuse": [
+    "tools/extract-spellsword-chn.py: index, stream end check, output target guard",
+    "tools/check-mage-hammerfell39-sources.py: existing CFA decoder; no duplicate decoder"
+  ],
+  "limitations": [
+    "No game tests or timing/gameplay observation",
+    "Female original sleeves difference retained byte-for-byte; author visual observation not project-art approval",
+    "Five existing views, front-only attack/bow, no authored hurt/defeat frames; no new views generated",
+    "Spellsword v02 and other pending visual proposals remain separate; no leather variant/project animation authorization"
+  ],
+  "negativeCases": "own disposable tmp fixtures only; no personal saves accessed",
+  "fixtureCorrection": "An initial imported probe produced only its own bytecode cache; corrected to import with -B before loading. No extractor/decoder or original data changed to accommodate the fixture.",
+  "documentChecks": {
+    "changedFiles": 10,
+    "jsonValid": 5,
+    "localMarkdownLinks": 194,
+    "fixedGitLinks": 29,
+    "authorExtractorAndManifestUnchanged": true,
+    "sharedReadersUnchanged": true,
+    "nonLTRResourcesAndProjectArtStatesUnchanged": true,
+    "historicalPartialRecordsPreserved": true,
+    "inventorySets": 54,
+    "previous53SetsUnchanged": true,
+    "fiveViewsAndFrontOnlyAttackBowPreserved": true,
+    "femaleSleeveDifferenceExplicitInAllIndexes": true,
+    "runtimeUnchanged": true,
+    "noTrackedOriginalPixelsExecutablesOrDumpsAdded": true,
+    "toolSyntaxValid": true
+  },
+  "provenance": {
+    "tools/extract-spellsword-ltr.py": {
+      "commit": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+      "sha256GitBlobBytes": "c425d88ae7d2fd26437b23fe162519226dc9ff25a54167bb8806971182b89968"
+    },
+    "doc/evidencias/spellsword-ltr-extracao.json": {
+      "commit": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+      "sha256GitBlobBytes": "f7eb30bd91c585197795bbb9dd2b67f2d160708d8cb694f3b1b4026b7b9f8500"
+    },
+    "tools/extract-spellsword-chn.py": {
+      "commit": "38cca0036ad5faf2e942c8966e463a5d585fe6d2",
+      "sha256GitBlobBytes": "132a8530a941e98fc8041ff6fb4d6677c2a0fcecfd1fe920358fafcb853bc24c"
+    },
+    "tools/check-mage-hammerfell39-sources.py": {
+      "commit": "38cca0036ad5faf2e942c8966e463a5d585fe6d2",
+      "sha256GitBlobBytes": "af99c9344c2833c32622b7723ed0459f195e479029ce0d05bb73eabedabdde68"
+    }
+  }
+}

@@ -6,9 +6,9 @@ O manifesto completo, com caminhos registrados, origem, comando e limitações d
 
 ## Resumo
 
-- **53 conjuntos cadastrados:**52 do levantamento histórico de23/12/2026 e1 conjunto CHN completo reproduzido nesta integração. A disponibilidade dos outros diretórios temporários não foi reconferida; o acréscimo não é uma nova auditoria geral.
+- **54 conjuntos cadastrados:**52 históricos,1 CHN e1 LTR completo. A atualização LTR reproduziu somente esse conjunto; não houve recontagem ou nova conferência geral dos diretórios históricos.
 - **Os pixels originais são temporários.** Ficam em pastas `tmp/` ignoradas pelo Git e não chegam a um clone. O que o Git guarda são hashes, manifestos, pesquisas e parte das ferramentas.
-- **MAG está completa:**84 quadros. **CHN completa e reproduzível:**14 arquivos/72 quadros originais, nos dois gêneros. A contagem anterior de14 quadros é histórica, preservada no catálogo/Git. **LTR continua parcial:**um único quadro, dentro de uma prancha.
+- **MAG está completa:**84 quadros. **CHN completa e reproduzível:**14 arquivos/72 quadros originais, nos dois gêneros. A contagem anterior de14 quadros é histórica, preservada no catálogo/Git. **LTR completa e reproduzível:**14 arquivos/72 quadros originais nos dois gêneros; o quadro isolado anterior é referência histórica.
 - **Não há captura nem vídeo do Mage ou do Spellsword** em execução no original.
 
 ## Arquivos originais
@@ -44,6 +44,7 @@ As ferramentas versionadas de verificação **regravam arquivos em `doc/`**. Rod
 | `tmp/warrior` | 88 | exe-unpacked.bin (305.520 bytes, base de toda a leitura de código) e quadros PLT do Warrior; quadros de vídeo do projeto | script local ignorado pelo Git | [warrior-v01/sources.json](../arte/warrior-v01/sources.json) |
 | `mage-pesquisa: tmp/mage-amostra` | 113 | 84 quadros MAG (18 arquivos, dois gêneros); SWORD, AXE e MACE nos dois gêneros; pranchas consulta-identidade, consulta-masculina, consulta-feminina, front, weapons, m-*, f-* | ferramenta versionada | [mage-v01/sources.json](../arte/mage-v01/sources.json) |
 | `tmp/spellsword-chn` na worktree corrente | 72 | CHN completa:60 quadros de caminhada,6 ataque e6 arco; sem retoque, arma separada ou temporização | ferramenta versionada `python tools/extract-spellsword-chn.py` | [extração CHN](../evidencias/spellsword-chn-extracao.json) e [revisão técnica](../evidencias/revisao-extracao-chn.json) |
+| `tmp/spellsword-ltr` na worktree corrente | 72 | LTR completa:60 caminhada,6 ataque e6 arco; diferença original das mangas femininas mantida; sem retoques | ferramenta versionada `python tools/extract-spellsword-ltr.py` | [extração LTR](../evidencias/spellsword-ltr-extracao.json) e [revisão técnica](../evidencias/revisao-extracao-ltr.json) |
 | `tmp/spellsword-amostra` | 14 | 11 quadros: 01CHNATT 0–2, 01SWORD 0–2 e o quadro 0 de 01 a 05CHNWLK. A prancha ref/consulta-CHN.png acrescenta 01CHNWLK 2, 11, 13 e 15CHNWLK 0, 11CHNATT 1, 01CHNBOW 0, 01AXE 1, 01MACE 1 e um único quadro LTR (01LTRWLK 0). Dois patches da branch da amostra | sem script localizado | [spellsword-v01/sources.json](https://github.com/tjsp-lalecrim/Arena/blob/17f5a1bac5c9a7349ed0747064cae477f42458e9/doc/arte/spellsword-v01/sources.json) |
 | `spellsword-v02: tmp` | 4 | Quatro montagens usadas como entrada da geração da v02: original-identity, battle-style, map-camera e battle-export-review | sem script localizado | [spellsword-v02/generation.json](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/arte/spellsword-v02/generation.json) |
 | `mage-amostra-v01: tmp` | 3 | acabamento-ativo.png e map-camera.png, entradas de estilo e câmera | sem script localizado | [mage-v01/generation.json](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/arte/mage-v01/generation.json)<br>[mage-v01/map-generation.json](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/arte/mage-v01/map-generation.json) |
@@ -126,6 +127,8 @@ Nenhuma das duas cópias produziu captura do jogo em execução.
 
 ## Pesquisas relacionadas a Mage e Spellsword
 
+LTR foi concluída como **referência original reproduzível** em [SPELLSWORD_EXTRACAO_LTR.md](../SPELLSWORD_EXTRACAO_LTR.md), origem `feature/opcional-referencia-spellsword-extracao-ltr` em `22096f2`. Isso não autoriza variante em couro nem animações do projeto.
+
 CHN foi concluída como **referência original** em [SPELLSWORD_EXTRACAO_CHN.md](../SPELLSWORD_EXTRACAO_CHN.md), origem `feature/opcional-referencia-spellsword-extracao-chn` em `aab9461`; não é entrega artística ou funcional do Spellsword.
 
 | Tema | Documento | Manifesto | Origem |
@@ -153,6 +156,7 @@ As sete pesquisas reunidas são integradas documentalmente preservando seus comm
 
 | Ferramenta | Função | Depende de | Observação |
 | --- | --- | --- | --- |
+| [`extract-spellsword-ltr.py`](../../tools/extract-spellsword-ltr.py) | Extrai LTR completa para consulta local | GLOBAL.BSA, PAL.COL, extrator CHN/leitor MAG versionados; Pillow | Padrão `tmp/spellsword-ltr`; mesmos bloqueios de saída, sem decodificador duplicado |
 | [`extract-spellsword-chn.py`](../../tools/extract-spellsword-chn.py) | Extrai CHN completa para consulta local | GLOBAL.BSA, PAL.COL, leitor MAG versionado; Pillow | Padrão `tmp/spellsword-chn`; compara o manifesto e recusa links/arquivos não regulares antes de gravar |
 | [`check-mage-hammerfell39-sources.py`](../../tools/check-mage-hammerfell39-sources.py) | Confere hashes e bytes do Mage e decodifica a família MAG | ACD.EXE descompactado, GLOBAL.BSA, PAL.COL; Pillow | Grava quadros e pranchas em tmp/mage-amostra. Não foi executada neste inventário |
 | [`check-ref05-creature-loot-source.cjs`](../../tools/check-ref05-creature-loot-source.cjs) | Descompacta o ACD.EXE em memória e confere tabelas de criaturas | ACD.EXE e ExeUnpacker.cpp | Executada neste inventário, sem arquivo de saída: hash descompactado confere |
@@ -165,7 +169,7 @@ Os encaminhamentos abaixo são possibilidades condicionais, não tarefas iniciad
 
 | Lacuna | Situação | Encaminhamento |
 | --- | --- | --- |
-| LTR sem extração própria | Só há o quadro 0 de 01LTRWLK, dentro de consulta-CHN.png. Faltam 71 dos 72 quadros | Extração focal futura, se LTR for produzida |
+| LTR:limitação parcial resolvida | Extração original completa72/72 e reproduzível; cinco vistas, ataque/arco frontais; mangas femininas diferentes entre estados | Não autoriza produzir ou aprovar variante em couro/animações; história parcial preservada |
 | CHN:limitação parcial resolvida | Extração original completa72/72 e reproduzível; três vistas não existem e ataque/arco só são frontais | Não autoriza produzir/aprovar animações; ferramenta/manifesto preservam referência e história |
 | SHIELD sem imagem localizada | A pesquisa descreve os nove quadros, mas a decodificação não foi encontrada | Só necessária se um escudo visível for proposto como adaptação |
 | Sem observação própria no DOS | Nenhuma captura ou vídeo do Mage ou do Spellsword em execução | Sessão controlada em DOSBox, com cópia do jogo |
@@ -178,3 +182,5 @@ Os encaminhamentos abaixo são possibilidades condicionais, não tarefas iniciad
 **Levantamento histórico de23/12/2026:** foram lidos pastas, manifestos, branches e cabeçalhos dos arquivos originais. Naquela tarefa, o único programa do projeto executado foi `check-ref05-creature-loot-source.cjs`, que não grava saída. As capturas de terceiros fora do grupo de Stonekeep não foram abertas; sua descrição vem dos registros versionados.
 
 **Atualização CHN posterior:** a ferramenta versionada foi executada nesta integração para reproduzir e conferir exclusivamente CHN. O resultado vigente é14 arquivos/72 quadros em `tmp/spellsword-chn/`; os testes de proteção usaram somente fixtures descartáveis próprias. Não houve novo levantamento dos demais diretórios, teste de jogo ou produção artística.
+
+**Atualização LTR posterior:** `tools/extract-spellsword-ltr.py` foi executado somente para referências em `tmp/`, sem executar os fluxos de gravação do CHN ou Mage. Fontes somente lidas, nenhuma imagem produzida para o jogo ou pixel original versionado. Limites em [SPELLSWORD_EXTRACAO_LTR.md](../SPELLSWORD_EXTRACAO_LTR.md).

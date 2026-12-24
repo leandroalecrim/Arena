@@ -14,7 +14,7 @@ Os dados por arquivo (dimensões, quadros, cores, posição e hash) estão em [c
 | Família visual | `MAG` | `LTR` (couro) ou `CHN` (malha) |
 | Armas permitidas | Cajado ou adaga | De Shortsword a Short Bow |
 | Escudo | Broquel, só com adaga | Broquel, redondo ou kite, só com arma de uma mão |
-| Extração disponível | Completa | `CHN` completa e reproduzível:14 arquivos/72 quadros; `LTR` com um quadro |
+| Extração disponível | Completa | `CHN` e `LTR` completas e reproduzíveis:14 arquivos/72 quadros por família |
 | Arte do projeto | Conjunto masculino aprovado visualmente | v02 candidata; v01 reprovada |
 
 **Três cuidados:**
@@ -30,7 +30,7 @@ São 54 arquivos CFA em `GLOBAL.BSA`: 18 MAG, 14 LTR, 14 CHN e 8 camadas de equi
 | Família | Arquivos | Quadros | Decodificados |
 | --- | ---: | ---: | ---: |
 | `MAG` | 18 | 84 | 84 |
-| `LTR` | 14 | 72 | 1 |
+| `LTR` | 14 | 72 | 72 |
 | `CHN` | 14 | 72 | 72 |
 | Camadas | 8 | 36 | 18 |
 
@@ -41,6 +41,8 @@ São 54 arquivos CFA em `GLOBAL.BSA`: 18 MAG, 14 LTR, 14 CHN e 8 camadas de equi
 Nenhuma das três famílias tem arquivo próprio de espera, dor ou morte.
 
 **Atualização CHN:** [extração completa](../SPELLSWORD_EXTRACAO_CHN.md), origem `aab9461`, reproduzida nesta integração com a ferramenta versionada. A referência anterior de14 quadros foi superada, mas continua em `extracaoHistorica` de cada recurso no JSON e no Git. Pixels somente em `tmp/spellsword-chn/`, ignorados; não são animações produzidas/aprovadas do projeto.
+
+**Atualização LTR:** [extração completa](../SPELLSWORD_EXTRACAO_LTR.md), origem `22096f2`, reproduzida nesta integração. A antiga referência parcial permanece em `extracaoHistorica` e no Git. Pixels somente em `tmp/spellsword-ltr/`, ignorados; não autoriza variante em couro ou animação do Spellsword. Cinco vistas originais, ataque/arco frontais e ausência de quadros próprios de dano/queda permanecem. As mangas femininas são curtas na caminhada e longas no ataque/arco nos arquivos originais, sem correção ou uniformização.
 
 ### Caminhada
 
@@ -164,14 +166,15 @@ Os caminhos abaixo são locais e temporários. Confira se existem antes de usar.
 
 | Preciso de | Mage | Spellsword em malha | Spellsword em couro |
 | --- | --- | --- | --- |
-| **Identidade** | `consulta-identidade.png` e a [ficha](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/FICHA_BASE.md) | `consulta-CHN.png` e a [ficha](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/arte/spellsword-v02/FICHA_BASE.md) | Só `01LTRWLK` quadro 0, em `consulta-CHN.png` |
-| **Materiais** | `consulta-masculina.png` e [vestuário por variante](../MAGE_HAMMERFELL39_PESQUISA.md#vestuário-por-variante) | `01CHNWLK` a `05CHNWLK`, seis quadros em cada vista | Insuficiente; pedir extração focal |
-| **Caminhada** | `01MAGWLK` a `05MAGWLK`, completas | Completa:cinco vistas, seis quadros cada, nos dois gêneros; não cria as três vistas ausentes | Insuficiente |
-| **Ataque** | `01MAGSWD` ou `01MAGSTF`, conforme a arma | `01CHNATT` com `01SWORD` | Insuficiente |
+| **Identidade** | `consulta-identidade.png` e a [ficha](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/FICHA_BASE.md) | `consulta-CHN.png` e a [ficha](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/arte/spellsword-v02/FICHA_BASE.md) | `01LTRWLK` a `05LTRWLK` e `11LTRWLK` a `15LTRWLK`, completas em `tmp/spellsword-ltr/` |
+| **Materiais** | `consulta-masculina.png` e [vestuário por variante](../MAGE_HAMMERFELL39_PESQUISA.md#vestuário-por-variante) | `01CHNWLK` a `05CHNWLK`, seis quadros em cada vista | LTR completa nos dois gêneros; manter a diferença original das mangas femininas |
+| **Caminhada** | `01MAGWLK` a `05MAGWLK`, completas | Completa:cinco vistas, seis quadros cada, nos dois gêneros; não cria as três vistas ausentes | Completa:cinco vistas, seis quadros cada, nos dois gêneros |
+| **Ataque** | `01MAGSWD` ou `01MAGSTF`, conforme a arma | `01CHNATT` com `01SWORD` | `01LTRATT`/`11LTRATT` completos; arma é camada separada |
 
 - **Mage:** `C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra`
 - **CHN vigente:** `tmp/spellsword-chn/` na worktree corrente, reproduzível por `python tools/extract-spellsword-chn.py`.
-- **Spellsword histórico/LTR parcial:** `D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref`
+- **LTR vigente:** `tmp/spellsword-ltr/` na worktree corrente, reproduzível por `python tools/extract-spellsword-ltr.py`.
+- **Spellsword histórico/extrações parciais anteriores:** `D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref`
 
 Regras de consulta:
 
@@ -187,7 +190,6 @@ Tratam do original ou de escolhas futuras condicionais, não de lacunas automati
 - Observar no DOS a camada de arma, a falta do escudo, a conjuração, as defesas e o dano mágico.
 - Uso de MAGSPL por um caminho não localizado.
 - Gênero, raça, arma, escudo e família de cada indivíduo do piloto.
-- Aparência completa de LTR, sobretudo a feminina, ainda não decodificada.
 - Como o projeto tratará couro e malha entre os cinco Spellswords.
 
 ## Consulta e reprodução
@@ -206,4 +208,4 @@ Para conferir os hashes contra a instalação, somente leitura:
 node -e "const f=require('fs'),h=require('crypto'),c=require('./doc/referencias/catalogo-humanos.json'),b=f.readFileSync('D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/ARENA/GLOBAL.BSA');const r=[...c.recursos,...c.auxiliares],e=r.filter(x=>h.createHash('sha256').update(b.subarray(+x.offsetNoBSA,+x.offsetNoBSA+x.bytes)).digest('hex')!==x.sha256);console.log(r.length,'conferidos;',e.length,'divergentes')"
 ```
 
-Os quadros `MAG` podem ser recriados com `tools/check-mage-hammerfell39-sources.py`; CHN agora dispõe de `tools/extract-spellsword-chn.py`, que reutiliza somente o decodificador, sem executar o fluxo do Mage. Continuam sem ferramenta versionada de extração própria `LTR` e `SHIELD`. As limitações só exigirão extração focal se uma produção futura autorizada precisar; nenhuma arte ou animação é autorizada pela extração.
+Os quadros `MAG` podem ser recriados com `tools/check-mage-hammerfell39-sources.py`; CHN agora dispõe de `tools/extract-spellsword-chn.py`, que reutiliza somente o decodificador, sem executar o fluxo do Mage. LTR agora dispõe de `tools/extract-spellsword-ltr.py`, que reutiliza o índice/proteções de CHN e o mesmo decodificador. Somente `SHIELD` permanece sem ferramenta própria localizada. As limitações não criam tarefas automaticamente; nenhuma arte ou animação é autorizada pela extração.

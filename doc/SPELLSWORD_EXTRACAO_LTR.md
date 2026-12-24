@@ -57,7 +57,7 @@ A [ferramenta](../tools/extract-spellsword-ltr.py) reaproveita a leitura do índ
 - **Paleta:** cada arquivo traz uma tabela própria de cores, que aponta para `PAL.COL`. O índice 0 fica transparente.
 - **Aparência:** os quadros mantêm tamanho, cores e ordem do arquivo. Nada foi espelhado, redimensionado ou retocado.
 
-## Verificação
+## Verificação autoral
 
 - A busca percorreu os 2.441 recursos do `GLOBAL.BSA`, sem partir de uma lista pronta. Não há CFA da família solto na instalação.
 - Nenhum dado sobra depois do último quadro declarado em cada arquivo.
@@ -77,3 +77,13 @@ A [ferramenta](../tools/extract-spellsword-ltr.py) reaproveita a leitura do índ
 - **O tempo de cada quadro** não foi investigado aqui, e nada foi observado no jogo em execução.
 
 Nenhum teste de jogo foi executado. Os testes manuais continuam adiados.
+
+## Revisão técnica da integração
+
+Origem remota confirmada `22096f27e5aaf15e6502ea93d7ebeaaa24982eb1`; revisão em `feature/integracao-referencia-ltr`, baseada em `origin/develop 38cca0036ad5faf2e942c8966e463a5d585fe6d2`. Ferramenta e manifesto autorais incorporados sem alteração; os dois leitores existentes também permanecem intactos. Não foi necessário duplicar ou corrigir o decodificador.
+
+[Verificações focais](evidencias/revisao-extracao-ltr.json): reprodução em duas pastas com72 PNGs idênticos; hashes RGBA, dimensões e áreas ocupadas iguais ao manifesto; índice/cabeçalhos e hashes brutos conferidos sem segundo decodificador. Destinos na instalação, em `img/`/`doc/` ou por escape `..` foram recusados. Hardlinks no primeiro e no último quadro e alvo não regular impediram qualquer escrita, inclusive do manifesto em `--write`. Manifesto ausente/alterado foi testado por fixtures em `tmp/`, sem editar o arquivo versionado. Bytes, mtimes e listagem das fontes, bem como o manifesto autoral, permaneceram iguais. A importação não criou saídas CHN/Mage. Um cache da fixture de importação foi corrigido no controle com `-B`, sem mudar o extrator para fazê-la passar.
+
+Teste dinâmico de symlink não executado por falta de privilégio no Windows; o guard compartilhado foi revisado e os casos de hardlink foram executados. As verificações visuais e a comparação com a prancha anterior descritas acima pertencem ao autor. Nesta integração, a diferença das mangas foi preservada pela identidade dos pixels, sem retoque ou aprovação de arte do projeto.
+
+O catálogo, o inventário e a consolidação passam a indicar LTR completa/reproduzível, preservando os registros parciais históricos. Continuam as limitações das cinco vistas e dos estados, sem pesquisa de temporização ou observação no original em execução. Não foram realizados testes do jogo, geradas variantes/animações ou alterado o piloto. Spellsword v02 e demais propostas continuam separados. Testes manuais e balanceamento permanecem adiados. Sem Pages, tag ou release.
