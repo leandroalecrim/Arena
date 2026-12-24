@@ -1,0 +1,1136 @@
+{
+ "scope": "Somente a família LTR do GLOBAL.BSA, nos dois gêneros. Consulta local; os pixels não são versionados.",
+ "version": {
+  "text": "ARENA CD-ROM V1.07",
+  "source": "Texto do ACD.EXE da mesma instalação, conferido fora desta ferramenta",
+  "ACD.EXE sha256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d"
+ },
+ "method": "Leitura do índice e dos CFA (RLE e índices compactados, bit mais alto primeiro). Cada pixel passa pela tabela do próprio CFA e por PAL.COL. O índice 0 vira transparente. Sem espelhar, redimensionar ou reordenar.",
+ "files": {
+  "GLOBAL.BSA": {
+   "bytes": 16802136,
+   "sha256": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+   "entries": 2441
+  },
+  "PAL.COL": {
+   "bytes": 776,
+   "sha256": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a",
+   "colorsOffset": 8,
+   "colors": 256
+  }
+ },
+ "tool": "tools/extract-spellsword-ltr.py",
+ "indexReader": "tools/extract-spellsword-chn.py",
+ "decoder": "tools/check-mage-hammerfell39-sources.py",
+ "command": "python tools/extract-spellsword-ltr.py",
+ "output": "tmp/spellsword-ltr/<arquivo>-<quadro>.png",
+ "rgbaSha256": "SHA-256 dos bytes RGBA do quadro, linha a linha; não depende da compressão do PNG",
+ "totals": {
+  "files": 14,
+  "frames": 72,
+  "byState": {
+   "caminhada": {
+    "files": 10,
+    "frames": 60
+   },
+   "ataque": {
+    "files": 2,
+    "frames": 6
+   },
+   "arco": {
+    "files": 2,
+    "frames": 6
+   }
+  }
+ },
+ "otherNamesWithLTR": {
+  "names": [],
+  "note": "Contêm as letras LTR, mas não seguem o padrão da família; não foram extraídos"
+ },
+ "resources": [
+  {
+   "file": "01LTRATT.CFA",
+   "gender": "masculino",
+   "direction": 1,
+   "view": "frente",
+   "state": "ataque",
+   "offset": "0xb371",
+   "bytes": 6199,
+   "sha256": "45870f126f8b80ca0b382b54fe3c65f28996ae6754bcc92125116bf4c81b13f2",
+   "size": [
+    60,
+    103
+   ],
+   "origin": [
+    125,
+    50
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 47,
+    "sha256": "87f6560c25de9aaf86a1f49ec3e9570463ed6be922f7139debd07313d3909db0"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      18,
+      0,
+      60,
+      103
+     ],
+     "rgbaSha256": "0845db9a97449ca7062de2fbb161e9f92d19d043b3480853e616049eda6dc116"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      13,
+      0,
+      48,
+      103
+     ],
+     "rgbaSha256": "a9c82842098632e393aacd4473cf850213202092a9e83b4899671d1e37dd1edb"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      0,
+      0,
+      52,
+      103
+     ],
+     "rgbaSha256": "34fcb16626b2f9b65a8a5968292d969b6907b8a2bfd211d74b0526146996190c"
+    }
+   ]
+  },
+  {
+   "file": "01LTRBOW.CFA",
+   "gender": "masculino",
+   "direction": 1,
+   "view": "frente",
+   "state": "arco",
+   "offset": "0xcba8",
+   "bytes": 7036,
+   "sha256": "86994b08f6894038130808b64b3c26b12ce1e24a0fcb1156ce89413c78045dda",
+   "size": [
+    58,
+    120
+   ],
+   "origin": [
+    217,
+    30
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 55,
+    "sha256": "ff9ffca68638cc39fef74b718e9eef9adb88d2cf9df4bbcab1320a69a003b411"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      0,
+      0,
+      58,
+      120
+     ],
+     "rgbaSha256": "729ad4eb1e6e18192c2d1f6fde070776ca88b602e49820d70a72ec8c10c0ef2c"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      58,
+      120
+     ],
+     "rgbaSha256": "c39e20be85af10812a86976cb36f1f49289f66faa054ce9601ad5204d77c6ec0"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      0,
+      0,
+      58,
+      120
+     ],
+     "rgbaSha256": "9b0f9a3301cf24c98af933f07fd75c1489b4c64c7027d4ecc9304966fdf3bba4"
+    }
+   ]
+  },
+  {
+   "file": "01LTRWLK.CFA",
+   "gender": "masculino",
+   "direction": 1,
+   "view": "frente",
+   "state": "caminhada",
+   "offset": "0xe724",
+   "bytes": 12969,
+   "sha256": "d7014534959a10179177158189ddeb6f5e422f414704f25cb03baa242fa699d7",
+   "size": [
+    40,
+    104
+   ],
+   "origin": [
+    142,
+    49
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 50,
+    "sha256": "d6b19fdc5b834ab6d01b9493d3a25a9d4f82b8afe747bb9544360ff290a399cf"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      0,
+      0,
+      40,
+      104
+     ],
+     "rgbaSha256": "818dda15fbb1f85ebc573e09f08b7f4f9978cd0902e9852d83a7fe48073b3617"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      38,
+      103
+     ],
+     "rgbaSha256": "be0f3ffdf72ce8e8cc540627d1a1c4f8d57c2149e1aa5c705e2391507acd40dd"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      0,
+      0,
+      37,
+      102
+     ],
+     "rgbaSha256": "9898ff4c2080428ad31abd2c78e601993934ac8100d053ef65d9dd79655b2bf1"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      0,
+      0,
+      37,
+      101
+     ],
+     "rgbaSha256": "40ed09168cd2a07354aa1db91e5c3f0ff4230ffbd06921511e5b2b9f5a2ef135"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      2,
+      0,
+      38,
+      103
+     ],
+     "rgbaSha256": "2f380a2fdba82874f8d52d5d564292b8b63e4915743d1ad04bde357a4c3819ff"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      0,
+      0,
+      40,
+      100
+     ],
+     "rgbaSha256": "97574ccae082ea766a47842a61faa1c4738214ad6dda75c7cfc12b9d80d77d76"
+    }
+   ]
+  },
+  {
+   "file": "02LTRWLK.CFA",
+   "gender": "masculino",
+   "direction": 2,
+   "view": "diagonal frontal",
+   "state": "caminhada",
+   "offset": "0x3a142",
+   "bytes": 11788,
+   "sha256": "b34bb964c265091db36b7a3dfdde49738aa7590b99c115501c0d197ed1a40b16",
+   "size": [
+    56,
+    102
+   ],
+   "origin": [
+    132,
+    49
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 50,
+    "sha256": "8e1c537c83c374f54d83e3a3edcfa8be7699a103dcc5a473af6a61541fab8309"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      3,
+      0,
+      52,
+      101
+     ],
+     "rgbaSha256": "f19a1e107c4d4a96b7ef1dc14ee58f7740996282addf9c68ed327b67f23a3fd6"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      53,
+      101
+     ],
+     "rgbaSha256": "089c6477da503e1579132173a3b745fb150346cc81438ca372883d5f4b0a58f5"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      9,
+      0,
+      54,
+      100
+     ],
+     "rgbaSha256": "4973e4994de569779ed794df8eca27817e7b12f2728dd70d99b26d4302055048"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      8,
+      0,
+      56,
+      100
+     ],
+     "rgbaSha256": "21150655456bda6152a7014ebfb2cbdd62b0e4c8e2c33948ee72e2f150465018"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      10,
+      0,
+      56,
+      102
+     ],
+     "rgbaSha256": "edf43de9b9f47fb1ebefab3c5718a8777837bbc56c278ace9ede3689b581f57d"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      12,
+      0,
+      51,
+      100
+     ],
+     "rgbaSha256": "3a4668b0f5776bd07e528a0ce5d318cbbe74da026a0b8b43d1faae72223ffcf5"
+    }
+   ]
+  },
+  {
+   "file": "03LTRWLK.CFA",
+   "gender": "masculino",
+   "direction": 3,
+   "view": "perfil",
+   "state": "caminhada",
+   "offset": "0x4ec47",
+   "bytes": 10529,
+   "sha256": "744ced308e2ab12026551ae03ac1fe497e7d11a846d4ce58ade1be7230eb4ec2",
+   "size": [
+    69,
+    101
+   ],
+   "origin": [
+    122,
+    49
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 41,
+    "sha256": "b229ddb09010ce0f0e51e077eafdd5c42975066a0379d93ab5bc79aa543e62b4"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      6,
+      0,
+      64,
+      100
+     ],
+     "rgbaSha256": "4c7b33b099a2b8e9e505df16b317901734cee28c73bf06e87da3dc06f2d9d02d"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      57,
+      97
+     ],
+     "rgbaSha256": "f90d43a6d5b59f75ecb38ce5e3ba5d32967f6e11409e908ff6f2b94b8f1de387"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      25,
+      0,
+      57,
+      98
+     ],
+     "rgbaSha256": "b38838e2d2cee6f6e3faf793af2ebe81c40cc8fdd2a98cbc971f825fc1eb4e7a"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      4,
+      0,
+      69,
+      97
+     ],
+     "rgbaSha256": "840a50763e664067da0ebdb9f36f9dcdc7ab35b5e78ef7594a371b246a346295"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      11,
+      0,
+      58,
+      100
+     ],
+     "rgbaSha256": "75ff62f07a11ecaafa31516f2bd63d3b38d739ea42220c9c30368ab8458d868d"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      15,
+      0,
+      56,
+      101
+     ],
+     "rgbaSha256": "750cd2a8bb361b864bf0288b5e7c22c5337c9811506fc9f9168d02427cbeab6f"
+    }
+   ]
+  },
+  {
+   "file": "04LTRWLK.CFA",
+   "gender": "masculino",
+   "direction": 4,
+   "view": "diagonal traseira",
+   "state": "caminhada",
+   "offset": "0x6155b",
+   "bytes": 11528,
+   "sha256": "0309c6837fca766144f79534670b4d097abea5a2e28db9517ad05d139912a804",
+   "size": [
+    59,
+    104
+   ],
+   "origin": [
+    127,
+    49
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 40,
+    "sha256": "ae43e35b41dbd8a19a5c07bfacb60df2acaa27f35e2f7ff1e11adccd46e48ca3"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      12,
+      0,
+      56,
+      104
+     ],
+     "rgbaSha256": "665e72c8cacfc51e8a373d16d24c3d7dcf36d042cbbb590032bbca3610c65662"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      7,
+      0,
+      51,
+      102
+     ],
+     "rgbaSha256": "fd8c140e5ff3ac6666c2967a60dfb79c2402aa34945bee0cfcc0f05d0cc75f53"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      16,
+      0,
+      49,
+      101
+     ],
+     "rgbaSha256": "e47c189ac88b913213884f0dce8433e576004c227e16706050648ce38617f97b"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      0,
+      0,
+      59,
+      103
+     ],
+     "rgbaSha256": "ab8779f5055d45ac508bb6071d05605c699415a4f1a7b36035ab695021c04d5c"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      7,
+      0,
+      50,
+      102
+     ],
+     "rgbaSha256": "e4801131749d62cffaca5ee2f3babe8cb2af3fd78e7a56be3bedbb5c22d4c475"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      10,
+      0,
+      55,
+      102
+     ],
+     "rgbaSha256": "428d789e52a9f013ce9d6ce1850c4311f96874073949a6e4e16b67da78765391"
+    }
+   ]
+  },
+  {
+   "file": "05LTRWLK.CFA",
+   "gender": "masculino",
+   "direction": 5,
+   "view": "costas",
+   "state": "caminhada",
+   "offset": "0x75eaa",
+   "bytes": 12871,
+   "sha256": "f41dd1ade662f6cfaeede89bcc3b19765d534433312f17e963284f3cb47054b3",
+   "size": [
+    38,
+    105
+   ],
+   "origin": [
+    140,
+    49
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 39,
+    "sha256": "700b6b505dcbe8fd00fb62e9a91d9f3bd569a4332516160374213c16df4080cd"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      0,
+      0,
+      38,
+      105
+     ],
+     "rgbaSha256": "e59cfef18200d0551fc8fc38092a09074e43dcc217d452954887b5c4ecd63867"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      1,
+      0,
+      38,
+      103
+     ],
+     "rgbaSha256": "753893bc6039597a02d7bb4cdb686394039b87aef509f82cbe189b92e488c869"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      1,
+      0,
+      38,
+      102
+     ],
+     "rgbaSha256": "5b37f0dda39401eefa77b8c7528135323b63b3ee27f88f3a1ca1fdc0aaae0180"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      2,
+      0,
+      38,
+      105
+     ],
+     "rgbaSha256": "8e1e9683b1b1039a226071c18e922d11971393fc163dbac4da21ef88514d6658"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      1,
+      0,
+      37,
+      102
+     ],
+     "rgbaSha256": "6bc97652b9cc0ec2dafab0ad6b7961286e0506f13e8fe83405c0ea1f5c885359"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      0,
+      0,
+      38,
+      101
+     ],
+     "rgbaSha256": "4dad30ccb9e638b230e85f9fcac4eb3e7a3a69ef289d58e10822b0dff13c8e79"
+    }
+   ]
+  },
+  {
+   "file": "11LTRATT.CFA",
+   "gender": "feminino",
+   "direction": 1,
+   "view": "frente",
+   "state": "ataque",
+   "offset": "0x9ad55",
+   "bytes": 5016,
+   "sha256": "5c730d741fbdc9f547fc5dcbfc2a6b51556ee9990f9229cdfad765371041fb5a",
+   "size": [
+    57,
+    105
+   ],
+   "origin": [
+    129,
+    43
+   ],
+   "bitsPerPixel": 5,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 27,
+    "sha256": "5f45cf106e18a079fc6ac75e2f88a0f6f184de92f7508bd2bf51e01ff1939d9f"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      3,
+      0,
+      48,
+      105
+     ],
+     "rgbaSha256": "f406317de23347b2fcdb0dc86557d427478a4fdfcf0e308e913d57d6e2e07820"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      57,
+      105
+     ],
+     "rgbaSha256": "81c6b485380ebba0901c0103c8ab9b6a559dffe9cd9ba94031c2c6c626e30e81"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      6,
+      0,
+      57,
+      105
+     ],
+     "rgbaSha256": "59050ea7fd30426c97fc3f303918bf9ee027dcf37f4e6c948e8275bc4d23d945"
+    }
+   ]
+  },
+  {
+   "file": "11LTRBOW.CFA",
+   "gender": "feminino",
+   "direction": 1,
+   "view": "frente",
+   "state": "arco",
+   "offset": "0x9c0ed",
+   "bytes": 5955,
+   "sha256": "396105ceca4b5595389ba1300161a955bd668fb265ad1d48223648cd9a43b61b",
+   "size": [
+    51,
+    127
+   ],
+   "origin": [
+    0,
+    0
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 46,
+    "sha256": "e78448e61e57ee152c76466c03b4c54c6be3ce26877ba7a0b5f05e0a2a345b2c"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      8,
+      0,
+      51,
+      127
+     ],
+     "rgbaSha256": "d9907b7afd514c8f944d925a3507690a953d7cc902a39b0e420498436e05053b"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      7,
+      0,
+      51,
+      127
+     ],
+     "rgbaSha256": "c8a1acef58364d884a670d83c1344d2cf4a9c55215b705ea99f0e425698a0c1c"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      0,
+      0,
+      51,
+      127
+     ],
+     "rgbaSha256": "62398ea9a3906e875cf091dd328bd6393ff08d631f91252a0ac8efca3d241a89"
+    }
+   ]
+  },
+  {
+   "file": "11LTRWLK.CFA",
+   "gender": "feminino",
+   "direction": 1,
+   "view": "frente",
+   "state": "caminhada",
+   "offset": "0x9d830",
+   "bytes": 11582,
+   "sha256": "f48d70abb6f2dd58f94e5c9b7ea4f960ee6439e9200b17634b6d6fabd45b4a53",
+   "size": [
+    42,
+    105
+   ],
+   "origin": [
+    138,
+    41
+   ],
+   "bitsPerPixel": 5,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 28,
+    "sha256": "86f2cfa33053e730f2c6c829bf300786c62f954eb485972623398966fa59d791"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      0,
+      0,
+      39,
+      105
+     ],
+     "rgbaSha256": "eeccf801023485b0f2aba15164814fc1a2090b704bf53f0fea35148d490a2d2b"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      41,
+      105
+     ],
+     "rgbaSha256": "98786c2538359a17432a01dd345907933a460618001c6c0269c084f8e3ccf84d"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      0,
+      0,
+      42,
+      104
+     ],
+     "rgbaSha256": "0d3e97db87994197f4787f4b522b40243115428f5fadb98048a6be0d8d6ffae8"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      0,
+      0,
+      40,
+      101
+     ],
+     "rgbaSha256": "80632cc2e3b599e30bf455e669d4138624c2efa6a23a2db2b3e9292de72ef3ad"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      1,
+      0,
+      38,
+      103
+     ],
+     "rgbaSha256": "d4db37115cc65fb12a16590409625d021e666ac4837061c8863f765d576b639a"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      0,
+      0,
+      39,
+      101
+     ],
+     "rgbaSha256": "220de3de76c05c06da9065a13f3c5b2e1fe7df69c0d66a3fea12246acabbdfd6"
+    }
+   ]
+  },
+  {
+   "file": "12LTRWLK.CFA",
+   "gender": "feminino",
+   "direction": 2,
+   "view": "diagonal frontal",
+   "state": "caminhada",
+   "offset": "0xbeed6",
+   "bytes": 10558,
+   "sha256": "b15b9be299f758a5cdaea0f3e54b125bcc2132e51d05b6ca6477651579604d21",
+   "size": [
+    63,
+    102
+   ],
+   "origin": [
+    134,
+    48
+   ],
+   "bitsPerPixel": 5,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 27,
+    "sha256": "fe6aa4971ae05ed641debf44d03df38461cd5e1beba5521fe788d4d1fe636916"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      4,
+      0,
+      52,
+      101
+     ],
+     "rgbaSha256": "a10131f5eb7ba8b482d2b04da061380151301090431bbea08b7be5b54e47fce3"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      56,
+      102
+     ],
+     "rgbaSha256": "10f3b81120609d381a43fda58c6586d1724ae39d2175aee60d41223ba8cef88d"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      3,
+      0,
+      63,
+      101
+     ],
+     "rgbaSha256": "c0230e0465981b2244d978f15a9aae1e908951ed5516ead5087176f0c4fb2729"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      5,
+      0,
+      59,
+      99
+     ],
+     "rgbaSha256": "86f1c0298070c35403f2b47fef3a84b03de7becbe0cd5ea2b0527a5d0393e530"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      7,
+      0,
+      50,
+      101
+     ],
+     "rgbaSha256": "a925e407abece7bccde7b014c872b5a911df83ddbc740d9a0710a9002dc565ca"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      7,
+      0,
+      44,
+      100
+     ],
+     "rgbaSha256": "78fd0e1c4242edaba4cd7e76517ac506e4d57dda5bb0346e59b6d199daace8cc"
+    }
+   ]
+  },
+  {
+   "file": "13LTRWLK.CFA",
+   "gender": "feminino",
+   "direction": 3,
+   "view": "perfil",
+   "state": "caminhada",
+   "offset": "0xd041d",
+   "bytes": 9366,
+   "sha256": "43a9e13b335fab8972ed82b7676a831014a98bfc41e0815c3ed7d71c7b935846",
+   "size": [
+    69,
+    102
+   ],
+   "origin": [
+    126,
+    47
+   ],
+   "bitsPerPixel": 5,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 27,
+    "sha256": "bb9c64923ee1853761ed8adef2d178d7496829cdd624f7d7a24ccbe4462f20b3"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      6,
+      0,
+      63,
+      102
+     ],
+     "rgbaSha256": "bf13bcb62436ec36fc3f8b5138046c98b962325de7c58636cac714166aed1015"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      57,
+      99
+     ],
+     "rgbaSha256": "ef7aa727f3bb383aa43bf3d4c6d3d280fc56f030d344f127169822ba6cb0eefe"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      19,
+      0,
+      64,
+      100
+     ],
+     "rgbaSha256": "32cacc07e50ddf962af3735661d93a4b4c3e166ee7982d4d16f67a80a28d434e"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      4,
+      0,
+      69,
+      99
+     ],
+     "rgbaSha256": "65d778087b8150b8f70720d0dd42adcd0bdc6d31d48e85af9b6c27ae28d2fb3b"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      11,
+      0,
+      58,
+      99
+     ],
+     "rgbaSha256": "7e8dd22faaccd8c846e38a6f430fd18a383fa0a983a506e7f07bb881d21156c0"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      15,
+      0,
+      50,
+      100
+     ],
+     "rgbaSha256": "896a7681d34fdfd66a56f188e536724ffcf70ed00b5ebca8b9c058ebcec54d65"
+    }
+   ]
+  },
+  {
+   "file": "14LTRWLK.CFA",
+   "gender": "feminino",
+   "direction": 4,
+   "view": "diagonal traseira",
+   "state": "caminhada",
+   "offset": "0xe0beb",
+   "bytes": 10076,
+   "sha256": "6ea043ba1bfa6fb7d16719cef3690211666008d2b5b0727097152ef8f03552dd",
+   "size": [
+    56,
+    104
+   ],
+   "origin": [
+    132,
+    47
+   ],
+   "bitsPerPixel": 5,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 25,
+    "sha256": "1957dec8b9aeff806e50b51bef2980919e9baadd8168865a2dafe9faf67ebbd7"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      5,
+      0,
+      48,
+      104
+     ],
+     "rgbaSha256": "668ed2f54ab92c58855350d0c24cfdfff78c9457d54039b96e80483693e2815a"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      5,
+      0,
+      42,
+      102
+     ],
+     "rgbaSha256": "d6743a12aadb8bbe430ba35874fa9aba762edf02d91d12c597228b4b98af4b4c"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      11,
+      0,
+      45,
+      100
+     ],
+     "rgbaSha256": "b7e478e2186d2551def43ecfe0126df4064939743fce33f10a9ce6088bb745bc"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      0,
+      0,
+      56,
+      102
+     ],
+     "rgbaSha256": "8fde5d278c4bbeb8490f475a122334936f53031273ebf9dfafbd9d44263613f5"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      6,
+      0,
+      47,
+      101
+     ],
+     "rgbaSha256": "c51989334f5917a8c6b5ff0a589a89cca8ae5e10c3bea7b57c75e8a24b9fc43a"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      5,
+      0,
+      49,
+      101
+     ],
+     "rgbaSha256": "2ce4a165ff0859520a73e4a0e9e0a26e2e3285787e59fd738955d406e70f4494"
+    }
+   ]
+  },
+  {
+   "file": "15LTRWLK.CFA",
+   "gender": "feminino",
+   "direction": 5,
+   "view": "costas",
+   "state": "caminhada",
+   "offset": "0xf25d2",
+   "bytes": 11404,
+   "sha256": "46717b6eaccb7054b33819e7680840b228cc04d1685989754dc5a802d1e15f41",
+   "size": [
+    43,
+    105
+   ],
+   "origin": [
+    138,
+    47
+   ],
+   "bitsPerPixel": 5,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 25,
+    "sha256": "1957dec8b9aeff806e50b51bef2980919e9baadd8168865a2dafe9faf67ebbd7"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      2,
+      0,
+      42,
+      105
+     ],
+     "rgbaSha256": "d31a4d422281947b8da4a77224445a23f1a732356c4c8980e7a00cc2dda3601a"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      43,
+      103
+     ],
+     "rgbaSha256": "abe0093cb51bc2be009a0762260da29fca175ee04573cfd66b7a324a91258b7b"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      1,
+      0,
+      42,
+      102
+     ],
+     "rgbaSha256": "00f32a4a128a3d1abfe63f987c156b5595569108ca0281f36f4334add114e059"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      1,
+      0,
+      41,
+      105
+     ],
+     "rgbaSha256": "1e42ce63437d7526a64d0d5fabcacdb756089fa730b6863018fdb72120a8eaf4"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      2,
+      0,
+      41,
+      102
+     ],
+     "rgbaSha256": "be1422b8e2f7c0a3a58432d3f69917d436e07fde6927c9c9d34d523b4f849fbc"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      0,
+      0,
+      42,
+      100
+     ],
+     "rgbaSha256": "b7c663666757dabf0855717600f836bfd3f4cfd8741305be0d837ca8b5302c85"
+    }
+   ]
+  }
+ ]
+}
