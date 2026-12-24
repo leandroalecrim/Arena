@@ -2,7 +2,7 @@
 
 22/12/2026. Pesquisa autoral da branch `feature/opcional-hammerfell39-mage-pesquisa`, continuação de `claude/project-thread-ro3702` (preservada em `7ec8aa6`), origem `5664fde03cf5bf9334fd175becf820e4d3b22363` (origin/develop). **A pesquisa e sua integração foram documentais**; a amostra visual produzida depois, em branch própria, está registrada abaixo e não altera suas conclusões. O Mage continua "pendente de asset" funcional no piloto. Testes manuais seguem adiados; a pesquisa não constitui aprovação visual ou funcional. As aprovações posteriores das duas poses estáticas estão delimitadas no estado seguinte.
 
-**Estado visual vigente nesta branch:** espera masculina/identidade de `40e93c6`, mapa ao sul de `0eb7f7e`, caminhada de `a8ad2fb`, ataque de `75115c0` e conjuração de `a95c367` **aprovados explicitamente pelo responsável**. A aprovação da conjuração veio no pedido de reação ao dano; assets, pranchas, prévias, exportadores e manifestos anteriores permanecem intactos, incluindo suas ressalvas e estados históricos de candidata. A [reação ao dano](#reação-ao-dano--candidata-isolada) é **candidata aguardando avaliação visual**, fora de `img/`, sem cadastro. O estado vigente registra aprovações posteriores sem reescrever o histórico. [Espera](#primeira-amostra-visual--somente-espera), [mapa](#pose-de-mapa-ao-sul--combate-aprovado-preservado), [caminhada](#caminhada-candidata--quatro-direções), [ataque](#ataque-com-cajado--candidata-isolada) e [conjuração histórica](#conjuração--candidata-isolada).
+**Estado visual vigente nesta branch:** espera/identidade `40e93c6`, mapa `0eb7f7e`, caminhada `a8ad2fb`, ataque `75115c0`, conjuração `a95c367` e reação ao dano `ff04d69` **aprovados explicitamente pelo responsável**. A aprovação da reação veio no pedido de queda. Todos os assets, pranchas, prévias, exportadores e manifestos anteriores permanecem intactos, com ressalvas e estados históricos de candidata. A [queda](#queda--candidata-isolada) é **candidata aguardando avaliação visual**, fora de `img/`, sem cadastro. Aprovações posteriores são registradas sem reescrever o histórico. [Espera](#primeira-amostra-visual--somente-espera), [mapa](#pose-de-mapa-ao-sul--combate-aprovado-preservado), [caminhada](#caminhada-candidata--quatro-direções), [ataque](#ataque-com-cajado--candidata-isolada), [conjuração](#conjuração--candidata-isolada) e [reação histórica](#reação-ao-dano--candidata-isolada).
 
 **Conclusão:** o Mage do piloto usa a família de sprites **MAG** (manto e capuz). A conclusão vem dos dados e da leitura estática do código do ACD.EXE, não só do OpenTESArena. Não houve observação no jogo original. A [ficha-base](arte/mage-v01/FICHA_BASE.md) e os [prompts](arte/mage-v01/prompts.json) estão prontos para uma primeira amostra de combate.
 
@@ -351,6 +351,54 @@ Inspecionados mestre e prancha: identidade, anatomia, orientação à esquerda, 
 Verificações focais de alfa/caixas, quatro quadros distintos, sequência/duração GIF/APNG, linha do tempo pura, exportação estável e preservação dos assets/manifestos/runtime. [Resultado](arte/mage-v01/hurt-verificacao.json). Nenhum teste de jogo, perfil/save pessoal ou laboratório funcional. **Reação ao dano candidata aguardando avaliação visual.** Testes manuais adiados; sem regras de dano, interrupção, invulnerabilidade, queda, corpos ou loot. Sem merge em develop/main, Pages, tag ou release; somente a branch desta animação é publicada. Parar após esta tarefa.
 
 Reprodução: `python tools/export-mage-hurt.py` com Pillow/numpy, usando o mestre existente.
+
+## Queda — candidata isolada
+
+Branch `feature/opcional-hammerfell39-mage-queda`, worktree `D:\RPG Maker MV\Projects\Arena-worktrees\mage-queda-v01`, baseada no remoto aprovado **`ff04d69ebddfd2d8143fb4383388cfb84c8c8ce2`**. Aprovação da reação registrada no estado vigente acima, sem reescrever seus manifestos ou regenerar imagens. Nenhuma outra branch/proposta foi incorporada.
+
+### Direção e referência
+
+A [pesquisa de humanos](HUMANOS_DANO_DERROTA_ORIGINAL.md) registra ausência de quadros próprios dessa transição nas famílias examinadas. **A queda articulada é adaptação deliberada do projeto (parcela visual de HUM-F02)**, não reprodução literal ou observação do original. Não houve nova leitura do executável, recursos originais ou execução no DOS nesta produção. A pose final pertence ao combate; não se produziu sprite de corpo para mapa, colisão, persistência, remoção, respawn ou loot.
+
+Referência principal: **mestre de espera aprovado** para identidade, proporções, câmera e pintura. Auxiliares: a mesma espera em prancha técnica1:1/4× para apoio/pega/densidade, e recorte do retorno da reação aprovada apenas para continuidade de corpo/roupa/cajado. Sem referência fictícia de queda original, outro personagem ou proposta pendente. [Prompt efetivo, papéis e hashes](arte/mage-v01/fall-generation.json).
+
+### Produção e continuidade
+
+**Três chamadas a `image_gen`**, modelo/seed não expostos. Primeira fonte3×2 mostrou o cajado encurtando durante a descida. A correção reorganizou as seis poses em2×3, mas conservou o problema intermediário. Foi então fornecida uma **guia técnica de eixos/extremidades**, sobre a fonte não aprovada, para a ferramenta pintar o cajado completo. A guia não é arte final; nenhuma haste foi desenhada, rotacionada ou substituída por código na folha candidata. [Chamadas, prompts, fontes e geometria da guia](arte/mage-v01/fall-calls.json) e [guia técnica arquivada, não distribuível como asset](arte/mage-v01/fall-staff-guide.png).
+
+Selecionados: primeira fase de `source-v02.png`, cuja haste já estava inteira, e fases1–5 de `source.png`, corrigidas. `source-v01.png` fica só como histórico não exportado. Os três arquivos gerados foram copiados byte a byte da ferramenta, sem repintura por código. Os quadros mostram perda de sustentação, descida, mão esquerda apoiando, contato lateral, acomodação e pose imóvel. O corpo se articula sob a roupa; não é uma figura rígida girada ou reduzida. Cajado segue ligado à direita; a haste muda de ângulo até repousar à frente/junto do corpo, sem soltura. Não há sangue, ferimento explícito, clarão, partícula ou magia.
+
+| Arquivo | Conteúdo |
+| --- | --- |
+| `art/masters/mage-v01/fall/source-v02.png` | Mestre selecionado para a primeira fase |
+| `art/masters/mage-v01/fall/source.png` | Mestre corrigido, **1024×1536 RGBA**, fases1–5 selecionadas |
+| `art/candidates/mage-v01/Arena_Combat_mage_fall_v01.png` | Folha candidata **1152×160**, seis células **192×160**, apoio **y=152** |
+| `doc/arte/mage-v01/prancha-queda-1x1-2x.png` | Montagem identificada em1:1 e2×; sequência e pose final no contexto existente |
+| `doc/arte/mage-v01/fall-preview.gif` e `fall-preview.png` | GIF/APNG externos, reprodução única e pose final mantida por3s |
+| `doc/arte/mage-v01/fall-motion.json` | Retângulos/tempos parciais externos, sem cadastro ou regras de derrota |
+| `tools/export-mage-fall.py` | Organiza recortes pintados e exporta; sem síntese de poses/cajado ou escrita em `img/` |
+
+### Escala, chão e enquadramento
+
+Conferidos `Arena_BattleMotion.js`, `MV_MotionTimeline.js`, âncoras/apoio e perfis ativos: retângulos explícitos e larguras maiores já suportadas (exemplos224/256px). O consumidor mantém a última amostra de um movimento não repetido; o caminho `defeat` existente não volta à espera. **Nenhum desses comportamentos foi alterado nem ativado para Mage.** O perfil desta entrega é somente um artefato visual parcial.
+
+Um único fator **88/498**, calculado no corpo ereto da primeira fase, vale para todas as poses. **Não** se normalizou a altura de cada figura ajoelhada/deitada a88px. Os eixos horizontais dos painéis preservam a trajetória desenhada, em vez de centralizar cada silhueta; o contato mais baixo é registrado ao apoio152. O envelope final **X42–134** cabe no padrão192, sem recorte, compressão ou redução do personagem. Logo o suporte de célula mais larga não precisou ser usado. A figura deitada ocupa aproximadamente a extensão compatível com a altura ereta, com pernas/tecidos acomodados, e não uma miniatura. [Recortes, escala, posições, medidas e hashes](arte/mage-v01/fall-exports.json).
+
+O cajado corrigido tem eixo aparente aproximado de **74–78px** entre as poses. É variação residual do desenho, não alegação de invariância física exata. A leitura da pega, a aparente mudança do segmento segurado durante a descida, as sobreposições à roupa e o contato final com o chão ainda exigem avaliação visual. A haste continua visível, ligada à direita e sem a contração abrupta das fontes rejeitadas. Não se escondeu diferença por reescala ou haste procedural.
+
+Tempos candidatos **8/10/10/10/12/36 atualizações**, total86; as primeiras cinco fases somam50 (~833ms a60fps), seguidas de pose final. Não são timing original nem regra de derrota. `impact:null`, `loop:false`; a amostra pura permanece no índice5 após terminar. Na prévia, a espera aprovada inicial dura400ms e o final **3000ms**, ampliando a inspeção em relação aos36ticks do artefato de timing. O GIF não tem extensão de repetição e o APNG toca uma vez (`loop=1`); ambos terminam no último quadro, **sem retorno automático à espera**. Reabrir o arquivo para rever. Nenhum corpo separado para mapa foi exportado.
+
+### Prancha e verificação
+
+![Montagem da queda candidata em1:1 e2×](arte/mage-v01/prancha-queda-1x1-2x.png)
+
+[GIF](arte/mage-v01/fall-preview.gif) · [APNG](arte/mage-v01/fall-preview.png). **Montagens externas, não derrota em execução.** Jogador/fundo vêm da captura existente `12-combate-goblin.png`; a folha possui transparência real, sem piso/sombra/interface/guias incorporados. A espera inicial conserva os pixels aprovados.
+
+Inspecionados fonte e prancha: anatomia, identidade, mãos/cajado, descida articulada, chão, margens, continuidade e imobilidade final. Detalhes de rosto/dedos/haste se fundem na escala final; intensidade/fluidez da queda, pega e acomodação permanecem para avaliação do responsável. As verificações focais de alfa/caixas/seis quadros distintos, enquadramento, GIF/APNG sem repetição, retenção do último quadro, linha do tempo pura, exportação estável e preservação dos arquivos anteriores/runtime estão no [resultado](arte/mage-v01/fall-verificacao.json).
+
+**Queda candidata aguardando avaliação visual.** Testes manuais adiados. Sem teste de jogo, saves pessoais ou laboratório funcional. Sem implementação de derrota, remoção, respawn, corpos, loot ou variantes. Sem merge em develop/main, Pages, tag ou release; somente a branch desta animação é publicada. Parar após esta entrega.
+
+Reprodução: `python tools/export-mage-fall.py`, com Pillow/numpy e os mestres existentes.
 
 ## Reprodução e verificação da pesquisa — histórico documental
 

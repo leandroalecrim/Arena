@@ -1,0 +1,78 @@
+{
+  "scope": "pure timeline on candidate only; no game defeat, removal, respawn, body, loot or laboratory",
+  "totalTicks": 86,
+  "impactTick": null,
+  "lastFrameClamped": true,
+  "samples": [
+    {
+      "tick": 0,
+      "index": 0,
+      "done": false
+    },
+    {
+      "tick": 7,
+      "index": 0,
+      "done": false
+    },
+    {
+      "tick": 8,
+      "index": 1,
+      "done": false
+    },
+    {
+      "tick": 17,
+      "index": 1,
+      "done": false
+    },
+    {
+      "tick": 18,
+      "index": 2,
+      "done": false
+    },
+    {
+      "tick": 27,
+      "index": 2,
+      "done": false
+    },
+    {
+      "tick": 28,
+      "index": 3,
+      "done": false
+    },
+    {
+      "tick": 37,
+      "index": 3,
+      "done": false
+    },
+    {
+      "tick": 38,
+      "index": 4,
+      "done": false
+    },
+    {
+      "tick": 49,
+      "index": 4,
+      "done": false
+    },
+    {
+      "tick": 50,
+      "index": 5,
+      "done": false
+    },
+    {
+      "tick": 85,
+      "index": 5,
+      "done": false
+    },
+    {
+      "tick": 86,
+      "index": 5,
+      "done": true
+    },
+    {
+      "tick": 1000,
+      "index": 5,
+      "done": true
+    }
+  ]
+}

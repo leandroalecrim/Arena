@@ -1,10 +1,10 @@
 # Mage 0MAG — ficha-base v01 (antes da geração)
 
-22/12/2026. Ficha fixada antes da geração, conforme a [direção de arte](../../DIRECAO_DE_ARTE.md#referências-e-continuidade). **Espera/identidade de `40e93c6`, mapa ao sul de `0eb7f7e`, caminhada de `a8ad2fb`, ataque com cajado de `75115c0` e conjuração de `a95c367` aprovados explicitamente pelo responsável.** A aprovação da conjuração foi dada no pedido de reação ao dano, sem reescrever seus registros históricos de candidata ou revisar assets anteriores. **Reação ao dano candidata aguardando avaliação visual**; não há cadastro funcional. Fontes: [pesquisa](../../MAGE_HAMMERFELL39_PESQUISA.md). Preparação: [prompts.json](prompts.json); combate histórico: [geração](generation.json) e [exportação](exports.json); mapa histórico: [geração](map-generation.json) e [exportação](map-exports.json); caminhada histórica: [prompts](walk-generation.json), [chamadas efetivas](walk-calls.json) e [exportação](walk-exports.json); ataque histórico: [prompt](staff-attack-generation.json), [chamadas](staff-attack-calls.json) e [exportação](staff-attack-exports.json); conjuração histórica: [prompt](cast-generation.json) e [exportação](cast-exports.json); reação: [prompt](hurt-generation.json) e [exportação](hurt-exports.json). Produção pelo Codex.
+22/12/2026. Ficha fixada antes da geração, conforme a [direção de arte](../../DIRECAO_DE_ARTE.md#referências-e-continuidade). **Espera/identidade `40e93c6`, mapa `0eb7f7e`, caminhada `a8ad2fb`, ataque `75115c0`, conjuração `a95c367` e reação ao dano `ff04d69` aprovados explicitamente pelo responsável.** A aprovação da reação foi dada no pedido de queda, sem reescrever seus registros históricos de candidata nem revisar assets anteriores. **Queda candidata aguardando avaliação visual**; não há cadastro funcional. Fontes: [pesquisa](../../MAGE_HAMMERFELL39_PESQUISA.md). Históricos: [espera](generation.json), [mapa](map-generation.json), [caminhada](walk-generation.json), [ataque](staff-attack-generation.json), [conjuração](cast-generation.json) e [reação](hurt-generation.json); queda: [prompt](fall-generation.json), [chamadas](fall-calls.json) e [exportação](fall-exports.json). Produção pelo Codex.
 
 ## Escopo
 
-Um personagem. Espera, mapa, caminhada, ataque e conjuração aprovados permanecem intactos. Esta entrega autoriza somente uma reação breve a um impacto frontal, à esquerda, usando a espera aprovada como referência principal. Sem regra de dano, sangue, clarão, queda, corpo, variante ou cadastro. A feminina (1MAG) é possibilidade futura, dependente de decisão do responsável.
+Um personagem. Todos os assets anteriores aprovados permanecem intactos. Esta entrega autoriza somente uma queda de combate desde a postura à esquerda até a acomodação imóvel. Sem regra de derrota, remoção, respawn, corpo para mapa, sangue, efeitos, variante ou cadastro. A feminina (1MAG) é possibilidade futura, dependente de decisão do responsável.
 
 ## Referências por papel
 
@@ -47,7 +47,8 @@ Paleta de direção (não rígida), com os tons medidos em `01MAGWLK` quadro 0: 
 | Caminhada aprovada, quatro direções | 64×80 por quadro; folha 192×320 | y=76 | 51–52 px ocupados, escala proporcional comum por linha |
 | Ataque com cajado aprovado à esquerda | 192×160 por quadro; faixa 768×160 | y=152 | Densidade de corpo em repouso 88 px; leve flexão no golpe, sem escala pelo cajado |
 | Conjuração aprovada à esquerda | 192×160 por quadro; faixa 768×160 | y=152 | 87–88 px ocupados, densidade comum; cajado na direita e gesto na esquerda |
-| Reação ao dano candidata à esquerda | 192×160 por quadro; faixa 768×160 | y=152 | 87–88 px ocupados; densidade comum, base fixa e recuo articulado |
+| Reação ao dano aprovada à esquerda | 192×160 por quadro; faixa 768×160 | y=152 | 87–88 px ocupados; densidade comum, base fixa e recuo articulado |
+| Queda candidata desde a esquerda | 192×160 por quadro; faixa 1152×160, seis fases | y=152 | Densidade comum de corpo ereto88px; deitado não é reescalado à altura da célula |
 
 **Atenção na exportação:** o exportador do Spellsword escala pela altura total da silhueta. Se o cajado passar do capuz, o corpo encolhe. Por isso o prompt mantém a ponta do cajado abaixo do topo do capuz; se ela passar, escalar pelo corpo, não pelo cajado.
 
@@ -74,7 +75,7 @@ A direção Redguard dos NPCs de Hammerfell não se aplica: o original não dá 
 - Barba visível dentro do capuz; rosto não some na sombra.
 - Cajado reto, inteiro, preso à mão direita anatômica e acima da linha de apoio.
 - Não confundível com Thelen Kaarn nem com um mago genérico de chapéu pontudo.
-- Espera, mapa, caminhada, ataque e conjuração aprovados separadamente. Reação ao dano exige avaliação própria na prancha 1:1 e prévia externa; nenhuma aprovação implica cadastro, regras de dano, repertório ou balanceamento.
+- Espera, mapa, caminhada, ataque, conjuração e reação aprovados separadamente. Queda exige avaliação própria na prancha 1:1 e prévia externa; nenhuma aprovação implica cadastro, derrota, corpo de mapa ou loot.
 
 ## Caminhada candidata — contrato conferido
 
@@ -99,3 +100,9 @@ Ponto proposto de liberação: **quadro 2, atualização 22, palma na célula (6
 Uma reação breve à frente: início do impacto, recuo moderado, recuperação e retorno. Voltado à esquerda, tronco/cabeça recuam para a direita mantendo quadril e pés apoiados; o braço esquerdo vazio se recolhe e relaxa. Cajado segue preso à direita anatômica durante todo o ciclo. Não há translação acumulada, queda, perda da arma ou efeito de dano incorporado.
 
 As famílias originais examinadas não têm quadros próprios dessa reação; trata-se da adaptação autorizada em [HUM-F02](../../HUMANOS_DANO_DERROTA_ORIGINAL.md#backlog-futuro-das-adaptações--sem-marco-atribuído), somente sua parcela visual do Mage. Timings candidatos 5/7/8/10 atualizações (~500ms), `impact:null`; sem interrupção, invulnerabilidade ou regras de dano. [Processo e limites](../../MAGE_HAMMERFELL39_PESQUISA.md#reação-ao-dano--candidata-isolada). Manifestos e pranchas anteriores seguem como histórico; aprovações posteriores estão no topo.
+
+## Queda — candidata de combate, adaptação deliberada
+
+Uma queda em seis fases: perda de apoio, descida, apoio da mão esquerda, contato lateral, acomodação e pose imóvel. Cajado mantido na direita até o chão; não há soltura nem corpo de mapa produzido. Sem quadro próprio do original nas famílias examinadas, a coreografia é adaptação autorizada, não reprodução literal.
+
+Um único fator88/498 para as seis pinturas; envelopeX42–134 cabe em192px sem reduzir o corpo. O suporte a larguras maiores foi conferido e não precisou ser ativado. Perfil parcial externo não repetido, `impact:null`; prévia toca uma vez e mantém o último quadro por3s, sem retornar à espera. [Processo, referências e limitações](../../MAGE_HAMMERFELL39_PESQUISA.md#queda--candidata-isolada). A aprovação posterior da reação está no topo; seus registros históricos permanecem intactos.
