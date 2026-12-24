@@ -8,7 +8,7 @@
  },
  "data": "2026-12-23",
  "base": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
- "metodo": "Levantamento histórico de23/12/2026 preservado em metodoHistorico. Atualização CHN: extração reproduzida somente em tmp/ com ferramenta versionada; fontes lidas, sem escrita na instalação. Não houve recontagem dos demais conjuntos.",
+ "metodo": "Levantamento histórico preservado em metodoHistorico. Atualizações CHN/LTR reproduzidas somente em tmp/ com ferramentas versionadas; instalação apenas lida. Demais conjuntos históricos não foram recontados.",
  "originais": [
   {
    "arquivo": "ACD.EXE",
@@ -969,6 +969,25 @@
     "doc/evidencias/revisao-extracao-chn.json"
    ],
    "limitacoes": "somente cinco vistas; ataque/arco frontais; sem tempos, arma separada, LTR, espera, dano ou queda; não é arte do projeto"
+  },
+  {
+   "id": "spellsword-ltr-completo",
+   "grupo": "humanos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena-worktrees/integracao-referencia-ltr/tmp/spellsword-ltr",
+   "saidaPadrao": "tmp/spellsword-ltr",
+   "disponivel": true,
+   "arquivos": 72,
+   "bytes": 159553,
+   "persistencia": "temporária: tmp/ ignorado pelo Git; reproduzível na worktree corrente",
+   "origem": "14 CFA LTR de GLOBAL.BSA e PAL.COL, nos dois gêneros",
+   "conteudo": "72 quadros originais:60 caminhada,6 ataque e6 arco, sem retoque; diferença das mangas femininas mantida",
+   "reproducao": "ferramenta versionada",
+   "comando": "python tools/extract-spellsword-ltr.py",
+   "manifestos": [
+    "doc/evidencias/spellsword-ltr-extracao.json",
+    "doc/evidencias/revisao-extracao-ltr.json"
+   ],
+   "limitacoes": "cinco vistas existentes; não criar as três ausentes; ataque e arco somente frontais; sem quadros próprios de espera, dano ou queda; mangas femininas originais curtas na caminhada e longas no ataque/arco, preservadas sem retoque; não autoriza variante em couro nem animações do Spellsword; v02 continua candidata separada"
   }
  ],
  "pesquisas": [
@@ -1107,6 +1126,14 @@
    "ref": "aab9461d070cd28479d3fd00e11686f44909373b",
    "documento": "doc/SPELLSWORD_EXTRACAO_CHN.md",
    "manifesto": "doc/evidencias/spellsword-chn-extracao.json"
+  },
+  {
+   "tema": "Spellsword: extração LTR completa",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": false,
+   "ref": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+   "documento": "doc/SPELLSWORD_EXTRACAO_LTR.md",
+   "manifesto": "doc/evidencias/spellsword-ltr-extracao.json"
   }
  ],
  "ferramentas": [
@@ -1139,14 +1166,15 @@
    "funcao": "Extrai14 CFA/72 quadros CHN originais para consulta local, reutilizando o leitor MAG",
    "insumos": "GLOBAL.BSA e PAL.COL; Pillow; leitor versionado",
    "nota": "Saída padrão tmp/spellsword-chn; manifesto conferido antes de gravar; alvos ligados/não regulares recusados. Reprodução focal nesta integração; sem teste de jogo."
+  },
+  {
+   "arquivo": "tools/extract-spellsword-ltr.py",
+   "funcao": "Extrai14 CFA/72 quadros LTR originais para consulta local; sem duplicar índice, proteções ou decodificador",
+   "insumos": "GLOBAL.BSA e PAL.COL; extrator CHN e leitor MAG versionados; Pillow",
+   "nota": "Saída padrão tmp/spellsword-ltr; compara o manifesto antes de gravar; alvos ligados ou não regulares recusados. Reprodução focal, sem teste do jogo."
   }
  ],
  "lacunas": [
-  {
-   "lacuna": "LTR sem extração própria",
-   "situacao": "Só há o quadro 0 de 01LTRWLK, dentro de consulta-CHN.png. Faltam 71 dos 72 quadros",
-   "encaminhamento": "Extração focal futura, se LTR for produzida"
-  },
   {
    "lacuna": "SHIELD sem imagem localizada",
    "situacao": "A pesquisa descreve os nove quadros, mas a decodificação não foi encontrada",
@@ -1206,7 +1234,37 @@
    },
    "estadoAtual": "CHN completa72/72, reproduzível pelo extrator versionado",
    "fonte": "doc/evidencias/spellsword-chn-extracao.json"
+  },
+  {
+   "registroAnterior": {
+    "lacuna": "LTR sem extração própria",
+    "situacao": "Só há o quadro 0 de 01LTRWLK, dentro de consulta-CHN.png. Faltam 71 dos 72 quadros",
+    "encaminhamento": "Extração focal futura, se LTR for produzida"
+   },
+   "estadoAtual": "LTR completa72/72 e reproduzível pelo extrator versionado",
+   "fonte": "doc/evidencias/spellsword-ltr-extracao.json"
   }
  ],
- "metodoHistorico": "Leitura de pastas, manifestos, hashes e branches. Nenhuma imagem foi decodificada e nenhuma extração foi refeita. Contagens incluem subpastas e material do próprio projeto guardado junto. \"disponivel\" vale para esta data e esta máquina."
+ "metodoHistorico": "Leitura de pastas, manifestos, hashes e branches. Nenhuma imagem foi decodificada e nenhuma extração foi refeita. Contagens incluem subpastas e material do próprio projeto guardado junto. \"disponivel\" vale para esta data e esta máquina.",
+ "atualizacaoLTR": {
+  "origem": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+  "baseDevelop": "38cca0036ad5faf2e942c8966e463a5d585fe6d2",
+  "documento": "doc/SPELLSWORD_EXTRACAO_LTR.md",
+  "ferramenta": "tools/extract-spellsword-ltr.py",
+  "leitorIndiceProtecoes": "tools/extract-spellsword-chn.py",
+  "decodificador": "tools/check-mage-hammerfell39-sources.py",
+  "manifesto": "doc/evidencias/spellsword-ltr-extracao.json",
+  "verificacao": "doc/evidencias/revisao-extracao-ltr.json",
+  "estado": "extração original completa e reproduzível; somente referências locais",
+  "arquivos": 14,
+  "quadros": 72,
+  "saidaPadrao": "tmp/spellsword-ltr",
+  "limitacoes": [
+   "cinco vistas existentes; não criar as três ausentes",
+   "ataque e arco somente frontais",
+   "sem quadros próprios de espera, dano ou queda",
+   "mangas femininas originais curtas na caminhada e longas no ataque/arco, preservadas sem retoque",
+   "não autoriza variante em couro nem animações do Spellsword; v02 continua candidata separada"
+  ]
+ }
 }

@@ -373,11 +373,6 @@
  ],
  "lacunasQueImpedemDecisao": [
   {
-   "decisao": "Produzir o Spellsword em couro (LTR)",
-   "falta": "LTR continua com1 quadro decodificado de72. CHN já possui extração original completa72/72 e não é mais lacuna de referência parcial",
-   "oQueResolveria": "Extração focal de LTR somente se uma produção futura autorizada precisar; não gerar animações ou presumir aprovação da v02"
-  },
-  {
    "decisao": "Afirmar que um comportamento visível é fiel ao original",
    "falta": "Conjuração parada, escudo oculto, defesas e efeitos de magia nunca foram vistos em jogo",
    "oQueResolveria": "Uma sessão controlada no DOS, com roteiro único"
@@ -494,5 +489,31 @@
   "decisao": "Produzir o Spellsword em couro ou animar a versão em malha",
   "falta": "LTR tem 1 quadro decodificado de 72, e CHN tem 14 de 72",
   "oQueResolveria": "Extração focal de LTR e CHN"
+ },
+ "atualizacaoLTR": {
+  "origem": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+  "baseDevelop": "38cca0036ad5faf2e942c8966e463a5d585fe6d2",
+  "documento": "doc/SPELLSWORD_EXTRACAO_LTR.md",
+  "ferramenta": "tools/extract-spellsword-ltr.py",
+  "leitorIndiceProtecoes": "tools/extract-spellsword-chn.py",
+  "decodificador": "tools/check-mage-hammerfell39-sources.py",
+  "manifesto": "doc/evidencias/spellsword-ltr-extracao.json",
+  "verificacao": "doc/evidencias/revisao-extracao-ltr.json",
+  "estado": "extração original completa e reproduzível; somente referências locais",
+  "arquivos": 14,
+  "quadros": 72,
+  "saidaPadrao": "tmp/spellsword-ltr",
+  "limitacoes": [
+   "cinco vistas existentes; não criar as três ausentes",
+   "ataque e arco somente frontais",
+   "sem quadros próprios de espera, dano ou queda",
+   "mangas femininas originais curtas na caminhada e longas no ataque/arco, preservadas sem retoque",
+   "não autoriza variante em couro nem animações do Spellsword; v02 continua candidata separada"
+  ]
+ },
+ "historicoLacunaExtracaoLTR": {
+  "decisao": "Produzir o Spellsword em couro (LTR)",
+  "falta": "LTR continua com1 quadro decodificado de72. CHN já possui extração original completa72/72 e não é mais lacuna de referência parcial",
+  "oQueResolveria": "Extração focal de LTR somente se uma produção futura autorizada precisar; não gerar animações ou presumir aprovação da v02"
  }
 }

@@ -294,6 +294,20 @@
    "bytes": 6199,
    "sha256": "45870f126f8b80ca0b382b54fe3c65f28996ae6754bcc92125116bf4c81b13f2",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-ltr",
+    "quadros": [
+     0,
+     1,
+     2
+    ],
+    "arquivoPadrao": "01LTRATT.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-ltr.py",
+    "manifesto": "doc/evidencias/spellsword-ltr-extracao.json",
+    "origem": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+    "nota": "Relativo à worktree corrente; referência original não distribuível, não é variante/animação do projeto."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -318,6 +332,20 @@
    "bytes": 7036,
    "sha256": "86994b08f6894038130808b64b3c26b12ce1e24a0fcb1156ce89413c78045dda",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-ltr",
+    "quadros": [
+     0,
+     1,
+     2
+    ],
+    "arquivoPadrao": "01LTRBOW.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-ltr.py",
+    "manifesto": "doc/evidencias/spellsword-ltr-extracao.json",
+    "origem": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+    "nota": "Relativo à worktree corrente; referência original não distribuível, não é variante/animação do projeto."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -342,6 +370,23 @@
    "bytes": 12969,
    "sha256": "d7014534959a10179177158189ddeb6f5e422f414704f25cb03baa242fa699d7",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-ltr",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "01LTRWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-ltr.py",
+    "manifesto": "doc/evidencias/spellsword-ltr-extracao.json",
+    "origem": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+    "nota": "Relativo à worktree corrente; referência original não distribuível, não é variante/animação do projeto."
+   },
+   "extracaoHistorica": {
     "estado": "somente em prancha",
     "quadros": [],
     "somenteNaPrancha": [
@@ -644,6 +689,23 @@
    "bytes": 11788,
    "sha256": "b34bb964c265091db36b7a3dfdde49738aa7590b99c115501c0d197ed1a40b16",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-ltr",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "02LTRWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-ltr.py",
+    "manifesto": "doc/evidencias/spellsword-ltr-extracao.json",
+    "origem": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+    "nota": "Relativo à worktree corrente; referência original não distribuível, não é variante/animação do projeto."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -744,6 +806,23 @@
    "bytes": 10529,
    "sha256": "744ced308e2ab12026551ae03ac1fe497e7d11a846d4ce58ade1be7230eb4ec2",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-ltr",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "03LTRWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-ltr.py",
+    "manifesto": "doc/evidencias/spellsword-ltr-extracao.json",
+    "origem": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+    "nota": "Relativo à worktree corrente; referência original não distribuível, não é variante/animação do projeto."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -844,6 +923,23 @@
    "bytes": 11528,
    "sha256": "0309c6837fca766144f79534670b4d097abea5a2e28db9517ad05d139912a804",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-ltr",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "04LTRWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-ltr.py",
+    "manifesto": "doc/evidencias/spellsword-ltr-extracao.json",
+    "origem": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+    "nota": "Relativo à worktree corrente; referência original não distribuível, não é variante/animação do projeto."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -944,6 +1040,23 @@
    "bytes": 12871,
    "sha256": "f41dd1ade662f6cfaeede89bcc3b19765d534433312f17e963284f3cb47054b3",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-ltr",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "05LTRWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-ltr.py",
+    "manifesto": "doc/evidencias/spellsword-ltr-extracao.json",
+    "origem": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+    "nota": "Relativo à worktree corrente; referência original não distribuível, não é variante/animação do projeto."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -1154,6 +1267,20 @@
    "bytes": 5016,
    "sha256": "5c730d741fbdc9f547fc5dcbfc2a6b51556ee9990f9229cdfad765371041fb5a",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-ltr",
+    "quadros": [
+     0,
+     1,
+     2
+    ],
+    "arquivoPadrao": "11LTRATT.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-ltr.py",
+    "manifesto": "doc/evidencias/spellsword-ltr-extracao.json",
+    "origem": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+    "nota": "Relativo à worktree corrente; referência original não distribuível, não é variante/animação do projeto."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -1178,6 +1305,20 @@
    "bytes": 5955,
    "sha256": "396105ceca4b5595389ba1300161a955bd668fb265ad1d48223648cd9a43b61b",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-ltr",
+    "quadros": [
+     0,
+     1,
+     2
+    ],
+    "arquivoPadrao": "11LTRBOW.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-ltr.py",
+    "manifesto": "doc/evidencias/spellsword-ltr-extracao.json",
+    "origem": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+    "nota": "Relativo à worktree corrente; referência original não distribuível, não é variante/animação do projeto."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -1202,6 +1343,23 @@
    "bytes": 11582,
    "sha256": "f48d70abb6f2dd58f94e5c9b7ea4f960ee6439e9200b17634b6d6fabd45b4a53",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-ltr",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "11LTRWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-ltr.py",
+    "manifesto": "doc/evidencias/spellsword-ltr-extracao.json",
+    "origem": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+    "nota": "Relativo à worktree corrente; referência original não distribuível, não é variante/animação do projeto."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -1497,6 +1655,23 @@
    "bytes": 10558,
    "sha256": "b15b9be299f758a5cdaea0f3e54b125bcc2132e51d05b6ca6477651579604d21",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-ltr",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "12LTRWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-ltr.py",
+    "manifesto": "doc/evidencias/spellsword-ltr-extracao.json",
+    "origem": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+    "nota": "Relativo à worktree corrente; referência original não distribuível, não é variante/animação do projeto."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -1598,6 +1773,23 @@
    "bytes": 9366,
    "sha256": "43a9e13b335fab8972ed82b7676a831014a98bfc41e0815c3ed7d71c7b935846",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-ltr",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "13LTRWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-ltr.py",
+    "manifesto": "doc/evidencias/spellsword-ltr-extracao.json",
+    "origem": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+    "nota": "Relativo à worktree corrente; referência original não distribuível, não é variante/animação do projeto."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -1695,6 +1887,23 @@
    "bytes": 10076,
    "sha256": "6ea043ba1bfa6fb7d16719cef3690211666008d2b5b0727097152ef8f03552dd",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-ltr",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "14LTRWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-ltr.py",
+    "manifesto": "doc/evidencias/spellsword-ltr-extracao.json",
+    "origem": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+    "nota": "Relativo à worktree corrente; referência original não distribuível, não é variante/animação do projeto."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -1796,6 +2005,23 @@
    "bytes": 11404,
    "sha256": "46717b6eaccb7054b33819e7680840b228cc04d1685989754dc5a802d1e15f41",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-ltr",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "15LTRWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-ltr.py",
+    "manifesto": "doc/evidencias/spellsword-ltr-extracao.json",
+    "origem": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+    "nota": "Relativo à worktree corrente; referência original não distribuível, não é variante/animação do projeto."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -2143,7 +2369,6 @@
   "Observar no DOS a camada de arma, a falta do escudo, a conjuração, as defesas e o dano mágico",
   "Uso de MAGSPL por um caminho não localizado",
   "Gênero, raça, arma, escudo e família de cada indivíduo do piloto",
-  "Aparência completa de LTR, sobretudo a feminina, ainda não decodificada",
   "Como o projeto tratará couro e malha entre os cinco Spellswords"
  ],
  "revisaoDocumental": {
@@ -2166,5 +2391,33 @@
   "quadros": 72,
   "saidaPadrao": "tmp/spellsword-chn",
   "limite": "Não é animação produzida/aprovada do projeto. Spellsword v02 permanece candidato separado; pixels originais ignorados pelo Git."
+ },
+ "atualizacaoLTR": {
+  "origem": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+  "baseDevelop": "38cca0036ad5faf2e942c8966e463a5d585fe6d2",
+  "documento": "doc/SPELLSWORD_EXTRACAO_LTR.md",
+  "ferramenta": "tools/extract-spellsword-ltr.py",
+  "leitorIndiceProtecoes": "tools/extract-spellsword-chn.py",
+  "decodificador": "tools/check-mage-hammerfell39-sources.py",
+  "manifesto": "doc/evidencias/spellsword-ltr-extracao.json",
+  "verificacao": "doc/evidencias/revisao-extracao-ltr.json",
+  "estado": "extração original completa e reproduzível; somente referências locais",
+  "arquivos": 14,
+  "quadros": 72,
+  "saidaPadrao": "tmp/spellsword-ltr",
+  "limitacoes": [
+   "cinco vistas existentes; não criar as três ausentes",
+   "ataque e arco somente frontais",
+   "sem quadros próprios de espera, dano ou queda",
+   "mangas femininas originais curtas na caminhada e longas no ataque/arco, preservadas sem retoque",
+   "não autoriza variante em couro nem animações do Spellsword; v02 continua candidata separada"
+  ]
+ },
+ "duvidasHistoricasResolvidasLTR": {
+  "registrosAnteriores": [
+   "Aparência completa de LTR, sobretudo a feminina, ainda não decodificada"
+  ],
+  "estadoAtual": "LTR completa72/72 como referência original; limitações e decisões artísticas continuam independentes",
+  "fonte": "doc/evidencias/spellsword-ltr-extracao.json"
  }
 }
