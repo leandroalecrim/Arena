@@ -1,0 +1,407 @@
+{
+ "data": "2026-12-23",
+ "base": {
+  "develop": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
+  "catalogo": "63846223b71f61ddf75530151aae7310c5e34c05"
+ },
+ "escopo": "Leitura conjunta de pesquisas existentes. Nenhuma investigação nova, regra ou valor de implementação.",
+ "pesquisasReunidas": [
+  {
+   "chave": "arma",
+   "documento": "doc/SPELLSWORD_ARMA_ORIGINAL.md",
+   "manifesto": "doc/evidencias/spellsword-arma-camadas.json",
+   "branch": "feature/opcional-hammerfell39-spellsword-arma",
+   "commit": "97e21e4d3d84bc0b1ec5b9056796339ab4080f38"
+  },
+  {
+   "chave": "escudo",
+   "documento": "doc/HUMANOS_ESCUDO_ORIGINAL.md",
+   "manifesto": "doc/evidencias/humanos-escudo-camadas.json",
+   "branch": "feature/opcional-hammerfell39-spellsword-arma",
+   "commit": "97e21e4d3d84bc0b1ec5b9056796339ab4080f38"
+  },
+  {
+   "chave": "magias",
+   "documento": "doc/MAGE_MAGIAS_ORIGINAL.md",
+   "manifesto": "doc/evidencias/mage-magias-original.json",
+   "branch": "feature/opcional-hammerfell39-mage-magias",
+   "commit": "b64ea7cd3917e0676d5b9bffbfce4e1ad433303e"
+  },
+  {
+   "chave": "rec",
+   "documento": "doc/MAGE_RECUPERACAO_MAGIA_ORIGINAL.md",
+   "manifesto": "doc/evidencias/mage-recuperacao-magia.json",
+   "branch": "feature/opcional-hammerfell39-mage-recuperacao-magia",
+   "commit": "9467eb2b8dead663aace8034a1adf1d06806854a"
+  },
+  {
+   "chave": "def",
+   "documento": "doc/MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md",
+   "manifesto": "doc/evidencias/mage-magias-defensivas.json",
+   "branch": "feature/opcional-hammerfell39-mage-magias-defensivas",
+   "commit": "adb86c57059b859430ada9e41676ea68f1238e41"
+  },
+  {
+   "chave": "danomag",
+   "documento": "doc/MAGE_DANO_MAGICO_ORIGINAL.md",
+   "manifesto": "doc/evidencias/mage-dano-magico.json",
+   "branch": "feature/opcional-hammerfell39-mage-dano-magico",
+   "commit": "e057d533b09704f8c15e0540d97a776b55362616"
+  },
+  {
+   "chave": "save",
+   "documento": "doc/MAGE_DEFESAS_SAVE_ORIGINAL.md",
+   "manifesto": "doc/evidencias/mage-defesas-save.json",
+   "branch": "feature/opcional-hammerfell39-mage-defesas-save",
+   "commit": "32496562cfa0b7a2d44962f19f0b2f57d05e9fa1"
+  }
+ ],
+ "documentos": {
+  "mage": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+  "estados": "doc/MAGE_ESTADOS_ATAQUE_CONJURACAO.md",
+  "dano": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md",
+  "fam": "doc/SPELLSWORD_FAMILIA_LTR_CHN.md",
+  "arma": "doc/SPELLSWORD_ARMA_ORIGINAL.md",
+  "escudo": "doc/HUMANOS_ESCUDO_ORIGINAL.md",
+  "magias": "doc/MAGE_MAGIAS_ORIGINAL.md",
+  "rec": "doc/MAGE_RECUPERACAO_MAGIA_ORIGINAL.md",
+  "def": "doc/MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md",
+  "danomag": "doc/MAGE_DANO_MAGICO_ORIGINAL.md",
+  "save": "doc/MAGE_DEFESAS_SAVE_ORIGINAL.md"
+ },
+ "conclusoes": [
+  {
+   "tema": "Equipamento",
+   "arquivo": "Mage tem lista com cajado, adaga e broquel. Spellsword não tem lista restrita de armas e pode usar três escudos",
+   "leituraEstatica": "O broquel do Mage só cabe com a adaga. O Spellsword sorteia de Shortsword a Short Bow. A arma dele só é desenhada no golpe frontal. O escudo pode estar equipado sem aparecer",
+   "fontes": [
+    "escudo",
+    "arma"
+   ]
+  },
+  {
+   "tema": "Magias",
+   "arquivo": "Há uma lista fixa de 16 magias para conjuradores humanos",
+   "leituraEstatica": "Nenhuma é atribuída na criação; o sorteio ocorre a cada lançamento. No nível bruto 2 e com os pontos iniciais, cabem no máximo cinco",
+   "fontes": [
+    "magias"
+   ]
+  },
+  {
+   "tema": "Recuperação",
+   "arquivo": "Nenhum registro de magia combina Heal ou Transfer com pontos de magia",
+   "leituraEstatica": "Recuperação espontânea não encontrada nos caminhos examinados. Um encontro novo cria outro indivíduo",
+   "fontes": [
+    "rec"
+   ]
+  },
+  {
+   "tema": "Shield",
+   "arquivo": "Registro com alvo 0 e parâmetros 15 e 5",
+   "leituraEstatica": "Aplica-se ao próprio Mage, com 15 de base e 5 por nível. Absorve dano de magia até esgotar. No golpe de arma do jogador, a consulta à reserva não foi encontrada",
+   "fontes": [
+    "def"
+   ]
+  },
+  {
+   "tema": "Spell Shield",
+   "arquivo": "Registro com alvo 0 e chance com parâmetros 50 e 2",
+   "leituraEstatica": "Aplica-se ao próprio Mage, com chance de 50 mais 2 por nível. Pode anular uma magia hostil inteira e termina por contagem de minutos do jogo",
+   "fontes": [
+    "def"
+   ]
+  },
+  {
+   "tema": "Dano mágico",
+   "arquivo": "Há explosões e projéteis próprios por elemento",
+   "leituraEstatica": "Aparece o efeito da magia, sem o sangue do golpe de arma. Interrupção da ação não encontrada",
+   "fontes": [
+    "danomag"
+   ]
+  },
+  {
+   "tema": "Defesas no save",
+   "arquivo": "O save termina com um bloco de 288 bytes",
+   "leituraEstatica": "A tabela de tempos tem 576 bytes e só metade é gravada. Shield volta inteiro. Spell Shield só volta completo da 1ª à 3ª vaga; nas demais, volta o sinal sem chance nem contador",
+   "fontes": [
+    "save"
+   ]
+  }
+ ],
+ "observadoNoOriginal": [],
+ "limitacoes": [
+  {
+   "titulo": "Sem observação no original",
+   "texto": "Todas as conclusões de comportamento vêm da leitura do executável. As condições de sorteio não são frequências medidas"
+  },
+  {
+   "titulo": "\"Até cinco magias\" é condicional",
+   "texto": "Vale para nível bruto 2 e pontos iniciais. Os pontos dependem da raça e da inteligência, desconhecidas no piloto. Alguns indivíduos têm menos opções, e com menos de 66 pontos não lançam nenhuma"
+  },
+  {
+   "titulo": "\"Sem recuperação\" tem alcance limitado",
+   "texto": "A busca cobriu gravações diretas no campo de pontos. Um acesso por endereço calculado poderia escapar"
+  },
+  {
+   "titulo": "Gravado não significa funcionando",
+   "texto": "Da 4ª à 8ª vaga, o sinal de Spell Shield volta ligado. Com o jogo recém-aberto, a chance e o contador estão em zero e ele termina no minuto seguinte. Na mesma sessão, usa valores que estavam na memória"
+  },
+  {
+   "titulo": "Ausência encontrada não é prova universal",
+   "texto": "Vale para interrupção, escudo visível, uso de MAGSPL e recuperação, sempre nos caminhos examinados"
+  }
+ ],
+ "duvidas": [
+  {
+   "situacao": "respondida por leitura estática",
+   "duvida": "O dano por magia mostra sangue?",
+   "resposta": "Não encontrado; aparece o efeito da própria magia",
+   "origem": [
+    "dano"
+   ],
+   "respondidaEm": [
+    "danomag"
+   ]
+  },
+  {
+   "situacao": "respondida por leitura estática",
+   "duvida": "De onde sai a arma do Spellsword?",
+   "resposta": "Sorteio entre os ids 2 e 16 na criação",
+   "origem": [
+    "fam"
+   ],
+   "respondidaEm": [
+    "arma"
+   ]
+  },
+  {
+   "situacao": "respondida por leitura estática",
+   "duvida": "O escudo equipado aparece?",
+   "resposta": "MAG não tem camada; LTR e CHN a preparam, mas o desenho é pulado",
+   "origem": [
+    "arma"
+   ],
+   "respondidaEm": [
+    "escudo"
+   ]
+  },
+  {
+   "situacao": "respondida por leitura estática",
+   "duvida": "O Mage recebe magias na criação?",
+   "resposta": "Nenhuma atribuição encontrada; a escolha é feita ao lançar",
+   "origem": [
+    "mage",
+    "estados"
+   ],
+   "respondidaEm": [
+    "magias"
+   ]
+  },
+  {
+   "situacao": "resolvida por decisão do projeto",
+   "duvida": "Pose, quadros e referência do gesto de conjuração",
+   "resposta": "Quatro quadros, com MAGSPL só como referência de movimento; aprovação visual dada",
+   "origem": [
+    "estados"
+   ],
+   "respondidaEm": []
+  },
+  {
+   "situacao": "parcialmente respondida",
+   "duvida": "Quais magias o Mage do piloto lança?",
+   "resposta": "O conjunto possível é conhecido; as lançadas por ele, não",
+   "origem": [
+    "mage"
+   ],
+   "respondidaEm": [
+    "magias",
+    "rec"
+   ]
+  },
+  {
+   "situacao": "parcialmente respondida",
+   "duvida": "O Mage recupera pontos?",
+   "resposta": "Não encontrado por tempo, movimento, descanso ou save. Itens mágicos e efeitos do jogador não foram examinados",
+   "origem": [
+    "magias"
+   ],
+   "respondidaEm": [
+    "rec"
+   ]
+  },
+  {
+   "situacao": "parcialmente respondida",
+   "duvida": "As defesas funcionam no inimigo?",
+   "resposta": "São aplicadas e consultadas no código; o que o jogador percebe não foi visto",
+   "origem": [
+    "magias"
+   ],
+   "respondidaEm": [
+    "def"
+   ]
+  },
+  {
+   "situacao": "parcialmente respondida",
+   "duvida": "O Spell Shield é preservado no save?",
+   "resposta": "Depende da vaga ocupada; o resultado após carregar não foi observado",
+   "origem": [
+    "def"
+   ],
+   "respondidaEm": [
+    "save"
+   ]
+  },
+  {
+   "situacao": "parcialmente respondida",
+   "duvida": "O que acontece ao trocar de cenário?",
+   "resposta": "Há rotina que remove inimigos; o momento da chamada não foi rastreado",
+   "origem": [
+    "rec"
+   ],
+   "respondidaEm": [
+    "rec"
+   ]
+  },
+  {
+   "situacao": "parcialmente respondida",
+   "duvida": "O dano interrompe a ação?",
+   "resposta": "Não encontrado para perda de vida; dano combinado com paralisia ou silêncio não foi analisado",
+   "origem": [
+    "danomag"
+   ],
+   "respondidaEm": [
+    "danomag"
+   ]
+  },
+  {
+   "situacao": "aberta",
+   "duvida": "MAGSPL era usado em algum caminho?",
+   "resposta": "Nenhum uso encontrado; endereço indireto não pode ser excluído",
+   "origem": [
+    "estados"
+   ],
+   "respondidaEm": []
+  },
+  {
+   "situacao": "aberta",
+   "duvida": "Raça, gênero, inteligência, arma, escudo e família de cada indivíduo do piloto",
+   "resposta": "O registro não guarda esses dados",
+   "origem": [
+    "magias",
+    "arma",
+    "escudo"
+   ],
+   "respondidaEm": []
+  },
+  {
+   "situacao": "aberta",
+   "duvida": "Vaga ocupada pelo Mage em cada encontro",
+   "resposta": "Depende da ordem de criação e das vagas livres",
+   "origem": [
+    "save"
+   ],
+   "respondidaEm": []
+  },
+  {
+   "situacao": "aberta",
+   "duvida": "Magias de toque lançadas à distância",
+   "resposta": "Não examinado",
+   "origem": [
+    "magias"
+   ],
+   "respondidaEm": []
+  },
+  {
+   "situacao": "aberta",
+   "duvida": "Force Wall, Shalidor's Mirror e demais efeitos da lista",
+   "resposta": "Os resultados de Shield e Spell Shield não se estendem a eles",
+   "origem": [
+    "def"
+   ],
+   "respondidaEm": []
+  },
+  {
+   "situacao": "aberta",
+   "duvida": "Perda ou troca de arma em combate",
+   "resposta": "Não examinado",
+   "origem": [
+    "estados",
+    "arma"
+   ],
+   "respondidaEm": []
+  },
+  {
+   "situacao": "aberta",
+   "duvida": "Sons do dano mágico e da queda",
+   "resposta": "Sons localizados só por número ou não investigados",
+   "origem": [
+    "danomag",
+    "dano"
+   ],
+   "respondidaEm": []
+  },
+  {
+   "situacao": "aberta",
+   "duvida": "Condições da desistência do humano",
+   "resposta": "Não foram seguidas; sem indício de que valham para o piloto",
+   "origem": [
+    "dano"
+   ],
+   "respondidaEm": []
+  },
+  {
+   "situacao": "aberta",
+   "duvida": "Intenção dos desvios encontrados",
+   "resposta": "Não se sabe se o corte da tabela, o salto do escudo e o Shield ignorado por armas são propositais",
+   "origem": [
+    "save",
+    "escudo",
+    "def"
+   ],
+   "respondidaEm": []
+  },
+  {
+   "situacao": "aberta",
+   "duvida": "Confirmação no jogo original",
+   "resposta": "Nenhum comportamento de Mage ou Spellsword foi observado no DOS",
+   "origem": [
+    "mage",
+    "fam"
+   ],
+   "respondidaEm": []
+  }
+ ],
+ "lacunasQueImpedemDecisao": [
+  {
+   "decisao": "Produzir o Spellsword em couro ou animar a versão em malha",
+   "falta": "LTR tem 1 quadro decodificado de 72, e CHN tem 14 de 72",
+   "oQueResolveria": "Extração focal de LTR e CHN"
+  },
+  {
+   "decisao": "Afirmar que um comportamento visível é fiel ao original",
+   "falta": "Conjuração parada, escudo oculto, defesas e efeitos de magia nunca foram vistos em jogo",
+   "oQueResolveria": "Uma sessão controlada no DOS, com roteiro único"
+  },
+  {
+   "decisao": "Reproduzir números ou efeitos originais das magias",
+   "falta": "Só Shield e Spell Shield foram seguidas até o efeito; faltam as de dano e as outras da lista",
+   "oQueResolveria": "Pesquisa das magias que forem escolhidas"
+  }
+ ],
+ "decisoesDoResponsavel": [
+  "Regra de escolha: lista completa, as cinco possíveis no nível do piloto ou conjunto próprio.",
+  "Recuperação de pontos do Mage no combate por turnos.",
+  "Efeito de Shield contra golpes de arma no remake.",
+  "Pose de reação quando o dano for absorvido ou anulado.",
+  "Aparência do Spellsword: só malha ou também couro.",
+  "Tratamento de corpo sem loot e de itens de quest no reset."
+ ],
+ "integracaoFuncional": {
+  "estado": "iniciada, não concluída",
+  "branch": "feature/integracao-hammerfell39-mage",
+  "publicada": false,
+  "commit": "1519640",
+  "consultadoEm": "2026-12-23",
+  "conteudo": "Commit de merge que reúne os assets aprovados; sem cadastro nem mudança de runtime no commit consultado"
+ }
+}
