@@ -1,0 +1,1141 @@
+{
+ "scope": "Somente a família CHN do GLOBAL.BSA, nos dois gêneros. Consulta local; os pixels não são versionados.",
+ "version": {
+  "text": "ARENA CD-ROM V1.07",
+  "source": "Texto do ACD.EXE da mesma instalação, conferido fora desta ferramenta",
+  "ACD.EXE sha256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d"
+ },
+ "method": "Leitura do índice e dos CFA (RLE e índices compactados, bit mais alto primeiro). Cada pixel passa pela tabela do próprio CFA e por PAL.COL. O índice 0 vira transparente. Sem espelhar, redimensionar ou reordenar.",
+ "files": {
+  "GLOBAL.BSA": {
+   "bytes": 16802136,
+   "sha256": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+   "entries": 2441
+  },
+  "PAL.COL": {
+   "bytes": 776,
+   "sha256": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a",
+   "colorsOffset": 8,
+   "colors": 256
+  }
+ },
+ "tool": "tools/extract-spellsword-chn.py",
+ "decoder": "tools/check-mage-hammerfell39-sources.py",
+ "command": "python tools/extract-spellsword-chn.py",
+ "output": "tmp/spellsword-chn/<arquivo>-<quadro>.png",
+ "rgbaSha256": "SHA-256 dos bytes RGBA do quadro, linha a linha; não depende da compressão do PNG",
+ "totals": {
+  "files": 14,
+  "frames": 72,
+  "byState": {
+   "caminhada": {
+    "files": 10,
+    "frames": 60
+   },
+   "ataque": {
+    "files": 2,
+    "frames": 6
+   },
+   "arco": {
+    "files": 2,
+    "frames": 6
+   }
+  }
+ },
+ "otherNamesWithCHN": {
+  "names": [
+   "KITCHN01.IMG",
+   "KITCHN03.IMG",
+   "KITCHN06.IMG",
+   "KITCHN07.IMG",
+   "KITCHN08.IMG"
+  ],
+  "note": "Contêm as letras CHN, mas não seguem o padrão da família; não foram extraídos"
+ },
+ "resources": [
+  {
+   "file": "01CHNATT.CFA",
+   "gender": "masculino",
+   "direction": 1,
+   "view": "frente",
+   "state": "ataque",
+   "offset": "0x4f95",
+   "bytes": 6052,
+   "sha256": "07238bb87b3560cc68fefbd13ebe3a4d3f72740a57b8d4bf65f62127cb29a349",
+   "size": [
+    60,
+    103
+   ],
+   "origin": [
+    125,
+    50
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 39,
+    "sha256": "275b07e1a1be68d18b022d8933d5dd7210f063e642c27109c3a30ed4d6e48bf7"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      18,
+      0,
+      60,
+      103
+     ],
+     "rgbaSha256": "61e7cd17dc5dce772f78d7fab7c31d9a5bfa2a38d1dff2019b81df4cf351d5c6"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      12,
+      0,
+      49,
+      103
+     ],
+     "rgbaSha256": "838037eb6aeefb23347e14de37926d5ba330f7bf4c86c49204e364cfea37adac"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      0,
+      0,
+      52,
+      103
+     ],
+     "rgbaSha256": "4fd00173e38930777ec4efcd7888e459630f8f9d52bb1b49e1e9e49d29309757"
+    }
+   ]
+  },
+  {
+   "file": "01CHNBOW.CFA",
+   "gender": "masculino",
+   "direction": 1,
+   "view": "frente",
+   "state": "arco",
+   "offset": "0x6739",
+   "bytes": 6931,
+   "sha256": "4d33ad4f7be7e18625d6e6c9aad353ea3a1afe2dfd46bba196d251e703ea7840",
+   "size": [
+    58,
+    120
+   ],
+   "origin": [
+    120,
+    23
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 48,
+    "sha256": "747d0b9603ff2abe528ca204b79b7de2c4545206f532f21b122d724acda12cad"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      0,
+      0,
+      58,
+      120
+     ],
+     "rgbaSha256": "186b7936d609b85234b751c2885b306ae8ef3e9b7e8beadf6eef1eb34adbe88a"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      58,
+      120
+     ],
+     "rgbaSha256": "d28bfc679bfcc79790da03155c9f885df84e0241745555cda99c852096636a67"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      0,
+      0,
+      58,
+      120
+     ],
+     "rgbaSha256": "dc8887bbcaa846bd3c6292ca1795bd24cedb939f051f0ce46fdabe31b964f4de"
+    }
+   ]
+  },
+  {
+   "file": "01CHNWLK.CFA",
+   "gender": "masculino",
+   "direction": 1,
+   "view": "frente",
+   "state": "caminhada",
+   "offset": "0x824c",
+   "bytes": 12581,
+   "sha256": "7ce06ef7473e6364ab3e5916fbebbc668a93c887fc7c30f1c712c8d0d00311e6",
+   "size": [
+    40,
+    102
+   ],
+   "origin": [
+    142,
+    49
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 37,
+    "sha256": "752d7bee20646955935ec3399e8f83491118145dcb70c7d170025200a5517ab0"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      0,
+      0,
+      40,
+      102
+     ],
+     "rgbaSha256": "75c2a6020e54f2d9f49d10d35faca9da2419843f98aedc01488f85aa48feafbb"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      38,
+      102
+     ],
+     "rgbaSha256": "3dfb5dfac66ceb83104ed7f8981095a1dc2ee15ac0c18aa00ac9b109acc07781"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      0,
+      0,
+      37,
+      101
+     ],
+     "rgbaSha256": "54d111bc4403c3865976e3e6ae8283d3658a5f36fa0e27a690cba6a4779d5fee"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      1,
+      0,
+      37,
+      98
+     ],
+     "rgbaSha256": "347a73664e9b147779cc8c6cb26c783c235b44ffadb6bf4a2b4f0815cd19b3c9"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      2,
+      0,
+      38,
+      100
+     ],
+     "rgbaSha256": "01e13348ec599d59fc193835fa829ee3547b5d51dfb3ced43f9f93ff61f3db73"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      0,
+      0,
+      40,
+      98
+     ],
+     "rgbaSha256": "36823e16037d2b8f1bc1ee2ec9f2caf2fc6fa1cf8f3a0a94f22fc82f5f583459"
+    }
+   ]
+  },
+  {
+   "file": "02CHNWLK.CFA",
+   "gender": "masculino",
+   "direction": 2,
+   "view": "diagonal frontal",
+   "state": "caminhada",
+   "offset": "0x374d0",
+   "bytes": 11378,
+   "sha256": "77e08e84bcd69bd22490b7b30cca85310ddb306a774076e5057f3c274b9b52e4",
+   "size": [
+    55,
+    101
+   ],
+   "origin": [
+    135,
+    49
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 39,
+    "sha256": "023d3fdf4716c2ec518630233f69608db42614cfe87be414ecf91cc3703889c4"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      4,
+      0,
+      52,
+      100
+     ],
+     "rgbaSha256": "eb84a5a3f5dbdff939f5640881c94eb44ad1e78a74a3e40d73ece985d8cb65dd"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      51,
+      101
+     ],
+     "rgbaSha256": "62aabf58cbb64a9f7f566eb28bb1fae53dacf32f828a0e95021a3134a5520a3e"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      7,
+      0,
+      52,
+      100
+     ],
+     "rgbaSha256": "5ca6f89659cfd3b9c30db4e7608a6b4b3ffa1a454cf5da1cf7216a8e3867ff5a"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      6,
+      0,
+      55,
+      98
+     ],
+     "rgbaSha256": "c9f4df72ec5bd7aaf27bb83452897a3d4990a07824131577f957dc932e88cb29"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      7,
+      0,
+      54,
+      100
+     ],
+     "rgbaSha256": "36d15ad450121774b3e897c5ef538a565c8a0ded5fdf051d983d63b9ac8173b2"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      9,
+      0,
+      50,
+      99
+     ],
+     "rgbaSha256": "dbbaced40f0cb5ff0379f48fb9c57d1c2bffe44c83501159e278d57104f65c7c"
+    }
+   ]
+  },
+  {
+   "file": "03CHNWLK.CFA",
+   "gender": "masculino",
+   "direction": 3,
+   "view": "perfil",
+   "state": "caminhada",
+   "offset": "0x4c4d7",
+   "bytes": 10096,
+   "sha256": "81d3bc1d832d0b175c43e0e6cb552af9991e1fb99cace4e23b4689df28bb8f14",
+   "size": [
+    69,
+    100
+   ],
+   "origin": [
+    127,
+    49
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 39,
+    "sha256": "36f8a8587ec7097663a38718379a74610e417f5a03a2f771c786b6ca873aebaf"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      6,
+      0,
+      63,
+      100
+     ],
+     "rgbaSha256": "6c8e8055c82c928ccfb20426f138dabd73f26834bcf62cf720e86967b427b31a"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      57,
+      97
+     ],
+     "rgbaSha256": "18cfa46308fc8c41606177e7a46411c6102a46b967cae097059366e82038cc44"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      21,
+      0,
+      55,
+      98
+     ],
+     "rgbaSha256": "bee525c8ea38e78ac5dd5c5f4a5569a2b34b271c224614c59aada7a6f2b71078"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      4,
+      0,
+      69,
+      97
+     ],
+     "rgbaSha256": "d693b1fb9d4b7c0f52dd15ee0d2a737acad1f59d89767896dbe765c4dc336bf7"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      11,
+      0,
+      58,
+      97
+     ],
+     "rgbaSha256": "49c442983aa2038473ddb0a47bf82f0d6ba28813a59d7c31f50ebb821a2cc133"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      15,
+      0,
+      51,
+      98
+     ],
+     "rgbaSha256": "13eea4f86ff36a5a0a86844c2f0be2d6d7f6ce7ac6d24b3d94a0d35f156972e2"
+    }
+   ]
+  },
+  {
+   "file": "04CHNWLK.CFA",
+   "gender": "masculino",
+   "direction": 4,
+   "view": "diagonal traseira",
+   "state": "caminhada",
+   "offset": "0x5ee8c",
+   "bytes": 9935,
+   "sha256": "3785c837bd56a8a0f2ec49b078d1b19c1d0fd04e6b340c947588cacf0b3651ae",
+   "size": [
+    56,
+    102
+   ],
+   "origin": [
+    130,
+    49
+   ],
+   "bitsPerPixel": 5,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 29,
+    "sha256": "1f84a5741fc60ce4681f95b38739415889485b3e3f639c60ce07620606caa826"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      11,
+      0,
+      53,
+      102
+     ],
+     "rgbaSha256": "dc70d804ba1bbbb40a9bdb78964c6a29fecae39729c0c135ab21e2b0b085cf61"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      8,
+      0,
+      49,
+      100
+     ],
+     "rgbaSha256": "62e2c581ca04d0f874abe07c80c23dde150037bb30c902941f8b215006e9e491"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      15,
+      0,
+      46,
+      99
+     ],
+     "rgbaSha256": "51d38af3867167f43bed494b2de579b45003eba6985916b46f0fa3c23c74ca8b"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      0,
+      0,
+      56,
+      101
+     ],
+     "rgbaSha256": "7fa88e4d512dc423a92c9190ab6966ea1d906b93a1bf75220b2d93aa1bce6edc"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      6,
+      0,
+      47,
+      100
+     ],
+     "rgbaSha256": "2c13a7b4f21a63676e6fb6d90dc6861760bc8e464de23b77be600dcd99e82536"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      8,
+      0,
+      53,
+      100
+     ],
+     "rgbaSha256": "3114e58642b42166c04f148dac2be567f667221a0a2111553aeb4ba3ffeabf38"
+    }
+   ]
+  },
+  {
+   "file": "05CHNWLK.CFA",
+   "gender": "masculino",
+   "direction": 5,
+   "view": "costas",
+   "state": "caminhada",
+   "offset": "0x7347e",
+   "bytes": 10796,
+   "sha256": "e2e25e54e6d3765db249a4eb9993f2073ceeb4e54e41bddc1a1af5208f79471a",
+   "size": [
+    38,
+    104
+   ],
+   "origin": [
+    140,
+    49
+   ],
+   "bitsPerPixel": 5,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 32,
+    "sha256": "8807219d37e1f17573b9840fb7819adbcf627a1e23f0dd9497cfb65d1bc5bc11"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      0,
+      0,
+      38,
+      104
+     ],
+     "rgbaSha256": "c2ce528dfea881916e3987b641bcb00e31099106c729a5c834f73edf331462ce"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      1,
+      0,
+      38,
+      102
+     ],
+     "rgbaSha256": "bdbe70a53f26d1b975a2680d0a47b10ad8b1ff4c5d6283352be00ef6c99012db"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      1,
+      0,
+      38,
+      101
+     ],
+     "rgbaSha256": "34dc9ad1a60990edbcfedc7d38acc18684b637a906cf5b8f987aca0013f667ff"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      1,
+      0,
+      38,
+      104
+     ],
+     "rgbaSha256": "ce0ea14037571bf4e2efcbaa982f82f7d623db00c6652d6e0fde230363dade89"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      1,
+      0,
+      37,
+      101
+     ],
+     "rgbaSha256": "5edece1b506e123a2cc8e858ef009ea9a7876ed2c60633ac06a0421182b7e40e"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      0,
+      0,
+      38,
+      99
+     ],
+     "rgbaSha256": "4f47a276d87a3ba77b4ed1d4bbc62189ba25b93d1d579576d23f667705a74520"
+    }
+   ]
+  },
+  {
+   "file": "11CHNATT.CFA",
+   "gender": "feminino",
+   "direction": 1,
+   "view": "frente",
+   "state": "ataque",
+   "offset": "0x940ce",
+   "bytes": 6811,
+   "sha256": "099d92eb01eaf3637bc520d161f774fe2f269337a05b0770e64cf36e9e91c650",
+   "size": [
+    56,
+    106
+   ],
+   "origin": [
+    130,
+    43
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 62,
+    "sha256": "ecac4e8c9ff2f418ca294541d09e8a7da4798318a94241ac2420cc5c7d24353f"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      4,
+      0,
+      49,
+      106
+     ],
+     "rgbaSha256": "0a3609010fe969e8b8cb278a9afe580c079856bf02a9348b7b66bdcc6fd2891a"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      56,
+      106
+     ],
+     "rgbaSha256": "65750bef037621bb29ab6297a1fdde8cbbeda9f5dfd732da238a713a8e041d44"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      5,
+      0,
+      56,
+      106
+     ],
+     "rgbaSha256": "8d84c067d419b906289badcdefeae25f86c7f15eab818d968e8650c508aab1f4"
+    }
+   ]
+  },
+  {
+   "file": "11CHNBOW.CFA",
+   "gender": "feminino",
+   "direction": 1,
+   "view": "frente",
+   "state": "arco",
+   "offset": "0x95b69",
+   "bytes": 6735,
+   "sha256": "7bc04a45902d7ec72daaa0232c1ab9aca535216f09ee1fe417c0664206866d92",
+   "size": [
+    51,
+    128
+   ],
+   "origin": [
+    127,
+    24
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 53,
+    "sha256": "c1f5efa8357d02917de95a7990d44b104932f82b76319b4bf69bc4c17f1be2da"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      6,
+      0,
+      51,
+      128
+     ],
+     "rgbaSha256": "2eece5d9568bf85d1c8bd551b74ac34b610e8ffebcf023fef59ecf343d9be45f"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      6,
+      0,
+      51,
+      128
+     ],
+     "rgbaSha256": "d1d40e98d63d8c20b677010540045db340017a1baddd7a8b2145dc9be0aa7932"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      0,
+      0,
+      51,
+      128
+     ],
+     "rgbaSha256": "042f1e32979452a91c19da21e31a1e8e99d52c5063d0fa8ac9b56a7e91658b04"
+    }
+   ]
+  },
+  {
+   "file": "11CHNWLK.CFA",
+   "gender": "feminino",
+   "direction": 1,
+   "view": "frente",
+   "state": "caminhada",
+   "offset": "0x975b8",
+   "bytes": 14237,
+   "sha256": "9240ecf06771da0891fc4b4a835cf26604e14ccdb7522159ed17fbd4640fa924",
+   "size": [
+    44,
+    105
+   ],
+   "origin": [
+    136,
+    41
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 49,
+    "sha256": "d21ab80e8613e7c59572b6300ac171a94771f4bebfb565be5b5b04edf9767f62"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      0,
+      0,
+      42,
+      105
+     ],
+     "rgbaSha256": "44cd9f3f37694fe2f32e13a591e13289a4c402f616057f0a5bf36debc34e8813"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      1,
+      0,
+      43,
+      105
+     ],
+     "rgbaSha256": "3d029613957cf11d3ca81bd51c499e3045fc0c7d78958824eefb2841e127cddd"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      1,
+      0,
+      44,
+      104
+     ],
+     "rgbaSha256": "0cb4f913fff4c1b689f6f9233002b88c162c6d52f1a71e575457bdad4f808345"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      1,
+      0,
+      42,
+      101
+     ],
+     "rgbaSha256": "1eaeb47b80136546d35cc846a309503f5ece443b8a2d36d7a5eca504533277e9"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      3,
+      0,
+      40,
+      103
+     ],
+     "rgbaSha256": "2f3117f2e28ce388c24828dc73d75d083de53fb5be5ea07a0a5cd809d27eb500"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      1,
+      0,
+      41,
+      101
+     ],
+     "rgbaSha256": "b01d6eff835c6851899ad1ac37342fe6e1f98a488f1f3f099c386a047a8fda18"
+    }
+   ]
+  },
+  {
+   "file": "12CHNWLK.CFA",
+   "gender": "feminino",
+   "direction": 2,
+   "view": "diagonal frontal",
+   "state": "caminhada",
+   "offset": "0xbbe1c",
+   "bytes": 12474,
+   "sha256": "04e5a76ad3f9cec1b4f4d480c2961457cd1f90cf7784f800fa064982e8e974f1",
+   "size": [
+    63,
+    102
+   ],
+   "origin": [
+    134,
+    48
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 56,
+    "sha256": "040304f2de9ad8f6bf7db1f33efc0ba93a7f7ca1f3fcc32333b6484530d28086"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      4,
+      0,
+      52,
+      101
+     ],
+     "rgbaSha256": "d0a6e65e897e66d02406a2582f1495fa0820bee9fc0a1ae51c358f082d5e01b2"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      56,
+      102
+     ],
+     "rgbaSha256": "bfee4222ef054dbb38b1535e5d58dabe453f450bb69bca95ae0ee6fa79380050"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      1,
+      0,
+      63,
+      101
+     ],
+     "rgbaSha256": "30d807d2f6a5e9caf2ac763cf723c6eeff9fb37faf021bf21500922d2bbfb004"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      2,
+      0,
+      59,
+      99
+     ],
+     "rgbaSha256": "061c20545189e94328cc3250f70da818632716c97a5200742487eacab35d5275"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      5,
+      0,
+      50,
+      101
+     ],
+     "rgbaSha256": "86d3e0dd47bc6796bc932a08c1f214a6adf61aec5e5ef73d30dca20ac92b7229"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      7,
+      0,
+      44,
+      100
+     ],
+     "rgbaSha256": "2a73791dd9047f04a04a13dce777452eadd4d86bee079c4b072bd3685f6b82fd"
+    }
+   ]
+  },
+  {
+   "file": "13CHNWLK.CFA",
+   "gender": "feminino",
+   "direction": 3,
+   "view": "perfil",
+   "state": "caminhada",
+   "offset": "0xcd756",
+   "bytes": 11463,
+   "sha256": "d5f92ae22aea5bb9479f9cb53ca767f9d938c4295ba87117d0fa34351e41adae",
+   "size": [
+    69,
+    102
+   ],
+   "origin": [
+    126,
+    47
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 50,
+    "sha256": "5a240057e47896ce4fef8a7d9e581fe17ed0a1d142d8f48e79b1bacc24dba669"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      6,
+      0,
+      63,
+      102
+     ],
+     "rgbaSha256": "5188ee69e4cab01af3a6cd0758164d74a0171c7163379dea8a2089dd6eec1d0c"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      57,
+      99
+     ],
+     "rgbaSha256": "25789e0d78843c02e7ea431d64954bb77eba8208c5faf7d67abe77e62f58a041"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      18,
+      0,
+      64,
+      100
+     ],
+     "rgbaSha256": "c0f9ea1b16a8dda5ca4777cf3d9c507a4b2f8dd3d30df922d10e1933be61ef0d"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      4,
+      0,
+      69,
+      99
+     ],
+     "rgbaSha256": "35f835f3f5617d69eb08b13d06c49ae09521e762e175fb3f0f8a14de4cc21598"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      11,
+      0,
+      58,
+      99
+     ],
+     "rgbaSha256": "5e007e5e81e2551026a985b89119c776360d13c80038079260f07babf57481b3"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      15,
+      0,
+      50,
+      100
+     ],
+     "rgbaSha256": "4b9f8826dc987d85d89d02fdecc38c4df89e418800d6a571b62cb21338e5d975"
+    }
+   ]
+  },
+  {
+   "file": "14CHNWLK.CFA",
+   "gender": "feminino",
+   "direction": 4,
+   "view": "diagonal traseira",
+   "state": "caminhada",
+   "offset": "0xdddb5",
+   "bytes": 11830,
+   "sha256": "b8aeda645fbc33c8ea1ac27add61350f52efa7fd92123042604226f080fbbe73",
+   "size": [
+    56,
+    104
+   ],
+   "origin": [
+    132,
+    47
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 47,
+    "sha256": "aa814b42778c8639814192047e473f297a942e2861178e859f072ad779c50c15"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      3,
+      0,
+      48,
+      104
+     ],
+     "rgbaSha256": "bf28563dedad51013e3af13a575b732fd413e31dfd01d522b63fb8e20b3fcf0c"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      5,
+      0,
+      42,
+      102
+     ],
+     "rgbaSha256": "ccdcfcc123135ad6d990721585736d3ce74eb85fb35260342b6dc36efeed5e11"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      11,
+      0,
+      45,
+      100
+     ],
+     "rgbaSha256": "0b8603364527f793505642c1c245a18ba95793d8714842b3ff1f81dda1ef5282"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      0,
+      0,
+      56,
+      102
+     ],
+     "rgbaSha256": "56ad296ffb8ebab87393878ce368f861ec378bc217cb64fb5b126f0a80d21b5f"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      6,
+      0,
+      47,
+      101
+     ],
+     "rgbaSha256": "d14bceeb6982d3c5e2311efddfe1763125258eadf3a2710d60b3e4dbd9ffbee4"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      4,
+      0,
+      49,
+      101
+     ],
+     "rgbaSha256": "83fe189535985a6731642c32e390004ca037384f875052d778e72207b0089f37"
+    }
+   ]
+  },
+  {
+   "file": "15CHNWLK.CFA",
+   "gender": "feminino",
+   "direction": 5,
+   "view": "costas",
+   "state": "caminhada",
+   "offset": "0xef276",
+   "bytes": 13148,
+   "sha256": "3977b8ad97e53d364f45a95ad1a12dd1aaa85e16416c4e8c703e0c9c698d183c",
+   "size": [
+    43,
+    105
+   ],
+   "origin": [
+    138,
+    47
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 40,
+    "sha256": "a5156d7756dd88ba5b2283994d77f7248ad15b85a9a5a9877f0e030f0166ee1a"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      1,
+      0,
+      43,
+      105
+     ],
+     "rgbaSha256": "8d96d149a2f5d7fa1a8070c110c5a89a7310182d1e1dea1a2b8364e49fab6188"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      43,
+      103
+     ],
+     "rgbaSha256": "73d55c658d3c36c8e27b8e3fb40c067666c9e496460ee434d30948343c428edd"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      0,
+      0,
+      43,
+      102
+     ],
+     "rgbaSha256": "1498a4ac03443ce10157b28b1f49d146e4ff65256bcb032d85f51101a13b80cf"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      0,
+      0,
+      42,
+      105
+     ],
+     "rgbaSha256": "051fa6cc6b90555a521a13994bd65761be594a391f1fb9736e618856030e7975"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      0,
+      0,
+      41,
+      102
+     ],
+     "rgbaSha256": "eac85289bba9ea51a540b399fe1069cc2e6b23c608a2b7f84311e1c392f9d675"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      0,
+      0,
+      42,
+      100
+     ],
+     "rgbaSha256": "7b477ca175fdc5ae7207ee6d3992e8ca6098737d784a90860fbbfe702549d1ff"
+    }
+   ]
+  }
+ ]
+}

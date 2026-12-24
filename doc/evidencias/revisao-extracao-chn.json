@@ -1,0 +1,74 @@
+{
+  "baseDevelop": "916d083988eb3ef15e806640205122a6db781e4e",
+  "sourceCommit": "aab9461d070cd28479d3fd00e11686f44909373b",
+  "checks": [
+    "default and separate tmp output reproduce72 byte-identical PNGs, RGBA hashes, dimensions and occupied bounds;72 unique frames",
+    "independent directory/header check:2441 archive entries;14 CHN,72 frames and raw resource/palette hashes agree",
+    "original installation, tracked img/doc directories and dot-dot escape rejected without creating outputs",
+    "hardlinked PNG rejected; sentinel unchanged; no frames or manifest written even with --write",
+    "non-regular PNG destination rejected before any output",
+    "modified-palette input fixture fails manifest equality before creating the output directory",
+    "original input bytes/mtimes/listing and extraction manifest unchanged; no Mage-side output, bytecode or tracked pixels; default tmp is ignored",
+    "hardlink at last frame15CHNWLK-5 rejected before writing any earlier frame or opt-in manifest"
+  ],
+  "totals": {
+    "files": 14,
+    "frames": 72,
+    "byState": {
+      "caminhada": {
+        "files": 10,
+        "frames": 60
+      },
+      "ataque": {
+        "files": 2,
+        "frames": 6
+      },
+      "arco": {
+        "files": 2,
+        "frames": 6
+      }
+    }
+  },
+  "inputsBeforeAfterEqual": true,
+  "manifestBeforeAfterEqual": true,
+  "outputs": {
+    "default": "tmp/spellsword-chn",
+    "second": "tmp/chn-revisao/segunda-extracao",
+    "pngBytes": 200819
+  },
+  "readerReusedUnchanged": "tools/check-mage-hammerfell39-sources.py",
+  "limits": [
+    "No game tests or timing/gameplay observation",
+    "No project art generation, approval or runtime integration",
+    "Negative cases use only disposable tmp fixtures; no personal saves accessed"
+  ],
+  "originalHardlinkIssue": "Reproduced against disposable local sentinel before correction; fixed by full target preflight",
+  "linkChecks": [
+    "symlink fixture not executed: OS privilege unavailable; hardlink and directory checks already passed"
+  ],
+  "documentChecks": {
+    "changedFiles": 10,
+    "jsonValid": 5,
+    "localMarkdownLinks": 186,
+    "fixedGitLinks": 32,
+    "authorExtractionManifestUnchanged": true,
+    "sharedDecoderUnchanged": true,
+    "nonCHNResourcesAndProjectArtStatesUnchanged": true,
+    "allCHNMetadataConfirmed": true,
+    "historicalPartialRecordsPreserved": true,
+    "inventorySets": 53,
+    "old52SetsUnchanged": true,
+    "runtimeUnchanged": true,
+    "noTrackedOriginalPixelsExecutablesOrDumpsAdded": true,
+    "toolSyntaxValid": true
+  },
+  "toolSha256": "132a8530a941e98fc8041ff6fb4d6677c2a0fcecfd1fe920358fafcb853bc24c",
+  "authorManifestGitBlobSha256": "9c676c5e20d020d91bfb89affd0c3635586699424708c9cc6dab8ac665fe1d38",
+  "toolCommit": "bf942fddda2c9803e0777505131602ded54e9889",
+  "toolHashMeaning": "SHA-256 dos bytes do blob Git da ferramenta revisada, com finais de linha canônicos",
+  "retomadaAposLimite": {
+    "estadoEncontrado": "merge e49cc1c preservado; finalização ainda sem commit",
+    "conferencia": "72 quadros em tmp/ mantidos e hashes RGBA reconferidos; estrutura JSON e vínculos revistos; runtime intacto; verificações funcionais do jogo não executadas",
+    "pendenciaResolvida": "finalização dos commits e promoção/publicação pelo Git Flow"
+  }
+}

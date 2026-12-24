@@ -8,7 +8,7 @@
  },
  "data": "2026-12-23",
  "base": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
- "metodo": "Leitura de pastas, manifestos, hashes e branches. Nenhuma imagem foi decodificada e nenhuma extração foi refeita. Contagens incluem subpastas e material do próprio projeto guardado junto. \"disponivel\" vale para esta data e esta máquina.",
+ "metodo": "Levantamento histórico de23/12/2026 preservado em metodoHistorico. Atualização CHN: extração reproduzida somente em tmp/ com ferramenta versionada; fontes lidas, sem escrita na instalação. Não houve recontagem dos demais conjuntos.",
  "originais": [
   {
    "arquivo": "ACD.EXE",
@@ -950,6 +950,25 @@
     "doc/FONTES_LOCAIS.md"
    ],
    "limitacoes": "Conveniência de busca"
+  },
+  {
+   "id": "spellsword-chn-completo",
+   "grupo": "humanos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena-worktrees/integracao-referencia-chn/tmp/spellsword-chn",
+   "saidaPadrao": "tmp/spellsword-chn",
+   "disponivel": true,
+   "arquivos": 72,
+   "bytes": 200819,
+   "persistencia": "temporária: tmp/ ignorado pelo Git; reproduzível na worktree corrente",
+   "origem": "14 CFA CHN de GLOBAL.BSA e PAL.COL, nos dois gêneros",
+   "conteudo": "72 quadros originais sem retoque:60 caminhada,6 ataque e6 arco",
+   "reproducao": "ferramenta versionada",
+   "comando": "python tools/extract-spellsword-chn.py",
+   "manifestos": [
+    "doc/evidencias/spellsword-chn-extracao.json",
+    "doc/evidencias/revisao-extracao-chn.json"
+   ],
+   "limitacoes": "somente cinco vistas; ataque/arco frontais; sem tempos, arma separada, LTR, espera, dano ou queda; não é arte do projeto"
   }
  ],
  "pesquisas": [
@@ -1080,6 +1099,14 @@
    "ref": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
    "documento": "doc/evidencias/ref05-dados-originais/README.md",
    "manifesto": "doc/evidencias/ref05-dados-originais/tabelas.json"
+  },
+  {
+   "tema": "Spellsword: extração CHN completa",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": false,
+   "ref": "aab9461d070cd28479d3fd00e11686f44909373b",
+   "documento": "doc/SPELLSWORD_EXTRACAO_CHN.md",
+   "manifesto": "doc/evidencias/spellsword-chn-extracao.json"
   }
  ],
  "ferramentas": [
@@ -1106,6 +1133,12 @@
    "funcao": "Decodifica guarda e cidadãos",
    "insumos": "Leitores locais em tmp",
    "nota": "Referência de método; não cobre inimigos"
+  },
+  {
+   "arquivo": "tools/extract-spellsword-chn.py",
+   "funcao": "Extrai14 CFA/72 quadros CHN originais para consulta local, reutilizando o leitor MAG",
+   "insumos": "GLOBAL.BSA e PAL.COL; Pillow; leitor versionado",
+   "nota": "Saída padrão tmp/spellsword-chn; manifesto conferido antes de gravar; alvos ligados/não regulares recusados. Reprodução focal nesta integração; sem teste de jogo."
   }
  ],
  "lacunas": [
@@ -1113,11 +1146,6 @@
    "lacuna": "LTR sem extração própria",
    "situacao": "Só há o quadro 0 de 01LTRWLK, dentro de consulta-CHN.png. Faltam 71 dos 72 quadros",
    "encaminhamento": "Extração focal futura, se LTR for produzida"
-  },
-  {
-   "lacuna": "CHN incompleta",
-   "situacao": "Existem 14 de 72 quadros. Falta a maior parte da caminhada, da variante feminina e do arco",
-   "encaminhamento": "Extração focal futura, se a v02 avançar para animação"
   },
   {
    "lacuna": "SHIELD sem imagem localizada",
@@ -1154,5 +1182,31 @@
   "reproducao": "nenhuma extração, execução de ferramenta de pesquisa ou leitura de saves/instalação foi repetida",
   "contagens": "52 conjuntos,455 hashes/33sources e disponibilidade são resultados registrados pelo autor, não nova medição",
   "lacunas": "limitações e encaminhamentos condicionais, sem criação automática de tarefas"
- }
+ },
+ "atualizacaoCHN": {
+  "origem": "aab9461d070cd28479d3fd00e11686f44909373b",
+  "baseDevelop": "916d083988eb3ef15e806640205122a6db781e4e",
+  "documento": "doc/SPELLSWORD_EXTRACAO_CHN.md",
+  "ferramenta": "tools/extract-spellsword-chn.py",
+  "leitorReutilizado": "tools/check-mage-hammerfell39-sources.py",
+  "manifesto": "doc/evidencias/spellsword-chn-extracao.json",
+  "verificacao": "doc/evidencias/revisao-extracao-chn.json",
+  "estado": "extração original completa e reproduzível; somente referências locais",
+  "arquivos": 14,
+  "quadros": 72,
+  "saidaPadrao": "tmp/spellsword-chn",
+  "limite": "Não é animação produzida/aprovada do projeto. Spellsword v02 permanece candidato separado; pixels originais ignorados pelo Git."
+ },
+ "lacunasHistoricasResolvidas": [
+  {
+   "registroAnterior": {
+    "lacuna": "CHN incompleta",
+    "situacao": "Existem 14 de 72 quadros. Falta a maior parte da caminhada, da variante feminina e do arco",
+    "encaminhamento": "Extração focal futura, se a v02 avançar para animação"
+   },
+   "estadoAtual": "CHN completa72/72, reproduzível pelo extrator versionado",
+   "fonte": "doc/evidencias/spellsword-chn-extracao.json"
+  }
+ ],
+ "metodoHistorico": "Leitura de pastas, manifestos, hashes e branches. Nenhuma imagem foi decodificada e nenhuma extração foi refeita. Contagens incluem subpastas e material do próprio projeto guardado junto. \"disponivel\" vale para esta data e esta máquina."
 }
