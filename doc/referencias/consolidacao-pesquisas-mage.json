@@ -373,9 +373,9 @@
  ],
  "lacunasQueImpedemDecisao": [
   {
-   "decisao": "Produzir o Spellsword em couro ou animar a versão em malha",
-   "falta": "LTR tem 1 quadro decodificado de 72, e CHN tem 14 de 72",
-   "oQueResolveria": "Extração focal de LTR e CHN"
+   "decisao": "Produzir o Spellsword em couro (LTR)",
+   "falta": "LTR continua com1 quadro decodificado de72. CHN já possui extração original completa72/72 e não é mais lacuna de referência parcial",
+   "oQueResolveria": "Extração focal de LTR somente se uma produção futura autorizada precisar; não gerar animações ou presumir aprovação da v02"
   },
   {
    "decisao": "Afirmar que um comportamento visível é fiel ao original",
@@ -475,5 +475,24 @@
   "escopo": "documentação somente; nenhuma execução do jogo ou reprodução da leitura do original; evidências detalhadas do autor preservadas",
   "precedencia": "estado funcional vigente separado dos relatórios históricos; dúvidas do original não definem o runtime nem criam tarefas",
   "ids": "IDs dos arquivos originais não são os IDs de Enemy/Skill do projeto"
+ },
+ "atualizacaoCHN": {
+  "origem": "aab9461d070cd28479d3fd00e11686f44909373b",
+  "baseDevelop": "916d083988eb3ef15e806640205122a6db781e4e",
+  "documento": "doc/SPELLSWORD_EXTRACAO_CHN.md",
+  "ferramenta": "tools/extract-spellsword-chn.py",
+  "leitorReutilizado": "tools/check-mage-hammerfell39-sources.py",
+  "manifesto": "doc/evidencias/spellsword-chn-extracao.json",
+  "verificacao": "doc/evidencias/revisao-extracao-chn.json",
+  "estado": "extração original completa e reproduzível; somente referências locais",
+  "arquivos": 14,
+  "quadros": 72,
+  "saidaPadrao": "tmp/spellsword-chn",
+  "limite": "Não é animação produzida/aprovada do projeto. Spellsword v02 permanece candidato separado; pixels originais ignorados pelo Git."
+ },
+ "historicoLacunaExtracaoCHN": {
+  "decisao": "Produzir o Spellsword em couro ou animar a versão em malha",
+  "falta": "LTR tem 1 quadro decodificado de 72, e CHN tem 14 de 72",
+  "oQueResolveria": "Extração focal de LTR e CHN"
  }
 }

@@ -162,6 +162,20 @@
    "sha256": "07238bb87b3560cc68fefbd13ebe3a4d3f72740a57b8d4bf65f62127cb29a349",
    "extracao": {
     "estado": "completa",
+    "local": "tmp/spellsword-chn",
+    "quadros": [
+     0,
+     1,
+     2
+    ],
+    "arquivoPadrao": "01CHNATT.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-chn.py",
+    "manifesto": "doc/evidencias/spellsword-chn-extracao.json",
+    "origem": "aab9461d070cd28479d3fd00e11686f44909373b",
+    "nota": "Relativo à worktree em que o extrator for executado; referências originais, não assets distribuíveis."
+   },
+   "extracaoHistorica": {
+    "estado": "completa",
     "local": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref",
     "quadros": [
      0,
@@ -190,6 +204,20 @@
    "bytes": 6931,
    "sha256": "4d33ad4f7be7e18625d6e6c9aad353ea3a1afe2dfd46bba196d251e703ea7840",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-chn",
+    "quadros": [
+     0,
+     1,
+     2
+    ],
+    "arquivoPadrao": "01CHNBOW.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-chn.py",
+    "manifesto": "doc/evidencias/spellsword-chn-extracao.json",
+    "origem": "aab9461d070cd28479d3fd00e11686f44909373b",
+    "nota": "Relativo à worktree em que o extrator for executado; referências originais, não assets distribuíveis."
+   },
+   "extracaoHistorica": {
     "estado": "somente em prancha",
     "quadros": [],
     "somenteNaPrancha": [
@@ -218,6 +246,23 @@
    "bytes": 12581,
    "sha256": "7ce06ef7473e6364ab3e5916fbebbc668a93c887fc7c30f1c712c8d0d00311e6",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-chn",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "01CHNWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-chn.py",
+    "manifesto": "doc/evidencias/spellsword-chn-extracao.json",
+    "origem": "aab9461d070cd28479d3fd00e11686f44909373b",
+    "nota": "Relativo à worktree em que o extrator for executado; referências originais, não assets distribuíveis."
+   },
+   "extracaoHistorica": {
     "estado": "parcial",
     "local": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref",
     "quadros": [
@@ -555,6 +600,23 @@
    "bytes": 11378,
    "sha256": "77e08e84bcd69bd22490b7b30cca85310ddb306a774076e5057f3c274b9b52e4",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-chn",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "02CHNWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-chn.py",
+    "manifesto": "doc/evidencias/spellsword-chn-extracao.json",
+    "origem": "aab9461d070cd28479d3fd00e11686f44909373b",
+    "nota": "Relativo à worktree em que o extrator for executado; referências originais, não assets distribuíveis."
+   },
+   "extracaoHistorica": {
     "estado": "parcial",
     "local": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref",
     "quadros": [
@@ -638,6 +700,23 @@
    "bytes": 10096,
    "sha256": "81d3bc1d832d0b175c43e0e6cb552af9991e1fb99cace4e23b4689df28bb8f14",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-chn",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "03CHNWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-chn.py",
+    "manifesto": "doc/evidencias/spellsword-chn-extracao.json",
+    "origem": "aab9461d070cd28479d3fd00e11686f44909373b",
+    "nota": "Relativo à worktree em que o extrator for executado; referências originais, não assets distribuíveis."
+   },
+   "extracaoHistorica": {
     "estado": "parcial",
     "local": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref",
     "quadros": [
@@ -721,6 +800,23 @@
    "bytes": 9935,
    "sha256": "3785c837bd56a8a0f2ec49b078d1b19c1d0fd04e6b340c947588cacf0b3651ae",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-chn",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "04CHNWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-chn.py",
+    "manifesto": "doc/evidencias/spellsword-chn-extracao.json",
+    "origem": "aab9461d070cd28479d3fd00e11686f44909373b",
+    "nota": "Relativo à worktree em que o extrator for executado; referências originais, não assets distribuíveis."
+   },
+   "extracaoHistorica": {
     "estado": "parcial",
     "local": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref",
     "quadros": [
@@ -804,6 +900,23 @@
    "bytes": 10796,
    "sha256": "e2e25e54e6d3765db249a4eb9993f2073ceeb4e54e41bddc1a1af5208f79471a",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-chn",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "05CHNWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-chn.py",
+    "manifesto": "doc/evidencias/spellsword-chn-extracao.json",
+    "origem": "aab9461d070cd28479d3fd00e11686f44909373b",
+    "nota": "Relativo à worktree em que o extrator for executado; referências originais, não assets distribuíveis."
+   },
+   "extracaoHistorica": {
     "estado": "parcial",
     "local": "D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref",
     "quadros": [
@@ -916,6 +1029,20 @@
    "bytes": 6811,
    "sha256": "099d92eb01eaf3637bc520d161f774fe2f269337a05b0770e64cf36e9e91c650",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-chn",
+    "quadros": [
+     0,
+     1,
+     2
+    ],
+    "arquivoPadrao": "11CHNATT.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-chn.py",
+    "manifesto": "doc/evidencias/spellsword-chn-extracao.json",
+    "origem": "aab9461d070cd28479d3fd00e11686f44909373b",
+    "nota": "Relativo à worktree em que o extrator for executado; referências originais, não assets distribuíveis."
+   },
+   "extracaoHistorica": {
     "estado": "somente em prancha",
     "quadros": [],
     "somenteNaPrancha": [
@@ -944,6 +1071,20 @@
    "bytes": 6735,
    "sha256": "7bc04a45902d7ec72daaa0232c1ab9aca535216f09ee1fe417c0664206866d92",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-chn",
+    "quadros": [
+     0,
+     1,
+     2
+    ],
+    "arquivoPadrao": "11CHNBOW.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-chn.py",
+    "manifesto": "doc/evidencias/spellsword-chn-extracao.json",
+    "origem": "aab9461d070cd28479d3fd00e11686f44909373b",
+    "nota": "Relativo à worktree em que o extrator for executado; referências originais, não assets distribuíveis."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -968,6 +1109,23 @@
    "bytes": 14237,
    "sha256": "9240ecf06771da0891fc4b4a835cf26604e14ccdb7522159ed17fbd4640fa924",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-chn",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "11CHNWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-chn.py",
+    "manifesto": "doc/evidencias/spellsword-chn-extracao.json",
+    "origem": "aab9461d070cd28479d3fd00e11686f44909373b",
+    "nota": "Relativo à worktree em que o extrator for executado; referências originais, não assets distribuíveis."
+   },
+   "extracaoHistorica": {
     "estado": "somente em prancha",
     "quadros": [],
     "somenteNaPrancha": [
@@ -1298,6 +1456,23 @@
    "bytes": 12474,
    "sha256": "04e5a76ad3f9cec1b4f4d480c2961457cd1f90cf7784f800fa064982e8e974f1",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-chn",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "12CHNWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-chn.py",
+    "manifesto": "doc/evidencias/spellsword-chn-extracao.json",
+    "origem": "aab9461d070cd28479d3fd00e11686f44909373b",
+    "nota": "Relativo à worktree em que o extrator for executado; referências originais, não assets distribuíveis."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -1378,6 +1553,23 @@
    "bytes": 11463,
    "sha256": "d5f92ae22aea5bb9479f9cb53ca767f9d938c4295ba87117d0fa34351e41adae",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-chn",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "13CHNWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-chn.py",
+    "manifesto": "doc/evidencias/spellsword-chn-extracao.json",
+    "origem": "aab9461d070cd28479d3fd00e11686f44909373b",
+    "nota": "Relativo à worktree em que o extrator for executado; referências originais, não assets distribuíveis."
+   },
+   "extracaoHistorica": {
     "estado": "somente em prancha",
     "quadros": [],
     "somenteNaPrancha": [
@@ -1462,6 +1654,23 @@
    "bytes": 11830,
    "sha256": "b8aeda645fbc33c8ea1ac27add61350f52efa7fd92123042604226f080fbbe73",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-chn",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "14CHNWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-chn.py",
+    "manifesto": "doc/evidencias/spellsword-chn-extracao.json",
+    "origem": "aab9461d070cd28479d3fd00e11686f44909373b",
+    "nota": "Relativo à worktree em que o extrator for executado; referências originais, não assets distribuíveis."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -1542,6 +1751,23 @@
    "bytes": 13148,
    "sha256": "3977b8ad97e53d364f45a95ad1a12dd1aaa85e16416c4e8c703e0c9c698d183c",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/spellsword-chn",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "arquivoPadrao": "15CHNWLK.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-spellsword-chn.py",
+    "manifesto": "doc/evidencias/spellsword-chn-extracao.json",
+    "origem": "aab9461d070cd28479d3fd00e11686f44909373b",
+    "nota": "Relativo à worktree em que o extrator for executado; referências originais, não assets distribuíveis."
+   },
+   "extracaoHistorica": {
     "estado": "somente em prancha",
     "quadros": [],
     "somenteNaPrancha": [
@@ -1926,5 +2152,19 @@
   "metodo": "conferência de documentos, manifestos e blobs Git; sem nova leitura da instalação ou observação de gameplay",
   "propostasVisuais": "links por commit são referências documentais; Spellsword v02 e demais propostas não incorporados",
   "lacunas": "limitações e encaminhamentos condicionais, sem criação automática de tarefas"
+ },
+ "atualizacaoCHN": {
+  "origem": "aab9461d070cd28479d3fd00e11686f44909373b",
+  "baseDevelop": "916d083988eb3ef15e806640205122a6db781e4e",
+  "documento": "doc/SPELLSWORD_EXTRACAO_CHN.md",
+  "ferramenta": "tools/extract-spellsword-chn.py",
+  "leitorReutilizado": "tools/check-mage-hammerfell39-sources.py",
+  "manifesto": "doc/evidencias/spellsword-chn-extracao.json",
+  "verificacao": "doc/evidencias/revisao-extracao-chn.json",
+  "estado": "extração original completa e reproduzível; somente referências locais",
+  "arquivos": 14,
+  "quadros": 72,
+  "saidaPadrao": "tmp/spellsword-chn",
+  "limite": "Não é animação produzida/aprovada do projeto. Spellsword v02 permanece candidato separado; pixels originais ignorados pelo Git."
  }
 }

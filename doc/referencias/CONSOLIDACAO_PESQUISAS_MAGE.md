@@ -103,9 +103,11 @@ A maioria das dúvidas abertas não precisa virar tarefa.
 
 ## Lacunas que impediriam uma decisão
 
+**Atualização posterior:** a [extração CHN](../SPELLSWORD_EXTRACAO_CHN.md), origem `aab9461`, foi reproduzida e integrada como referência completa:14 arquivos e72 quadros. A antiga lacuna parcial de CHN foi superada; o registro anterior permanece no manifesto (`historicoLacunaExtracaoCHN`) e no Git. LTR e as limitações de observação permanecem.
+
 | Se a decisão for | O que falta | O que resolveria |
 | --- | --- | --- |
-| Produzir o Spellsword em couro ou animar a versão em malha | LTR tem 1 quadro decodificado de 72, e CHN tem 14 de 72 | Extração focal de LTR e CHN |
+| Produzir o Spellsword em couro (LTR) | LTR continua com1 de72 quadros. CHN já tem extração original completa72/72, sem produção/aprovação de animações do projeto | Extração focal de LTR somente se uma entrega futura autorizada precisar |
 | Afirmar que um comportamento visível é fiel ao original | Conjuração parada, escudo oculto, defesas e efeitos de magia nunca foram vistos em jogo | Uma sessão controlada no DOS, com roteiro único |
 | Reproduzir números ou efeitos originais das magias | Só Shield e Spell Shield foram seguidas até o efeito; faltam as de dano e as outras da lista | Pesquisa das magias que forem escolhidas |
 
