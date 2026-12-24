@@ -1,5 +1,6 @@
 {
  "data": "2026-12-23",
+ "consolidacao": "doc/referencias/consolidacao-pesquisas-mage.json",
  "escopo": "Somente os inimigos humanos Mage e Spellsword. Não é banco de dados de gameplay nem especificação de combate.",
  "inventario": "doc/referencias/inventario-extracoes.json",
  "niveis": {
@@ -56,8 +57,12 @@
     "doc/MAGE_HAMMERFELL39_PESQUISA.md",
     "doc/MAGE_ESTADOS_ATAQUE_CONJURACAO.md",
     "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md",
-    "https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/HUMANOS_ESCUDO_ORIGINAL.md",
-    "https://github.com/tjsp-lalecrim/Arena/blob/b64ea7cd3917e0676d5b9bffbfce4e1ad433303e/doc/MAGE_MAGIAS_ORIGINAL.md"
+    "doc/HUMANOS_ESCUDO_ORIGINAL.md",
+    "doc/MAGE_MAGIAS_ORIGINAL.md",
+    "doc/MAGE_RECUPERACAO_MAGIA_ORIGINAL.md",
+    "doc/MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md",
+    "doc/MAGE_DANO_MAGICO_ORIGINAL.md",
+    "doc/MAGE_DEFESAS_SAVE_ORIGINAL.md"
    ]
   },
   {
@@ -100,8 +105,8 @@
    ],
    "pesquisas": [
     "doc/SPELLSWORD_FAMILIA_LTR_CHN.md",
-    "https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/SPELLSWORD_ARMA_ORIGINAL.md",
-    "https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/HUMANOS_ESCUDO_ORIGINAL.md",
+    "doc/SPELLSWORD_ARMA_ORIGINAL.md",
+    "doc/HUMANOS_ESCUDO_ORIGINAL.md",
     "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md"
    ]
   }
@@ -1654,37 +1659,61 @@
   {
    "nivel": 2,
    "tema": "Magias do Mage",
-   "leitura": "Nenhuma é atribuída na criação; a escolha ocorre no lançamento",
-   "fonte": "https://github.com/tjsp-lalecrim/Arena/blob/b64ea7cd3917e0676d5b9bffbfce4e1ad433303e/doc/MAGE_MAGIAS_ORIGINAL.md"
+   "leitura": "Nenhuma é atribuída na criação; a escolha ocorre no lançamento, em uma lista de 16. Com os pontos iniciais e nível bruto 2, cabem no máximo cinco",
+   "fonte": "doc/MAGE_MAGIAS_ORIGINAL.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "Recuperação de magia",
+   "leitura": "Recuperação espontânea não encontrada nos caminhos examinados",
+   "fonte": "doc/MAGE_RECUPERACAO_MAGIA_ORIGINAL.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "Shield e Spell Shield",
+   "leitura": "As duas se aplicam ao próprio Mage. Shield absorve dano de magia, mas não foi consultado no golpe de arma do jogador",
+   "fonte": "doc/MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "Defesas após carregar",
+   "leitura": "Shield é gravado por inteiro. A chance e o contador de Spell Shield só são gravados da 1ª à 3ª vaga de inimigo",
+   "fonte": "doc/MAGE_DEFESAS_SAVE_ORIGINAL.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "Dano mágico",
+   "leitura": "Mostra o efeito da magia, sem BLOODEXP. Nenhuma interrupção da ação foi encontrada nos caminhos examinados",
+   "fonte": "doc/MAGE_DANO_MAGICO_ORIGINAL.md"
   },
   {
    "nivel": 2,
    "tema": "Camada de arma em LTR e CHN",
    "leitura": "Ids 2–10 usam SWORD, 11–12 MACE, 13–15 AXE. Short Bow usa LTRBOW ou CHNBOW, sem camada",
-   "fonte": "https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/SPELLSWORD_ARMA_ORIGINAL.md"
+   "fonte": "doc/SPELLSWORD_ARMA_ORIGINAL.md"
   },
   {
    "nivel": 2,
    "tema": "Momento da arma",
    "leitura": "A camada só é desenhada no ataque frontal, quadros 6 a 8. Espera e caminhada ficam de mãos vazias",
-   "fonte": "https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/SPELLSWORD_ARMA_ORIGINAL.md"
+   "fonte": "doc/SPELLSWORD_ARMA_ORIGINAL.md"
   },
   {
    "nivel": 2,
    "tema": "Escudo do Spellsword",
    "leitura": "SHIELD é preparada, mas um salto incondicional pula o desenho. A ausência visual não comprova ausência de equipamento",
-   "fonte": "https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/HUMANOS_ESCUDO_ORIGINAL.md"
+   "fonte": "doc/HUMANOS_ESCUDO_ORIGINAL.md"
   },
   {
    "nivel": 2,
    "tema": "Escudo do Mage",
    "leitura": "O broquel pode ser equipado, mas MAG não recebe camada",
-   "fonte": "https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/HUMANOS_ESCUDO_ORIGINAL.md"
+   "fonte": "doc/HUMANOS_ESCUDO_ORIGINAL.md"
   },
   {
    "nivel": 2,
    "tema": "Dano e derrota",
-   "leitura": "Sem quadros próprios: efeito BLOODEXP no golpe e DEADBODY após a derrota",
+   "leitura": "Sem quadros próprios: efeito BLOODEXP no golpe de arma e DEADBODY após a derrota",
    "fonte": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md"
   }
  ],
@@ -1716,12 +1745,17 @@
   "decisoes": [
    {
     "tema": "Gesto próprio de conjuração do Mage",
-    "estado": "decidido em 22/12/2026; não implementado nem autorizado para produção",
+    "estado": "decidido em 22/12/2026; animação produzida e aprovada visualmente; implementação não concluída",
     "fonte": "doc/MAGE_ESTADOS_ATAQUE_CONJURACAO.md"
    },
    {
-    "tema": "Dor, queda e corpo próprios para humanos",
-    "estado": "decidido em 22/12/2026; backlog HUM-F, sem marco",
+    "tema": "Reação ao dano e queda próprias",
+    "estado": "decididas em 22/12/2026 para todos os humanos; só as do Mage foram produzidas e aprovadas visualmente",
+    "fonte": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md"
+   },
+   {
+    "tema": "Corpo no mapa com loot",
+    "estado": "decidido em 22/12/2026; backlog HUM-F, sem marco. Não há imagem de corpo para o mapa",
     "fonte": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md"
    },
    {
@@ -1734,35 +1768,86 @@
    {
     "classe": "Mage",
     "asset": "Espera de combate v01",
-    "commit": "a8ad2fb497c1f01eb08e776db93b9128866e9cf5",
+    "commit": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
     "caminho": "art/candidates/mage-v01/Arena_Combat_mage_idle_v01.png",
     "dimensoes": "192×160",
     "sha256": "971a2f22df90e7015b553f3af7d8a8ad1f9393d450f0a5e6308c8eaf467e8a22",
-    "estado": "aprovada",
+    "estado": "aprovada visualmente",
     "alcance": "pose e identidade masculina",
-    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/MAGE_HAMMERFELL39_PESQUISA.md"
+    "entregaDeOrigem": "40e93c609c6adb236abe4e55856239f02fa27c10",
+    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md"
    },
    {
     "classe": "Mage",
     "asset": "Pose de mapa ao sul v01",
-    "commit": "a8ad2fb497c1f01eb08e776db93b9128866e9cf5",
+    "commit": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
     "caminho": "art/candidates/mage-v01/$Arena_mage_south_v01.png",
     "dimensoes": "64×80",
     "sha256": "4624338e1ecc9c3d38b5783c554165131e4ae5466590020ad7021f4bbfcc0d43",
-    "estado": "aprovada",
-    "alcance": "somente a pose parada",
-    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/MAGE_HAMMERFELL39_PESQUISA.md"
+    "estado": "aprovada visualmente",
+    "alcance": "pose parada",
+    "entregaDeOrigem": "0eb7f7e4300033609ee0944932a33d7586fa74f6",
+    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md"
    },
    {
     "classe": "Mage",
-    "asset": "Caminhada v01, quatro direções",
-    "commit": "a8ad2fb497c1f01eb08e776db93b9128866e9cf5",
+    "asset": "Caminhada v01",
+    "commit": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
     "caminho": "art/candidates/mage-v01/$Arena_mage_walk_v01.png",
     "dimensoes": "192×320",
     "sha256": "2879c5e5048cb5c031932a59a14a82516798c62d84219a15ba1260dda6750e58",
-    "estado": "candidata",
-    "alcance": "aguarda avaliação visual",
-    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/MAGE_HAMMERFELL39_PESQUISA.md"
+    "estado": "aprovada visualmente",
+    "alcance": "quatro direções no mapa",
+    "entregaDeOrigem": "a8ad2fb497c1f01eb08e776db93b9128866e9cf5",
+    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md"
+   },
+   {
+    "classe": "Mage",
+    "asset": "Ataque com cajado v01",
+    "commit": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
+    "caminho": "art/candidates/mage-v01/Arena_Combat_mage_staff_attack_v01.png",
+    "dimensoes": "768×160",
+    "sha256": "41995944fd4b5acc5445ef7c17bd93436893e30c7dae7cfb51227f5cbe8e41b7",
+    "estado": "aprovada visualmente",
+    "alcance": "quatro quadros; sem ataque com adaga",
+    "entregaDeOrigem": "75115c069f3ca87c0b896949b7440cf98a0ee2f3",
+    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md"
+   },
+   {
+    "classe": "Mage",
+    "asset": "Conjuração v01",
+    "commit": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
+    "caminho": "art/candidates/mage-v01/Arena_Combat_mage_cast_v01.png",
+    "dimensoes": "768×160",
+    "sha256": "e17967dd8d17d8f52c1e8a991c56f18a961925ce5dc246605200aad1f69baf02",
+    "estado": "aprovada visualmente",
+    "alcance": "quatro quadros; gesto criado pelo projeto",
+    "entregaDeOrigem": "a95c3673550be0c00c20300090a16ce9f9a968c9",
+    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md"
+   },
+   {
+    "classe": "Mage",
+    "asset": "Reação ao dano v01",
+    "commit": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
+    "caminho": "art/candidates/mage-v01/Arena_Combat_mage_hurt_v01.png",
+    "dimensoes": "768×160",
+    "sha256": "dbb3af3c8acd1be7a101cd18e339a3b2b0d8f03d2f590efd69d347b7f935cdaf",
+    "estado": "aprovada visualmente",
+    "alcance": "quatro quadros; criação do projeto",
+    "entregaDeOrigem": "ff04d69ebddfd2d8143fb4383388cfb84c8c8ce2",
+    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md"
+   },
+   {
+    "classe": "Mage",
+    "asset": "Queda v01",
+    "commit": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
+    "caminho": "art/candidates/mage-v01/Arena_Combat_mage_fall_v01.png",
+    "dimensoes": "1152×160",
+    "sha256": "017c0c3165d7faf7fd60a6543479988a1ba9aa52e8f0f74f572e6852f427de5e",
+    "estado": "aprovada visualmente",
+    "alcance": "seis quadros em combate; não é corpo para o mapa",
+    "entregaDeOrigem": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
+    "registro": "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md"
    },
    {
     "classe": "Spellsword",
@@ -1796,10 +1881,23 @@
     "alcance": "histórico; não usar como referência",
     "registro": "https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/SPELLSWORD_HAMMERFELL39_AMOSTRA.md"
    }
-  ]
+  ],
+  "aprovacaoMage": {
+   "fonte": "Decisão explícita do responsável no pedido desta consolidação, 23/12/2026",
+   "alcance": "conjunto visual masculino, incluindo a queda",
+   "naoCobre": "aprovação funcional, variante feminina, ataque com adaga e corpo para o mapa",
+   "nota": "O documento em aa07867 ainda descreve a queda como candidata, por ser anterior à decisão"
+  },
+  "integracaoFuncional": {
+   "estado": "iniciada, não concluída",
+   "branch": "feature/integracao-hammerfell39-mage",
+   "commit": "1519640",
+   "publicada": false,
+   "observacao": "Branch local do Codex consultada em 23/12/2026. O único commit próprio reúne os assets; não havia cadastro nem mudança de runtime"
+  }
  },
  "duvidas": [
-  "Observar no DOS a camada de arma, a falta do escudo e a conjuração",
+  "Observar no DOS a camada de arma, a falta do escudo, a conjuração, as defesas e o dano mágico",
   "Uso de MAGSPL por um caminho não localizado",
   "Gênero, raça, arma, escudo e família de cada indivíduo do piloto",
   "Aparência completa de LTR, sobretudo a feminina, ainda não decodificada",

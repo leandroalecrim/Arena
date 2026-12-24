@@ -174,6 +174,76 @@
    "limitacoes": "Não contém original. Worktree do Codex: somente leitura"
   },
   {
+   "id": "referencias-geracao-mage-ataque",
+   "grupo": "humanos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena-worktrees/mage-ataque-cajado-v01/tmp",
+   "disponivel": true,
+   "arquivos": 4,
+   "bytes": 359594,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "01MAGSTF.CFA já decodificado e sprites do projeto",
+   "conteudo": "MAGSTF-consulta.png, com os três quadros masculinos do ataque com cajado; entradas de acabamento e contato",
+   "reproducao": "sem script localizado",
+   "comando": "Entradas e hashes no manifesto de geração",
+   "manifestos": [
+    "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/staff-attack-generation.json",
+    "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/staff-attack-original-check.json"
+   ],
+   "limitacoes": "Só MAGSTF-consulta.png contém pixels do original. Worktree do Codex: somente leitura"
+  },
+  {
+   "id": "referencias-geracao-mage-conjuracao",
+   "grupo": "humanos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena-worktrees/mage-conjuracao-v01/tmp",
+   "disponivel": true,
+   "arquivos": 4,
+   "bytes": 274297,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "01MAGSPL.CFA já decodificado e sprites do projeto",
+   "conteudo": "MAGSPL-consulta.png, com os três quadros masculinos; entradas de apoio e pega",
+   "reproducao": "sem script localizado",
+   "comando": "Entradas e hashes no manifesto de geração",
+   "manifestos": [
+    "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/cast-generation.json",
+    "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/cast-original-check.json"
+   ],
+   "limitacoes": "Só MAGSPL-consulta.png contém pixels do original. Usá-la como referência não comprova que o original usava MAGSPL. Worktree do Codex: somente leitura"
+  },
+  {
+   "id": "referencias-geracao-mage-dano",
+   "grupo": "humanos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena-worktrees/mage-dano-v01/tmp",
+   "disponivel": true,
+   "arquivos": 4,
+   "bytes": 357925,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "Sprites aprovados do projeto",
+   "conteudo": "Entradas de continuidade da reação ao dano",
+   "reproducao": "sem script localizado",
+   "comando": "Entradas e hashes no manifesto de geração",
+   "manifestos": [
+    "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/hurt-generation.json"
+   ],
+   "limitacoes": "Não contém original. Worktree do Codex: somente leitura"
+  },
+  {
+   "id": "referencias-geracao-mage-queda",
+   "grupo": "humanos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena-worktrees/mage-queda-v01/tmp",
+   "disponivel": true,
+   "arquivos": 5,
+   "bytes": 2554714,
+   "persistencia": "temporária: pasta tmp/ ignorada pelo Git, só nesta máquina",
+   "origem": "Sprites aprovados do projeto",
+   "conteudo": "Entradas de continuidade e guia técnica do cajado",
+   "reproducao": "sem script localizado",
+   "comando": "Entradas e hashes no manifesto de geração",
+   "manifestos": [
+    "https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/fall-generation.json"
+   ],
+   "limitacoes": "Não contém original. Worktree do Codex: somente leitura"
+  },
+  {
    "id": "leitores-e-indice-bsa",
    "grupo": "leitores",
    "localizacao": "D:/RPG Maker MV/Projects/Arena/tmp/original-review",
@@ -884,6 +954,7 @@
   {
    "tema": "Mage: identidade, família e fontes",
    "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": false,
    "ref": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
    "documento": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
    "manifesto": "doc/arte/mage-v01/sources.json"
@@ -891,6 +962,7 @@
   {
    "tema": "Mage: ataque e conjuração",
    "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": false,
    "ref": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
    "documento": "doc/MAGE_ESTADOS_ATAQUE_CONJURACAO.md",
    "manifesto": "doc/evidencias/mage-estados-ataque.json"
@@ -898,6 +970,7 @@
   {
    "tema": "Humanos: dano e derrota",
    "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": false,
    "ref": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
    "documento": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md",
    "manifesto": "doc/evidencias/humanos-dano-derrota.json"
@@ -905,6 +978,7 @@
   {
    "tema": "Spellsword: couro ou malha",
    "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": false,
    "ref": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
    "documento": "doc/SPELLSWORD_FAMILIA_LTR_CHN.md",
    "manifesto": "doc/evidencias/spellsword-familia-ltr-chn.json"
@@ -912,6 +986,7 @@
   {
    "tema": "Spellsword: arma",
    "integradaAoDevelop": false,
+   "reunidaNaConsolidacao": true,
    "ref": "97e21e4d3d84bc0b1ec5b9056796339ab4080f38",
    "documento": "doc/SPELLSWORD_ARMA_ORIGINAL.md",
    "manifesto": "doc/evidencias/spellsword-arma-camadas.json"
@@ -919,6 +994,7 @@
   {
    "tema": "Mage e Spellsword: escudo",
    "integradaAoDevelop": false,
+   "reunidaNaConsolidacao": true,
    "ref": "97e21e4d3d84bc0b1ec5b9056796339ab4080f38",
    "documento": "doc/HUMANOS_ESCUDO_ORIGINAL.md",
    "manifesto": "doc/evidencias/humanos-escudo-camadas.json"
@@ -926,6 +1002,7 @@
   {
    "tema": "Mage: magias",
    "integradaAoDevelop": false,
+   "reunidaNaConsolidacao": true,
    "ref": "b64ea7cd3917e0676d5b9bffbfce4e1ad433303e",
    "documento": "doc/MAGE_MAGIAS_ORIGINAL.md",
    "manifesto": "doc/evidencias/mage-magias-original.json"
@@ -933,6 +1010,7 @@
   {
    "tema": "Spellsword: amostra v01 e conferência inicial",
    "integradaAoDevelop": false,
+   "reunidaNaConsolidacao": false,
    "ref": "17f5a1bac5c9a7349ed0747064cae477f42458e9",
    "documento": "doc/SPELLSWORD_HAMMERFELL39_AMOSTRA.md",
    "manifesto": "doc/arte/spellsword-v02/familia-por-armadura.json"
@@ -940,20 +1018,55 @@
   {
    "tema": "Spellsword: produção da v02",
    "integradaAoDevelop": false,
+   "reunidaNaConsolidacao": false,
    "ref": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
    "documento": "doc/SPELLSWORD_HAMMERFELL39_AMOSTRA.md",
    "manifesto": "doc/arte/spellsword-v02/exports.json"
   },
   {
-   "tema": "Mage: poses e caminhada",
+   "tema": "Mage: recuperação de pontos de magia",
    "integradaAoDevelop": false,
-   "ref": "a8ad2fb497c1f01eb08e776db93b9128866e9cf5",
+   "reunidaNaConsolidacao": true,
+   "ref": "9467eb2b8dead663aace8034a1adf1d06806854a",
+   "documento": "doc/MAGE_RECUPERACAO_MAGIA_ORIGINAL.md",
+   "manifesto": "doc/evidencias/mage-recuperacao-magia.json"
+  },
+  {
+   "tema": "Mage: Shield e Spell Shield",
+   "integradaAoDevelop": false,
+   "reunidaNaConsolidacao": true,
+   "ref": "adb86c57059b859430ada9e41676ea68f1238e41",
+   "documento": "doc/MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md",
+   "manifesto": "doc/evidencias/mage-magias-defensivas.json"
+  },
+  {
+   "tema": "Mage: dano mágico e interrupção",
+   "integradaAoDevelop": false,
+   "reunidaNaConsolidacao": true,
+   "ref": "e057d533b09704f8c15e0540d97a776b55362616",
+   "documento": "doc/MAGE_DANO_MAGICO_ORIGINAL.md",
+   "manifesto": "doc/evidencias/mage-dano-magico.json"
+  },
+  {
+   "tema": "Mage: defesas ao salvar e carregar",
+   "integradaAoDevelop": false,
+   "reunidaNaConsolidacao": true,
+   "ref": "32496562cfa0b7a2d44962f19f0b2f57d05e9fa1",
+   "documento": "doc/MAGE_DEFESAS_SAVE_ORIGINAL.md",
+   "manifesto": "doc/evidencias/mage-defesas-save.json"
+  },
+  {
+   "tema": "Mage: produção das poses e animações",
+   "integradaAoDevelop": false,
+   "reunidaNaConsolidacao": false,
+   "ref": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
    "documento": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
-   "manifesto": "doc/arte/mage-v01/walk-exports.json"
+   "manifesto": "doc/arte/mage-v01/fall-exports.json"
   },
   {
    "tema": "Encontros do piloto",
    "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": false,
    "ref": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
    "documento": "doc/HAMMERFELL_DUNGEON39_PILOTO.md",
    "manifesto": "doc/mapas/HAMMERFELL_DUNGEON39_SOURCE.json"
@@ -961,6 +1074,7 @@
   {
    "tema": "Tabelas de criaturas e descompactação",
    "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": false,
    "ref": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
    "documento": "doc/evidencias/ref05-dados-originais/README.md",
    "manifesto": "doc/evidencias/ref05-dados-originais/tabelas.json"

@@ -1,8 +1,8 @@
 # Catálogo de referência: Mage e Spellsword
 
-23/12/2026. Primeiro catálogo de inimigos humanos do Arena, somente com estas duas classes. Serve para localizar referências. Não define combate, atributos nem regras de jogo.
+23/12/2026, atualizado no mesmo dia com as pesquisas recentes do Mage. Primeiro catálogo de inimigos humanos do Arena, somente com estas duas classes. Serve para localizar referências. Não define combate, atributos nem regras de jogo.
 
-Os dados por arquivo (dimensões, quadros, cores, posição e hash) estão em [catalogo-humanos.json](catalogo-humanos.json). A localização das extrações está no [inventário](INVENTARIO_EXTRACOES_ORIGINAIS.md).
+Os dados por arquivo (dimensões, quadros, cores, posição e hash) estão em [catalogo-humanos.json](catalogo-humanos.json). A localização das extrações está no [inventário](INVENTARIO_EXTRACOES_ORIGINAIS.md). As conclusões e dúvidas do Mage estão na [consolidação](CONSOLIDACAO_PESQUISAS_MAGE.md).
 
 ## Visão rápida
 
@@ -14,7 +14,7 @@ Os dados por arquivo (dimensões, quadros, cores, posição e hash) estão em [c
 | Armas permitidas | Cajado ou adaga | De Shortsword a Short Bow |
 | Escudo | Broquel, só com adaga | Broquel, redondo ou kite, só com arma de uma mão |
 | Extração disponível | Completa | `CHN` parcial; `LTR` com um quadro |
-| Arte do projeto | Duas poses aprovadas; caminhada candidata | v02 candidata; v01 reprovada |
+| Arte do projeto | Conjunto masculino aprovado visualmente | v02 candidata; v01 reprovada |
 
 **Três cuidados:**
 
@@ -99,12 +99,16 @@ São conclusões sobre o código do `ACD.EXE`, sem execução do jogo.
 | Arquivo de ataque do Mage | `MAGSWD` com adaga, `MAGSTF` com cajado, `MAGATT` somente sem arma | [Estados do Mage](../MAGE_ESTADOS_ATAQUE_CONJURACAO.md) |
 | MAGSPL | O arquivo e o nome no executável existem, mas nenhum uso foi encontrado. A existência não comprova o uso | [Estados do Mage](../MAGE_ESTADOS_ATAQUE_CONJURACAO.md) |
 | Conjuração | O corpo ficaria no quadro 0 da caminhada, com o efeito mágico separado | [Estados do Mage](../MAGE_ESTADOS_ATAQUE_CONJURACAO.md) |
-| Magias do Mage | Nenhuma é atribuída na criação; a escolha ocorre no lançamento | [Magias](https://github.com/tjsp-lalecrim/Arena/blob/b64ea7cd3917e0676d5b9bffbfce4e1ad433303e/doc/MAGE_MAGIAS_ORIGINAL.md) |
-| Camada de arma em LTR e CHN | Ids 2–10 usam `SWORD`, 11–12 `MACE`, 13–15 `AXE`. Short Bow usa `LTRBOW` ou `CHNBOW`, sem camada | [Arma](https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/SPELLSWORD_ARMA_ORIGINAL.md) |
-| Momento da arma | A camada só é desenhada no ataque frontal, quadros 6 a 8. Espera e caminhada ficam de mãos vazias | [Arma](https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/SPELLSWORD_ARMA_ORIGINAL.md) |
-| Escudo do Spellsword | `SHIELD` é preparada, mas um salto incondicional pula o desenho. A ausência visual não comprova ausência de equipamento | [Escudo](https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/HUMANOS_ESCUDO_ORIGINAL.md) |
-| Escudo do Mage | O broquel pode ser equipado, mas MAG não recebe camada | [Escudo](https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/HUMANOS_ESCUDO_ORIGINAL.md) |
-| Dano e derrota | Sem quadros próprios: efeito `BLOODEXP` no golpe e `DEADBODY` após a derrota | [Dano e derrota](../HUMANOS_DANO_DERROTA_ORIGINAL.md) |
+| Magias do Mage | Nenhuma é atribuída na criação; a escolha ocorre no lançamento, em uma lista de 16. Com os pontos iniciais e nível bruto 2, cabem no máximo cinco | [Magias](../MAGE_MAGIAS_ORIGINAL.md) |
+| Recuperação de magia | Recuperação espontânea não encontrada nos caminhos examinados | [Recuperação](../MAGE_RECUPERACAO_MAGIA_ORIGINAL.md) |
+| Shield e Spell Shield | As duas se aplicam ao próprio Mage. Shield absorve dano de magia, mas não foi consultado no golpe de arma do jogador | [Defesas](../MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md) |
+| Defesas após carregar | Shield é gravado por inteiro. A chance e o contador de Spell Shield só são gravados da 1ª à 3ª vaga de inimigo | [Defesas no save](../MAGE_DEFESAS_SAVE_ORIGINAL.md) |
+| Dano mágico | Mostra o efeito da magia, sem `BLOODEXP`. Nenhuma interrupção da ação foi encontrada nos caminhos examinados | [Dano mágico](../MAGE_DANO_MAGICO_ORIGINAL.md) |
+| Camada de arma em LTR e CHN | Ids 2–10 usam `SWORD`, 11–12 `MACE`, 13–15 `AXE`. Short Bow usa `LTRBOW` ou `CHNBOW`, sem camada | [Arma](../SPELLSWORD_ARMA_ORIGINAL.md) |
+| Momento da arma | A camada só é desenhada no ataque frontal, quadros 6 a 8. Espera e caminhada ficam de mãos vazias | [Arma](../SPELLSWORD_ARMA_ORIGINAL.md) |
+| Escudo do Spellsword | `SHIELD` é preparada, mas um salto incondicional pula o desenho. A ausência visual não comprova ausência de equipamento | [Escudo](../HUMANOS_ESCUDO_ORIGINAL.md) |
+| Escudo do Mage | O broquel pode ser equipado, mas MAG não recebe camada | [Escudo](../HUMANOS_ESCUDO_ORIGINAL.md) |
+| Dano e derrota | Sem quadros próprios: efeito `BLOODEXP` no golpe de arma e `DEADBODY` após a derrota | [Dano e derrota](../HUMANOS_DANO_DERROTA_ORIGINAL.md) |
 
 ## 3. Comportamento de outra implementação
 
@@ -124,25 +128,31 @@ Não use essas escolhas como prova do original. As comparações estão nas pesq
 
 ## 5. Adaptações e arte do projeto
 
-Nada nesta seção é fonte original. Nenhum destes arquivos está no develop nem em uso no jogo.
+Nada nesta seção é fonte original. Nenhum destes arquivos está no develop.
 
 | Classe | Asset | Estado | Alcance |
 | --- | --- | --- | --- |
-| Mage | [Espera de combate v01](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/art/candidates/mage-v01/Arena_Combat_mage_idle_v01.png) | **Aprovada** | Pose e identidade masculina |
-| Mage | [Pose de mapa ao sul v01](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/art/candidates/mage-v01/$Arena_mage_south_v01.png) | **Aprovada** | Somente a pose parada |
-| Mage | [Caminhada v01, quatro direções](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/art/candidates/mage-v01/$Arena_mage_walk_v01.png) | **Candidata** | Aguarda avaliação visual |
+| Mage | [Espera de combate v01](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/art/candidates/mage-v01/Arena_Combat_mage_idle_v01.png) | **Aprovada visualmente** | Pose e identidade masculina |
+| Mage | [Pose de mapa ao sul v01](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/art/candidates/mage-v01/$Arena_mage_south_v01.png) | **Aprovada visualmente** | Pose parada |
+| Mage | [Caminhada v01](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/art/candidates/mage-v01/$Arena_mage_walk_v01.png) | **Aprovada visualmente** | Quatro direções no mapa |
+| Mage | [Ataque com cajado v01](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/art/candidates/mage-v01/Arena_Combat_mage_staff_attack_v01.png) | **Aprovada visualmente** | Quatro quadros; sem ataque com adaga |
+| Mage | [Conjuração v01](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/art/candidates/mage-v01/Arena_Combat_mage_cast_v01.png) | **Aprovada visualmente** | Quatro quadros; gesto criado pelo projeto |
+| Mage | [Reação ao dano v01](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/art/candidates/mage-v01/Arena_Combat_mage_hurt_v01.png) | **Aprovada visualmente** | Quatro quadros; criação do projeto |
+| Mage | [Queda v01](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/art/candidates/mage-v01/Arena_Combat_mage_fall_v01.png) | **Aprovada visualmente** | Seis quadros em combate; não é corpo para o mapa |
 | Spellsword | [Espera de combate v02](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/art/candidates/spellsword-v02/Arena_Combat_spellsword_idle_v02.png) | **Candidata** | Versão CHN; aguarda avaliação visual |
 | Spellsword | [Pose de mapa ao sul v02](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/art/candidates/spellsword-v02/$Arena_spellsword_south_v02.png) | **Candidata** | Versão CHN; aguarda avaliação visual |
 | Spellsword | [Amostra v01, combate e mapa](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/art/candidates/spellsword-v01/Arena_Combat_spellsword_idle_v01.png) | **Reprovada em 21/12/2026** | Histórico; não usar como referência |
 
-- **A aprovação das poses do Mage não cobre animação.** Caminhada, ataque, conjuração, dor e queda precisam de avaliação própria.
-- **O registro atual da aprovação** está no [documento da caminhada](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/MAGE_HAMMERFELL39_PESQUISA.md). Manifestos anteriores ainda dizem "candidata" porque preservam o histórico.
+- **O conjunto masculino do Mage está aprovado visualmente, incluindo a queda.** A decisão é do responsável, em 23/12/2026. O [documento da queda](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md) ainda diz "candidata" porque é anterior a ela.
+- **Aprovação visual não é aprovação funcional.** Ela também não cobre variante feminina, ataque com adaga ou corpo para o mapa.
+- **Integração em andamento.** Em 23/12/2026, a branch local `feature/integracao-hammerfell39-mage` do Codex, em `1519640`, reunia os assets, sem cadastro nem mudança de runtime.
 - **Arma na mão em repouso é adaptação**, tanto no cajado do Mage quanto na espada do Spellsword v02.
 
-Decisões e pendências do responsável, sem implementação:
+Decisões e pendências do responsável:
 
-- **Gesto próprio de conjuração do Mage:** decidido em 22/12/2026; não implementado nem autorizado para produção. [Registro](../MAGE_ESTADOS_ATAQUE_CONJURACAO.md).
-- **Dor, queda e corpo próprios para humanos:** decidido em 22/12/2026; backlog HUM-F, sem marco. [Registro](../HUMANOS_DANO_DERROTA_ORIGINAL.md).
+- **Gesto próprio de conjuração do Mage:** decidido em 22/12/2026; animação produzida e aprovada visualmente; implementação não concluída. [Registro](../MAGE_ESTADOS_ATAQUE_CONJURACAO.md).
+- **Reação ao dano e queda próprias:** decididas em 22/12/2026 para todos os humanos; só as do Mage foram produzidas e aprovadas visualmente. [Registro](../HUMANOS_DANO_DERROTA_ORIGINAL.md).
+- **Corpo no mapa com loot:** decidido em 22/12/2026; backlog HUM-F, sem marco. Não há imagem de corpo para o mapa. [Registro](../HUMANOS_DANO_DERROTA_ORIGINAL.md).
 - **Variante feminina do Mage:** não autorizada nem planejada; depende de decisão. [Registro](../MAGE_HAMMERFELL39_PESQUISA.md).
 
 ## Uso pelo Codex
@@ -151,7 +161,7 @@ Os caminhos abaixo são locais e temporários. Confira se existem antes de usar.
 
 | Preciso de | Mage | Spellsword em malha | Spellsword em couro |
 | --- | --- | --- | --- |
-| **Identidade** | `consulta-identidade.png` e a [ficha](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/arte/mage-v01/FICHA_BASE.md) | `consulta-CHN.png` e a [ficha](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/arte/spellsword-v02/FICHA_BASE.md) | Só `01LTRWLK` quadro 0, em `consulta-CHN.png` |
+| **Identidade** | `consulta-identidade.png` e a [ficha](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/FICHA_BASE.md) | `consulta-CHN.png` e a [ficha](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/arte/spellsword-v02/FICHA_BASE.md) | Só `01LTRWLK` quadro 0, em `consulta-CHN.png` |
 | **Materiais** | `consulta-masculina.png` e [vestuário por variante](../MAGE_HAMMERFELL39_PESQUISA.md#vestuário-por-variante) | `01CHNWLK` a `05CHNWLK`, quadro 0 | Insuficiente; pedir extração focal |
 | **Caminhada** | `01MAGWLK` a `05MAGWLK`, completas | Insuficiente; só há o quadro 0 de cada vista e o 2 da frente | Insuficiente |
 | **Ataque** | `01MAGSWD` ou `01MAGSTF`, conforme a arma | `01CHNATT` com `01SWORD` | Insuficiente |
@@ -164,11 +174,11 @@ Regras de consulta:
 1. O original orienta identidade, roupa, materiais e movimento. Os pixels não devem ser copiados.
 2. Para acabamento e câmera, siga a [direção de arte](../DIRECAO_DE_ARTE.md). O combate do Orc está aprovado. O Warrior serve só para câmera e formato, pois sua avaliação está adiada.
 3. Não use a v01 do Spellsword como referência.
-4. Um gesto de conjuração do Mage é criação do projeto. `MAGSPL` pode inspirar, mas não comprova o original.
+4. O gesto de conjuração do Mage é criação do projeto. `MAGSPL` serviu só de referência do movimento e não comprova o original.
 
 ## Dúvidas abertas
 
-- Observar no DOS a camada de arma, a falta do escudo e a conjuração.
+- Observar no DOS a camada de arma, a falta do escudo, a conjuração, as defesas e o dano mágico.
 - Uso de MAGSPL por um caminho não localizado.
 - Gênero, raça, arma, escudo e família de cada indivíduo do piloto.
 - Aparência completa de LTR, sobretudo a feminina, ainda não decodificada.

@@ -1,12 +1,12 @@
 # Inventário das extrações existentes do Arena
 
-23/12/2026. Lista o que já foi extraído do jogo original, onde está e como refazer. Nada foi extraído de novo.
+23/12/2026, atualizado no mesmo dia com as pesquisas do Mage. Lista o que já foi extraído do jogo original, onde está e como refazer. Nada foi extraído de novo.
 
 O manifesto completo, com caminho absoluto, origem, comando e limitações de cada conjunto, está em [inventario-extracoes.json](inventario-extracoes.json). O uso para inimigos humanos está no [catálogo de Mage e Spellsword](CATALOGO_HUMANOS_MAGE_SPELLSWORD.md).
 
 ## Resumo
 
-- **48 conjuntos localizados**, todos disponíveis nesta data e nesta máquina.
+- **52 conjuntos localizados**, todos disponíveis nesta data e nesta máquina.
 - **Os pixels originais são temporários.** Ficam em pastas `tmp/` ignoradas pelo Git e não chegam a um clone. O que o Git guarda são hashes, manifestos, pesquisas e parte das ferramentas.
 - **MAG está completa:** 84 quadros. **CHN está parcial:** 14 de 72 quadros, 8 deles em arquivo próprio e 6 só dentro de uma prancha. **LTR quase não existe:** um único quadro, dentro de uma prancha.
 - **Não há captura nem vídeo do Mage ou do Spellsword** em execução no original.
@@ -47,8 +47,12 @@ As ferramentas versionadas de verificação **regravam arquivos em `doc/`**. Rod
 | `spellsword-v02: tmp` | 4 | Quatro montagens usadas como entrada da geração da v02: original-identity, battle-style, map-camera e battle-export-review | sem script localizado | [spellsword-v02/generation.json](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/arte/spellsword-v02/generation.json) |
 | `mage-amostra-v01: tmp` | 3 | acabamento-ativo.png e map-camera.png, entradas de estilo e câmera | sem script localizado | [mage-v01/generation.json](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/arte/mage-v01/generation.json)<br>[mage-v01/map-generation.json](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/arte/mage-v01/map-generation.json) |
 | `mage-caminhada-v01: tmp` | 1 | camera-layout.png; cópia versionada em walk-camera-reference.png | sem script localizado | [mage-v01/walk-generation.json](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/arte/mage-v01/walk-generation.json) |
+| `mage-ataque-cajado-v01: tmp` | 4 | MAGSTF-consulta.png, com os três quadros masculinos do ataque com cajado; entradas de acabamento e contato | sem script localizado | [mage-v01/staff-attack-generation.json](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/staff-attack-generation.json)<br>[mage-v01/staff-attack-original-check.json](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/staff-attack-original-check.json) |
+| `mage-conjuracao-v01: tmp` | 4 | MAGSPL-consulta.png, com os três quadros masculinos; entradas de apoio e pega | sem script localizado | [mage-v01/cast-generation.json](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/cast-generation.json)<br>[mage-v01/cast-original-check.json](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/cast-original-check.json) |
+| `mage-dano-v01: tmp` | 4 | Entradas de continuidade da reação ao dano | sem script localizado | [mage-v01/hurt-generation.json](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/hurt-generation.json) |
+| `mage-queda-v01: tmp` | 5 | Entradas de continuidade e guia técnica do cajado | sem script localizado | [mage-v01/fall-generation.json](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/fall-generation.json) |
 
-As três pastas de referência de geração pertencem às worktrees visuais do Codex e são somente leitura.
+As sete pastas de referência de geração pertencem às worktrees visuais do Codex e são somente leitura.
 
 ## Leitores e índices comuns
 
@@ -121,22 +125,26 @@ Nenhuma das duas cópias produziu captura do jogo em execução.
 
 ## Pesquisas relacionadas a Mage e Spellsword
 
-| Tema | Documento | Manifesto | No develop |
+| Tema | Documento | Manifesto | Origem |
 | --- | --- | --- | --- |
-| Mage: identidade, família e fontes | [MAGE_HAMMERFELL39_PESQUISA.md](../MAGE_HAMMERFELL39_PESQUISA.md) | [sources.json](../arte/mage-v01/sources.json) | Sim |
-| Mage: ataque e conjuração | [MAGE_ESTADOS_ATAQUE_CONJURACAO.md](../MAGE_ESTADOS_ATAQUE_CONJURACAO.md) | [mage-estados-ataque.json](../evidencias/mage-estados-ataque.json) | Sim |
-| Humanos: dano e derrota | [HUMANOS_DANO_DERROTA_ORIGINAL.md](../HUMANOS_DANO_DERROTA_ORIGINAL.md) | [humanos-dano-derrota.json](../evidencias/humanos-dano-derrota.json) | Sim |
-| Spellsword: couro ou malha | [SPELLSWORD_FAMILIA_LTR_CHN.md](../SPELLSWORD_FAMILIA_LTR_CHN.md) | [spellsword-familia-ltr-chn.json](../evidencias/spellsword-familia-ltr-chn.json) | Sim |
-| Spellsword: arma | [SPELLSWORD_ARMA_ORIGINAL.md](https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/SPELLSWORD_ARMA_ORIGINAL.md) | [spellsword-arma-camadas.json](https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/evidencias/spellsword-arma-camadas.json) | Não, `97e21e4` |
-| Mage e Spellsword: escudo | [HUMANOS_ESCUDO_ORIGINAL.md](https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/HUMANOS_ESCUDO_ORIGINAL.md) | [humanos-escudo-camadas.json](https://github.com/tjsp-lalecrim/Arena/blob/97e21e4d3d84bc0b1ec5b9056796339ab4080f38/doc/evidencias/humanos-escudo-camadas.json) | Não, `97e21e4` |
-| Mage: magias | [MAGE_MAGIAS_ORIGINAL.md](https://github.com/tjsp-lalecrim/Arena/blob/b64ea7cd3917e0676d5b9bffbfce4e1ad433303e/doc/MAGE_MAGIAS_ORIGINAL.md) | [mage-magias-original.json](https://github.com/tjsp-lalecrim/Arena/blob/b64ea7cd3917e0676d5b9bffbfce4e1ad433303e/doc/evidencias/mage-magias-original.json) | Não, `b64ea7c` |
-| Spellsword: amostra v01 e conferência inicial | [SPELLSWORD_HAMMERFELL39_AMOSTRA.md](https://github.com/tjsp-lalecrim/Arena/blob/17f5a1bac5c9a7349ed0747064cae477f42458e9/doc/SPELLSWORD_HAMMERFELL39_AMOSTRA.md) | [familia-por-armadura.json](https://github.com/tjsp-lalecrim/Arena/blob/17f5a1bac5c9a7349ed0747064cae477f42458e9/doc/arte/spellsword-v02/familia-por-armadura.json) | Não, `17f5a1b` |
-| Spellsword: produção da v02 | [SPELLSWORD_HAMMERFELL39_AMOSTRA.md](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/SPELLSWORD_HAMMERFELL39_AMOSTRA.md) | [exports.json](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/arte/spellsword-v02/exports.json) | Não, `c653c9d` |
-| Mage: poses e caminhada | [MAGE_HAMMERFELL39_PESQUISA.md](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/MAGE_HAMMERFELL39_PESQUISA.md) | [walk-exports.json](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/arte/mage-v01/walk-exports.json) | Não, `a8ad2fb` |
-| Encontros do piloto | [HAMMERFELL_DUNGEON39_PILOTO.md](../HAMMERFELL_DUNGEON39_PILOTO.md) | [HAMMERFELL_DUNGEON39_SOURCE.json](../mapas/HAMMERFELL_DUNGEON39_SOURCE.json) | Sim |
-| Tabelas de criaturas e descompactação | [README.md](../evidencias/ref05-dados-originais/README.md) | [tabelas.json](../evidencias/ref05-dados-originais/tabelas.json) | Sim |
+| Mage: identidade, família e fontes | [MAGE_HAMMERFELL39_PESQUISA.md](../MAGE_HAMMERFELL39_PESQUISA.md) | [sources.json](../arte/mage-v01/sources.json) | develop |
+| Mage: ataque e conjuração | [MAGE_ESTADOS_ATAQUE_CONJURACAO.md](../MAGE_ESTADOS_ATAQUE_CONJURACAO.md) | [mage-estados-ataque.json](../evidencias/mage-estados-ataque.json) | develop |
+| Humanos: dano e derrota | [HUMANOS_DANO_DERROTA_ORIGINAL.md](../HUMANOS_DANO_DERROTA_ORIGINAL.md) | [humanos-dano-derrota.json](../evidencias/humanos-dano-derrota.json) | develop |
+| Spellsword: couro ou malha | [SPELLSWORD_FAMILIA_LTR_CHN.md](../SPELLSWORD_FAMILIA_LTR_CHN.md) | [spellsword-familia-ltr-chn.json](../evidencias/spellsword-familia-ltr-chn.json) | develop |
+| Spellsword: arma | [SPELLSWORD_ARMA_ORIGINAL.md](../SPELLSWORD_ARMA_ORIGINAL.md) | [spellsword-arma-camadas.json](../evidencias/spellsword-arma-camadas.json) | Reunida nesta branch, `97e21e4` |
+| Mage e Spellsword: escudo | [HUMANOS_ESCUDO_ORIGINAL.md](../HUMANOS_ESCUDO_ORIGINAL.md) | [humanos-escudo-camadas.json](../evidencias/humanos-escudo-camadas.json) | Reunida nesta branch, `97e21e4` |
+| Mage: magias | [MAGE_MAGIAS_ORIGINAL.md](../MAGE_MAGIAS_ORIGINAL.md) | [mage-magias-original.json](../evidencias/mage-magias-original.json) | Reunida nesta branch, `b64ea7c` |
+| Spellsword: amostra v01 e conferência inicial | [SPELLSWORD_HAMMERFELL39_AMOSTRA.md](https://github.com/tjsp-lalecrim/Arena/blob/17f5a1bac5c9a7349ed0747064cae477f42458e9/doc/SPELLSWORD_HAMMERFELL39_AMOSTRA.md) | [familia-por-armadura.json](https://github.com/tjsp-lalecrim/Arena/blob/17f5a1bac5c9a7349ed0747064cae477f42458e9/doc/arte/spellsword-v02/familia-por-armadura.json) | Outra branch, `17f5a1b` |
+| Spellsword: produção da v02 | [SPELLSWORD_HAMMERFELL39_AMOSTRA.md](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/SPELLSWORD_HAMMERFELL39_AMOSTRA.md) | [exports.json](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/arte/spellsword-v02/exports.json) | Outra branch, `c653c9d` |
+| Mage: recuperação de pontos de magia | [MAGE_RECUPERACAO_MAGIA_ORIGINAL.md](../MAGE_RECUPERACAO_MAGIA_ORIGINAL.md) | [mage-recuperacao-magia.json](../evidencias/mage-recuperacao-magia.json) | Reunida nesta branch, `9467eb2` |
+| Mage: Shield e Spell Shield | [MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md](../MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md) | [mage-magias-defensivas.json](../evidencias/mage-magias-defensivas.json) | Reunida nesta branch, `adb86c5` |
+| Mage: dano mágico e interrupção | [MAGE_DANO_MAGICO_ORIGINAL.md](../MAGE_DANO_MAGICO_ORIGINAL.md) | [mage-dano-magico.json](../evidencias/mage-dano-magico.json) | Reunida nesta branch, `e057d53` |
+| Mage: defesas ao salvar e carregar | [MAGE_DEFESAS_SAVE_ORIGINAL.md](../MAGE_DEFESAS_SAVE_ORIGINAL.md) | [mage-defesas-save.json](../evidencias/mage-defesas-save.json) | Reunida nesta branch, `3249656` |
+| Mage: produção das poses e animações | [MAGE_HAMMERFELL39_PESQUISA.md](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/MAGE_HAMMERFELL39_PESQUISA.md) | [fall-exports.json](https://github.com/tjsp-lalecrim/Arena/blob/aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6/doc/arte/mage-v01/fall-exports.json) | Outra branch, `aa07867` |
+| Encontros do piloto | [HAMMERFELL_DUNGEON39_PILOTO.md](../HAMMERFELL_DUNGEON39_PILOTO.md) | [HAMMERFELL_DUNGEON39_SOURCE.json](../mapas/HAMMERFELL_DUNGEON39_SOURCE.json) | develop |
+| Tabelas de criaturas e descompactação | [README.md](../evidencias/ref05-dados-originais/README.md) | [tabelas.json](../evidencias/ref05-dados-originais/tabelas.json) | develop |
 
-Os links para fora do develop apontam para um commit fixo e continuam valendo se a branch avançar.
+As pesquisas reunidas mantêm os commits originais no histórico e ainda não estão no develop. As de outras branches apontam para um commit fixo. A leitura conjunta está na [consolidação do Mage](CONSOLIDACAO_PESQUISAS_MAGE.md).
 
 ## Ferramentas para consulta de humanos
 
