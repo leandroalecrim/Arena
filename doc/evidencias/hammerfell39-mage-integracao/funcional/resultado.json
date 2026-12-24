@@ -1,0 +1,179 @@
+{
+  "base": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
+  "checks": [
+    "duas reconstruções estáveis; oito eventos/IDs anteriores, sorteios, portas, geometria e cadastros anteriores preservados",
+    "quatro direções/12 quadros em movimento nativo; apoio e colisões do personagem/mapa existentes",
+    "espera, golpe, conjuração, reação e seis fases de queda; orientação sem espelhamento; cada ação/efeito uma vez, Mana6 apenas na conjuração; vitória e recibo sem duplicação; RAM restaura derrota",
+    "grupo misto Rato/Goblin/Mage; três origens distintas, formação horizontal e recompensas/derrotas individuais únicas",
+    "fixture1HP recebe golpe nativo e chega ao Game Over; slots/armazenamento persistente não alterados"
+  ],
+  "browser": "159.0.8154.113",
+  "trace": {
+    "walk": {
+      "2": [
+        1,
+        2,
+        0
+      ],
+      "4": [
+        1,
+        2,
+        0
+      ],
+      "6": [
+        1,
+        2,
+        0
+      ],
+      "8": [
+        1,
+        2,
+        0
+      ]
+    },
+    "motions": {
+      "idle": [
+        0
+      ],
+      "strike": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cast": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "hurt": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "defeat": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "uses": [
+      {
+        "skill": 1,
+        "before": 24,
+        "after": 24
+      },
+      {
+        "skill": 10,
+        "before": 24,
+        "after": 18
+      },
+      {
+        "skill": 1,
+        "before": 24,
+        "after": 24
+      }
+    ],
+    "applications": [
+      {
+        "skill": 1,
+        "sample": {
+          "key": "strike",
+          "index": 2,
+          "tick": 24,
+          "total": 48,
+          "done": false,
+          "impactTick": 24,
+          "released": false,
+          "weaponId": null
+        }
+      },
+      {
+        "skill": 10,
+        "sample": {
+          "key": "cast",
+          "index": 2,
+          "tick": 22,
+          "total": 44,
+          "done": false,
+          "impactTick": 22,
+          "released": false,
+          "weaponId": null
+        }
+      },
+      {
+        "skill": 1,
+        "sample": {
+          "key": "strike",
+          "index": 2,
+          "tick": 24,
+          "total": 48,
+          "done": false,
+          "impactTick": 24,
+          "released": false,
+          "weaponId": null
+        }
+      }
+    ],
+    "rewardReplays": [
+      true,
+      true
+    ],
+    "hurtPreservesActions": true
+  },
+  "group": [
+    {
+      "id": 19,
+      "origin": "hammerfell39.sample.8.1"
+    },
+    {
+      "id": 2,
+      "origin": "hammerfell39.sample.2.1"
+    },
+    {
+      "id": 1,
+      "origin": "hammerfell39.sample.7.1"
+    }
+  ],
+  "layouts": [
+    {
+      "id": 1,
+      "scale": -1,
+      "bounds": {
+        "left": 685.6,
+        "right": 797.6,
+        "top": 313,
+        "bottom": 380
+      }
+    },
+    {
+      "id": 2,
+      "scale": -1,
+      "bounds": {
+        "left": 525.16,
+        "right": 670.16,
+        "top": 303,
+        "bottom": 380
+      }
+    },
+    {
+      "id": 19,
+      "scale": 1,
+      "bounds": {
+        "left": 399.58,
+        "right": 508.58,
+        "top": 290,
+        "bottom": 380
+      }
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "fixtures": "controlled current-format RAM state; no historical or personal saves; forced native actions and fixed RNG for synchronization; not balance/gameplay approval",
+  "manual": "adiado"
+}

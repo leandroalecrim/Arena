@@ -4,7 +4,8 @@
  * @help Após Arena_Battle e MV_MotionTimeline. Sem dependências externas.
  * ArenaBattleMotion.json: cobertura explícita, frames/tempos/apoios/armas.
  * R02 aprovado preservado; expansão R03 das demais15 identidades e inimigos2/3.
- * Inimigos: actionMotion configura o movimento da ação cadastrada (strike/bite).
+ * Inimigos: actionMotion é o padrão; skillMotions opcional associa IDs de skills
+ * a movimentos do próprio perfil. Não muda ações, custos ou resultados nativos.
  * Não aplica dano nem cobra recursos. Pausa apresentação até o impacto nativo.
  * API ArenaBattleMotion.profile(battler), sample(battler).
  * weaponPoses pode trazer rect opcional: outro quadro do mesmo atlas para o corpo,
@@ -80,7 +81,7 @@ var ArenaBattleMotion;
     };
     function movement(action){if(action.isItem())return 'item';if(action.isMagicSkill())return 'cast';if(action.isAttack())return 'light';var key=$arenaBattleMotion.skillMotions[String(action.item().id)];if(!key)throw Error('Arena: ação sem movimento configurado: '+action.item().id);return key;}
     var perform=Window_BattleLog.prototype.performAction;
-    Window_BattleLog.prototype.performAction=function(subject,action){perform.apply(this,arguments);var s=spriteFor(subject);if(s&&profile(subject)&&!action.isGuard())play(s,subject.isActor()?movement(action):(profile(subject).actionMotion||'bite'),true);};
+    Window_BattleLog.prototype.performAction=function(subject,action){perform.apply(this,arguments);var s=spriteFor(subject),p=profile(subject);if(s&&p&&!action.isGuard())play(s,subject.isActor()?movement(action):(action.isSkill()&&p.skillMotions&&p.skillMotions[String(action.item().id)]||p.actionMotion||'bite'),true);};
     var start=Window_BattleLog.prototype.startAction;
     Window_BattleLog.prototype.startAction=function(subject,action){
         var at=this._methods.length;start.apply(this,arguments);if(!profile(subject)||action.isGuard())return;
@@ -113,7 +114,7 @@ var ArenaBattleMotion;
     BattleManager.setup=function(){
         function check(p,required){required.forEach(function(k){if(!p.motions[k])throw Error('Arena: perfil R02 incompleto, movimento '+k);MVMotionTimeline.validate(p.motions[k]);});}
         Object.keys($arenaBattleMotion.actors).forEach(function(id){check($arenaBattleMotion.actors[id],['idle','light','heavy','cast','item','hurt','defeat']);});
-        Object.keys($arenaBattleMotion.enemies).forEach(function(id){var p=$arenaBattleMotion.enemies[id];check(p,['idle',p.actionMotion||'bite','hurt','defeat']);});
+        Object.keys($arenaBattleMotion.enemies).forEach(function(id){var p=$arenaBattleMotion.enemies[id];check(p,['idle',p.actionMotion||'bite','hurt','defeat'].concat(Object.keys(p.skillMotions||{}).map(function(k){if(!$dataSkills[k])throw Error('Arena: skill de movimento inexistente: '+k);return p.skillMotions[k];})));});
         return setup.apply(this,arguments);
     };
 })();

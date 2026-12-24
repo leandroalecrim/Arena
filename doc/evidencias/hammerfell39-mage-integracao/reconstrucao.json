@@ -1,0 +1,21 @@
+{
+  "checks": [
+    "two stable combined Mage/bounds/pilot rebuilds",
+    "all battle source RGBA pixels identical after integer translation",
+    "walk file byte identical",
+    "native left orientation preserved by shared bounds generator"
+  ],
+  "sha256": {
+    "data/ArenaBattleUI.json": "2bc2908cd2396311b08495a4c2b5cee984553482ff45ff950bf353c6860d3205",
+    "data/ArenaBattleMotion.json": "ff51c9c809f6dca48e8a27e10f1709d81978327150c21314f70eaf207cdac4ee",
+    "data/ArenaHammerfellDungeon39.json": "d6e9e18b54c745924b9219e6668dec01f12c9561f5ae78e34fcd1107972f80b4",
+    "data/Map026.json": "6e58741e2aeb4e5ca534080eb4b8d97ee2b2059052a3b3d77f0d886f3e08dd4d",
+    "data/Enemies.json": "cf30b25ef2df9ba7aab7f577d1222738278e11a4b46207415fccd96ec45994d7",
+    "data/Troops.json": "8a2bc56a609eb0af7551e27275338eb6f1f8afa121a998edfdaee7c86ded67d3",
+    "data/ArenaLoot.json": "4d4fdb072b8b23ccefffedb9fadc52722ab2224be02c0253ffca3a7e33efc639",
+    "data/ArenaPursuit.json": "2faf67d7bfddd34f521adb42fff688f43164d01cae26106a9354706106b8a178",
+    "img/enemies/Arena_Combat_mage_v01.png": "40094c46624092773f319c4050f79080cc4e815e32017d748a15266b8d9c502b",
+    "img/characters/$Arena_mage_walk_v01.png": "2879c5e5048cb5c031932a59a14a82516798c62d84219a15ba1260dda6750e58",
+    "doc/arte/mage-v01/runtime-exports.json": "379732d37def11ae7ec03fcb78536603f4d2b8ea79c41692172867e6d046c1a6"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "scope": "pure existing timeline, candidate-only data; no game registration, effects or laboratory",
+  "durationTicks": 48,
+  "impactTick": 24,
+  "samples": [
+    {
+      "tick": 0,
+      "index": 0,
+      "done": false
+    },
+    {
+      "tick": 11,
+      "index": 0,
+      "done": false
+    },
+    {
+      "tick": 12,
+      "index": 1,
+      "done": false
+    },
+    {
+      "tick": 23,
+      "index": 1,
+      "done": false
+    },
+    {
+      "tick": 24,
+      "index": 2,
+      "done": false
+    },
+    {
+      "tick": 33,
+      "index": 2,
+      "done": false
+    },
+    {
+      "tick": 34,
+      "index": 3,
+      "done": false
+    },
+    {
+      "tick": 47,
+      "index": 3,
+      "done": false
+    },
+    {
+      "tick": 48,
+      "index": 3,
+      "done": true
+    }
+  ]
+}

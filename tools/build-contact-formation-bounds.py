@@ -15,8 +15,11 @@ for identity,p in motion['enemies'].items():
    x,y,w,h=frame['rect']; box=im.crop((x,y,x+w,y+h)).getchannel('A').getbbox()
    if box: boxes.append(box)
  left=min(b[0] for b in boxes);top=min(b[1] for b in boxes);right=max(b[2] for b in boxes);bottom=max(b[3] for b in boxes)
- extents[identity]={'left':p['cell'][0]/2-right,'right':p['cell'][0]/2-left,'top':top-p['ground'],'bottom':bottom-p['ground']}
+ # The approved Mage atlas already faces left. Preserve default mirroring for
+ # existing exports and measure opt-in native-left profiles without reflection.
+ lo,hi=(left-p['cell'][0]/2,right-p['cell'][0]/2) if p.get('facing')=='left' else (p['cell'][0]/2-right,p['cell'][0]/2-left)
+ extents[identity]={'left':lo,'right':hi,'top':top-p['ground'],'bottom':bottom-p['ground']}
  sources.append({'enemyId':int(identity),'file':file.relative_to(root).as_posix(),'sha256':hashlib.sha256(file.read_bytes()).hexdigest(),'alphaBounds':[left,top,right,bottom]})
 ui['contactFormation']['extents']=extents
 ui_file.write_text(json.dumps(ui,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-print(json.dumps({'method':'Union of nonzero alpha bounds across all authored enemy motion frames, mirrored around cell centre and relative to ground. Includes weapons/defeat; no new assets.','sources':sources},ensure_ascii=False,indent=2))
+print(json.dumps({'method':'Union of nonzero alpha bounds across all authored enemy motion frames, relative to ground; default mirrored, optional facing=left unmirrored. Includes weapons/defeat; no new assets.','sources':sources},ensure_ascii=False,indent=2))

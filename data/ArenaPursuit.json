@@ -129,6 +129,13 @@
       "detect": 5,
       "abandon": 10,
       "speed": 4
+    },
+    "19": {
+      "name": "Mage",
+      "enabled": true,
+      "detect": 5,
+      "abandon": 10,
+      "speed": 4
     }
   },
   "encounters": {

@@ -1,0 +1,71 @@
+{
+  "status": "candidata aguardando avaliação visual",
+  "file": "art/candidates/mage-v01/Arena_Combat_mage_fall_v01.png",
+  "cell": [
+    192,
+    160
+  ],
+  "ground": 152,
+  "motion": {
+    "frames": [
+      {
+        "rect": [
+          0,
+          0,
+          192,
+          160
+        ],
+        "duration": 8
+      },
+      {
+        "rect": [
+          192,
+          0,
+          192,
+          160
+        ],
+        "duration": 10
+      },
+      {
+        "rect": [
+          384,
+          0,
+          192,
+          160
+        ],
+        "duration": 10
+      },
+      {
+        "rect": [
+          576,
+          0,
+          192,
+          160
+        ],
+        "duration": 10
+      },
+      {
+        "rect": [
+          768,
+          0,
+          192,
+          160
+        ],
+        "duration": 12
+      },
+      {
+        "rect": [
+          960,
+          0,
+          192,
+          160
+        ],
+        "duration": 36
+      }
+    ],
+    "loop": false,
+    "impact": null
+  },
+  "finalPose": "last frame held, no return to idle in preview",
+  "purpose": "combat fall visual artifact only; no defeat/removal/map body/respawn/loot or runtime registration"
+}

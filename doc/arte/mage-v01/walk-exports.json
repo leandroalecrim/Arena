@@ -1,0 +1,491 @@
+{
+  "status": "caminhada candidata aguardando avaliação visual",
+  "method": "Generated painted poses; component isolation alpha>16, proportional LANCZOS once per row, hood pivot/support alignment. No drawing, pose warping, recolor, reflection or interpolation.",
+  "bodyMeasurement": "hood crown to lowest shoe; rod inside this vertical span in selected sources",
+  "candidate": {
+    "file": "art/candidates/mage-v01/$Arena_mage_walk_v01.png",
+    "size": [
+      192,
+      320
+    ],
+    "cell": [
+      64,
+      80
+    ],
+    "sha256": "2879c5e5048cb5c031932a59a14a82516798c62d84219a15ba1260dda6750e58",
+    "alphaRange": [
+      0,
+      255
+    ]
+  },
+  "approvedSouth": {
+    "file": "art/candidates/mage-v01/$Arena_mage_south_v01.png",
+    "sha256": "4624338e1ecc9c3d38b5783c554165131e4ae5466590020ad7021f4bbfcc0d43",
+    "pattern1PixelIdentical": true
+  },
+  "transforms": [
+    {
+      "direction": 2,
+      "name": "south",
+      "source": "art/masters/mage-v01/walk/south-source.png",
+      "sourceSha256": "e07d353fc1de0d07d046588fd0533b1fae8716145c10a99ffbe9da7327dc0b55",
+      "scalePerRow": 0.056368563685636856,
+      "frames": [
+        {
+          "pattern": 0,
+          "sourceIndex": 0,
+          "sourceBox": [
+            135,
+            33,
+            695,
+            956
+          ],
+          "bodyHeightSource": 923,
+          "hoodPivotSource": 283.0,
+          "proportionalScale": 0.056368563685636856,
+          "resizedFigure": [
+            32,
+            52
+          ],
+          "destination": [
+            12,
+            24
+          ],
+          "occupiedBox": [
+            12,
+            24,
+            44,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "e294763e929c016fbbf1e027d62e0b3bbc838cc9f3289a4a5a5515fcefaf94cf"
+        },
+        {
+          "pattern": 1,
+          "reuse": "art/candidates/mage-v01/$Arena_mage_south_v01.png",
+          "sha256": "4624338e1ecc9c3d38b5783c554165131e4ae5466590020ad7021f4bbfcc0d43",
+          "method": "exact RGBA pixels, no transform",
+          "occupiedBox": [
+            12,
+            24,
+            45,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "054bcc59ef29ad4fae840eb749b10b010067cab7fc51e16d8b892fb2ddb19e1d"
+        },
+        {
+          "pattern": 2,
+          "sourceIndex": 1,
+          "sourceBox": [
+            834,
+            36,
+            1403,
+            958
+          ],
+          "bodyHeightSource": 922,
+          "hoodPivotSource": 282.0,
+          "proportionalScale": 0.056368563685636856,
+          "resizedFigure": [
+            32,
+            52
+          ],
+          "destination": [
+            12,
+            24
+          ],
+          "occupiedBox": [
+            12,
+            24,
+            44,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "d74ade3b162b17a535c93ade5033e1afb68fd8c18d5123c4265fb4046ea708e5"
+        }
+      ]
+    },
+    {
+      "direction": 4,
+      "name": "west",
+      "source": "art/masters/mage-v01/walk/west-source.png",
+      "sourceSha256": "fb1731ffbfec26277b3a2aef4bc4e61de4a0a81db9f4b270e89493a7602e991b",
+      "scalePerRow": 0.07282913165266107,
+      "frames": [
+        {
+          "pattern": 0,
+          "sourceIndex": 0,
+          "sourceBox": [
+            111,
+            51,
+            578,
+            765
+          ],
+          "bodyHeightSource": 714,
+          "hoodPivotSource": 199.0,
+          "proportionalScale": 0.07282913165266107,
+          "resizedFigure": [
+            34,
+            52
+          ],
+          "destination": [
+            18,
+            24
+          ],
+          "occupiedBox": [
+            18,
+            24,
+            52,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "723a90f85c99b75ee3d21fcf695f9206151cca87aa5e006b7dc60744ff0895c1"
+        },
+        {
+          "pattern": 1,
+          "sourceIndex": 1,
+          "sourceBox": [
+            791,
+            51,
+            1187,
+            765
+          ],
+          "bodyHeightSource": 714,
+          "hoodPivotSource": 136.0,
+          "proportionalScale": 0.07282913165266107,
+          "resizedFigure": [
+            29,
+            52
+          ],
+          "destination": [
+            22,
+            24
+          ],
+          "occupiedBox": [
+            22,
+            24,
+            51,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "0adf5fd84b8e160097c65369987ee0894e068e06b1b546015a42b911ec1533e7"
+        },
+        {
+          "pattern": 2,
+          "sourceIndex": 2,
+          "sourceBox": [
+            1358,
+            54,
+            1836,
+            765
+          ],
+          "bodyHeightSource": 711,
+          "hoodPivotSource": 188.0,
+          "proportionalScale": 0.07282913165266107,
+          "resizedFigure": [
+            35,
+            52
+          ],
+          "destination": [
+            18,
+            24
+          ],
+          "occupiedBox": [
+            18,
+            24,
+            53,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "1d9dcf2e24d5c3e21980971bfe442cb5b02f24a2705de8decfb7e2cd1e27a2be"
+        }
+      ]
+    },
+    {
+      "direction": 6,
+      "name": "east",
+      "source": "art/masters/mage-v01/walk/east-source.png",
+      "sourceSha256": "04a04b487e3cbcae8e4f349faa45a7aefbc20fc6ff013f6ff2c28bfdfda7d1d0",
+      "scalePerRow": 0.06887417218543046,
+      "frames": [
+        {
+          "pattern": 0,
+          "sourceIndex": 0,
+          "sourceBox": [
+            35,
+            34,
+            559,
+            789
+          ],
+          "bodyHeightSource": 755,
+          "hoodPivotSource": 297.0,
+          "proportionalScale": 0.06887417218543046,
+          "resizedFigure": [
+            36,
+            52
+          ],
+          "destination": [
+            12,
+            24
+          ],
+          "occupiedBox": [
+            12,
+            24,
+            48,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "6656e19149b6fa3f4c0daa2cbb0067d62694d34169e10460557fd23182262e0a"
+        },
+        {
+          "pattern": 1,
+          "sourceIndex": 1,
+          "sourceBox": [
+            687,
+            34,
+            1066,
+            790
+          ],
+          "bodyHeightSource": 756,
+          "hoodPivotSource": 245.0,
+          "proportionalScale": 0.06887417218543046,
+          "resizedFigure": [
+            26,
+            52
+          ],
+          "destination": [
+            15,
+            24
+          ],
+          "occupiedBox": [
+            15,
+            24,
+            41,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "ae74f1778a348d5195a532c653edb1b75f83a8ff9373545a5733d868a5b6a68d"
+        },
+        {
+          "pattern": 2,
+          "sourceIndex": 2,
+          "sourceBox": [
+            1300,
+            34,
+            1815,
+            789
+          ],
+          "bodyHeightSource": 755,
+          "hoodPivotSource": 268.0,
+          "proportionalScale": 0.06887417218543046,
+          "resizedFigure": [
+            35,
+            52
+          ],
+          "destination": [
+            14,
+            24
+          ],
+          "occupiedBox": [
+            14,
+            24,
+            49,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "a510d31acba839129647d6b0176d47335a9a2686f448fedebeab02aebc04139c"
+        }
+      ]
+    },
+    {
+      "direction": 8,
+      "name": "north",
+      "source": "art/masters/mage-v01/walk/north-source.png",
+      "sourceSha256": "580cdad8986b66271b7e3baa145ac63cd7135bd11543b1b1040f26b6a36e28c5",
+      "scalePerRow": 0.07046070460704607,
+      "frames": [
+        {
+          "pattern": 0,
+          "sourceIndex": 0,
+          "sourceBox": [
+            206,
+            54,
+            542,
+            792
+          ],
+          "bodyHeightSource": 738,
+          "hoodPivotSource": 188.0,
+          "proportionalScale": 0.07046070460704607,
+          "resizedFigure": [
+            24,
+            52
+          ],
+          "destination": [
+            19,
+            24
+          ],
+          "occupiedBox": [
+            19,
+            24,
+            43,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "7bf2672ee358aa49cc9b596d2fadb50fc5942553b0eef1086f62377cd9d70d22"
+        },
+        {
+          "pattern": 1,
+          "sourceIndex": 1,
+          "sourceBox": [
+            760,
+            54,
+            1096,
+            782
+          ],
+          "bodyHeightSource": 728,
+          "hoodPivotSource": 183.0,
+          "proportionalScale": 0.07046070460704607,
+          "resizedFigure": [
+            24,
+            51
+          ],
+          "destination": [
+            19,
+            25
+          ],
+          "occupiedBox": [
+            19,
+            25,
+            43,
+            76
+          ],
+          "occupiedHeight": 51,
+          "rgbaSha256": "7a90b477c7b0ebe1900e6b7524db57592e24cf15762a256db04d52ee6c7ffd95"
+        },
+        {
+          "pattern": 2,
+          "sourceIndex": 2,
+          "sourceBox": [
+            1315,
+            54,
+            1657,
+            797
+          ],
+          "bodyHeightSource": 743,
+          "hoodPivotSource": 177.5,
+          "proportionalScale": 0.07046070460704607,
+          "resizedFigure": [
+            24,
+            52
+          ],
+          "destination": [
+            19,
+            24
+          ],
+          "occupiedBox": [
+            19,
+            24,
+            43,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "d756794d3ce2f5a4b232a5fcbad5cbf8df88650193fa1a195dc27e5b509b465e"
+        }
+      ]
+    }
+  ],
+  "board": {
+    "file": "doc/arte/mage-v01/prancha-caminhada-1x1-3x.png",
+    "sha256": "deb7fe1ff1d50935caefc3417a92a2331642e52fd4b82f9f22c44e327225ccf5",
+    "floorSource": "doc/evidencias/hammerfell-dungeon39/11-encontro-goblin.png",
+    "floorSourceSha256": "76adf626e67c89b60b27dbf382e29bf0bee898e31263010d07837a1fe51434ea",
+    "floorCrop": [
+      440,
+      280,
+      488,
+      328
+    ]
+  },
+  "previews": [
+    {
+      "direction": 2,
+      "file": "doc/arte/mage-v01/walk-preview/south.gif",
+      "sha256": "5624cfb5e1e383e4273b6bedc09d695ab7b4f6c149f0a3139bde3651e0d9824d",
+      "frameCount": 4,
+      "cycle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "durationsMs": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "loopMs": 800,
+      "timing": "native moveSpeed3 equivalent at60fps; artifact only, not game execution"
+    },
+    {
+      "direction": 4,
+      "file": "doc/arte/mage-v01/walk-preview/west.gif",
+      "sha256": "454fdf1a162abd5a3f2dd18ce0c9f0b42cfc2d1524346b7de0fd688704254c5e",
+      "frameCount": 4,
+      "cycle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "durationsMs": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "loopMs": 800,
+      "timing": "native moveSpeed3 equivalent at60fps; artifact only, not game execution"
+    },
+    {
+      "direction": 6,
+      "file": "doc/arte/mage-v01/walk-preview/east.gif",
+      "sha256": "dd414bd5e82ae2bce57408179e2239bf4043b74743c9fa48150e37ff8ad2ab78",
+      "frameCount": 4,
+      "cycle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "durationsMs": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "loopMs": 800,
+      "timing": "native moveSpeed3 equivalent at60fps; artifact only, not game execution"
+    },
+    {
+      "direction": 8,
+      "file": "doc/arte/mage-v01/walk-preview/north.gif",
+      "sha256": "2ada23b24d4907b7c72b3a2c9a255015ceff342ac5a735a8c31a04c950e45321",
+      "frameCount": 4,
+      "cycle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "durationsMs": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "loopMs": 800,
+      "timing": "native moveSpeed3 equivalent at60fps; artifact only, not game execution"
+    }
+  ]
+}

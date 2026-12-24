@@ -1,0 +1,17 @@
+{
+  "resource": "01MAGSTF.CFA",
+  "metadata": {
+    "bytes": 11006,
+    "sha256": "e5a2f3be46de1536de063442feb5ab5e3b4474496f81e135ac6739e4eaa23533",
+    "size": [
+      166,
+      110
+    ],
+    "frames": 3
+  },
+  "sourceArchive": "D:\\SteamLibrary\\steamapps\\common\\The Elder Scrolls Arena\\ARENA\\GLOBAL.BSA",
+  "archiveSha256": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+  "paletteSha256": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a",
+  "threeExistingDecodesMatch": true,
+  "scope": "specific resource/palette read only; no EXE read or DOS execution; no original pixels distributed"
+}

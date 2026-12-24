@@ -1,0 +1,52 @@
+{
+  "status": "candidata aguardando avaliação visual",
+  "file": "art/candidates/mage-v01/Arena_Combat_mage_hurt_v01.png",
+  "cell": [
+    192,
+    160
+  ],
+  "ground": 152,
+  "motion": {
+    "frames": [
+      {
+        "rect": [
+          0,
+          0,
+          192,
+          160
+        ],
+        "duration": 5
+      },
+      {
+        "rect": [
+          192,
+          0,
+          192,
+          160
+        ],
+        "duration": 7
+      },
+      {
+        "rect": [
+          384,
+          0,
+          192,
+          160
+        ],
+        "duration": 8
+      },
+      {
+        "rect": [
+          576,
+          0,
+          192,
+          160
+        ],
+        "duration": 10
+      }
+    ],
+    "loop": false,
+    "impact": null
+  },
+  "note": "partial visual hurt artifact only; not a battler profile or damage/interrupt/invulnerability rule; original examined families lack dedicated hurt frames"
+}

@@ -1,0 +1,19 @@
+{
+  "checks": [
+    "duas reconstruÃ§Ãµes estÃ¡veis; oito eventos/IDs anteriores, sorteios, portas, geometria e cadastros anteriores preservados",
+    "quatro direÃ§Ãµes/12 quadros em movimento nativo; apoio e colisÃµes do personagem/mapa existentes",
+    "espera, golpe, conjuraÃ§Ã£o, reaÃ§Ã£o e seis fases de queda; orientaÃ§Ã£o sem espelhamento; cada aÃ§Ã£o/efeito uma vez, Mana6 apenas na conjuraÃ§Ã£o; vitÃ³ria e recibo sem duplicaÃ§Ã£o; RAM restaura derrota"
+  ],
+  "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n40 !== 0\n",
+  "errors": [],
+  "missing": [],
+  "status": "superseded by resultado.json; test-fixture/orchestration errors, no runtime patch made to accommodate them",
+  "attempts": [
+    "initial walking fixture started outside the original patrol radius; constrained to the confirmed 3x3 source cell",
+    "initial battle wait did not dismiss the native emergence message; input orchestration corrected",
+    "gainRewards correctly returns false after victory cleanup; replay tested inside the real reward grant as well",
+    "controlled group specimens needed chase state to respect native contact passability outside their patrol origins",
+    "Game Over fixture now receives a native attack at1HP instead of setting HP0 while input is idle",
+    "expTotal before victory counts only dead members; expected EXP now sums the participants before they die"
+  ]
+}

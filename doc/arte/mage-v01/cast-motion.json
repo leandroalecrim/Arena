@@ -1,0 +1,65 @@
+{
+  "status": "candidata aguardando avaliação visual",
+  "file": "art/candidates/mage-v01/Arena_Combat_mage_cast_v01.png",
+  "cell": [
+    192,
+    160
+  ],
+  "ground": 152,
+  "motion": {
+    "frames": [
+      {
+        "rect": [
+          0,
+          0,
+          192,
+          160
+        ],
+        "duration": 10
+      },
+      {
+        "rect": [
+          192,
+          0,
+          192,
+          160
+        ],
+        "duration": 12
+      },
+      {
+        "rect": [
+          384,
+          0,
+          192,
+          160
+        ],
+        "duration": 10
+      },
+      {
+        "rect": [
+          576,
+          0,
+          192,
+          160
+        ],
+        "duration": 12
+      }
+    ],
+    "loop": false,
+    "impact": null
+  },
+  "visualRelease": {
+    "index": 2,
+    "tick": 22,
+    "cellPoint": [
+      69,
+      83
+    ],
+    "sourcePoint": [
+      262,
+      704
+    ],
+    "meaning": "proposed open LEFT-palm visual release only; no spell, projectile, elemental effect or launch"
+  },
+  "note": "partial candidate artifact, not a battler profile; impact null deliberately; presentation timings are artistic adaptation"
+}

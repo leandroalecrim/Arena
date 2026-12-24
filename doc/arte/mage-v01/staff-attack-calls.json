@@ -1,0 +1,98 @@
+{
+  "tool": "built-in image_gen",
+  "model": "not exposed",
+  "seed": "not exposed",
+  "status": "candidata aguardando avaliação visual",
+  "calls": [
+    {
+      "number": 1,
+      "prompt": "staff-attack-generation.json#prompt",
+      "references": "staff-attack-generation.json#references",
+      "output": "exec-2db62838-96cd-4d00-88bd-e848c937dcdc.png",
+      "archive": "art/masters/mage-v01/staff-attack/source-v01.png",
+      "selected": false,
+      "note": "Initial sequence, inconsistent apparent staff length.",
+      "sha256": "5ff462f7f4c50c3c9572aa634f319735433348c8aa56428cb3185be39930ba4e",
+      "size": [
+        1374,
+        1145
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "copiedUnchanged": true
+    },
+    {
+      "number": 2,
+      "prompt": "staff-attack-correction.json#prompt",
+      "references": [
+        "art/masters/mage-v01/staff-attack/source-v01.png",
+        "art/masters/mage-v01/battle-source.png"
+      ],
+      "output": "exec-68c83946-3754-471d-b954-dd6af1ce7ec3.png",
+      "archive": "art/masters/mage-v01/staff-attack/source-v02.png",
+      "selectedFrames": [
+        0,
+        1,
+        3
+      ],
+      "note": "Selected preparation/acceleration/recovery; contact replaced after isolated correction.",
+      "sha256": "1881dca16987a51a986cde9a245058bfd5c7a8afcaeb9ed57fa058327b1801f7",
+      "size": [
+        1374,
+        1145
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "copiedUnchanged": true
+    },
+    {
+      "number": 3,
+      "promptText": "Edit ONLY the wooden staff in the BOTTOM-LEFT figure of this four-frame source. Keep all four Mage bodies, hands, clothes, face, pose, scale, camera, support and all the OTHER THREE STAFFS unchanged. In bottom-left contact pose, the near-horizontal staff is still about10% shorter than the three other rods. Preserve its leading rounded tip at image-left and both existing gripping hands; EXTEND ONLY its trailing/right end by about50 source pixels past the current trailing right hand, so that its total visible straight axis becomes about475 source pixels, matching the other three staffs (about475px). This end should be visible across/in front of the red sleeve/robe as anatomically appropriate; one continuous straight wooden rod, no extra hand, no duplicated shaft, no magic. Consistent thickness and wood texture. No new alternatives or directions. Entire staff and all figures inside generous transparent margins, clean fully transparent alpha, no background, floor or shadow. The source is ONE melee attack sequence, not a character redesign.",
+      "references": [
+        "art/masters/mage-v01/staff-attack/source-v02.png"
+      ],
+      "output": "exec-437930da-3f69-42c1-9b5e-d9e612f6a7d9.png",
+      "archive": "art/masters/mage-v01/staff-attack/source-v03.png",
+      "selected": false,
+      "note": "Trailing tip extension overshot; raised tip too close to canvas edge. No frames exported.",
+      "sha256": "bb137a4e527c2b3f3737d07bce8d66060427554d14e1675ed3a3601ffb64e15e",
+      "size": [
+        1374,
+        1145
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "copiedUnchanged": true
+    },
+    {
+      "number": 4,
+      "promptText": "This is a SINGLE already-painted contact pose from a four-frame Mage STAFF attack, not a new character. Preserve exactly the same figure, face, hood, robe, cloak, pose, anatomical hands and separated grip, LEFT-facing camera, proportions and painted finish. Correct ONLY the trailing end of the near-horizontal wooden staff: its right end currently stops inside/just after the rear gripping fist. Let that same single straight rod protrude about ONE FIST-WIDTH to the RIGHT of that rear fist (a short extension roughly50 source pixels, NOT an arm-length extension). The leading rounded tip on image-left and both hands stay at their current positions. Total axis length should be about0.92 of this leaned body's hood-to-sole height, matching the other attack frames. Keep the wood thickness the same; no extra shaft, hand or equipment. One anatomical staff connected continuously to both hands, no floating grip. Put generous EMPTY fully transparent margins around the full cutout so no staff, cloak or shoe touches the canvas. No background, shadows, haze, labels, text or floor. Do not change the stance or outfit, only extend the short trailing tip.",
+      "references": [
+        "tmp/mage-staff-ref/contact-input.png"
+      ],
+      "referenceDerivation": "Component2 from source-v02.png, alpha>16; original sourceBox17,593,681,1104, no painting",
+      "output": "exec-450a5149-246f-4a73-aab1-f9961658659f.png",
+      "archive": "art/masters/mage-v01/staff-attack/contact-source.png",
+      "selectedFrames": [
+        2
+      ],
+      "note": "Only contact; resolution registered by original contact body height511 vs replacement969. Residual apparent staff length variation documented.",
+      "sha256": "994b2768bd0d78defd6b722e02ff7b0f301e35398ca501885d445a215fba2278",
+      "size": [
+        1430,
+        1100
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "copiedUnchanged": true
+    }
+  ]
+}
