@@ -1,0 +1,462 @@
+{
+ "date": "2026-12-23",
+ "method": "Leitura estática do ACD.EXE descompactado e leitura direta dos SAVEENGN existentes, sem execução do jogo e sem gravar saves. Endereço = posição no arquivo descompactado; dados em 0x3BA00. Os primeiros 0xE4F bytes do save foram decodificados em memória com a operação lida em 0x26802.",
+ "files": {
+  "ACD.EXE descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca"
+ },
+ "secondary": {
+  "OpenTESArena": {
+   "commit": "db340fcd27dd3725d924606015a5923f7391a94b",
+   "ArenaTypes.h": "b6fc3a8fda679468f0c7fd34ca9067ed876487c8d2da7dbf6a8c8f475751e9dc",
+   "ArenaTypes.cpp": "aef7357dd6670845f57f27ca4b782e88b6df7fcb4a32ed7defd78b3d62d061d8"
+  }
+ },
+ "previousResearch": {
+  "magias defensivas": "adb86c5",
+  "recuperação de magia": "9467eb2"
+ },
+ "fields": [
+  {
+   "data": "reserva de Shield",
+   "where": "registro do inimigo +0x41C",
+   "saved": "sim, nas oito vagas"
+  },
+  {
+   "data": "sinal de Spell Shield",
+   "where": "registro do inimigo +0x41A, bit 0x1000",
+   "saved": "sim, nas oito vagas"
+  },
+  {
+   "data": "contador de Spell Shield",
+   "where": "tabela de tempos, linha da vaga +0x30",
+   "saved": "somente vagas 0 a 2"
+  },
+  {
+   "data": "chance de Spell Shield",
+   "where": "tabela de tempos, linha da vaga +0x32",
+   "saved": "somente vagas 0 a 2"
+  }
+ ],
+ "saveBlocks": [
+  {
+   "order": 1,
+   "size": 3663,
+   "content": "jogador, vagas e relógio"
+  },
+  {
+   "order": 2,
+   "size": 8432,
+   "content": "oito registros de inimigos"
+  },
+  {
+   "order": 3,
+   "size": 5600,
+   "content": "bloco não interpretado aqui"
+  },
+  {
+   "order": 4,
+   "size": 288,
+   "content": "início da tabela de tempos"
+  }
+ ],
+ "timeTableRows": [
+  {
+   "slot": 0,
+   "row": "0x40",
+   "spellShieldCountAt": "0x70",
+   "spellShieldChanceAt": "0x72",
+   "insideSaved288Bytes": true
+  },
+  {
+   "slot": 1,
+   "row": "0x80",
+   "spellShieldCountAt": "0xb0",
+   "spellShieldChanceAt": "0xb2",
+   "insideSaved288Bytes": true
+  },
+  {
+   "slot": 2,
+   "row": "0xc0",
+   "spellShieldCountAt": "0xf0",
+   "spellShieldChanceAt": "0xf2",
+   "insideSaved288Bytes": true
+  },
+  {
+   "slot": 3,
+   "row": "0x100",
+   "spellShieldCountAt": "0x130",
+   "spellShieldChanceAt": "0x132",
+   "insideSaved288Bytes": false
+  },
+  {
+   "slot": 4,
+   "row": "0x140",
+   "spellShieldCountAt": "0x170",
+   "spellShieldChanceAt": "0x172",
+   "insideSaved288Bytes": false
+  },
+  {
+   "slot": 5,
+   "row": "0x180",
+   "spellShieldCountAt": "0x1b0",
+   "spellShieldChanceAt": "0x1b2",
+   "insideSaved288Bytes": false
+  },
+  {
+   "slot": 6,
+   "row": "0x1c0",
+   "spellShieldCountAt": "0x1f0",
+   "spellShieldChanceAt": "0x1f2",
+   "insideSaved288Bytes": false
+  },
+  {
+   "slot": 7,
+   "row": "0x200",
+   "spellShieldCountAt": "0x230",
+   "spellShieldChanceAt": "0x232",
+   "insideSaved288Bytes": false
+  }
+ ],
+ "saves": [
+  {
+   "file": "SAVEENGN.00",
+   "size": 17983,
+   "sha256": "ca947e6a9cec6ca558eadd6df400c43a949ff3d32a8cb617bbc59bbc3d3d370b",
+   "tableBytes": 288,
+   "slotToRecordPointers": [
+    "0x0",
+    "0x41e",
+    "0x83c",
+    "0xc5a",
+    "0x1078",
+    "0x1496",
+    "0x18b4",
+    "0x1cd2"
+   ],
+   "recordsWithEffects": [
+    {
+     "slot": 0,
+     "creature": true,
+     "creatureId": 42,
+     "effectFlags": "0x1800",
+     "shield": 0,
+     "spellShieldCount": 65533,
+     "spellShieldChance": 50
+    }
+   ]
+  },
+  {
+   "file": "SAVEENGN.01",
+   "size": 17983,
+   "sha256": "53a54973edcf910dd3cce5fa2d79f3ef519292a899b146b48629e98b80cecb83",
+   "tableBytes": 288,
+   "slotToRecordPointers": [
+    "0x0",
+    "0x41e",
+    "0x83c",
+    "0xc5a",
+    "0x1078",
+    "0x1496",
+    "0x18b4",
+    "0x1cd2"
+   ],
+   "recordsWithEffects": [
+    {
+     "slot": 0,
+     "creature": true,
+     "creatureId": 42,
+     "effectFlags": "0x1800",
+     "shield": 0,
+     "spellShieldCount": 65534,
+     "spellShieldChance": 50
+    }
+   ]
+  },
+  {
+   "file": "SAVEENGN.02",
+   "size": 17983,
+   "sha256": "c7c49f7339f61cfd20512fcc43a53b4937449f1e74c047e4cc9ad09bd49b68bb",
+   "tableBytes": 288,
+   "slotToRecordPointers": [
+    "0x0",
+    "0x41e",
+    "0x83c",
+    "0xc5a",
+    "0x1078",
+    "0x1496",
+    "0x18b4",
+    "0x1cd2"
+   ],
+   "recordsWithEffects": []
+  },
+  {
+   "file": "SAVEENGN.03",
+   "size": 17983,
+   "sha256": "b2f987cd4f59fc417245e7ca023cf71d5e0165e99da810c9b50ac78ad1ed2cbe",
+   "tableBytes": 288,
+   "slotToRecordPointers": [
+    "0x0",
+    "0x41e",
+    "0x83c",
+    "0xc5a",
+    "0x1078",
+    "0x1496",
+    "0x18b4",
+    "0x1cd2"
+   ],
+   "recordsWithEffects": [
+    {
+     "slot": 0,
+     "creature": true,
+     "creatureId": 42,
+     "effectFlags": "0x1800",
+     "shield": 0,
+     "spellShieldCount": 65527,
+     "spellShieldChance": 50
+    }
+   ]
+  },
+  {
+   "file": "SAVEENGN.04",
+   "size": 17983,
+   "sha256": "b7721356e0e82a3a80ac997113014d4e9ab76715951677c384e9765da3e03147",
+   "tableBytes": 288,
+   "slotToRecordPointers": [
+    "0x0",
+    "0x41e",
+    "0x83c",
+    "0xc5a",
+    "0x1078",
+    "0x1496",
+    "0x18b4",
+    "0x1cd2"
+   ],
+   "recordsWithEffects": [
+    {
+     "slot": 0,
+     "creature": true,
+     "creatureId": 42,
+     "effectFlags": "0x1800",
+     "shield": 0,
+     "spellShieldCount": 65528,
+     "spellShieldChance": 50
+    }
+   ]
+  },
+  {
+   "file": "SAVEENGN.05",
+   "size": 17983,
+   "sha256": "d0f817ffbac085e4ae68a3279b884bc711bc1e13da140cb2be112cbd75daf915",
+   "tableBytes": 288,
+   "slotToRecordPointers": [
+    "0x0",
+    "0x41e",
+    "0x83c",
+    "0xc5a",
+    "0x1078",
+    "0x1496",
+    "0x18b4",
+    "0x1cd2"
+   ],
+   "recordsWithEffects": []
+  },
+  {
+   "file": "SAVEENGN.06",
+   "size": 17983,
+   "sha256": "5d4ea5e08c031389fe600a814c0f3cd496fc4219b6d4f0d74969fe4bffa6c15b",
+   "tableBytes": 288,
+   "slotToRecordPointers": [
+    "0x0",
+    "0x41e",
+    "0x83c",
+    "0xc5a",
+    "0x1078",
+    "0x1496",
+    "0x18b4",
+    "0x1cd2"
+   ],
+   "recordsWithEffects": []
+  },
+  {
+   "file": "SAVEENGN.07",
+   "size": 17983,
+   "sha256": "c8c0605d596313fb7b602e60a9c13a450f06eff241124336edfa0139ea508c89",
+   "tableBytes": 288,
+   "slotToRecordPointers": [
+    "0x0",
+    "0x41e",
+    "0x83c",
+    "0xc5a",
+    "0x1078",
+    "0x1496",
+    "0x18b4",
+    "0x1cd2"
+   ],
+   "recordsWithEffects": []
+  },
+  {
+   "file": "SAVEENGN.08",
+   "size": 17983,
+   "sha256": "70741018854ac559e966bf307d5ae375336e96c1c013f7f24ec7c184465d051f",
+   "tableBytes": 288,
+   "slotToRecordPointers": [
+    "0x0",
+    "0x41e",
+    "0x83c",
+    "0xc5a",
+    "0x1078",
+    "0x1496",
+    "0x18b4",
+    "0x1cd2"
+   ],
+   "recordsWithEffects": []
+  },
+  {
+   "file": "SAVEENGN.09",
+   "size": 17983,
+   "sha256": "812803fb3ecd7436d10ecc5ed44b9bfb86264b282e7e4388c9ce1ac97b68420a",
+   "tableBytes": 288,
+   "slotToRecordPointers": [
+    "0x0",
+    "0x41e",
+    "0x83c",
+    "0xc5a",
+    "0x1078",
+    "0x1496",
+    "0x18b4",
+    "0x1cd2"
+   ],
+   "recordsWithEffects": []
+  }
+ ],
+ "pathsExamined": [
+  "gravação de SAVEENGN",
+  "leitura de SAVEENGN",
+  "rotinas chamadas logo após a leitura, na busca por gravações nos campos das defesas",
+  "contagem por minuto",
+  "teste de Spell Shield",
+  "desconto de Shield"
+ ],
+ "executable": [
+  {
+   "at": "0x2613b",
+   "kind": "código, leitura estática",
+   "reading": "Gravação: quatro blocos, o último com 0x120 bytes da tabela de tempos",
+   "hex": "bea401b94f0ee8be06bea401b94f0e9adc6d0000bea401b94f0ee8aa061eb9f0208e1e421033f69adc6d00001f1ebb06009a865c000050b9e0158e1e3090be00a09adc6d00005b1f9a865c00001ec5362010b920019adc6d00001f9a42670000"
+  },
+  {
+   "at": "0x2633f",
+   "kind": "código, leitura estática",
+   "reading": "Leitura: os mesmos quatro blocos e tamanhos",
+   "hex": "bea401b94f0e9aec6b0000bea401b94f0ee8af04580906c805810eca0500401eb9f0208e1e421033f69aec6b00001f1ebb06009a865c000050b9e0158e1e3090be00a09aec6b00005b1f9a865c00001ec5362010b920019aec6b00001f9a42670000"
+  },
+  {
+   "at": "0x26802",
+   "kind": "código, leitura estática",
+   "reading": "Embaralhamento do primeiro bloco",
+   "hex": "518bd980e10fd3cbac32c38844ff59e2efc3"
+  },
+  {
+   "at": "0x3ca20",
+   "kind": "dado",
+   "reading": "Ponteiro 1020 para a tabela de tempos: 3AAC:0000",
+   "hex": "0000ac3a"
+  },
+  {
+   "at": "0x3aac0",
+   "kind": "dado",
+   "reading": "Área da tabela, 0x240 bytes, zerada no executável",
+   "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  {
+   "at": "0xb8b",
+   "kind": "código, leitura estática",
+   "reading": "Outro uso do mesmo segmento começa em 0x240, após as nove linhas",
+   "hex": "b8ac3a8ec0be6d1abf4002e893685e07c3"
+  },
+  {
+   "at": "0x2d7b0",
+   "kind": "código, leitura estática",
+   "reading": "Localiza a linha pela vaga: (vaga + 1) * 0x40",
+   "hex": "508ce03da03b750d81faa40175070fb43e201058c3bf570cb90800395512751683f90876098ce03da03b7412eb088ce03b064210740883c71ce2e0cc58c38bc72d570cb11cf6f132e4c1e0060540000fb43e201003f858c3"
+  },
+  {
+   "at": "0x2d633",
+   "kind": "código, leitura estática",
+   "reading": "Spell Shield: grava sinal, chance e contador",
+   "hex": "6467818a1a0400000010e84700e86d0165030464894532e8460064894530e85001c3"
+  },
+  {
+   "at": "0x2d734",
+   "kind": "código, leitura estática",
+   "reading": "Contagem por minuto: contador zero ou esgotado desliga o sinal",
+   "hex": "8cd88ee0bea4010fb53e2010e82600b90800be570c515657f7440f0040750a8e2642108b7412e80c005f5e5983c61c83c740e2e1cb64f7841a04ffff7431b91000648b9c1a04bafeffd1db731665f705ffff740565ff0d750f6421941a04e80f00eb0565c7050000d1c283c704e2dac3"
+  },
+  {
+   "at": "0x2d878",
+   "kind": "código, leitura estática",
+   "reading": "Magia hostil: sinal ligado leva ao teste",
+   "hex": "6467f7821a0400000010740abb3000e88c000f828400"
+  },
+  {
+   "at": "0x2d916",
+   "kind": "código, leitura estática",
+   "reading": "Teste usa a chance guardada na tabela",
+   "hex": "64670fb64206402b069212b105f6e9500fa066520fa856e880fe648b59025e0fa9665a0fa15803d89a6e559411433bc3c3"
+  },
+  {
+   "at": "0x2cf92",
+   "kind": "código, leitura estática",
+   "reading": "Shield: grava a reserva no registro",
+   "hex": "646789821c"
+  },
+  {
+   "at": "0x2a93f",
+   "kind": "código, leitura estática",
+   "reading": "Shield: uso depende só do registro",
+   "hex": "33c923c0790349f7d88bd8f7840d0400107516f7841c04ffff740e33db29841c047906879c1c04f7db8bc323c97902f7d8cb"
+  },
+  {
+   "at": "0x15ef",
+   "kind": "código, leitura estática",
+   "reading": "Compara o minuto atual com o anterior",
+   "hex": "3916d8058916d8057406bf4416e80100"
+  },
+  {
+   "at": "0x1649",
+   "kind": "código, leitura estática",
+   "reading": "Mudança de minuto chama a contagem",
+   "hex": "9a6409dd2c"
+  },
+  {
+   "at": "0x263a1",
+   "kind": "código, leitura estática",
+   "reading": "Rotinas chamadas logo após a leitura",
+   "hex": "8126c805fff98026810f7fc706560dffffc6067d42ffc7061e060000bf94126633c0b90a00f366ab9a7e8694119a4c05bd2e9a9106cf290fb606460a9a142e94119ac9e50000"
+  },
+  {
+   "at": "0x2f11c",
+   "kind": "código, leitura estática",
+   "reading": "Após carregar: ajusta outra lista de efeitos com duração",
+   "hex": "be6006b91000bba401807c3bff7412804c38cca14210395c287503b8a03b89442a83c63ce2e3cb"
+  },
+  {
+   "at": "0x19fbe",
+   "kind": "código, leitura estática",
+   "reading": "Após carregar: caso especial da criatura 0x2A no primeiro registro",
+   "hex": "33f61e8e1e42108b840d040fb65c0483fb2a7517501e06b8a03b8ed88e06421033ffe83108071f58bb18004b1f"
+  },
+  {
+   "at": "0x1a814",
+   "kind": "código, leitura estática",
+   "reading": "Refaz contadores e chances dessa criatura; não vale para o Mage",
+   "hex": "0fb436201083c64064c7442cffff64c7442e190064c74430ffff64c744323200"
+  },
+  {
+   "at": "0x25e2f",
+   "kind": "código, leitura estática",
+   "reading": "Novo inimigo recebe a primeira vaga livre",
+   "hex": "1ebea03b8edebe570cb9080033d2f7440f0040750c81c21e0483c61ce2f01ff9cbf7440f000175ed814c0f00018bfe8bf21fcb"
+  }
+ ]
+}
