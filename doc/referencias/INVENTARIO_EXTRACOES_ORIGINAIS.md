@@ -6,10 +6,12 @@ O manifesto completo, com caminhos registrados, origem, comando e limitações d
 
 ## Resumo
 
-- **54 conjuntos cadastrados:**52 históricos,1 CHN e1 LTR completo. A atualização LTR reproduziu somente esse conjunto; não houve recontagem ou nova conferência geral dos diretórios históricos.
+- **55 conjuntos cadastrados:**52 históricos,1 CHN,1 LTR e1 conjunto de camadas humanas. Esta atualização reproduziu somente SWORD/AXE/MACE/SHIELD; não houve nova auditoria geral dos diretórios históricos.
 - **Os pixels originais são temporários.** Ficam em pastas `tmp/` ignoradas pelo Git e não chegam a um clone. O que o Git guarda são hashes, manifestos, pesquisas e parte das ferramentas.
 - **MAG está completa:**84 quadros. **CHN completa e reproduzível:**14 arquivos/72 quadros originais, nos dois gêneros. A contagem anterior de14 quadros é histórica, preservada no catálogo/Git. **LTR completa e reproduzível:**14 arquivos/72 quadros originais nos dois gêneros; o quadro isolado anterior é referência histórica.
 - **Não há captura nem vídeo do Mage ou do Spellsword** em execução no original.
+
+**Camadas humanas completas/reproduzíveis:**8 arquivos/36 quadros dos prefixos01/11, incluindo18 quadros SHIELD. São referências locais, não evidência de equipamento ou desenho, composição de personagens ou produção artística.
 
 ## Arquivos originais
 
@@ -45,6 +47,7 @@ As ferramentas versionadas de verificação **regravam arquivos em `doc/`**. Rod
 | `mage-pesquisa: tmp/mage-amostra` | 113 | 84 quadros MAG (18 arquivos, dois gêneros); SWORD, AXE e MACE nos dois gêneros; pranchas consulta-identidade, consulta-masculina, consulta-feminina, front, weapons, m-*, f-* | ferramenta versionada | [mage-v01/sources.json](../arte/mage-v01/sources.json) |
 | `tmp/spellsword-chn` na worktree corrente | 72 | CHN completa:60 quadros de caminhada,6 ataque e6 arco; sem retoque, arma separada ou temporização | ferramenta versionada `python tools/extract-spellsword-chn.py` | [extração CHN](../evidencias/spellsword-chn-extracao.json) e [revisão técnica](../evidencias/revisao-extracao-chn.json) |
 | `tmp/spellsword-ltr` na worktree corrente | 72 | LTR completa:60 caminhada,6 ataque e6 arco; diferença original das mangas femininas mantida; sem retoques | ferramenta versionada `python tools/extract-spellsword-ltr.py` | [extração LTR](../evidencias/spellsword-ltr-extracao.json) e [revisão técnica](../evidencias/revisao-extracao-ltr.json) |
+| `tmp/humanos-camadas` na worktree corrente | 36 | SWORD6, AXE6, MACE6 e SHIELD18; frontal, origens e recortes preservados; sem composição | ferramenta versionada `python tools/extract-human-layers.py` | [extração das camadas](../evidencias/humanos-camadas-extracao.json) e [revisão técnica](../evidencias/revisao-extracao-camadas-humanas.json) |
 | `tmp/spellsword-amostra` | 14 | 11 quadros: 01CHNATT 0–2, 01SWORD 0–2 e o quadro 0 de 01 a 05CHNWLK. A prancha ref/consulta-CHN.png acrescenta 01CHNWLK 2, 11, 13 e 15CHNWLK 0, 11CHNATT 1, 01CHNBOW 0, 01AXE 1, 01MACE 1 e um único quadro LTR (01LTRWLK 0). Dois patches da branch da amostra | sem script localizado | [spellsword-v01/sources.json](https://github.com/tjsp-lalecrim/Arena/blob/17f5a1bac5c9a7349ed0747064cae477f42458e9/doc/arte/spellsword-v01/sources.json) |
 | `spellsword-v02: tmp` | 4 | Quatro montagens usadas como entrada da geração da v02: original-identity, battle-style, map-camera e battle-export-review | sem script localizado | [spellsword-v02/generation.json](https://github.com/tjsp-lalecrim/Arena/blob/c653c9d63dc43d55e3611b937e3ecf05e2c1f27e/doc/arte/spellsword-v02/generation.json) |
 | `mage-amostra-v01: tmp` | 3 | acabamento-ativo.png e map-camera.png, entradas de estilo e câmera | sem script localizado | [mage-v01/generation.json](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/arte/mage-v01/generation.json)<br>[mage-v01/map-generation.json](https://github.com/tjsp-lalecrim/Arena/blob/a8ad2fb497c1f01eb08e776db93b9128866e9cf5/doc/arte/mage-v01/map-generation.json) |
@@ -127,6 +130,8 @@ Nenhuma das duas cópias produziu captura do jogo em execução.
 
 ## Pesquisas relacionadas a Mage e Spellsword
 
+As [quatro camadas humanas](../HUMANOS_EXTRACAO_CAMADAS.md) foram integradas como referência reproduzível, origem `feature/opcional-referencia-humanos-extracao-camadas` em `f5bb37f`. Existir, equipar, selecionar e desenhar são etapas diferentes; nenhuma proposta visual foi incorporada.
+
 LTR foi concluída como **referência original reproduzível** em [SPELLSWORD_EXTRACAO_LTR.md](../SPELLSWORD_EXTRACAO_LTR.md), origem `feature/opcional-referencia-spellsword-extracao-ltr` em `22096f2`. Isso não autoriza variante em couro nem animações do projeto.
 
 CHN foi concluída como **referência original** em [SPELLSWORD_EXTRACAO_CHN.md](../SPELLSWORD_EXTRACAO_CHN.md), origem `feature/opcional-referencia-spellsword-extracao-chn` em `aab9461`; não é entrega artística ou funcional do Spellsword.
@@ -156,6 +161,7 @@ As sete pesquisas reunidas são integradas documentalmente preservando seus comm
 
 | Ferramenta | Função | Depende de | Observação |
 | --- | --- | --- | --- |
+| [`extract-human-layers.py`](../../tools/extract-human-layers.py) | Extrai SWORD/AXE/MACE/SHIELD 01/11, sem combinar corpos | GLOBAL.BSA, PAL.COL, índice/proteções CHN e leitor MAG; Pillow | Padrão `tmp/humanos-camadas`;8 arquivos/36 quadros, não animação |
 | [`extract-spellsword-ltr.py`](../../tools/extract-spellsword-ltr.py) | Extrai LTR completa para consulta local | GLOBAL.BSA, PAL.COL, extrator CHN/leitor MAG versionados; Pillow | Padrão `tmp/spellsword-ltr`; mesmos bloqueios de saída, sem decodificador duplicado |
 | [`extract-spellsword-chn.py`](../../tools/extract-spellsword-chn.py) | Extrai CHN completa para consulta local | GLOBAL.BSA, PAL.COL, leitor MAG versionado; Pillow | Padrão `tmp/spellsword-chn`; compara o manifesto e recusa links/arquivos não regulares antes de gravar |
 | [`check-mage-hammerfell39-sources.py`](../../tools/check-mage-hammerfell39-sources.py) | Confere hashes e bytes do Mage e decodifica a família MAG | ACD.EXE descompactado, GLOBAL.BSA, PAL.COL; Pillow | Grava quadros e pranchas em tmp/mage-amostra. Não foi executada neste inventário |
@@ -171,7 +177,7 @@ Os encaminhamentos abaixo são possibilidades condicionais, não tarefas iniciad
 | --- | --- | --- |
 | LTR:limitação parcial resolvida | Extração original completa72/72 e reproduzível; cinco vistas, ataque/arco frontais; mangas femininas diferentes entre estados | Não autoriza produzir ou aprovar variante em couro/animações; história parcial preservada |
 | CHN:limitação parcial resolvida | Extração original completa72/72 e reproduzível; três vistas não existem e ataque/arco só são frontais | Não autoriza produzir/aprovar animações; ferramenta/manifesto preservam referência e história |
-| SHIELD sem imagem localizada | A pesquisa descreve os nove quadros, mas a decodificação não foi encontrada | Só necessária se um escudo visível for proposto como adaptação |
+| SHIELD:limitação de extração resolvida |18 quadros nos dois gêneros, como parte das quatro camadas completas/reproduzíveis; origem e irregularidades preservadas | Não comprova exibição nem função/sincronização dos quadros; história anterior preservada |
 | Sem observação própria no DOS | Nenhuma captura ou vídeo do Mage ou do Spellsword em execução | Sessão controlada em DOSBox, com cópia do jogo |
 | Extrações dependem de uma máquina | Todas as decodificações estão em pastas ignoradas pelo Git | Manter hashes e comandos versionados; não versionar os pixels |
 | Leitores básicos não versionados | decode-consult.py, decode-map.py, inspect.py, read-exe-tables.py e ExeUnpacker.cpp só existem em tmp | Decidir em tarefa própria se devem virar ferramenta versionada |
@@ -184,3 +190,5 @@ Os encaminhamentos abaixo são possibilidades condicionais, não tarefas iniciad
 **Atualização CHN posterior:** a ferramenta versionada foi executada nesta integração para reproduzir e conferir exclusivamente CHN. O resultado vigente é14 arquivos/72 quadros em `tmp/spellsword-chn/`; os testes de proteção usaram somente fixtures descartáveis próprias. Não houve novo levantamento dos demais diretórios, teste de jogo ou produção artística.
 
 **Atualização LTR posterior:** `tools/extract-spellsword-ltr.py` foi executado somente para referências em `tmp/`, sem executar os fluxos de gravação do CHN ou Mage. Fontes somente lidas, nenhuma imagem produzida para o jogo ou pixel original versionado. Limites em [SPELLSWORD_EXTRACAO_LTR.md](../SPELLSWORD_EXTRACAO_LTR.md).
+
+**Atualização das camadas humanas:** somente8 CFA/36 quadros frontais foram reproduzidos nesta etapa. Fontes apenas lidas; pixels somente em `tmp/`, sem composição com corpos. Equipamento, seleção e desenho continuam questões distintas das pesquisas originais; não houve teste do jogo nem produção/aprovação de arte.

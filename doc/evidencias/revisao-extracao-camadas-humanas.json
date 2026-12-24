@@ -1,0 +1,93 @@
+{
+  "sourceCommit": "f5bb37f82e59c59e9fd42a362bf301d5f9b54a98",
+  "baseDevelop": "4fcf0dec06753fae63f8660c20a0a3ea9f49a8e2",
+  "checks": [
+    "two local extractions reproduce36 byte-identical PNGs; dimensions, RGBA hashes and nullable occupied bounds match author manifest; no pixel transformations or compositions",
+    "independent directory/header verification:2441 entries; exact8 resources/36 frames;01/11 only, frontal;SWORD6 AXE6 MACE6 SHIELD18;raw/palette hashes and header origins agree",
+    "installation, tracked img/doc directories and dot-dot escape rejected before output creation",
+    "first/last hardlinked PNG destinations rejected before any frame or opt-in manifest write; disposable sentinels unchanged",
+    "non-regular PNG target rejected before any output",
+    "missing/changed manifest fixtures fail before output; author manifest never edited",
+    "source bytes/mtimes/listing and manifest unchanged; no side outputs or bytecode; default tmp ignored; no tracked original pixels"
+  ],
+  "linkChecks": [
+    "dynamic symlink fixture not executed:Windows privilege unavailable; shared guard reviewed and hardlinks tested"
+  ],
+  "totals": {
+    "files": 8,
+    "frames": 36,
+    "byLayer": {
+      "SWORD": {
+        "files": 2,
+        "frames": 6
+      },
+      "AXE": {
+        "files": 2,
+        "frames": 6
+      },
+      "MACE": {
+        "files": 2,
+        "frames": 6
+      },
+      "SHIELD": {
+        "files": 2,
+        "frames": 18
+      }
+    }
+  },
+  "sourceInputsUnchanged": true,
+  "authorManifestUnchanged": true,
+  "outputs": {
+    "default": "tmp/humanos-camadas",
+    "second": "tmp/camadas-revisao/segunda-extracao",
+    "pngBytes": 16416
+  },
+  "reuse": [
+    "tools/extract-spellsword-chn.py:index,stream/target checks",
+    "tools/check-mage-hammerfell39-sources.py:CFA decoder"
+  ],
+  "limitations": [
+    "No game tests, timing investigation or body/layer composition",
+    "Resource existence is distinct from enemy equipment, layer selection and actual drawing",
+    "Frontal only;SWORD generic;SHIELD existence does not prove display",
+    "Original cuts,holes and isolated pixels retained unchanged",
+    "No project art/animation or pending-proposal approval"
+  ],
+  "negativeCases": "own disposable tmp fixtures only; no personal saves accessed",
+  "documentChecks": {
+    "changedFiles": 10,
+    "jsonValid": 5,
+    "localMarkdownLinks": 203,
+    "fixedGitLinks": 29,
+    "authorToolAndManifestUnchanged": true,
+    "sharedReadersUnchanged": true,
+    "nonLayerResourcesAndProjectArtStatesUnchanged": true,
+    "all8Layers36FramesComplete": true,
+    "resourceEquipmentSelectedDrawnDistinctionExplicit": true,
+    "historical18FrameRecordsPreserved": true,
+    "inventorySets": 55,
+    "previous54SetsUnchanged": true,
+    "useConclusionsNotChangedByExtraction": true,
+    "runtimeUnchanged": true,
+    "noOriginalPixelsExecutablesOrDumpsAdded": true,
+    "toolSyntaxValid": true
+  },
+  "provenance": {
+    "tools/extract-human-layers.py": {
+      "commit": "f5bb37f82e59c59e9fd42a362bf301d5f9b54a98",
+      "sha256GitBlobBytes": "dab1cb6c5ba3f2d8c23460478cf013eb560849f1e9319b656a1753ced8076085"
+    },
+    "doc/evidencias/humanos-camadas-extracao.json": {
+      "commit": "f5bb37f82e59c59e9fd42a362bf301d5f9b54a98",
+      "sha256GitBlobBytes": "850cc878f2fd71d8fc892b0c14d35fdf7b76ff77e8f8f1485afe635683dd14c7"
+    },
+    "tools/extract-spellsword-chn.py": {
+      "commit": "4fcf0dec06753fae63f8660c20a0a3ea9f49a8e2",
+      "sha256GitBlobBytes": "132a8530a941e98fc8041ff6fb4d6677c2a0fcecfd1fe920358fafcb853bc24c"
+    },
+    "tools/check-mage-hammerfell39-sources.py": {
+      "commit": "4fcf0dec06753fae63f8660c20a0a3ea9f49a8e2",
+      "sha256GitBlobBytes": "af99c9344c2833c32622b7723ed0459f195e479029ce0d05bb73eabedabdde68"
+    }
+  }
+}
