@@ -1,0 +1,642 @@
+{
+ "scope": "Somente SWORD, AXE, MACE e SHIELD do GLOBAL.BSA, prefixos 01 e 11. Consulta local; os pixels não são versionados.",
+ "reading": "Registra a existência dos recursos, não o uso em jogo. SWORD é a camada genérica das lâminas. A existência de SHIELD não comprova que seja desenhado. A função e a sincronização de cada quadro não estão nos arquivos.",
+ "version": {
+  "text": "ARENA CD-ROM V1.07",
+  "source": "Texto do ACD.EXE da mesma instalação, conferido fora desta ferramenta",
+  "ACD.EXE sha256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d"
+ },
+ "method": "Leitura do índice e dos CFA (RLE e índices compactados, bit mais alto primeiro). Cada pixel passa pela tabela do próprio CFA e por PAL.COL. O índice 0 vira transparente. Sem espelhar, redimensionar, reordenar ou combinar. \"origin\" é o par X, Y do cabeçalho; não é aplicado ao PNG.",
+ "files": {
+  "GLOBAL.BSA": {
+   "bytes": 16802136,
+   "sha256": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+   "entries": 2441
+  },
+  "PAL.COL": {
+   "bytes": 776,
+   "sha256": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a",
+   "colorsOffset": 8,
+   "colors": 256
+  }
+ },
+ "tool": "tools/extract-human-layers.py",
+ "dependencies": [
+  "tools/extract-spellsword-chn.py",
+  "tools/check-mage-hammerfell39-sources.py",
+  "Pillow"
+ ],
+ "command": "python tools/extract-human-layers.py",
+ "output": "tmp/humanos-camadas/<arquivo>-<quadro>.png",
+ "rgbaSha256": "SHA-256 dos bytes RGBA do quadro, linha a linha; não depende da compressão do PNG",
+ "totals": {
+  "files": 8,
+  "frames": 36,
+  "byLayer": {
+   "SWORD": {
+    "files": 2,
+    "frames": 6
+   },
+   "AXE": {
+    "files": 2,
+    "frames": 6
+   },
+   "MACE": {
+    "files": 2,
+    "frames": 6
+   },
+   "SHIELD": {
+    "files": 2,
+    "frames": 18
+   }
+  }
+ },
+ "missing": [],
+ "otherNames": {
+  "names": [
+   "01BAXE.CFA",
+   "01BMACE.CFA",
+   "01BSWORD.CFA",
+   "01PAXE.CFA",
+   "01PMACE.CFA",
+   "01PSWORD.CFA",
+   "11BAXE.CFA",
+   "11BMACE.CFA",
+   "11BSWORD.CFA",
+   "AXE.CIF",
+   "MACE.CIF",
+   "SWORD.CIF"
+  ],
+  "note": "Contêm o nome de uma camada, mas estão fora do escopo; não foram extraídos"
+ },
+ "resources": [
+  {
+   "file": "01AXE.CFA",
+   "layer": "AXE",
+   "gender": "masculino",
+   "direction": 1,
+   "view": "frente",
+   "offset": "0x2",
+   "bytes": 737,
+   "sha256": "50f9253a617238dbe01f381d17bdcf72a5e110fc993fa5631116b0609eab6adb",
+   "size": [
+    89,
+    58
+   ],
+   "origin": [
+    111,
+    45
+   ],
+   "bitsPerPixel": 5,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 30,
+    "sha256": "235801877899ff0ae1886d3e4730279ee9496a9afba87664d771989efd749c65"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      63,
+      1,
+      85,
+      25
+     ],
+     "rgbaSha256": "1c435bdbca634ec042ed607c21d478b822979f79d8e37038f641b98a23eb2ab5"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      46,
+      0,
+      88,
+      36
+     ],
+     "rgbaSha256": "4e4f552ad0774bbea76c72e622a9e6b01cd8efa41ba3742cf12753ef7be979de"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      0,
+      39,
+      24,
+      58
+     ],
+     "rgbaSha256": "bbddfc23d4a4eaec01c673439b5f75928a9d33ca17c33d36c8d9c4ed447e808e"
+    }
+   ]
+  },
+  {
+   "file": "01MACE.CFA",
+   "layer": "MACE",
+   "gender": "masculino",
+   "direction": 1,
+   "view": "frente",
+   "offset": "0x119cd",
+   "bytes": 714,
+   "sha256": "bd02f84e38014d40722f4ba699fb8aa9903accca5c7730c7a09c9ebcdeda9266",
+   "size": [
+    86,
+    57
+   ],
+   "origin": [
+    117,
+    39
+   ],
+   "bitsPerPixel": 5,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 26,
+    "sha256": "69da97c58533c2b4e86c083af06a98d38e837aa6aed7590aefe66bbcda94188c"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      61,
+      3,
+      78,
+      30
+     ],
+     "rgbaSha256": "b86b691e314c85e9cea1cf9719ab5dd5fba9f839aa907369f31683cc96735896"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      40,
+      0,
+      86,
+      40
+     ],
+     "rgbaSha256": "c6384ebfd9a2b529c2ffc58b779510a6f9dc7d038c21dd57b77c3c2b7c2684bf"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      0,
+      45,
+      17,
+      57
+     ],
+     "rgbaSha256": "f0d0b71db3cb19fc9fed404fc1f4045eebd6616bfd188116190233d44add5a07"
+    }
+   ]
+  },
+  {
+   "file": "01SHIELD.CFA",
+   "layer": "SHIELD",
+   "gender": "masculino",
+   "direction": 1,
+   "view": "frente",
+   "offset": "0x2de7d",
+   "bytes": 2034,
+   "sha256": "c2b606ea95054326e8144eaf105070529011e5efdcbd62d27aa543e5a044df2a",
+   "size": [
+    33,
+    46
+   ],
+   "origin": [
+    155,
+    63
+   ],
+   "bitsPerPixel": 4,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 14,
+    "sha256": "05254d7ceccb2203deab405db9993c5901b2ebcc33ea75a06bfaa5dc737cce0f"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      22,
+      13,
+      30,
+      46
+     ],
+     "rgbaSha256": "fb3852406a8bd482b7819a9fcd3d8ce955277e09ce92f94ab36458db82f6ddf0"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      20,
+      14,
+      29,
+      46
+     ],
+     "rgbaSha256": "ee0e8b79ddb43812326f5be35b797ad54ac54c3d249db7c1e0688854b63bbebf"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      17,
+      13,
+      29,
+      46
+     ],
+     "rgbaSha256": "9e6e0bb9a3851e51ad8c6e449a7c6809f3d3e018cc0a0e2045495aea7c30c8f7"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      16,
+      13,
+      30,
+      45
+     ],
+     "rgbaSha256": "4403fbdb84ad5ca96371ff7ec5155b327c351eb3222b95c760b74426650a74e8"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      16,
+      14,
+      32,
+      45
+     ],
+     "rgbaSha256": "ef821d3483ce23d3a64b0c7ca912738424f920c47ae54e3ecd8d34d1d5d4b81a"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      18,
+      14,
+      33,
+      45
+     ],
+     "rgbaSha256": "5609f6e3a4b14ea6b0d00c804760d80a06d14c222592bf55cfe9cf94b5b8f153"
+    },
+    {
+     "index": 6,
+     "opaqueBox": [
+      15,
+      11,
+      23,
+      39
+     ],
+     "rgbaSha256": "9ba7640f250fd6cc77f6f72ff8bf6f0fe1b8e2d7da9a0c3139dc67922cd90bef"
+    },
+    {
+     "index": 7,
+     "opaqueBox": [
+      14,
+      8,
+      25,
+      38
+     ],
+     "rgbaSha256": "49a4229f14e98d5d2f305ff8490e0c4c18cf5aa7c400a14bd28793635164152e"
+    },
+    {
+     "index": 8,
+     "opaqueBox": [
+      0,
+      0,
+      24,
+      31
+     ],
+     "rgbaSha256": "7cd7a54c0513d6002a061ba92672f2e99edc66a0a2acf88e7058c6fe63bb40ba"
+    }
+   ]
+  },
+  {
+   "file": "01SWORD.CFA",
+   "layer": "SWORD",
+   "gender": "masculino",
+   "direction": 1,
+   "view": "frente",
+   "offset": "0x2e66f",
+   "bytes": 754,
+   "sha256": "c39b4d38be01b7aa4edb9a0930626b1555f763fb14a4afdc98627c452219b129",
+   "size": [
+    72,
+    61
+   ],
+   "origin": [
+    125,
+    38
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 35,
+    "sha256": "1ba3a1972a2f5d357bbc5c45ca9b82453e7e3d0b2da2a3b2bc8d4e64a07a7a2c"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      46,
+      9,
+      66,
+      32
+     ],
+     "rgbaSha256": "f04b0136ee46baaf776646c9cd001ec96cb41aa71813ab263e547b6fdd5b8e5d"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      27,
+      0,
+      72,
+      45
+     ],
+     "rgbaSha256": "aca1bc34e1cdf1ae2687919642ab7600044c65fe16e65ced90c498026af05df9"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      0,
+      32,
+      14,
+      61
+     ],
+     "rgbaSha256": "4382a0b18c662b70b922a7cb1bdf1f0f46afc71ee08bb8b0a5dfe5c372e32493"
+    }
+   ]
+  },
+  {
+   "file": "11AXE.CFA",
+   "layer": "AXE",
+   "gender": "feminino",
+   "direction": 1,
+   "view": "frente",
+   "offset": "0x8e71b",
+   "bytes": 762,
+   "sha256": "df74a1d5d1411da5a80a3ace62105bddb43bbb1832edbd363cc028e8b810dc80",
+   "size": [
+    34,
+    70
+   ],
+   "origin": [
+    134,
+    4
+   ],
+   "bitsPerPixel": 5,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 23,
+    "sha256": "58dbe43462e0cde6dd57e072c1ae8525239627e505562a18fdee7bee06bd3d40"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      4,
+      9,
+      34,
+      49
+     ],
+     "rgbaSha256": "0dc51f3188848a1c5033890e4ce8f37471e15358ef03459f506d36d227f94f0e"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      3,
+      51
+     ],
+     "rgbaSha256": "eeb963b1e64f8f3165d9ea8381ee885748c39dcd03f49ec3b604d5b795c12c2e"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      1,
+      42,
+      7,
+      70
+     ],
+     "rgbaSha256": "e282f84a271711a32cab9503c382a6bace1f190a22e7f7acd697208dec0af351"
+    }
+   ]
+  },
+  {
+   "file": "11MACE.CFA",
+   "layer": "MACE",
+   "gender": "feminino",
+   "direction": 1,
+   "view": "frente",
+   "offset": "0xa056e",
+   "bytes": 593,
+   "sha256": "9b440f4b3abc2105c1735cca0686af586d7143a1aa3e9c2bdf5062108ed9d932",
+   "size": [
+    33,
+    57
+   ],
+   "origin": [
+    130,
+    17
+   ],
+   "bitsPerPixel": 4,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 15,
+    "sha256": "33f8bb1dfec593ea5138598dd23d15aa20cb4cba50e7e1a428a2b6179752df56"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      7,
+      10,
+      33,
+      36
+     ],
+     "rgbaSha256": "d8645f899a4539a23afb328b6e2a71a13f2bbd9ef2450448bf4742b0d12d4928"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      33,
+      41
+     ],
+     "rgbaSha256": "ab1a89af5f7e8002b239054eaf9d43ed270f43f02ac9edefe70cfb82db28709f"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      1,
+      14,
+      33,
+      57
+     ],
+     "rgbaSha256": "80959cac936e5afc1c37a4d8138435a0cc78e8a8a560da9f98b91fa06fc545a9"
+    }
+   ]
+  },
+  {
+   "file": "11SHIELD.CFA",
+   "layer": "SHIELD",
+   "gender": "feminino",
+   "direction": 1,
+   "view": "frente",
+   "offset": "0xb131b",
+   "bytes": 3427,
+   "sha256": "7f0ba425ff1b4442c0f7dad14f054df9c929f6f4cb78061b4f16e9bbb88f4c76",
+   "size": [
+    61,
+    62
+   ],
+   "origin": [
+    133,
+    51
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 42,
+    "sha256": "355bf765fb08f06eca5c0764b0fa5232c6158796d69d23662e86f80adda3ce7e"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      45,
+      28,
+      51,
+      61
+     ],
+     "rgbaSha256": "55dc55f237bb1dd63c05d02b4efaf59c3daffb466e35a56c7cd08f6ef9a8ef4a"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      47,
+      24,
+      54,
+      59
+     ],
+     "rgbaSha256": "492c94593c80a8df4d056a2eae41111e046166e36bc08d5b6c57a637bb40abbe"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      48,
+      19,
+      54,
+      55
+     ],
+     "rgbaSha256": "1a8baf92fa30e1d8ee32a01a6c1d8f317a90a2011136d1a232f0be4906ce881f"
+    },
+    {
+     "index": 3,
+     "opaqueBox": [
+      46,
+      22,
+      53,
+      58
+     ],
+     "rgbaSha256": "eda8af6f9a08b83028d429eb2195d256dd883f1c29e97f528f5b12a054434fd2"
+    },
+    {
+     "index": 4,
+     "opaqueBox": [
+      41,
+      26,
+      51,
+      61
+     ],
+     "rgbaSha256": "2db887b9991d79c8ec721cb70f509a73165a636cff6c419a6a12388568f632c9"
+    },
+    {
+     "index": 5,
+     "opaqueBox": [
+      46,
+      27,
+      51,
+      62
+     ],
+     "rgbaSha256": "95e95e387894fee96fb0c5d41c78ac498c363138864435c578c69bb31bed2e07"
+    },
+    {
+     "index": 6,
+     "opaqueBox": [
+      0,
+      0,
+      44,
+      23
+     ],
+     "rgbaSha256": "db55ed7a6bc858ae43964dbd3c62f7c21940e822f61589a5cc6d96890ed0f3fa"
+    },
+    {
+     "index": 7,
+     "opaqueBox": [
+      26,
+      9,
+      61,
+      40
+     ],
+     "rgbaSha256": "f93af830bf4b43ff1a3383171768ec12a0421e617213acfba2b2912aa6536600"
+    },
+    {
+     "index": 8,
+     "opaqueBox": [
+      42,
+      18,
+      55,
+      52
+     ],
+     "rgbaSha256": "7b3f4b96f42ef1964ee1ba4d1871aadf76ecd71a8ed69444c417398d130e16f9"
+    }
+   ]
+  },
+  {
+   "file": "11SWORD.CFA",
+   "layer": "SWORD",
+   "gender": "feminino",
+   "direction": 1,
+   "view": "frente",
+   "offset": "0xb207e",
+   "bytes": 761,
+   "sha256": "34ac2a95d6ed4a52f032d61488ac0809d29d005cbc2bf0e0f44671cac4fb08ec",
+   "size": [
+    44,
+    78
+   ],
+   "origin": [
+    128,
+    0
+   ],
+   "bitsPerPixel": 6,
+   "paletteLookup": {
+    "offset": 76,
+    "entries": 34,
+    "sha256": "33b5e9901594061bb923367fd150b836dcb4a6530cbe149451a531cc98ddaa8e"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "opaqueBox": [
+      4,
+      10,
+      44,
+      60
+     ],
+     "rgbaSha256": "53a24b60fbab199342614e238e1a409029ab69388d0ed9b5cb5b7088f0e71d81"
+    },
+    {
+     "index": 1,
+     "opaqueBox": [
+      0,
+      0,
+      6,
+      63
+     ],
+     "rgbaSha256": "8ea12a881a0c0dc6476bbc83394db78ca1f734604a37c9e9b0974e4539ec0e7c"
+    },
+    {
+     "index": 2,
+     "opaqueBox": [
+      0,
+      51,
+      10,
+      78
+     ],
+     "rgbaSha256": "ae48b435f628da3a0e28305cd87f1a172849036502eca7a0a93424346cc49436"
+    }
+   ]
+  }
+ ]
+}
