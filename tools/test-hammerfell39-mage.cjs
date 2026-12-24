@@ -43,6 +43,7 @@ const server=http.createServer((q,r)=>{const f=path.join(R,decodeURIComponent(ne
   assert.equal(await p.evaluate(()=>ArenaContinuation.labActive()&&!$gameSystem.isSaveEnabled()&&!DataManager.saveGame(1)),true);
   // Real native walking; pause autonomous decisions only in this controlled fixture.
   await p.evaluate(()=>{window.mageTrace={walk:{},motions:{},uses:[],applications:[]};const u=Game_Event.prototype.update;Game_Event.prototype.update=function(){u.apply(this,arguments);if(this.characterName()==='$Arena_mage_walk_v01'&&this.isMoving()){const d=this.direction();mageTrace.walk[d]=mageTrace.walk[d]||[];if(!mageTrace.walk[d].includes(this.pattern()))mageTrace.walk[d].push(this.pattern());}};});
+  await p.evaluate(()=>{$gamePlayer.locate(18,87);$gamePlayer.center(18,87);});
   for(const d of[2,4,6,8]){
    await p.evaluate(({id,d})=>{const e=$gameMap.event(id);e.locate(d===4?16:d===6?14:15,d===8?88:d===2?86:87);e.setDirection(d);}, {id:mage.eventId,d});
    for(let i=0;i<2;i++){assert.equal(await p.evaluate(({id,d})=>{const e=$gameMap.event(id);e.moveStraight(d);return e.isMovementSucceeded();},{id:mage.eventId,d}),true);await p.waitForFunction(id=>!$gameMap.event(id).isMoving(),mage.eventId);}
