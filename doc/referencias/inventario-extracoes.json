@@ -8,7 +8,7 @@
  },
  "data": "2026-12-23",
  "base": "2fca833fffcb0307e1255501bbfe9fe36c6330cc",
- "metodo": "Levantamento histórico preservado em metodoHistorico. Atualizações CHN/LTR reproduzidas somente em tmp/ com ferramentas versionadas; instalação apenas lida. Demais conjuntos históricos não foram recontados.",
+ "metodo": "Levantamento histórico preservado em metodoHistorico. Atualizações CHN/LTR e camadas humanas reproduzidas somente em tmp/ com ferramentas versionadas, sem composição. Instalação apenas lida; demais conjuntos históricos não recontados.",
  "originais": [
   {
    "arquivo": "ACD.EXE",
@@ -988,6 +988,25 @@
     "doc/evidencias/revisao-extracao-ltr.json"
    ],
    "limitacoes": "cinco vistas existentes; não criar as três ausentes; ataque e arco somente frontais; sem quadros próprios de espera, dano ou queda; mangas femininas originais curtas na caminhada e longas no ataque/arco, preservadas sem retoque; não autoriza variante em couro nem animações do Spellsword; v02 continua candidata separada"
+  },
+  {
+   "id": "humanos-camadas-completas",
+   "grupo": "humanos",
+   "localizacao": "D:/RPG Maker MV/Projects/Arena-worktrees/integracao-referencia-camadas-humanas/tmp/humanos-camadas",
+   "saidaPadrao": "tmp/humanos-camadas",
+   "disponivel": true,
+   "arquivos": 36,
+   "bytes": 16416,
+   "persistencia": "temporária: tmp/ ignorado pelo Git; reproduzível na worktree corrente",
+   "origem": "SWORD,AXE,MACE,SHIELD de GLOBAL.BSA, prefixos01 e11; PAL.COL",
+   "conteudo": "8 CFA/36 quadros originais:6 SWORD,6 AXE,6 MACE,18 SHIELD; sem composição/retoque",
+   "reproducao": "ferramenta versionada",
+   "comando": "python tools/extract-human-layers.py",
+   "manifestos": [
+    "doc/evidencias/humanos-camadas-extracao.json",
+    "doc/evidencias/revisao-extracao-camadas-humanas.json"
+   ],
+   "limitacoes": "somente vista frontal, prefixos01 e11; SWORD genérica para várias lâminas; não identifica arma individual; existência de SHIELD não comprova que seja desenhada; função, tempo e sincronização dos quadros não determinados pela extração; recortes, vãos e irregularidades originais preservados; origem de cabeçalho não aplicada ao PNG; sem composição de personagens, arte/animação ou aprovação de propostas"
   }
  ],
  "pesquisas": [
@@ -1134,6 +1153,14 @@
    "ref": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
    "documento": "doc/SPELLSWORD_EXTRACAO_LTR.md",
    "manifesto": "doc/evidencias/spellsword-ltr-extracao.json"
+  },
+  {
+   "tema": "Humanos: extração completa das quatro camadas",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": false,
+   "ref": "f5bb37f82e59c59e9fd42a362bf301d5f9b54a98",
+   "documento": "doc/HUMANOS_EXTRACAO_CAMADAS.md",
+   "manifesto": "doc/evidencias/humanos-camadas-extracao.json"
   }
  ],
  "ferramentas": [
@@ -1172,14 +1199,15 @@
    "funcao": "Extrai14 CFA/72 quadros LTR originais para consulta local; sem duplicar índice, proteções ou decodificador",
    "insumos": "GLOBAL.BSA e PAL.COL; extrator CHN e leitor MAG versionados; Pillow",
    "nota": "Saída padrão tmp/spellsword-ltr; compara o manifesto antes de gravar; alvos ligados ou não regulares recusados. Reprodução focal, sem teste do jogo."
+  },
+  {
+   "arquivo": "tools/extract-human-layers.py",
+   "funcao": "Extrai8 CFA/36 quadros SWORD,AXE,MACE,SHIELD prefixos01/11, sem compor personagens",
+   "insumos": "GLOBAL.BSA e PAL.COL; extrator CHN/leitor MAG versionados; Pillow",
+   "nota": "Mesmo índice, decodificador e proteções existentes. Padrão tmp/humanos-camadas; manifesto comparado antes de gravar; sem testes do jogo."
   }
  ],
  "lacunas": [
-  {
-   "lacuna": "SHIELD sem imagem localizada",
-   "situacao": "A pesquisa descreve os nove quadros, mas a decodificação não foi encontrada",
-   "encaminhamento": "Só necessária se um escudo visível for proposto como adaptação"
-  },
   {
    "lacuna": "Sem observação própria no DOS",
    "situacao": "Nenhuma captura ou vídeo do Mage ou do Spellsword em execução",
@@ -1243,6 +1271,15 @@
    },
    "estadoAtual": "LTR completa72/72 e reproduzível pelo extrator versionado",
    "fonte": "doc/evidencias/spellsword-ltr-extracao.json"
+  },
+  {
+   "registroAnterior": {
+    "lacuna": "SHIELD sem imagem localizada",
+    "situacao": "A pesquisa descreve os nove quadros, mas a decodificação não foi encontrada",
+    "encaminhamento": "Só necessária se um escudo visível for proposto como adaptação"
+   },
+   "estadoAtual": "extração completa36/36 das quatro camadas, incluindo18 quadros SHIELD; somente recurso, não prova de desenho",
+   "fonte": "doc/evidencias/humanos-camadas-extracao.json"
   }
  ],
  "metodoHistorico": "Leitura de pastas, manifestos, hashes e branches. Nenhuma imagem foi decodificada e nenhuma extração foi refeita. Contagens incluem subpastas e material do próprio projeto guardado junto. \"disponivel\" vale para esta data e esta máquina.",
@@ -1265,6 +1302,56 @@
    "sem quadros próprios de espera, dano ou queda",
    "mangas femininas originais curtas na caminhada e longas no ataque/arco, preservadas sem retoque",
    "não autoriza variante em couro nem animações do Spellsword; v02 continua candidata separada"
+  ]
+ },
+ "atualizacaoCamadasHumanas": {
+  "origem": "f5bb37f82e59c59e9fd42a362bf301d5f9b54a98",
+  "baseDevelop": "4fcf0dec06753fae63f8660c20a0a3ea9f49a8e2",
+  "documento": "doc/HUMANOS_EXTRACAO_CAMADAS.md",
+  "ferramenta": "tools/extract-human-layers.py",
+  "leitorIndiceProtecoes": "tools/extract-spellsword-chn.py",
+  "decodificador": "tools/check-mage-hammerfell39-sources.py",
+  "manifesto": "doc/evidencias/humanos-camadas-extracao.json",
+  "verificacao": "doc/evidencias/revisao-extracao-camadas-humanas.json",
+  "estado": "referências originais completas e reproduzíveis, sem composição ou produção artística",
+  "arquivos": 8,
+  "quadros": 36,
+  "porCamada": {
+   "SWORD": {
+    "files": 2,
+    "frames": 6
+   },
+   "AXE": {
+    "files": 2,
+    "frames": 6
+   },
+   "MACE": {
+    "files": 2,
+    "frames": 6
+   },
+   "SHIELD": {
+    "files": 2,
+    "frames": 18
+   }
+  },
+  "prefixos": [
+   "01",
+   "11"
+  ],
+  "saidaPadrao": "tmp/humanos-camadas",
+  "distincoes": {
+   "recursoExistente": "oito arquivos e36 quadros comprovados por dados/hashes; somente esse nível é demonstrado pela extração",
+   "equipamentoDoInimigo": "depende da geração e estado do indivíduo; não é inferido pela imagem disponível",
+   "camadaSelecionada": "depende das rotinas analisadas nas pesquisas de arma/escudo; seleção não é desenho",
+   "camadaDesenhada": "etapa separada; leitura estática examinada pula SHIELD; extração não comprova exibição ou gameplay"
+  },
+  "limitacoes": [
+   "somente vista frontal, prefixos01 e11",
+   "SWORD genérica para várias lâminas; não identifica arma individual",
+   "existência de SHIELD não comprova que seja desenhada",
+   "função, tempo e sincronização dos quadros não determinados pela extração",
+   "recortes, vãos e irregularidades originais preservados; origem de cabeçalho não aplicada ao PNG",
+   "sem composição de personagens, arte/animação ou aprovação de propostas"
   ]
  }
 }

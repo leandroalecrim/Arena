@@ -515,5 +515,55 @@
   "decisao": "Produzir o Spellsword em couro (LTR)",
   "falta": "LTR continua com1 quadro decodificado de72. CHN já possui extração original completa72/72 e não é mais lacuna de referência parcial",
   "oQueResolveria": "Extração focal de LTR somente se uma produção futura autorizada precisar; não gerar animações ou presumir aprovação da v02"
+ },
+ "atualizacaoCamadasHumanas": {
+  "origem": "f5bb37f82e59c59e9fd42a362bf301d5f9b54a98",
+  "baseDevelop": "4fcf0dec06753fae63f8660c20a0a3ea9f49a8e2",
+  "documento": "doc/HUMANOS_EXTRACAO_CAMADAS.md",
+  "ferramenta": "tools/extract-human-layers.py",
+  "leitorIndiceProtecoes": "tools/extract-spellsword-chn.py",
+  "decodificador": "tools/check-mage-hammerfell39-sources.py",
+  "manifesto": "doc/evidencias/humanos-camadas-extracao.json",
+  "verificacao": "doc/evidencias/revisao-extracao-camadas-humanas.json",
+  "estado": "referências originais completas e reproduzíveis, sem composição ou produção artística",
+  "arquivos": 8,
+  "quadros": 36,
+  "porCamada": {
+   "SWORD": {
+    "files": 2,
+    "frames": 6
+   },
+   "AXE": {
+    "files": 2,
+    "frames": 6
+   },
+   "MACE": {
+    "files": 2,
+    "frames": 6
+   },
+   "SHIELD": {
+    "files": 2,
+    "frames": 18
+   }
+  },
+  "prefixos": [
+   "01",
+   "11"
+  ],
+  "saidaPadrao": "tmp/humanos-camadas",
+  "distincoes": {
+   "recursoExistente": "oito arquivos e36 quadros comprovados por dados/hashes; somente esse nível é demonstrado pela extração",
+   "equipamentoDoInimigo": "depende da geração e estado do indivíduo; não é inferido pela imagem disponível",
+   "camadaSelecionada": "depende das rotinas analisadas nas pesquisas de arma/escudo; seleção não é desenho",
+   "camadaDesenhada": "etapa separada; leitura estática examinada pula SHIELD; extração não comprova exibição ou gameplay"
+  },
+  "limitacoes": [
+   "somente vista frontal, prefixos01 e11",
+   "SWORD genérica para várias lâminas; não identifica arma individual",
+   "existência de SHIELD não comprova que seja desenhada",
+   "função, tempo e sincronização dos quadros não determinados pela extração",
+   "recortes, vãos e irregularidades originais preservados; origem de cabeçalho não aplicada ao PNG",
+   "sem composição de personagens, arte/animação ou aprovação de propostas"
+  ]
  }
 }

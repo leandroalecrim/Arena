@@ -133,6 +133,20 @@
    "sha256": "50f9253a617238dbe01f381d17bdcf72a5e110fc993fa5631116b0609eab6adb",
    "extracao": {
     "estado": "completa",
+    "local": "tmp/humanos-camadas",
+    "quadros": [
+     0,
+     1,
+     2
+    ],
+    "arquivoPadrao": "01AXE.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-human-layers.py",
+    "manifesto": "doc/evidencias/humanos-camadas-extracao.json",
+    "origem": "f5bb37f82e59c59e9fd42a362bf301d5f9b54a98",
+    "nota": "Referências originais relativas à worktree corrente. Índice é ordem de arquivo, não função/animação; nenhuma camada combinada."
+   },
+   "extracaoHistorica": {
+    "estado": "completa",
     "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
     "quadros": [
      0,
@@ -416,6 +430,20 @@
    "sha256": "bd02f84e38014d40722f4ba699fb8aa9903accca5c7730c7a09c9ebcdeda9266",
    "extracao": {
     "estado": "completa",
+    "local": "tmp/humanos-camadas",
+    "quadros": [
+     0,
+     1,
+     2
+    ],
+    "arquivoPadrao": "01MACE.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-human-layers.py",
+    "manifesto": "doc/evidencias/humanos-camadas-extracao.json",
+    "origem": "f5bb37f82e59c59e9fd42a362bf301d5f9b54a98",
+    "nota": "Referências originais relativas à worktree corrente. Índice é ordem de arquivo, não função/animação; nenhuma camada combinada."
+   },
+   "extracaoHistorica": {
+    "estado": "completa",
     "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
     "quadros": [
      0,
@@ -592,6 +620,26 @@
    "bytes": 2034,
    "sha256": "c2b606ea95054326e8144eaf105070529011e5efdcbd62d27aa543e5a044df2a",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/humanos-camadas",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "arquivoPadrao": "01SHIELD.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-human-layers.py",
+    "manifesto": "doc/evidencias/humanos-camadas-extracao.json",
+    "origem": "f5bb37f82e59c59e9fd42a362bf301d5f9b54a98",
+    "nota": "Referências originais relativas à worktree corrente. Índice é ordem de arquivo, não função/animação; nenhuma camada combinada."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -616,6 +664,20 @@
    "bytes": 754,
    "sha256": "c39b4d38be01b7aa4edb9a0930626b1555f763fb14a4afdc98627c452219b129",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/humanos-camadas",
+    "quadros": [
+     0,
+     1,
+     2
+    ],
+    "arquivoPadrao": "01SWORD.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-human-layers.py",
+    "manifesto": "doc/evidencias/humanos-camadas-extracao.json",
+    "origem": "f5bb37f82e59c59e9fd42a362bf301d5f9b54a98",
+    "nota": "Referências originais relativas à worktree corrente. Índice é ordem de arquivo, não função/animação; nenhuma camada combinada."
+   },
+   "extracaoHistorica": {
     "estado": "completa",
     "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
     "quadros": [
@@ -1114,6 +1176,20 @@
    "sha256": "df74a1d5d1411da5a80a3ace62105bddb43bbb1832edbd363cc028e8b810dc80",
    "extracao": {
     "estado": "completa",
+    "local": "tmp/humanos-camadas",
+    "quadros": [
+     0,
+     1,
+     2
+    ],
+    "arquivoPadrao": "11AXE.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-human-layers.py",
+    "manifesto": "doc/evidencias/humanos-camadas-extracao.json",
+    "origem": "f5bb37f82e59c59e9fd42a362bf301d5f9b54a98",
+    "nota": "Referências originais relativas à worktree corrente. Índice é ordem de arquivo, não função/animação; nenhuma camada combinada."
+   },
+   "extracaoHistorica": {
+    "estado": "completa",
     "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
     "quadros": [
      0,
@@ -1385,6 +1461,20 @@
    "sha256": "9b440f4b3abc2105c1735cca0686af586d7143a1aa3e9c2bdf5062108ed9d932",
    "extracao": {
     "estado": "completa",
+    "local": "tmp/humanos-camadas",
+    "quadros": [
+     0,
+     1,
+     2
+    ],
+    "arquivoPadrao": "11MACE.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-human-layers.py",
+    "manifesto": "doc/evidencias/humanos-camadas-extracao.json",
+    "origem": "f5bb37f82e59c59e9fd42a362bf301d5f9b54a98",
+    "nota": "Referências originais relativas à worktree corrente. Índice é ordem de arquivo, não função/animação; nenhuma camada combinada."
+   },
+   "extracaoHistorica": {
+    "estado": "completa",
     "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
     "quadros": [
      0,
@@ -1561,6 +1651,26 @@
    "bytes": 3427,
    "sha256": "7f0ba425ff1b4442c0f7dad14f054df9c929f6f4cb78061b4f16e9bbb88f4c76",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/humanos-camadas",
+    "quadros": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "arquivoPadrao": "11SHIELD.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-human-layers.py",
+    "manifesto": "doc/evidencias/humanos-camadas-extracao.json",
+    "origem": "f5bb37f82e59c59e9fd42a362bf301d5f9b54a98",
+    "nota": "Referências originais relativas à worktree corrente. Índice é ordem de arquivo, não função/animação; nenhuma camada combinada."
+   },
+   "extracaoHistorica": {
     "estado": "sem extração localizada",
     "quadros": []
    }
@@ -1585,6 +1695,20 @@
    "bytes": 761,
    "sha256": "34ac2a95d6ed4a52f032d61488ac0809d29d005cbc2bf0e0f44671cac4fb08ec",
    "extracao": {
+    "estado": "completa",
+    "local": "tmp/humanos-camadas",
+    "quadros": [
+     0,
+     1,
+     2
+    ],
+    "arquivoPadrao": "11SWORD.CFA-<quadro>.png",
+    "ferramenta": "tools/extract-human-layers.py",
+    "manifesto": "doc/evidencias/humanos-camadas-extracao.json",
+    "origem": "f5bb37f82e59c59e9fd42a362bf301d5f9b54a98",
+    "nota": "Referências originais relativas à worktree corrente. Índice é ordem de arquivo, não função/animação; nenhuma camada combinada."
+   },
+   "extracaoHistorica": {
     "estado": "completa",
     "local": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra",
     "quadros": [
@@ -2419,5 +2543,55 @@
   ],
   "estadoAtual": "LTR completa72/72 como referência original; limitações e decisões artísticas continuam independentes",
   "fonte": "doc/evidencias/spellsword-ltr-extracao.json"
+ },
+ "atualizacaoCamadasHumanas": {
+  "origem": "f5bb37f82e59c59e9fd42a362bf301d5f9b54a98",
+  "baseDevelop": "4fcf0dec06753fae63f8660c20a0a3ea9f49a8e2",
+  "documento": "doc/HUMANOS_EXTRACAO_CAMADAS.md",
+  "ferramenta": "tools/extract-human-layers.py",
+  "leitorIndiceProtecoes": "tools/extract-spellsword-chn.py",
+  "decodificador": "tools/check-mage-hammerfell39-sources.py",
+  "manifesto": "doc/evidencias/humanos-camadas-extracao.json",
+  "verificacao": "doc/evidencias/revisao-extracao-camadas-humanas.json",
+  "estado": "referências originais completas e reproduzíveis, sem composição ou produção artística",
+  "arquivos": 8,
+  "quadros": 36,
+  "porCamada": {
+   "SWORD": {
+    "files": 2,
+    "frames": 6
+   },
+   "AXE": {
+    "files": 2,
+    "frames": 6
+   },
+   "MACE": {
+    "files": 2,
+    "frames": 6
+   },
+   "SHIELD": {
+    "files": 2,
+    "frames": 18
+   }
+  },
+  "prefixos": [
+   "01",
+   "11"
+  ],
+  "saidaPadrao": "tmp/humanos-camadas",
+  "distincoes": {
+   "recursoExistente": "oito arquivos e36 quadros comprovados por dados/hashes; somente esse nível é demonstrado pela extração",
+   "equipamentoDoInimigo": "depende da geração e estado do indivíduo; não é inferido pela imagem disponível",
+   "camadaSelecionada": "depende das rotinas analisadas nas pesquisas de arma/escudo; seleção não é desenho",
+   "camadaDesenhada": "etapa separada; leitura estática examinada pula SHIELD; extração não comprova exibição ou gameplay"
+  },
+  "limitacoes": [
+   "somente vista frontal, prefixos01 e11",
+   "SWORD genérica para várias lâminas; não identifica arma individual",
+   "existência de SHIELD não comprova que seja desenhada",
+   "função, tempo e sincronização dos quadros não determinados pela extração",
+   "recortes, vãos e irregularidades originais preservados; origem de cabeçalho não aplicada ao PNG",
+   "sem composição de personagens, arte/animação ou aprovação de propostas"
+  ]
  }
 }

@@ -81,9 +81,9 @@ A partir da raiz do repositório:
 - [extract-spellsword-chn.py](../tools/extract-spellsword-chn.py): leitura do índice e proteção dos destinos.
 - [check-mage-hammerfell39-sources.py](../tools/check-mage-hammerfell39-sources.py): decodificador.
 
-A [ferramenta](../tools/extract-human-layers.py) importa as duas sem alterá-las. Mudanças futuras nelas podem afetá-la. Ela não depende da extração LTR, que ainda não estava no develop.
+A [ferramenta](../tools/extract-human-layers.py) importa as duas sem alterá-las. Mudanças futuras nelas podem afetá-la. Ela não depende da extração LTR. Na base autoral `38cca00`, LTR ainda não estava no develop; a revisão atual parte de `4fcf0de`, que já contém essa integração. Isso não acrescenta uma dependência entre os extratores.
 
-## Verificação
+## Verificação autoral
 
 - A busca percorreu os 2.441 recursos do `GLOBAL.BSA`. Não há versões soltas destes arquivos na instalação.
 - Nenhum dado sobra depois do último quadro declarado em cada arquivo.
@@ -100,3 +100,15 @@ A [ferramenta](../tools/extract-human-layers.py) importa as duas sem alterá-las
 - **O tempo de cada quadro** não foi investigado aqui.
 
 Nenhum teste de jogo foi executado. Os testes manuais continuam adiados.
+
+## Revisão técnica da integração
+
+Origem remota confirmada `f5bb37f82e59c59e9fd42a362bf301d5f9b54a98`. Revisão em `feature/integracao-referencia-camadas-humanas`, baseada em `origin/develop 4fcf0dec06753fae63f8660c20a0a3ea9f49a8e2`. Ferramenta e manifesto incorporados sem alterações; os dois leitores compartilhados também ficaram intactos. Não houve decodificador duplicado, composição ou mudança no jogo.
+
+[Verificações focais](evidencias/revisao-extracao-camadas-humanas.json): duas saídas reproduziram36 PNGs idênticos; hashes RGBA, dimensões, caixas ocupadas e origens conferem. Índice/cabeçalhos e hashes brutos foram comparados sem segundo decodificador. Os8 recursos correspondem exatamente a SWORD/AXE/MACE/SHIELD, prefixos01/11; outros recursos não foram extraídos.
+
+Foram recusados destinos na instalação, em diretórios rastreáveis `img/`/`doc/`, por escape `..`, por hardlinks no primeiro/último quadro e por alvo não regular, antes de qualquer escrita de quadros ou manifesto. Manifestos ausente/alterado foram testados em fixtures próprias em `tmp/`, sem editar o versionado. Bytes, mtimes e listagem das fontes e o manifesto autoral permaneceram iguais. Nenhum fluxo de saída CHN/LTR/Mage foi executado. O teste dinâmico de symlink ficou impedido pelo privilégio do Windows; o guard compartilhado foi revisado e os hardlinks foram testados.
+
+A comparação com extrações antigas e a revisão visual relatadas na seção autoral são resultados daquele autor, sem nova aprovação visual nesta integração. Os hashes atuais preservam todos os pixels, inclusive recortes/vãos/pontos isolados; não foram reparados, reposicionados ou combinados. As origens do cabeçalho não foram aplicadas como alinhamento em um personagem.
+
+Catálogo, inventário e consolidação registram a referência reproduzível, mantendo a distinção entre recurso, equipamento, seleção e desenho efetivo. Não foram determinados função/sincronização de quadros ou uso visível no original. Spellsword v02 e demais propostas continuam separados; testes manuais e balanceamento seguem pendentes. Sem testes do jogo, nova arte, ampliação do piloto, Pages, tag ou release.

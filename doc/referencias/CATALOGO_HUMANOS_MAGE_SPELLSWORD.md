@@ -32,7 +32,7 @@ São 54 arquivos CFA em `GLOBAL.BSA`: 18 MAG, 14 LTR, 14 CHN e 8 camadas de equi
 | `MAG` | 18 | 84 | 84 |
 | `LTR` | 14 | 72 | 72 |
 | `CHN` | 14 | 72 | 72 |
-| Camadas | 8 | 36 | 18 |
+| Camadas | 8 | 36 | 36 |
 
 **Leitura do nome:** em `01MAGWLK`, o primeiro dígito é o gênero (0 masculino, 1 feminino) e o segundo é a direção.
 
@@ -79,6 +79,17 @@ Três quadros por arquivo, somente de frente.
 | `CHNBOW` | arco | 58×120 | 51×128 |
 
 ### Camadas de equipamento
+
+**Extração completa/reproduzível:** [SWORD, AXE, MACE e SHIELD](../HUMANOS_EXTRACAO_CAMADAS.md), origem `f5bb37f`, prefixos01/11:8 arquivos/36 quadros em `tmp/humanos-camadas/`, ignorados pelo Git. O estado anterior de18 quadros foi preservado em `extracaoHistorica` e no Git.
+
+| Distinção | O que a evidência permite afirmar |
+| --- | --- |
+| Recurso existente | Dados/hashes comprovam os8 CFA/36 quadros; somente este nível é demonstrado pela extração |
+| Equipamento do inimigo | Depende da geração e do estado do indivíduo; a imagem não comprova equipamento |
+| Camada selecionada | Depende das rotinas descritas nas pesquisas de arma/escudo; não implica desenho |
+| Camada efetivamente desenhada | Etapa distinta:na leitura estática examinada, o desenho de SHIELD é pulado; sem observação no original |
+
+Somente vista frontal. SWORD é genérica para várias lâminas e não identifica arma individual. A existência de SHIELD não comprova exibição. A ordem dos quadros não determina função, duração ou sincronização com corpos. Origens do cabeçalho, recortes, vãos e irregularidades originais foram preservados sem compor personagens ou produzir animações.
 
 | Arquivo | Quadros | Masculina | Feminina |
 | --- | ---: | --- | --- |
@@ -173,6 +184,7 @@ Os caminhos abaixo são locais e temporários. Confira se existem antes de usar.
 
 - **Mage:** `C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-mage-pesquisa/Arena/tmp/mage-amostra`
 - **CHN vigente:** `tmp/spellsword-chn/` na worktree corrente, reproduzível por `python tools/extract-spellsword-chn.py`.
+- **Camadas vigentes:** `tmp/humanos-camadas/` na worktree corrente; `python tools/extract-human-layers.py`. Recursos individuais, não composição com os corpos.
 - **LTR vigente:** `tmp/spellsword-ltr/` na worktree corrente, reproduzível por `python tools/extract-spellsword-ltr.py`.
 - **Spellsword histórico/extrações parciais anteriores:** `D:/RPG Maker MV/Projects/Arena/tmp/spellsword-amostra/ref`
 
@@ -208,4 +220,4 @@ Para conferir os hashes contra a instalação, somente leitura:
 node -e "const f=require('fs'),h=require('crypto'),c=require('./doc/referencias/catalogo-humanos.json'),b=f.readFileSync('D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/ARENA/GLOBAL.BSA');const r=[...c.recursos,...c.auxiliares],e=r.filter(x=>h.createHash('sha256').update(b.subarray(+x.offsetNoBSA,+x.offsetNoBSA+x.bytes)).digest('hex')!==x.sha256);console.log(r.length,'conferidos;',e.length,'divergentes')"
 ```
 
-Os quadros `MAG` podem ser recriados com `tools/check-mage-hammerfell39-sources.py`; CHN agora dispõe de `tools/extract-spellsword-chn.py`, que reutiliza somente o decodificador, sem executar o fluxo do Mage. LTR agora dispõe de `tools/extract-spellsword-ltr.py`, que reutiliza o índice/proteções de CHN e o mesmo decodificador. Somente `SHIELD` permanece sem ferramenta própria localizada. As limitações não criam tarefas automaticamente; nenhuma arte ou animação é autorizada pela extração.
+Os quadros `MAG` podem ser recriados com `tools/check-mage-hammerfell39-sources.py`; CHN agora dispõe de `tools/extract-spellsword-chn.py`, que reutiliza somente o decodificador, sem executar o fluxo do Mage. LTR agora dispõe de `tools/extract-spellsword-ltr.py`, que reutiliza o índice/proteções de CHN e o mesmo decodificador. As quatro camadas agora são reproduzíveis por `tools/extract-human-layers.py`, reutilizando os mesmos leitores. A disponibilidade dos PNGs não muda as conclusões sobre equipamento, seleção e desenho de SHIELD. As limitações não criam tarefas automaticamente; nenhuma arte ou animação é autorizada pela extração.

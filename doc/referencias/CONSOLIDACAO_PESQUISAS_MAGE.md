@@ -30,6 +30,10 @@ As pesquisas [Mage](../MAGE_HAMMERFELL39_PESQUISA.md), [Estados](../MAGE_ESTADOS
 
 ## Conclusões por nível de evidência
 
+**Referências das camadas atualizadas:** [extração SWORD/AXE/MACE/SHIELD](../HUMANOS_EXTRACAO_CAMADAS.md), origem `f5bb37f`, completa/reproduzível:8 arquivos e36 quadros, prefixos01/11. Isso só demonstra recursos existentes. Equipamento individual, camada selecionada e camada efetivamente desenhada dependem de outras evidências; as conclusões estáticas abaixo não mudaram. Em particular, SWORD é genérica e SHIELD existir/ser selecionada não prova que apareça em jogo. Função e sincronização dos quadros continuam fora do alcance da extração.
+
+Somente frontal; origens, recortes e irregularidades preservados, sem combinar com corpos ou produzir arte/animação. Esta entrega não resolve as pendências de observação no original nem autoriza implementar propostas.
+
 | Tema | Existe nos arquivos | Leitura estática | Fonte |
 | --- | --- | --- | --- |
 | **Equipamento** | Mage tem lista com cajado, adaga e broquel. Spellsword não tem lista restrita de armas e pode usar três escudos | O broquel do Mage só cabe com a adaga. O Spellsword sorteia de Shortsword a Short Bow. A arma dele só é desenhada no golpe frontal. O escudo pode estar equipado sem aparecer | [Escudo](../HUMANOS_ESCUDO_ORIGINAL.md), [Arma](../SPELLSWORD_ARMA_ORIGINAL.md) |
