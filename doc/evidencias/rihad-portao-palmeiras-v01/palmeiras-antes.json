@@ -1,0 +1,1126 @@
+{
+ "modo": "palmeiras",
+ "base": "0552c8deadfb48cc14988c148c70e9668b0dd19b",
+ "estatico": {
+  "passagemAlterada": [
+   {
+    "celula": [
+     359,
+     384
+    ],
+    "antes": 0,
+    "depois": 15
+   },
+   {
+    "celula": [
+     360,
+     384
+    ],
+    "antes": 0,
+    "depois": 7
+   },
+   {
+    "celula": [
+     361,
+     384
+    ],
+    "antes": 0,
+    "depois": 15
+   }
+  ],
+  "eventosIguais": true,
+  "regioesIguais": true,
+  "desenhoIgual": true
+ },
+ "cadastro": {
+  "bases": true,
+  "desvioAlterado": []
+ },
+ "palmeiras": [
+  {
+   "tipo": "PALM2.IMG",
+   "celula": [
+    363,
+    9
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    47,
+    61
+   ],
+   "centroTronco": 54,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM2.IMG",
+   "celula": [
+    144,
+    9
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    47,
+    61
+   ],
+   "centroTronco": 54,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM3.IMG",
+   "celula": [
+    24,
+    21
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    14,
+    28
+   ],
+   "centroTronco": 21,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM2.IMG",
+   "celula": [
+    12,
+    27
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    47,
+    61
+   ],
+   "centroTronco": 54,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM1.IMG",
+   "celula": [
+    204,
+    30
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    20,
+    31
+   ],
+   "centroTronco": 25.5,
+   "copa": [
+    -23,
+    70
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM3.IMG",
+   "celula": [
+    51,
+    30
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    14,
+    28
+   ],
+   "centroTronco": 21,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM1.IMG",
+   "celula": [
+    120,
+    36
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    20,
+    31
+   ],
+   "centroTronco": 25.5,
+   "copa": [
+    -23,
+    70
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM2.IMG",
+   "celula": [
+    111,
+    36
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    47,
+    61
+   ],
+   "centroTronco": 54,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM3.IMG",
+   "celula": [
+    276,
+    42
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    14,
+    28
+   ],
+   "centroTronco": 21,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM2.IMG",
+   "celula": [
+    57,
+    42
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    47,
+    61
+   ],
+   "centroTronco": 54,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM2.IMG",
+   "celula": [
+    117,
+    45
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    47,
+    61
+   ],
+   "centroTronco": 54,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM2.IMG",
+   "celula": [
+    15,
+    45
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    47,
+    61
+   ],
+   "centroTronco": 54,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM1.IMG",
+   "celula": [
+    99,
+    48
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    20,
+    31
+   ],
+   "centroTronco": 25.5,
+   "copa": [
+    -23,
+    70
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM1.IMG",
+   "celula": [
+    222,
+    81
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    20,
+    31
+   ],
+   "centroTronco": 25.5,
+   "copa": [
+    -23,
+    70
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM2.IMG",
+   "celula": [
+    9,
+    84
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    47,
+    61
+   ],
+   "centroTronco": 54,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM1.IMG",
+   "celula": [
+    201,
+    90
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    20,
+    31
+   ],
+   "centroTronco": 25.5,
+   "copa": [
+    -23,
+    70
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM3.IMG",
+   "celula": [
+    111,
+    90
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    14,
+    28
+   ],
+   "centroTronco": 21,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM1.IMG",
+   "celula": [
+    72,
+    108
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    20,
+    31
+   ],
+   "centroTronco": 25.5,
+   "copa": [
+    -23,
+    70
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM1.IMG",
+   "celula": [
+    12,
+    120
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    20,
+    31
+   ],
+   "centroTronco": 25.5,
+   "copa": [
+    -23,
+    70
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM2.IMG",
+   "celula": [
+    231,
+    126
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    47,
+    61
+   ],
+   "centroTronco": 54,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM3.IMG",
+   "celula": [
+    12,
+    135
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    14,
+    28
+   ],
+   "centroTronco": 21,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM2.IMG",
+   "celula": [
+    90,
+    153
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    47,
+    61
+   ],
+   "centroTronco": 54,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM3.IMG",
+   "celula": [
+    150,
+    156
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    14,
+    28
+   ],
+   "centroTronco": 21,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM2.IMG",
+   "celula": [
+    129,
+    171
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    47,
+    61
+   ],
+   "centroTronco": 54,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM3.IMG",
+   "celula": [
+    24,
+    171
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    14,
+    28
+   ],
+   "centroTronco": 21,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM1.IMG",
+   "celula": [
+    18,
+    192
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    20,
+    31
+   ],
+   "centroTronco": 25.5,
+   "copa": [
+    -23,
+    70
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM3.IMG",
+   "celula": [
+    9,
+    195
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    14,
+    28
+   ],
+   "centroTronco": 21,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM2.IMG",
+   "celula": [
+    303,
+    225
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    47,
+    61
+   ],
+   "centroTronco": 54,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM3.IMG",
+   "celula": [
+    216,
+    243
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    14,
+    28
+   ],
+   "centroTronco": 21,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM3.IMG",
+   "celula": [
+    270,
+    273
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    14,
+    28
+   ],
+   "centroTronco": 21,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM1.IMG",
+   "celula": [
+    330,
+    276
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    20,
+    31
+   ],
+   "centroTronco": 25.5,
+   "copa": [
+    -23,
+    70
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM3.IMG",
+   "celula": [
+    303,
+    294
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    14,
+    28
+   ],
+   "centroTronco": 21,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM3.IMG",
+   "celula": [
+    378,
+    297
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    14,
+    28
+   ],
+   "centroTronco": 21,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM1.IMG",
+   "celula": [
+    279,
+    297
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    20,
+    31
+   ],
+   "centroTronco": 25.5,
+   "copa": [
+    -23,
+    70
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM1.IMG",
+   "celula": [
+    327,
+    321
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    20,
+    31
+   ],
+   "centroTronco": 25.5,
+   "copa": [
+    -23,
+    70
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM1.IMG",
+   "celula": [
+    306,
+    336
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    20,
+    31
+   ],
+   "centroTronco": 25.5,
+   "copa": [
+    -23,
+    70
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM1.IMG",
+   "celula": [
+    381,
+    339
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    20,
+    31
+   ],
+   "centroTronco": 25.5,
+   "copa": [
+    -23,
+    70
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM3.IMG",
+   "celula": [
+    345,
+    345
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    14,
+    28
+   ],
+   "centroTronco": 21,
+   "copa": [
+    -23,
+    71
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  },
+  {
+   "tipo": "PALM1.IMG",
+   "celula": [
+    351,
+    348
+   ],
+   "desvioReal": 0,
+   "tronco": [
+    20,
+    31
+   ],
+   "centroTronco": 25.5,
+   "copa": [
+    -23,
+    70
+   ],
+   "escala": [
+    1,
+    1
+   ],
+   "sobPortasOuAcessos": [],
+   "sobPlacas": [],
+   "sobOutrosEventos": []
+  }
+ ],
+ "aproximacoes": [
+  {
+   "celula": [
+    363,
+    9
+   ],
+   "lados": {
+    "norte": "barrado",
+    "sul": "barrado",
+    "oeste": "barrado",
+    "leste": "barrado"
+   }
+  },
+  {
+   "celula": [
+    144,
+    9
+   ],
+   "lados": {
+    "norte": "barrado",
+    "sul": "barrado",
+    "oeste": "barrado",
+    "leste": "barrado"
+   }
+  },
+  {
+   "celula": [
+    12,
+    27
+   ],
+   "lados": {
+    "norte": "barrado",
+    "sul": "barrado",
+    "oeste": "barrado",
+    "leste": "barrado"
+   }
+  },
+  {
+   "celula": [
+    111,
+    36
+   ],
+   "lados": {
+    "norte": "barrado",
+    "sul": "barrado",
+    "oeste": "barrado",
+    "leste": "barrado"
+   }
+  },
+  {
+   "celula": [
+    57,
+    42
+   ],
+   "lados": {
+    "norte": "barrado",
+    "sul": "barrado",
+    "oeste": "barrado",
+    "leste": "barrado"
+   }
+  },
+  {
+   "celula": [
+    117,
+    45
+   ],
+   "lados": {
+    "norte": "barrado",
+    "sul": "barrado",
+    "oeste": "barrado",
+    "leste": "barrado"
+   }
+  },
+  {
+   "celula": [
+    15,
+    45
+   ],
+   "lados": {
+    "norte": "barrado",
+    "sul": "barrado",
+    "oeste": "barrado",
+    "leste": "barrado"
+   }
+  },
+  {
+   "celula": [
+    9,
+    84
+   ],
+   "lados": {
+    "norte": "barrado",
+    "sul": "barrado",
+    "oeste": "barrado",
+    "leste": "barrado"
+   }
+  },
+  {
+   "celula": [
+    231,
+    126
+   ],
+   "lados": {
+    "norte": "barrado",
+    "sul": "barrado",
+    "oeste": "barrado",
+    "leste": "barrado"
+   }
+  },
+  {
+   "celula": [
+    90,
+    153
+   ],
+   "lados": {
+    "norte": "barrado",
+    "sul": "barrado",
+    "oeste": "barrado",
+    "leste": "barrado"
+   }
+  },
+  {
+   "celula": [
+    129,
+    171
+   ],
+   "lados": {
+    "norte": "barrado",
+    "sul": "barrado",
+    "oeste": "barrado",
+    "leste": "barrado"
+   }
+  },
+  {
+   "celula": [
+    303,
+    225
+   ],
+   "lados": {
+    "norte": "barrado",
+    "sul": "barrado",
+    "oeste": "barrado",
+    "leste": "barrado"
+   }
+  }
+ ],
+ "navegador": "159.0.8154.113",
+ "erros": [],
+ "conferido": false
+}

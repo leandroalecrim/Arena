@@ -67,6 +67,19 @@
       ],
       "reason": "Somente tronco/base no chão; copa livre sobre os tiles vizinhos."
     },
+    "trunkPalm2": {
+      "cells": [
+        [
+          0,
+          0
+        ]
+      ],
+      "renderOffset": [
+        -30,
+        0
+      ],
+      "reason": "PALM2: tronco desenhado fora do eixo do quadro96x144, centro54px a partir da célula. Deslocamento visual−30px em X o alinha ao centro24px; base, evento lógico e Y de profundidade preservados."
+    },
     "table": {
       "cells": [
         [
@@ -190,7 +203,7 @@
     "CACTUS3.IMG": "floorSingle",
     "NFOUNT1D.DFA": "urbanFountain",
     "PALM1.IMG": "trunk",
-    "PALM2.IMG": "trunk",
+    "PALM2.IMG": "trunkPalm2",
     "PALM3.IMG": "trunk"
   },
   "access": {
