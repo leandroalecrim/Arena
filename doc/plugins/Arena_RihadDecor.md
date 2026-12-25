@@ -110,3 +110,45 @@ Reconstruir pelo mesmo `node tools/build-rihad-arrival.cjs`; não editar a saíd
 **Roteiro integrado curto:** no Chrome, seguir do portão à pousada pelas placas, reconhecer a nova entrada e entrar por Enter ou clique na folha; chegar à cama e retornar. Observar as casas laterais próximas e a face norte. Prosseguir à corte, cujo portão atual foi preservado, falar com Blubamka conforme a etapa da partida e salvar/carregar no interior. Se possuir o pergaminho, entregar e conversar novamente: item consumido uma vez e destino de Fang Lair preservado. Não é necessário repetir a campanha ou fabricar save preso.
 
 **Prévia desta aplicação publicada:** fonte `93adf9a730a258e17604a19b7b79f67a2198bb8d`, [execução45912652366](https://github.com/tjsp-lalecrim/Arena/actions/runs/45912652366), [resultado público](../evidencias/rihad-architecture-pages-v01/resultado.json). Manifesto/checksums dos449arquivos e abertura conferidos no Chrome; [jogo](https://tjsp-lalecrim.github.io/Arena/) com debug desabilitado e mesma origem/namespace. Commits documentais posteriores não alteram a fonte funcional publicada. Avaliação das composições aplicadas permanece para o responsável, sem reabrir a aceitação provisória do protótipo.
+
+## Correções R1 e R2 da auditoria — 25/12/2026
+
+Origem: auditoria `77b985f` (branch `feature/qualidade-auditoria-rihad`), casos R1 e R2, refeitos sobre develop `0552c8d`. Sem arte nova, evento, quest, plugin ou formato de save alterado. Avaliação manual pendente.
+
+### R1 — portão da corte, Map009(360,384)
+
+**Causa:** a folha ocupa x359–361 com apoio em y384, mas os eventos5/6 são `through` e nenhuma célula tinha base cadastrada. As laterais eram piso livre, e o acesso, por toque do jogador, aceitava qualquer lado.
+
+**Correção na fonte:** perfil `courtGate` em [RIHAD_DECOR_CONTRATOS](../mapas/RIHAD_DECOR_CONTRATOS.json), aplicado por `rihad-city-route.cjs` na posição já calculada de `courtDoor`.
+
+- (359,384) e (361,384) recebem a base sólida comum, tile767. A cidade passa de195 para197 células de base.
+- (360,384) recebe o **tile766, transparente e reservado**, flags7: só a borda norte fica aberta. O evento5 continua acionado ao pisar no centro, agora apenas a partir de(360,383). Não reutilizar o tile766 para arte.
+- A fileira383, onde a parte alta da folha é projetada, continua livre: é o ponto de aproximação. O piso sem folha, x356–358, não mudou; por ele ainda se chega ao lado de trás, sem entrar.
+
+**Partidas guardadas sobre as laterais:** a retomada segura já existente move para o piso livre vizinho, de onde há caminho de volta.
+
+|Antes|Depois|
+|---|---|
+|[personagem sobre a lateral](../evidencias/rihad-portao-palmeiras-v01/portao-antes-lateral.png)|[barrado na lateral](../evidencias/rihad-portao-palmeiras-v01/portao-depois-lateral.png)|
+|por trás, era levado à corte ([registro](../evidencias/rihad-portao-palmeiras-v01/portao-antes.json))|[barrado por trás](../evidencias/rihad-portao-palmeiras-v01/portao-depois-por-tras.png)|
+
+**Verificação automática** ([resultado](../evidencias/rihad-portao-palmeiras-v01/portao-depois.json)): somente as três células mudaram de passagem em todo o mapa. Entrada frontal por tecla, clique e toque emulado; clique por trás contorna e entra pela frente; tecla mantida na entrada e na saída não repete o acionamento; saída em(360,381) e reaproximação. Com a condição de MQ02 não atendida, não entra e recua livremente.
+
+Reproduzir: `node tools/test-rihad-portao-palmeiras.cjs portao <pasta>`, com Playwright e sharp em `NODE_PATH`.
+
+### R2 — palmeiras PALM2, 12 ocorrências no Map009
+
+**Causa:** o tronco não está no eixo do quadro96×144. Com a âncora comum, a base opaca aparecia de47 a61px a partir da célula cadastrada (centro54), quase toda na célula à direita. O bloqueio lógico já estava certo.
+
+**Correção na fonte:** perfil próprio `trunkPalm2`, com `renderOffset` de−30px em X, no mecanismo já usado pelas fontes. A base passa a ocupar17 a31px, com centro em24, o centro da célula. Célula bloqueada, evento, profundidade, escala e pixels não mudaram; PALM1, PALM3 e demais objetos mantêm perfil e posição.
+
+**Ocorrências conferidas:** (363,9), (144,9), (12,27), (111,36), (57,42), (117,45), (15,45), (9,84), (231,126), (90,153), (129,171) e (303,225). Todas barram nas quatro aproximações por tecla. A copa não cobre porta, acesso, placa ou outro evento; em(363,9), (144,9), (9,84), (90,153) e (129,171) ela toca a parede vizinha, como projeção alta. O personagem fica atrás ao norte e à frente ao sul.
+
+|Antes|Depois|
+|---|---|
+|[12 ocorrências](../evidencias/rihad-portao-palmeiras-v01/palmeiras-antes.png)|[12 ocorrências](../evidencias/rihad-portao-palmeiras-v01/palmeiras-depois.png)|
+|[medições](../evidencias/rihad-portao-palmeiras-v01/palmeiras-antes.json)|[medições](../evidencias/rihad-portao-palmeiras-v01/palmeiras-depois.json), passagem em(129,171) [ao norte](../evidencias/rihad-portao-palmeiras-v01/palmeira-129-171-atras.png) e [ao sul](../evidencias/rihad-portao-palmeiras-v01/palmeira-129-171-frente.png)|
+
+Reproduzir: `node tools/test-rihad-portao-palmeiras.cjs palmeiras <pasta>`.
+
+**Comum a R1 e R2:** duas reconstruções seguidas por `build-rihad-arrival.cjs` deram arquivos idênticos em `data/`. Os testes `test-rihad-decor`, `-fonte-entradas`, `-architecture-campaign`, `-lateral-entries` e `-directions` comparam com commits antigos e já falhavam em `0552c8d`; não foram alterados nem contam como aprovação. Toque foi emulado, sem aparelho físico.
