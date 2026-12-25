@@ -1,0 +1,12 @@
+{
+  "window": {
+    "app": "process:D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-a1-observacao-original\\tmp\\original-a1-session\\DOSBox\\DOSBox.exe",
+    "id": 1116252,
+    "title": "DOSBox 0.74, Cpu speed:    25000 cycles, Frameskip  0, Program:      ACD"
+  },
+  "width": 428,
+  "height": 345,
+  "selectionCandidates": 1,
+  "onlyGameControlSent": "Escape once to dismiss opening, no displacement command",
+  "result": "Black client area; no player, map, coordinate or traversal observed; first mismatched occluded capture was not retained"
+}

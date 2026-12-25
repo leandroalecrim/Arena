@@ -1,0 +1,9 @@
+DOSBox version 0.74
+Copyright 2002-2010 DOSBox Team, published under GNU GPL.
+---
+CONFIG:Loading primary settings from config file D:\RPG Maker MV\Projects\Arena-worktrees\m02-stonekeep-a1-observacao-original\tmp\original-a1-session\research.conf
+Memory sizes above 31 MB are NOT recommended.
+Stick with the default values unless you are absolutely certain.
+MIDI:Opened device:win32
+DOS keyboard layout loaded with main language code BR for layout br
+Warning: file creation failed: D:\RPG Maker MV\Projects\Arena
