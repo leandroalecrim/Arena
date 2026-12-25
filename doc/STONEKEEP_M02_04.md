@@ -1,5 +1,65 @@
 # M02-04 — Stonekeep: cobertura funcional e histórico
 
+## A1 — triagem delimitada dos quatro blocos elevados
+
+**Base `origin/develop 97ea6376b7da0cef2a24caa43f3ddff8cf6e9cc3`, feature `feature/m02-stonekeep-a1-diagnostico`. Diagnóstico, sem correção de geometria.** A pendência explícita está em `underStructureCandidates` de [A1 oeste](mapas/STONEKEEP_A1_OESTE_M02.json) e nos quatro registros A1 de `preserved` da [matriz de acessos](mapas/STONEKEEP_ACESSOS_FINAIS_M02.json): **MIF(83…86,8)**. Não abrange todas as elevações de A1, os volumes(67,26)/(15,79), o candidato de refúgio(50,60) ou outra dungeon.
+
+### Coordenadas e alturas
+
+MIF base zero; vista `u=89-X, v=Y`; centro no Map015 `x=3+3*u, y=3+3*Y`. Cada célula original ocupa **3×3 tiles de48px** (144×144px na projeção horizontal). O footprint vai de centro−1 a centro+1. **X é espelhado:** aumentar X original aponta para oeste na adaptação; aumentar Y continua apontando para sul. As unidades de altura abaixo não são pixels da tela, tiles ou profundidade da água.
+
+| Bloco | MIF | Vista(u,v) | Centro Map015 | Footprint Map015 inclusivo | MAP1 / FLOR | Índices altura/espessura | Base / espessura / topo* | Classificação funcional |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A1-83 | (83,8) | (6,8) | (21,27) | X20–22/Y26–28 |0x1008 /0x0d00 |0 /2 |0 /19 /19 | **Indeterminado** |
+| A1-84 | (84,8) | (5,8) | (18,27) | X17–19/Y26–28 |0x1908 /0x0d00 |1 /3 |12 /25 /37 | **Indeterminado** |
+| A1-85 | (85,8) | (4,8) | (15,27) | X14–16/Y26–28 |0x1908 /0x0d00 |1 /3 |12 /25 /37 | **Indeterminado** |
+| A1-86 | (86,8) | (3,8) | (12,27) | X11–13/Y26–28 |0x1008 /0x0d00 |0 /2 |0 /19 /19 | **Indeterminado** |
+
+*Valores das tabelas já extraídas do ACD.EXE e da interpretação de formato existente. `STKEEP1.INF` associa BOXSIDE8 à família CASF.SET e BOXCAP0 a FLCAS_A1.IMG; teto150, sem campo adicional de escala de caixa nessa declaração. Os registros não são paredes regulares de bytes iguais. As duas tabelas e sua cópia espelhada foram conferidas no derivado local existente; não houve nova descompactação ou extração.
+
+### Fronteiras, entrada e retorno
+
+As quatro células formam uma faixa de um único registro de espessura, com **dez arestas externas**. Em todas, o vizinho tem MAP1 vazio. O grafo focal usa apenas MIF X81–87/Y4–9, flags nativos dos dois lados e regiões4/5. Não faz uma nova auditoria geral, simulação de física DOS ou avaliação de recursos. Reutiliza a ligação principal→ponto existente **ilha dos ghouls, Map015(21,15)/MIF(83,4)** já verificada em [A1 oeste](evidencias/m02-stonekeep-a1-oeste/resultado.json).
+
+| Fronteira na adaptação | Vizinho MIF | Centro Map015 | Superfície e acesso atual |
+| --- | --- | --- | --- |
+| Norte, quatro arestas |(83…86,7) |X21/18/15/12,Y24 |FLOR6 seco em(83,7); FLOR13 água nos outros três; todos alcançáveis pelo ponto existente |
+| Sul, quatro arestas |(83…86,9) |X21/18/15/12,Y30 |Água FLOR13; todos alcançáveis pelo contorno |
+| Leste, uma aresta |(82,8) |(24,27) |Água aberta, corresponde ao lado de menor X original |
+| Oeste, uma aresta |(87,8) |(9,27) |Piso seco, junto à margem; corresponde ao lado de maior X original |
+
+**Contornos existentes, sem cruzar os volumes:**
+
+- Pelo leste na adaptação: MIF(83,7) →(82,7) →(82,8) →(82,9) →(83,9).
+- Pelo oeste na adaptação: MIF(86,7) →(87,7) →(87,8) →(87,9) →(86,9).
+
+Cada cadeia tem quatro arestas originais/12 passos MV. Flags de ida e volta conferidos; as transições entre margem seca e água reutilizam a natação já implementada. **Nenhuma porta, fechadura ou gatilho de acesso é necessário nesse retângulo**; o MAP1 local não contém um vão de porta e o cadastro atual não tem porta ali. Isso não prova travessia sob os blocos: apenas permite alcançar suas duas faces sem atravessá-los. Ocupação dinâmica e Vigor não foram novamente testados; os dois ghouls vizinhos mantêm seus encontros/IDs e evidências anteriores.
+
+No Map015 atual os quatro footprints são região1, com flags nativos bloqueando as quatro direções: **36 tiles sólidos**. Nenhum foi alterado. A entrada direta de norte para sul e o retorno pelo mesmo volume estão bloqueados na adaptação atual. Não há um encontro ou tesouro novo aguardando distribuição nesta faixa;180 encontros,70 portas,22 tesouros e6 refúgios permanecem como estavam.
+
+### Evidência e classificação
+
+| Nível | O que foi estabelecido | Grau / limite |
+| --- | --- | --- |
+| Arquivos | Quatro MAP1, FLOR13 contínua, dez vizinhos vazios, índices de altura/espessura; hashes de MIF/INF/executável e das camadas em cache conferem | **Comprovado nos arquivos e caches já verificados**. Não implica uma superfície livre à altura do personagem |
+| Renderização/formato | Caixas parciais com base0/12 e topo19/37, laterais/cobertura independentes | **Interpretação técnica existente**, auxiliada por OpenTESArena4f11a858; não é observação da física DOS |
+| Comparação com a adaptação | Volume parcial projetado como footprint2D totalmente bloqueado; dez bordas e contornos de piso/água correspondem à projeção vigente | **Diferença de representação comprovada**; perda funcional de uma passagem ainda não demonstrada. Bordas/contornos: **correto no modelo estático** |
+| Passagem direta e retorno | Ausência de observação do nadador sob/sobre os dois tipos de volume | **Indeterminado nos quatro blocos**, zero passagens funcionais ausentes comprovadas neste recorte |
+| Comportamento observado | Nenhuma sessão DOS ou nova caminhada de navegador nesta triagem; as evidências antigas mostram a rota adaptada aberta e os ghouls | Não promover a observação antiga à confirmação destes quatro cruzamentos |
+
+Não transportar a regra do corredor seco de base75 nem a das paredes comuns sobre água de A3/C3. A referência de cabeça em pé61unidades da reimplementação não define a cota/folga de um nadador. Base0 não prova bloqueio absoluto em um poço molhado, e base12 não prova um túnel nadável. Uma textura de piso ou tampa também não autoriza caminhar por cima.
+
+### Menor recorte seguinte e dependências
+
+**Nenhuma correção funcional está justificada ainda.** A próxima evidência delimitada é distinguir os dois tipos em um checkpoint original isolado, se disponível, sem usar saves pessoais ou iniciar campanha extensa:
+
+1. MIF(83,7) →(83,8)/0x1008 →(83,9), nos dois sentidos; observar a transição seco/água e a posição vertical real.
+2. MIF(84,7) →(84,8)/0x1908 →(84,9), nos dois sentidos; observar a passagem entre água e a faixa com base12.
+
+Registrar se o corpo passa por baixo, por cima, se há salto/mergulho ou se o volume realmente bloqueia, incluindo retorno. Confirmar margens e cobertura visual; a simetria dos dados em(85,8)/(86,8) não substitui confirmação de acesso individual. Se uma ligação couber numa adaptação já existente e for comprovada, o menor candidato é **uma célula original/footprint3×3**, preservando cobertura e faces laterais; não abrir os quatro por associação. Se exigir mecânica ausente, apresentar esse recorte separadamente. Sem checkpoint/evidência suficiente, os quatro continuam pendentes; não os declarar opcionais, dispensáveis ou solucionados.
+
+[Relatório numérico e rotas locais](evidencias/stonekeep-a1-elevados/diagnostico.json) · [verificação e preservação](evidencias/stonekeep-a1-elevados/verificacao.json). Reprodução focal: `python tools/check-stonekeep-a1-raised.py --consultation-root "D:\RPG Maker MV\Projects\Arena"`; saída padrão é JSON em stdout, `--write` registra somente o diagnóstico. Reutiliza MAP1/FLOR, INF e tabelas existentes em tmp; não gera derivados originais novos ou pixels distribuíveis. Sem reconstrução dos mapas, teste de campanha, alteração de estado ou teste de persistência: não houve implementação. Testes manuais/M02-BAL continuam adiados; Pages permanece `mq02-test-42bd59e`. Stonekeep e M02 não estão concluídos.
+
 ## Refúgio MIF(50,60) — diagnóstico delimitado
 
 Base `origin/develop 8b76f85`, feature `feature/m02-stonekeep-refugio-5060`. **Conclusão: manter pendente,6→6 refúgios ativos.** Nenhum evento/ID foi criado, nenhum tile foi liberado e o gerador continua omitindo somente esse candidato. Os quatro tesouros de A3 já integrados não foram refeitos:22 fontes,180 contatos e70portas preservados. Testes manuais e M02-BAL permanecem adiados, sem aprovação presumida.
