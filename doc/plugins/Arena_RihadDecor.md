@@ -142,7 +142,7 @@ Reproduzir: `node tools/test-rihad-portao-palmeiras.cjs portao <pasta>`, com Pla
 
 **Correção na fonte:** perfil próprio `trunkPalm2`, com `renderOffset` de−30px em X, no mecanismo já usado pelas fontes. A base passa a ocupar17 a31px, com centro em24, o centro da célula. Célula bloqueada, evento, profundidade, escala e pixels não mudaram; PALM1, PALM3 e demais objetos mantêm perfil e posição.
 
-**Ocorrências conferidas:** (363,9), (144,9), (12,27), (111,36), (57,42), (117,45), (15,45), (9,84), (231,126), (90,153), (129,171) e (303,225). Todas barram nas quatro aproximações por tecla. A copa não cobre porta, acesso, placa ou outro evento; em(363,9), (144,9), (90,153) e (129,171) ela toca a parede vizinha, como projeção alta. O personagem fica atrás ao norte e à frente ao sul.
+**Ocorrências conferidas:** (363,9), (144,9), (12,27), (111,36), (57,42), (117,45), (15,45), (9,84), (231,126), (90,153), (129,171) e (303,225). Todas barram nas quatro aproximações por tecla. A copa não cobre porta, acesso, placa ou outro evento; em(363,9), (144,9), (9,84), (90,153) e (129,171) ela toca a parede vizinha, como projeção alta. O personagem fica atrás ao norte e à frente ao sul.
 
 |Antes|Depois|
 |---|---|
