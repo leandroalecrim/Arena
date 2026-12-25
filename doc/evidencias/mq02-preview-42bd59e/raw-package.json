@@ -1,0 +1,10 @@
+{
+  "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+  "testVersion": "m01-rc1",
+  "files": 519,
+  "runtimeBytes": 63858575,
+  "manifestSha256": "d63fc736ea89351a70e94cbb14cac5846badd2ae52926f8f52a1a8028ba551d0",
+  "buildsIdentical": true,
+  "gitBlobFilesCompared": 520,
+  "gitBlobMismatches": []
+}
