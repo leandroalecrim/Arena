@@ -1,0 +1,119 @@
+{
+  "baseDevelop": "0552c8deadfb48cc14988c148c70e9668b0dd19b",
+  "sourceBranch": "feature/qualidade-rihad-portao-palmeiras",
+  "sourceTip": "8b02a6a591f36626b741ca9e109534b1436faf02",
+  "sourceCommits": [
+    "02ae454",
+    "c983655",
+    "8b02a6a"
+  ],
+  "integrationBranch": "feature/integracao-rihad-portao-palmeiras",
+  "testedIntegrationCommit": "88acf0dc033f070f5fa559dea9cf329e539891e1",
+  "browser": "Chrome 159.0.8154.113 headless",
+  "node": "24.24.0",
+  "inputs": "Synthetic RAM preview ArenaRihad.preview; controlled stage5 check; NPC waits frozen; fresh disposable browser contexts and private ephemeral local servers",
+  "commands": [
+    "node tools/build-rihad-arrival.cjs",
+    "node tools/test-rihad-portao-palmeiras.cjs portao tmp/rihad-integration-review/portao",
+    "node tools/test-rihad-portao-palmeiras.cjs palmeiras tmp/rihad-integration-review/palmeiras"
+  ],
+  "reconstruction": {
+    "attempts": 3,
+    "initialByteCheck": "Checkout CRLF was rewritten as LF; initial strict comparison reported raw hash differences. Git-normalized content was unchanged; no functional failure or generator correction.",
+    "finalTwoRebuildsIdenticalBytes": true,
+    "dataJsonFilesCompared": 92,
+    "gitDiffAfterGenerationEmpty": true,
+    "checkoutEolRestoredOnlyAfterGitDiffEmpty": true
+  },
+  "tileIsolation": {
+    "tilesetId": 6,
+    "tile766Flag": 7,
+    "tile766NonTransparentPixels": 0,
+    "uses": [
+      {
+        "file": "Map009.json",
+        "z": 2,
+        "x": 360,
+        "y": 384
+      }
+    ],
+    "eventsUnchanged": true,
+    "activeAssetsAndPluginsUnchanged": true
+  },
+  "gate": {
+    "onlyPassabilityCellsChanged": [
+      [
+        359,
+        384
+      ],
+      [
+        360,
+        384
+      ],
+      [
+        361,
+        384
+      ]
+    ],
+    "blockedLateralAndRear": true,
+    "frontKeyboardMouseAndEmulatedTouch": true,
+    "heldKeyTransferFence": true,
+    "exitAndReapproach": true,
+    "stage5DeniedAndNorthRetreat": true,
+    "fiveSyntheticRamResumesReachCity": true,
+    "resourcesPreserved": true,
+    "eventsAndConditionsUnchanged": true
+  },
+  "palms": {
+    "palm2Count": 12,
+    "visualXOffset": -30,
+    "trunkBaseRangeWithinCell": [
+      17,
+      31
+    ],
+    "trunkCenter": 24,
+    "blockedApproachesChecked": 48,
+    "otherPalmsWithoutOffset": 27,
+    "scale": [
+      1,
+      1
+    ],
+    "depthAndSourcePixelsUnchanged": true,
+    "noDoorOrSignOverlap": true
+  },
+  "historicalTests": {
+    "files": [
+      "test-rihad-decor.cjs",
+      "test-rihad-fonte-entradas.cjs",
+      "test-rihad-architecture-campaign.cjs",
+      "test-rihad-lateral-entries.cjs",
+      "test-rihad-directions.cjs"
+    ],
+    "status": "Claude reports failures already present on0552c8d due to old snapshots; independently inspected unchanged test code/reference commits, not re-executed here; not included in passing focal results",
+    "evidence": "doc/plugins/Arena_RihadDecor.md, Correções R1 e R2 da auditoria; source8b02a6a"
+  },
+  "preserved": {
+    "activeImageFilesAndPluginsDiffEmpty": true,
+    "normalCampaignQuestLootBalanceAndSaveContractsUnchanged": true,
+    "personalSavesAccessed": false,
+    "pendingVisualBranchesMerged": false,
+    "pagesUpdated": false,
+    "pagesVersion": "mq02-test-42bd59e",
+    "pagesSource": "42bd59eeae94b13a634d9976557a75d0b357252f"
+  },
+  "limits": [
+    "No full campaign suite rerun",
+    "Automated technical checks are not manual/visual acceptance",
+    "Touch emulated, no physical device test",
+    "Controlled RAM resumes are not historical personal saves",
+    "R1 gate artwork and pre-existing architectural exception unchanged",
+    "PALM2 high canopies still meet nearby walls at the five locations recorded byClaude; no aesthetic refinement"
+  ],
+  "evidenceFiles": {
+    "palm2-norte.png": "6da9a650085560e74594340863b6e92e99971dfefc0aa0f5426e1b72aba950d5",
+    "palm2-sul.png": "132638385c1ce015186198f48c5f77426b700f7951835b824c916140474bed62",
+    "palmeiras.json": "bc49abbe524c8969b2c5fc6268a286e1b507358489a90cbc45a9ecd85fc9aacf",
+    "portao-lateral.png": "ab081597f2c304ef12db265c16babe9800f28534fab4f720eeea4151cd785d4f",
+    "portao.json": "662e5c6d168fb3da73c076a0333fd599cefb0edc5c7be31e30363b8580e1750b"
+  }
+}
