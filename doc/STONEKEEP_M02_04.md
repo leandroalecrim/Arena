@@ -2,68 +2,84 @@
 
 ## Chave opcional MIF(40,30) — diagnóstico de função e fechaduras
 
-**Base `origin/develop 07ad1e3ecc44ddac6e38b4d67fee230f5d2d26bb`, feature `feature/m02-stonekeep-chave-diagnostico`. Diagnóstico somente.** Existência, posição e identificação como **chave de ferro** confirmadas pelas fontes disponíveis; finalidade genérica de abrir uma porta residencial registrada na wiki. **Não há vínculo exato de porta/grupo nem regra de consumo demonstrados.** A adaptação não possui a fonte coletável: é conteúdo funcional opcional ausente, acompanhado de identificação documental incompleta de seu uso, não apenas um nome a corrigir.
+**Estado vigente: regra original rastreada estaticamente; fonte e uso ainda não implementados na adaptação.** Base develop `7933c5939a2bca87cdf7d164bf0ea4336e3dea78`, main `e2346e6`; feature `feature/m02-stonekeep-chave-regra-original`. O comando `+2` concede um exemplar de chave de ferro. No caminho original examinado, ela abre **uma das cinco portas cujo terceiro byte LOCK é2**, consumindo um exemplar e invalidando a fechadura daquela porta na memória. A associação agora decorre do carregador e da comparação executável, **não da mera igualdade dos números, nomes ou proximidade**.
 
-### Identificadores e coordenadas
+[Manifesto do rastreamento](evidencias/stonekeep-chave-regra-original/rastreamento.json) · [verificação focal](evidencias/stonekeep-chave-regra-original/verificacao.json) · [matriz operacional](mapas/STONEKEEP_ACESSOS_FINAIS_M02.json).
 
-| Dado | Registro / resultado | Alcance |
+O [diagnóstico anterior](evidencias/stonekeep-chave-opcional/diagnostico.json) e sua [verificação](evidencias/stonekeep-chave-opcional/verificacao.json) permanecem como histórico: naquela entrega o vínculo/consumo ainda não havia sido rastreado. A presente leitura supera essa lacuna específica; não é observação de gameplay nem confirmação de persistência original em disco.
+
+### Identificadores e coordenadas preservados
+
+| Dado | Registro | Alcance |
 | --- | --- | --- |
-| Fonte original |39699021.MIF, MAP1(40,30)=0x8005, FLOR=0x0500 |Flat5; piso secoFLOR5. Existe uma referência de chave nessa posição |
-| Aparência/categoria |STKEEP1.INF: flat5 `KEY.IMG`, precedido de `*ITEM 1` |Recurso genérico de chave; não identifica ferro pela cor nem equivale a Items1 do projeto |
-| Comando associado |TRIG(40,30,8,255) → `*TEXT 8` → `+2` |Comando distinto do sprite;8 é índice de texto,255 indica ausência de som nessa referência. Não são IDs de itens do MV |
-| Identidade |Wiki local Fang Lair(quest),p2: chave de ferro na ilha(40,30); ACD.EXE, segunda entrada de KeyNames: `an Iron` |A leitura auxiliar de INF interpreta +2 como seletor da segunda entrada. Concordância de dados e wiki, não observação de coleta no DOS |
-| Projeção atual |Vista(49,30), **Map015(150,93)**, footprintX149–151/Y92–94 |`MV=(3+3*(89−X),3+3Y)`, célula original3×3tiles. O Map012 antigo usava(126,93); não reutilizar essa coordenada histórica no Map015 |
-| Consumidor atual |Nenhum evento no ponto/entorno imediato, item Chave de ferro, fonte de campanha ou objeto KEY no cadastro visual M02 |Coleta e função não implementadas. Os22 tesouros comuns não incluem esse flat; não criar uma23ª recompensa por associação |
+| Fonte |39699021.MIF, MAP1(40,30)=0x8005, FLOR=0x0500 |Flat5, piso seco5; vizinhança da ilha preservada |
+| Aparência/categoria |STKEEP1.INF: flat5 KEY.IMG, precedido de `*ITEM 1` |Marcador de flat da chave, não Items1 do MV |
+| Comando |TRIG(40,30,8,255) → TEXT8 → `+2` |8 seleciona texto;255 indica ausência de som;2 é o valor concedido pelo parser |
+| Identidade |Segunda entrada KeyNames, corroborada pela wiki local Fang Lair(quest),p2 |Chave de ferro; não deduzida da aparência |
+| Adaptação |**Map015(150,93)**, footprint149–151/92–94 |`MV=(3+3*(89−X),3+3Y)`, espelhamentoX, célula original3×3. Map012(126,93) é histórico |
+| Consumidor atual |Não há fonte coletável/contrato de chave de ferro |Não integra os22tesouros comuns; não cadastrar recompensa genérica por associação |
 
-A vizinhança original possui estátua em(40,29), fonte em(39,30), coluna em(40,31) e água aberta em(41,30). Isso contextualiza a ilha; não foi usado para selecionar uma fechadura ou atribuir colisão a novos objetos.
+### Fontes, método e reprodução
 
-### Fontes e extração focal
+Original **Arena CD-ROMV1.07**, atribuição de versão herdada da identificação por hash. ACD.EXE SHA-256 `40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d`; load image descompactada existente `8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca`,305.520bytes. MIF SHA-256 `4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b`. GLOBAL.BSA e demais fontes herdadas identificados nos manifestos. Não houve nova descompactação, escrita na instalação, execução do original, emulador ou leitura de saves.
 
-[Manifesto do diagnóstico](evidencias/stonekeep-chave-opcional/diagnostico.json) · [verificações](evidencias/stonekeep-chave-opcional/verificacao.json) · [matriz operacional](mapas/STONEKEEP_ACESSOS_FINAIS_M02.json).
+Reutilizados `tmp/warrior/exe-unpacked.bin`, caches INF/camadas e índices anteriores. Leitura x86 de16bits com **Capstone5.0.3**, dependência isolada em `tmp/research-deps`, sem alterar dependências do jogo. Listagens ficaram somente em `tmp/key-rule/`, ignorado. Tentativas de decodificação iniciadas no meio de instruções foram descartadas; o rastreamento considera entradas/alvos alinhados. O manifesto registra faixas semiabertas, hashes e significado, sem versionar dumps ou arquivos originais.
 
-- MIF SHA-256 `4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b`; MAP1/FLOR em cache coincidem com os hashes do readback anterior. LOCK/TRIG relidos como registros de3/4bytes, sem editar a instalação.
-- STKEEP1.INF foi comparado com sua entrada no GLOBAL.BSA; texto/associações já decodificados foram reutilizados. Nenhuma nova extração de imagens ou decodificação de INF.
-- ACD.EXE da instalação, versão CD-ROMV1.07 já identificada por hash: `40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d`; derivado descompactado existente `8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca`.
-- **Extração focal necessária para corroborar a identidade:** três endereços nomeados já existentes em `tmp/stonekeep-review/acdExeStrings.txt`: KeyNames0x3EE2B, KeyPickedUp0x406A5 e DoorUnlockedWithKey0x406BC. Leitura de12 nomes e uma string em cada endereço de mensagem, até NUL; a entrada de ferro começa em0x3EE33. Saída `tmp/stonekeep-chave-fontes/strings-originais.json`, somente temporária/ignorada, com hash e procedimento no manifesto. Sem nova descompactação, análise geral do executável ou execução.
-- OpenTESArena auxilia a interpretação: o cache INFFile.cpp lê +n como chave e usa `(n−1)%12`; MapGeneration.cpp transforma LOCK usando `lockLevel`, separadamente. Hashes locais registrados. MapGeneration/ExeData têm a proveniência já registrada4f11a858; o commit exato do cache INFFile.cpp não foi verificado independentemente. **Reimplementação não é observação do DOS.** As mensagens originais de achar chave/abrir porta não demonstram sozinhas o caminho ativo, o consumo ou o critério de elegibilidade.
-- Wiki local, PDFp2/hash `623b7ff191c51f47176f02b4fae35a9b51f953d37c71fb6445a0b711cb55c1ae`: a chave não é essencial ao pergaminho e pode abrir uma dentre várias portas trancadas da área residencial. A fonte não dá aqui as coordenadas de uma porta específica. Texto já extraído foi reutilizado; não houve pesquisa artística ou novo teste do original.
+**Convenção de endereços:** offsets lineares na load image já descompactada, não offsets no ACD.EXE compactado. A base de dados nessa imagem é0x3BA00; o parser restaura DS=3BA0 em0x733. Chamadas longas foram relacionadas por `segmento×16+offset` nesta imagem, por exemplo2433:0583→0x248B3 e2433:0AA1→0x24DD1. Endereços DS abaixo são relativos a esse segmento; não offsets de save.
 
-### Fechaduras disponíveis e vínculos
+Para reproduzir, conferir os hashes antes de ler; para cada faixa do manifesto, passar somente `imagem[início:fim]` a `Cs(CS_ARCH_X86, CS_MODE_16).disasm(..., início)` e gravar a listagem em tmp. Comparar alvos das chamadas e operandos nas entradas da tabela abaixo. Para LOCK/TRIG, localizar o tag no MIF, ler tamanho LE16 nos dois bytes seguintes e os registros de3/4bytes; o manifesto contém os12 registros resultantes. Isso reproduz a leitura estática, não uma sessão original ou um teste do jogo adaptado.
 
-As12 referências LOCK abaixo têm portas correspondentes no cadastro atual. **Nenhuma está comprovadamente vinculada à chave nesta investigação.** O byte bruto é tratado como nível pela referência de formato e pelo contrato adaptado; isso não prova nem exclui uma regra original calculada entre nível e tipo de chave.
+### Caminho original examinado
 
-| Porta MIF | Centro Map015 | Byte LOCK | Regra atual | Vínculo da chave |
-| --- | --- | --- | --- | --- |
-|(51,15) |(117,48) |1 |Forçar a porta |Não confirmado |
-|(51,19) |(117,60) |1 |Forçar a porta |Não confirmado |
-|(54,19) |(108,60) |1 |Forçar a porta |Não confirmado |
-|(10,33) |(240,102) |2 |Forçar a porta |Não confirmado |
-|(21,42) |(207,129) |2 |Forçar a porta |Não confirmado |
-|(29,42) |(183,129) |2 |Forçar a porta |Não confirmado |
-|(39,44) |(153,135) |2 |Forçar a porta |Não confirmado |
-|(12,46) |(234,141) |2 |Forçar a porta |Não confirmado |
-|(25,46) |(195,141) |1 |Forçar a porta |Não confirmado |
-|(39,49) |(153,150) |3 |Forçar a porta |Não confirmado |
-|(39,61) |(153,186) |3 |Forçar a porta |Não confirmado |
-|(65,68) |(75,207) |1 |Forçar a porta |Não confirmado |
+| Etapa | Offset na imagem | Leitura e interpretação localizada |
+| --- | --- | --- |
+| Categoria do flat |0xED12–0xED2D;0x29AC7–0x29ACE |O leitor da seção de flats usa o número após o marcador para cadastrar o índice em C934+n. O contato compara o flat com C935, correspondente ao ITEM1/KEY do INF. Não depende da cor do recurso |
+| Resolução do trigger |0x29BF2–0x29BFF;0x6BE–0x70E |Coordenadas de mundo são deslocadas7bits e empacotadas. A rotina procura o parX/Y na tabela C766, registros4bytes, usa o índice de texto e percorre os textos NUL até o bloco correspondente |
+| Comando `+2` |0x70F–0x739;0x52BA–0x52F1 |Reconhece `+`, lê decimal e retorna tipo3 em AX e valor2 em BX. A exceção especial123 não se aplica a este texto |
+| Retirada da fonte |0x29ADA–0x29B19 |Invalida o par do TRIG com FFFF, limpa o flat carregado e encaminha o valor em AL/tipo3 em AH. Adaptador0x19456 chama0x248B3. Este é o encadeamento da fonte, não somente referência a uma mensagem |
+| Posse |0x248B3–0x248DA |Com AH=3, busca o primeiro slot C5 a partir de **DS:0652** e grava AL=2. A verificação de uso percorre12bytes, **0652–065D**. C5 é sentinela de slot livre, não zero nem bit de quest |
+| Nome apresentado |0x24DD1 em diante |Usa `(valor−1)%12` para selecionar KeyNames em DS:342B e escolher mensagem de coleta/abertura. Essa redução é de apresentação: não foi encontrada normalização equivalente na comparação da fechadura |
+| Carregamento LOCK |0xE950–0xE968;0xEAC6–0xEAE3;0x6C10–0x6C24 |Lê o chunk em **C624**, sem converter seus registros; divide o tamanho por3 para guardar a contagem em C6E4. No caminho normal de leitura há INT21/AH3F. TRIG é carregado separadamente em C766 |
+| Porta elegível |0x28D0B–0x28D36 |Procura o par de coordenadas da porta em LOCK. Lê o **terceiro byte sem transformação** e o compara diretamente com os12slots de posse por REPNE SCASB. Não consulta cor, proximidade da fonte ou o nome da chave. O estado auxiliar E3A1 deve estar zero para chegar à busca |
+| Consumo e fechadura |0x28D38–0x28D42 |Troca **um** slot correspondente porC5 e troca o parX/Y do LOCK porFFFF. A chave não permanece reutilizável para outra porta ainda trancada |
+| Abertura |0x28C7F–0x28CA5 |Sucesso retorna à interação; mensagem específica com a chave; seta bit0200 na palavra MAP1 e chama a rotina de abertura. Sem registro LOCK ativo, o caminho de sucesso não consome chave nem mostra a mensagem de uso |
 
-São5LOCK1,5LOCK2 e2LOCK3; valores repetidos não identificam um alvo individual. As portas de A2 anteriormente reconhecidas como aposentos continuam candidatas **por contexto**, sem escolha por proximidade. Não selecionar a porta(39,44) por estar perto da ilha, nem todas as cinco LOCK2 porque o comando é +2. Esses **critérios de inferência foram descartados como insuficientes**; os vínculos em si não foram funcionalmente refutados. Também não reutilizar Chave de rubi/Items1, chave dourada/Items8 ou chave de latão/Items10: pertencem a outros contratos.
+A interação exterior a essa rotina ainda aplica condições de porta/alcance/estado; a existência da chave não permite atravessar obstáculos ou abrir qualquer célula. **E3A1 não zero impede esse caminho.** Foram localizadas escritas1/0 em0x258B/0x259D em torno de outra chamada, mas sua finalidade contextual não foi estabelecida. Não atribuir um nome de mecânica a esse estado nem prometer elegibilidade incondicional em qualquer contexto. Também não foi feita uma auditoria de todas as modificações possíveis de LOCK durante o jogo.
 
-**Confirmado:** chave/posição/comando, identificação ferro e finalidade genérica atribuída à wiki. **Não confirmado:** porta ou grupo elegível, eventual conversão de LOCK em tipo de chave, consumo/reutilização, momento da coleta e persistência original. Ausência de coordenada-alvo explícita no registro não é prova de inexistência de uma regra calculada. Não houve observação de gameplay ou rastreamento estático completo dos caminhos de concessão/uso nesta entrega.
+**Reutilização:** a mesma porta deixa de ter LOCK ativo na estrutura carregada; fechá-la/reabri-la por esse caminho não requer outra chave. Isso difere de reutilizar o item: um exemplar já foi consumido. Duas chaves iguais em slots distintos permitiriam dois usos nesse caminho. Não foi estabelecido o ciclo de serialização/restauração/reset do original; a alteração em memória não prova persistência em disco, reaparecimento da fonte ou renovação da fechadura. A capacidade cheia e o tratamento global do inventário de chaves ficaram fora do recorte.
 
-### Acesso, retorno e impacto na campanha
+### Aplicação às12 referências LOCK de Stonekeep
 
-O grafo focal de destino usa flags nativos dos dois lados e a natação vigente, evitando volumes molhados com MAP1 não vazio e flats com ocupação não modelada. Portas comuns semLOCK são consideradas abertas; compara as12 fechaduras bloqueadas com as12 abertas pelas regras atuais. **O ponto da chave é alcançável em ambos os modelos,91passos, sem cruzar porta LOCK**. Aproximação final MIF(41,27) →(41,28) →(41,29) →(41,30) →(40,30), pela água aberta/margem existente. O caminho é reversível no modelo estático, sem nova passagem, mas não constitui caminhada nativa, teste de recursos/patrulha ou observação original.
+**Vínculo estático demonstrado para o estado inicial carregado e a interação elegível acima.** Não há porta-alvo única escolhida pela posição da chave: há cinco portas alternativas. A coluna não atribui a regra original ao runtime atual.
 
-Uma sonda exploratória do pergaminho com esse filtro deliberadamente restritivo não produziu rota útil; não é reprodução de falha de campanha. A prova do percurso principal é reutilizada das entregas anteriores, com runtime intacto. A fonte `stonekeep.parchment` permanece item7/MQ02 etapas40–50, sem exigir a chave;12 fechaduras `forceableOrdinary`,45atualizações×nível, sem item/custo/classe, seguem como **adaptação aprovada**, não como a regra original de chave. Coleta/retorno do pergaminho não passam a depender deste item opcional.
+| Porta MIF | Centro Map015 | Terceiro byte LOCK | Chave concedida por `+2` |
+| --- | --- | --- | --- |
+|(51,15) |(117,48) |1 |Não corresponde |
+|(51,19) |(117,60) |1 |Não corresponde |
+|(54,19) |(108,60) |1 |Não corresponde |
+|(10,33) |(240,102) |2 |Corresponde |
+|(21,42) |(207,129) |2 |Corresponde |
+|(29,42) |(183,129) |2 |Corresponde |
+|(39,44) |(153,135) |2 |Corresponde |
+|(12,46) |(234,141) |2 |Corresponde |
+|(25,46) |(195,141) |1 |Não corresponde |
+|(39,49) |(153,150) |3 |Não corresponde |
+|(39,61) |(153,186) |3 |Não corresponde |
+|(65,68) |(75,207) |1 |Não corresponde |
 
-### Classificação e próximo recorte
+O byte1/3 não aceita esse exemplar pelo teste de igualdade; isso **não prova impossibilidade de abrir por outros meios**. A comparação é da rotina original, não simplesmente uma hipótese +2=LOCK2. A wiki local afirma que a chave opcional abre uma dentre várias portas residenciais; é concordância textual, não observação independente. OpenTESArena e sua leitura de `lockLevel` continuam como outra implementação, não prova deste comportamento do DOS; esta conclusão usa as instruções do executável identificado.
 
-**Conteúdo funcional opcional ausente:** a chave não é coletável nem possui cadastro de uso na adaptação. **Identificação documental ainda incompleta:** quais portas aceitam e como é usada/consumida. Não resolver uma dessas lacunas inventando a outra; não cadastrar um item inerte só para aumentar cobertura. Não altera22tesouros/6refúgios,180encontros ou70portas.
+### Verificações, impacto e menor ajuste futuro
 
-**Nenhum ajuste funcional é executável com vínculo suficientemente comprovado nesta etapa.** O próximo recorte delimitado é seguir somente os caminhos originais de concessão/uso associados às referências já conhecidas de chave/porta, verificando critério de elegibilidade e consumo. Os offsets de mensagens são pontos de referência, não prova de que bastam para encerrar esse rastreamento. Se o original continuar inconclusivo, uma adaptação explícita precisará de decisão própria; não derivá-la automaticamente de Forçar a porta. Só depois configurar a fonte/recibo com os contratos existentes, preservando o caráter opcional e os saves. Não há implementação ou autorização artística nesta pesquisa.
+Verificadas identidades/hashes,12LOCK/1TRIG da fonte, projeção espelhada, cinco correspondências e as faixas de código. Um **modelo controlado** das gravações testa consumo de um slot, invalidação somente da fechadura escolhida, não reutilização desse exemplar em outra porta, segunda chave igual e ausência de consumo sem correspondência. Não executa instruções originais e não equivale a teste funcional, persistência de save ou balanceamento. Nenhum teste da campanha repetido numa entrega sem mudança funcional.
 
-**A1 é bloqueio de evidência:** tentativa original `642baad` sem cena/coordenadas reconhecíveis; os quatro blocos continuam indeterminados e sólidos. Não repetir emulador, abrir passagens ou exigir teste do responsável nesta tarefa. Mantida a direção de retomar a geração de assets após as pendências necessárias de Stonekeep, sem iniciar produção. Testes manuais/M02-BAL adiados; propostas visuais separadas; Pages congelado em `mq02-test-42bd59e`; sem conclusão de Stonekeep/M02.
+**Adaptação preservada:** as12portas continuam `forceableOrdinary`,45atualizações×nível, sem exigência de item/custo/classe. Fonte `stonekeep.parchment`, item7/MQ02 etapas40–50, continua independente da chave. O acesso estático já demonstrado à ilha (91passos; aproximação41,27→41,28→41,29→41,30→40,30) é reutilizado, não reavaliado como caminhada original. Totais permanecem **180encontros,70portas,22tesouros e6refúgios**. Nenhum runtime, mapa, gerador, item, recompensa, formato de save ou arquivo do diário foi alterado.
+
+**Classificação:** conteúdo opcional ausente na adaptação; a antiga lacuna de regra de concessão/vínculo/consumo está resolvida no caminho estático identificado. Continuam limitados o contexto E3A1 e os ciclos de save/reset do original. Não houve observação de gameplay; os dados não autorizam presumir todos os detalhes da implementação futura.
+
+**Menor recorte futuro proposto, não iniciado:** cadastrar a fonte única em(40,30), um exemplar de chave de ferro e uso opcional consumível nas cinco portas listadas, com recibo por origem e remoção do bloqueio individual persistentes pelos contratos atuais. Preservar o método Forçar a porta e a independência da quest; não tornar a chave requisito. A persistência por recibos do projeto deve ser documentada como adaptação, sem atribuí-la ao original. Essa futura tarefa precisará definir explicitamente como a opção de chave convive com Forçar a porta e validar saves anteriores/coleta/uso único. Não copiar endereços ou slots do original para o formato de save do projeto.
+
+**A1 é bloqueio de evidência:** tentativa `642baad` não observou travessias; quatro blocos continuam indeterminados e sólidos. Mantida a direção de retomar assets após as pendências necessárias de Stonekeep, sem produção artística agora. Testes manuais e M02-BAL adiados; propostas visuais separadas; Pages congelado em `mq02-test-42bd59e`; sem conclusão de Stonekeep/M02.
 
 ## A1 — tentativa de observação original, bloqueio de execução visual
 
@@ -267,7 +283,7 @@ A auditoria abre cada porta a partir de um lado já alcançável e respeita as f
 
 ### Provisões, saves e verificação
 
-Os **22 eventos de tesouro existentes** correspondem às22 posições ITEM2–8 inventariadas em STKEEP1.INF, incluindo pilhas, equipamento, corpos e baús. A base anterior tinha18 eventos; os quatro de A3 foram anexados como837–840, sem deslocar fontes ou refúgios anteriores. Usam a tabela vigente e a reserva de2–8moedas quando a rolagem vier vazia, com recibo individual por coordenada. Baús conservam a interação existente, sem fechadura específica. [Delta de A3](#quatro-tesouros-de-a3--integração-focal). A chave de ferro MIF(40,30) continua opcional, sem vínculo específico de fechadura confirmado.
+Os **22 eventos de tesouro existentes** correspondem às22 posições ITEM2–8 inventariadas em STKEEP1.INF, incluindo pilhas, equipamento, corpos e baús. A base anterior tinha18 eventos; os quatro de A3 foram anexados como837–840, sem deslocar fontes ou refúgios anteriores. Usam a tabela vigente e a reserva de2–8moedas quando a rolagem vier vazia, com recibo individual por coordenada. Baús conservam a interação existente, sem fechadura específica. [Delta de A3](#quatro-tesouros-de-a3--integração-focal). A chave de ferro MIF(40,30) continua opcional e sem implementação; o rastreamento vigente no início deste documento vincula estaticamente cinco portas e demonstra consumo, preservando as limitações de contexto/save/reset originais.
 
 Seis plataformas secas acessíveis do tipo 0x1808 usam o descanso autorizado. MIF (50,60) é o sétimo candidato; o diagnóstico delimitado confirma plataforma seca, mas três possíveis acessos dependem de travessia sobre volumes baixos ainda não comprovada. [Dimensões, cadeias e observação faltante](#refúgio-mif5060--diagnóstico-delimitado). Recuperação ocorre por interação e preserva derrotas, quest e recibos. Balanceamento de provisões e encontros fica para depois do teste integrado.
 
@@ -636,7 +652,7 @@ O responsável adiou os testes manuais detalhados de Stonekeep para uma versão 
 ### Investigação delimitada e decisão de adaptação
 
 - Manual instalado,PDFp4–5 e Player Guide p45/p77: avaliar fechadura, tentar abri-la e magia Open; FAQ local,p9: armas podem forçar portas/baús com risco de quebra. Controle local,p3: modo de tentativa de abertura. Isso comprova alternativas originais; não copia classes, chance, atributos ou durabilidade inexistentes no projeto.
-- MIF39699021/LOCK relido: A2(51,15),(51,19),(54,19) têm valor1; B2(39,44)=2 e(39,49)=3. OpenTESArena `ArenaTypes::MIFLock` chama o terceiro byte de `lockLevel`, usado por `makeLockDefFromArenaLock`; o gerador de fechaduras também trabalha com níveis1..10. Evidência técnica de **nível de fechadura**, não ID de chave. Relação exata da chave de ferro com essas portas continua não confirmada; nenhuma chave genérica foi criada.
+- MIF39699021/LOCK relido: A2(51,15),(51,19),(54,19) têm valor1; B2(39,44)=2 e(39,49)=3. OpenTESArena `ArenaTypes::MIFLock` chama o terceiro byte de `lockLevel`, usado por `makeLockDefFromArenaLock`; o gerador de fechaduras também trabalha com níveis1..10. Interpretação então disponível de **nível de fechadura** na reimplementação; não demonstrava ID de chave no original. Relação exata não confirmada naquela consulta; nenhuma chave genérica foi criada. **Atualização vigente:** o rastreamento original no início deste documento demonstra comparação direta do terceiro byte com a posse; supera a lacuna histórica, sem alterar Forçar a porta.
 - **Adaptação mínima autorizada neste recorte:** ação universal e determinística **Forçar a porta**, somente nas cinco fechaduras comuns explícitas1–3. Uma interação oferece Forçar/Voltar, com Voltar selecionado inicialmente; Forçar demora45atualizações×LOCK, depois destrava e abre. Esse tempo é parâmetro provisório da adaptação, **não taxa original**. Sem profissão, atributo mínimo, equipamento, consumo de itens, Vigor, Mana, EXP, desgaste ou sorteio. Mantém construções livres e uma rota legítima para toda personagem, sem matar todos ou aprender magia obrigatória. Não afeta portas mágicas/enigmas/MQ01.
 - B nativo por(15,eventId) registra destravamento; A conserva estado aberto/fechado. Trabalho serializado no Game_Map; cancelar antes não altera estado, repetir durante/depois não cria trabalho novo. APIs diretas de abertura recusam fechadura ainda trancada. Estados antigos sem B entram trancados, sem migração de inventário/recursos e sem namespace novo.
 - A consulta da conexão sudoeste identificou **nove blocos elevados secos** MIF(56,41..49), vista(33,41..49), MAP1=0x1E4D, FLOR2/3/6. O leitor conservador os tratava como parede inteira. Tabela de alturas do ACD.EXE instalado extraída em memória pela leitura PKLITE de consulta: base75, espessura25, teto150unidades; arrays espelhados conferidos. Referência técnica OpenTESArena usa topo da cabeça61unidades, corroborando folga sob essa estrutura. São dados/interpretação geométrica, **não nova observação de partida DOS**. Extrações/decodificador/terceiros ficam só em tmp ignorado. A1 aquática é outro caso e não recebeu mudança/conclusão por associação.

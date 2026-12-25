@@ -1,0 +1,34 @@
+{
+  "baseDevelop": "7933c5939a2bca87cdf7d164bf0ea4336e3dea78",
+  "result": "passed focal documentation/static controls only",
+  "inputHashesVerified": [
+    "ACD.EXE",
+    "39699021.MIF",
+    "GLOBAL.BSA",
+    "existing unpacked image"
+  ],
+  "rangeHashesVerified": 13,
+  "instructionAnchorsVerified": 14,
+  "locksVerified": 12,
+  "eligibleKey2Doors": 5,
+  "coordinateProjection": true,
+  "controlledModel": [
+    "unmatched key no mutation",
+    "auxiliary gate no mutation",
+    "one slot consumed for one lock",
+    "same lock no second consumption",
+    "second locked door denied without another key",
+    "duplicate keys remain individually consumable"
+  ],
+  "modelIsOriginalExecution": false,
+  "matrixOutsideOptionalKeyDiagnosisUnchanged": true,
+  "runtimeDiffEmpty": true,
+  "newLinksResolved": true,
+  "rawDerivativesIgnored": true,
+  "personalSavesAccessed": false,
+  "emulatorUsed": false,
+  "campaignTestsExecuted": false,
+  "manualTests": "deferred, no approval assumed",
+  "originalSaveReset": "not established",
+  "temporaryVerifierSha256": "44bc8e96c9cf0626d22ec2592d0a1ccaf737c078ed2e63311c8c738e8d6ef78d"
+}
