@@ -1,0 +1,236 @@
+{
+ "documento": "doc/ESTUDO_GRIMORIO_SELECAO_MAGIAS.md",
+ "data": "2026-12-25",
+ "base": "97ea6376b7da0cef2a24caa43f3ddff8cf6e9cc3",
+ "metodo": "Leitura estática; original não executado.",
+ "original": {
+  "arquivos": {
+   "ACD.EXE": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+   "GLOBAL.BSA": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+   "PAL.COL": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a",
+   "SPELLSG.65": "25f50131451eb406ef7222a1839da9e1ba3326db17370a1ea2cfabd7052db364"
+  },
+  "executavel_descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "codigo": [
+   {
+    "endereco": "0x259a4",
+    "bytes": "a0dfac0a06ebac",
+    "leitura": "Shift esquerdo ou direito junto com C"
+   },
+   {
+    "endereco": "0x259ad",
+    "bytes": "f6062579ff",
+    "leitura": "botão direito"
+   },
+   {
+    "endereco": "0x259b4",
+    "bytes": "a0ae5c3cff",
+    "leitura": "lê a última posição; FF = nenhuma"
+   },
+   {
+    "endereco": "0x259c2",
+    "bytes": "23c07811a2ae5c",
+    "leitura": "lista cancelada sai; senão guarda a posição"
+   },
+   {
+    "endereco": "0x2a320",
+    "bytes": "9a9c0b0000",
+    "leitura": "ordena os nomes antes da lista pequena"
+   },
+   {
+    "endereco": "0x2a40f",
+    "bytes": "f706be050002",
+    "leitura": "bloqueio por silêncio"
+   },
+   {
+    "endereco": "0x2a45e",
+    "bytes": "0fb60eaa0141f7f1",
+    "leitura": "custo dividido por nível"
+   },
+   {
+    "endereco": "0x2a469",
+    "bytes": "391e0a027226291e0a02891e840f",
+    "leitura": "compara, desconta e guarda o custo"
+   },
+   {
+    "endereco": "0x285a4",
+    "bytes": "a1840f3d0080740401060a02",
+    "leitura": "cancelar alvo devolve o custo guardado"
+   },
+   {
+    "endereco": "0x2a533",
+    "bytes": "c706840f0080",
+    "leitura": "marca de uso por item em um dos caminhos"
+   },
+   {
+    "endereco": "0x29ed1",
+    "bytes": "65807c2400",
+    "leitura": "tipo de alvo zero dispensa escolha"
+   },
+   {
+    "endereco": "0x295da",
+    "bytes": "f606a90120",
+    "leitura": "personagem não conjurador"
+   },
+   {
+    "endereco": "0x13ca5",
+    "bytes": "f606a90120741380369a1201",
+    "leitura": "botão da ficha alterna equipamento e magias"
+   },
+   {
+    "endereco": "0x13cc0",
+    "bytes": "bed75a",
+    "leitura": "aviso de não conjurador"
+   }
+  ],
+  "textos": {
+   "0x38237": "You are not a spellcaster!",
+   "0x405aa": "Delete spell",
+   "0x43777": "Silence spell prevents",
+   "0x4379d": "Not enough spell points",
+   "0x43935": "Pick spell target",
+   "0x4394a": "Fire spell at target",
+   "0x43962": "Release spell in your area"
+  },
+  "recursos": [
+   {
+    "nome": "CHARSPEL.IMG",
+    "origem": "arquivo solto",
+    "offset": null,
+    "bytes": 64780,
+    "sha256": "b63e124902f6261697b5bb8286d4a9777cb7b1e438e5d404020087fd70b5d400",
+    "dimensoes": [
+     320,
+     200
+    ]
+   },
+   {
+    "nome": "SPELLBK.IMG",
+    "origem": "GLOBAL.BSA",
+    "offset": 12220567,
+    "bytes": 252,
+    "sha256": "d094bb24c21022370bb88ed4e3255550bf8fe30a5249da97893512efd82f144b",
+    "dimensoes": [
+     66,
+     11
+    ]
+   },
+   {
+    "nome": "EQUIPB.IMG",
+    "origem": "GLOBAL.BSA",
+    "offset": 3964101,
+    "bytes": 255,
+    "sha256": "c13ea22830ced901b68b529ab206e9fbb1e57b1568c0c5535390b83aad0e981f",
+    "dimensoes": [
+     41,
+     9
+    ]
+   },
+   {
+    "nome": "NOSPELL.IMG",
+    "origem": "GLOBAL.BSA",
+    "offset": 9970830,
+    "bytes": 475,
+    "sha256": "414dc0443cadf55113d83633283db29de76e89cfe18968f45ac6b88d98ac0748",
+    "dimensoes": [
+     19,
+     13
+    ]
+   },
+   {
+    "nome": "EQUIP.IMG",
+    "origem": "GLOBAL.BSA",
+    "offset": 3940538,
+    "bytes": 16064,
+    "sha256": "f354ef0e5abb106eff332f23c27b21bb9bf2257f7e78d9f9340aa817a2e36771",
+    "dimensoes": [
+     171,
+     200
+    ]
+   },
+   {
+    "nome": "PAGE2.IMG",
+    "origem": "GLOBAL.BSA",
+    "offset": 10417353,
+    "bytes": 424,
+    "sha256": "54b68f825dcb97d23cea7f5339956313f57dbae43ce042e44a7cc3e59bfe83dd",
+    "dimensoes": [
+     49,
+     14
+    ]
+   },
+   {
+    "nome": "P1.IMG",
+    "origem": "GLOBAL.BSA",
+    "offset": 10400393,
+    "bytes": 16960,
+    "sha256": "23145463480be4c95da7f1308ebb86cb1357114886023648cd33f664d902ce89",
+    "dimensoes": [
+     320,
+     53
+    ]
+   }
+  ],
+  "magias_padrao_por_alvo": {
+   "0": 36,
+   "2": 18,
+   "1": 5,
+   "4": 2,
+   "255": 2,
+   "3": 1
+  }
+ },
+ "manual": [
+  {
+   "arquivo": "Docs/Player Guide.pdf",
+   "sha256": "084d850d63fa3d43faff96a324b3602ade8a36505460c475f4246f87954a66b2",
+   "paginas": [
+    17,
+    31,
+    32,
+    37,
+    65
+   ]
+  }
+ ],
+ "secundarias": [
+  {
+   "arquivo": "doc/wiki/Arena_Controls (UESP)",
+   "sha256": "f14d8b1a4d78d46c4e750d75b5dd7396b9f3f8d40defd3026ef49b3015d2073e"
+  },
+  {
+   "arquivo": "doc/wiki/Arena_Magic (UESP)",
+   "sha256": "d47f13a4cc450082e395192801298081d3d247e315eea77a6273405ed4c0dc24"
+  },
+  {
+   "arquivo": "doc/wiki/Arena_Bugs (UESP)",
+   "sha256": "f36e4f24043f640a751c9cc47ce07dabae3e3b4fcc6ce35cb628423151f28420"
+  }
+ ],
+ "projeto": [
+  {
+   "arquivo": "js/plugins/Arena_BattleUI.js",
+   "sha256": "ad0606cef3172d0ea35f04fd45ca7dbe67597f11a5421adf20d372570aa87fb6"
+  },
+  {
+   "arquivo": "js/plugins/Arena_Abilities.js",
+   "sha256": "00f3d23471b367ba3ad63a6605ffe1ce50e794bde74831e51d50663ae492df5a"
+  },
+  {
+   "arquivo": "data/Skills.json",
+   "sha256": "40d98748079412608c958c98407dadb43d2fde45627ebf1e0a2f41976a2cb853"
+  },
+  {
+   "arquivo": "doc/CONSULTA_HABILIDADES_QUALIDADE.md",
+   "sha256": "7355d55061ef54d3815d8389fadd3b29ed4be2d5c907568b587270a2f504540f"
+  },
+  {
+   "arquivo": "doc/FAVORITOS_ATALHOS_QUALIDADE.md",
+   "sha256": "4c010062e7323ff9d55cdd68bc1e4c482e105bdc91c6208908ad49e44cfd1498"
+  },
+  {
+   "arquivo": "doc/HABILIDADES_M01_09.md",
+   "sha256": "c9959f03784711eabff0d6cb7cfda0d1e33445bf004d603299f814c7310bea23"
+  }
+ ]
+}
