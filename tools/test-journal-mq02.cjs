@@ -20,9 +20,15 @@ assert.equal(after.status,'Pendente');assert.deepEqual(current(after),['fang-ret
 assert.match(after.steps.find(s=>s.id==='fang-tharn-vision').text,/Jagar Tharn apareceu/);
 assert.match(after.steps.at(-1).text,/Superar a retaliação de Tharn/);
 
+assert.doesNotMatch(before.description+after.description,/Venci o servo|caminho de volta/);
+
 // 3. Etapa 110: histórico completo, inclusive em registro sem os objetivos finais.
 for(const objectives of [{},{fangTharnVisionRead:true,fangRetaliationWon:true}]){
  const done=read(110,objectives,true);
+ assert.match(done.description,/O caminho de volta a Rihad está livre pela saída da mina\.$/);
+ // A vitória conclui a quest ainda dentro da mina: nada pode afirmar saída ou retorno já feitos.
+ assert.doesNotMatch(shown(done),/Saí de Fang Lair|(Voltei|Retornei|Cheguei de volta) a Rihad/);
+ assert.equal(done.steps.at(-1).text,'Superei a retaliação de Tharn e conservei o primeiro fragmento.');
  assert.equal(done.status,'Concluída');assert.deepEqual(current(done),[]);assert.deepEqual(done.steps.map(s=>s.id),mq02.steps.map(s=>s.id));
 }
 
