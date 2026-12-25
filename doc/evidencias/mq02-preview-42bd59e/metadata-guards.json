@@ -1,0 +1,42 @@
+{
+  "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+  "manifestSha256": "9d3d2ce72474c2f2b38e08e4d82c5323de52b1c8cbfcf7e52ffe84971f9d33ec",
+  "checks": [
+    {
+      "case": "accepted-final-label",
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "case": "accepted-recipe-label",
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "case": "reject-unknown-label",
+      "passed": true,
+      "exitCode": 1
+    },
+    {
+      "case": "reject-namespace-change",
+      "passed": true,
+      "exitCode": 1
+    },
+    {
+      "case": "reject-source-change",
+      "passed": true,
+      "exitCode": 1
+    },
+    {
+      "case": "reject-hash-change",
+      "passed": true,
+      "exitCode": 1
+    }
+  ],
+  "previousPoliciesUnchanged": true,
+  "sourceRuntimeOverrides": [
+    "data/ArenaDebugHub.json"
+  ],
+  "overridePurpose": "existing player debug profile only; preview label changes manifest metadata only",
+  "runtimeSourceUnchanged": true
+}
