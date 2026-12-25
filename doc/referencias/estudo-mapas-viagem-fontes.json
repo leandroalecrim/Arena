@@ -1,0 +1,442 @@
+{
+ "documento": "doc/ESTUDO_MAPAS_VIAGEM.md",
+ "data": "2026-12-25",
+ "base": "1e819e2004e222c82c3943213c5a17c96bf0c3b2",
+ "metodo": "Leitura estática; original e projeto não executados.",
+ "original": {
+  "arquivos": {
+   "ACD.EXE": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+   "GLOBAL.BSA": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+   "PAL.COL": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a",
+   "CITYDATA.65": "db2dd184d96e7fb8df052d8e157b2bf2f15ccf6e37e53d8a943f0dd9a7ed5ab2",
+   "MAPBTNS.MNU": "d22d9620995ca2b9cd35090ba9db4faa67dc5ec5949eef9fcdfbecc9230aa577",
+   "TAMRIEL.MNU": "0475ffeac70b75f151a36aa57cc07ecb4fe96a4617be3dc484e3413f2ba0a981"
+  },
+  "executavel_descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "codigo": [
+   {
+    "endereco": "0x2559f",
+    "bytes": "b83200",
+    "leitura": "tecla M"
+   },
+   {
+    "endereco": "0x255b3",
+    "bytes": "a0dfac0a06ebac7404",
+    "leitura": "Shift junto com M separa mapa de viagem e mapa local"
+   },
+   {
+    "endereco": "0x257a0",
+    "bytes": "f6062479ff7504",
+    "leitura": "botão usado no ícone separa os mesmos dois mapas"
+   },
+   {
+    "endereco": "0x257af",
+    "bytes": "f70698c304007526",
+    "leitura": "viagem só com o sinal de área externa, salvo uma exceção"
+   },
+   {
+    "endereco": "0x2580f",
+    "bytes": "f706fb0fffff",
+    "leitura": "bloqueio por inimigos próximos"
+   },
+   {
+    "endereco": "0x271ea",
+    "bytes": "803ee14708",
+    "leitura": "Imperial Province tem um único local"
+   },
+   {
+    "endereco": "0x272df",
+    "bytes": "f6441802",
+    "leitura": "dungeon só é desenhada com o sinal de revelada"
+   },
+   {
+    "endereco": "0x27595",
+    "bytes": "e85205",
+    "leitura": "a cada quadro, procura o local mais próximo do cursor"
+   },
+   {
+    "endereco": "0x27643",
+    "bytes": "f606f9afff",
+    "leitura": "clique seleciona o local apontado"
+   },
+   {
+    "endereco": "0x27384",
+    "bytes": "803e470a03",
+    "leitura": "compara com o local atual"
+   },
+   {
+    "endereco": "0x2766b",
+    "bytes": "f606c4a803",
+    "leitura": "destino escolhido pisca"
+   },
+   {
+    "endereco": "0x2773d",
+    "bytes": "f606286cff",
+    "leitura": "cavalo exige destino escolhido"
+   },
+   {
+    "endereco": "0x27762",
+    "bytes": "f706b1050100",
+    "leitura": "aviso de risco conforme o estado do personagem"
+   },
+   {
+    "endereco": "0x271a6",
+    "bytes": "f706a212ffff",
+    "leitura": "sem viagem, sair da província redesenha Tamriel"
+   }
+  ],
+  "textos": {
+   "0x37784": "You can not travel until you have chosen",
+   "0x376f3": "Based on the current weather",
+   "0x37712": "it will take %d days",
+   "0x37738": "The total distance is %d km.",
+   "0x37756": "You should arrive by",
+   "0x3776c": "You are already in %s.",
+   "0x37687": "It took %d days",
+   "0x4170d": "You cannot travel from here.",
+   "0x4172a": "You cannot travel when monsters",
+   "0x41756": "You cannot travel from a boat",
+   "0x424d1": "Enter the name of the city",
+   "0x4251d": "Considering your condition"
+  },
+  "areas_de_clique": [
+   {
+    "endereco": "0x394f0",
+    "area": [
+     37,
+     32,
+     86,
+     57
+    ],
+    "nome": "High Rock",
+    "tecla": "0x20"
+   },
+   {
+    "endereco": "0x39552",
+    "area": [
+     47,
+     53,
+     90,
+     62
+    ],
+    "nome": "Hammerfell",
+    "tecla": "0x20"
+   },
+   {
+    "endereco": "0x395b4",
+    "area": [
+     113,
+     29,
+     88,
+     53
+    ],
+    "nome": "Skyrim",
+    "tecla": "0x20"
+   },
+   {
+    "endereco": "0x39616",
+    "area": [
+     190,
+     31,
+     102,
+     93
+    ],
+    "nome": "Morrowind",
+    "tecla": "0x20"
+   },
+   {
+    "endereco": "0x39678",
+    "area": [
+     31,
+     131,
+     65,
+     52
+    ],
+    "nome": "Summerset Isle",
+    "tecla": "0x20"
+   },
+   {
+    "endereco": "0x396da",
+    "area": [
+     100,
+     118,
+     61,
+     55
+    ],
+    "nome": "Valenwood",
+    "tecla": "0x20"
+   },
+   {
+    "endereco": "0x3973c",
+    "area": [
+     144,
+     119,
+     50,
+     57
+    ],
+    "nome": "Elsweyr",
+    "tecla": "0x20"
+   },
+   {
+    "endereco": "0x3979e",
+    "area": [
+     204,
+     116,
+     67,
+     67
+    ],
+    "nome": "Black Marsh",
+    "tecla": "0x20"
+   },
+   {
+    "endereco": "0x39800",
+    "area": [
+     103,
+     72,
+     131,
+     84
+    ],
+    "nome": "Imperial Province",
+    "tecla": "0x20"
+   },
+   {
+    "endereco": "0x39862",
+    "area": [
+     279,
+     188,
+     37,
+     11
+    ],
+    "nome": "",
+    "tecla": "0x1b"
+   },
+   {
+    "endereco": "0x398c4",
+    "area": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "nome": "",
+    "tecla": "0x20"
+   },
+   {
+    "endereco": "0x39926",
+    "area": [
+     53,
+     167,
+     18,
+     28
+    ],
+    "nome": "",
+    "tecla": "0x20"
+   },
+   {
+    "endereco": "0x39988",
+    "area": [
+     72,
+     167,
+     18,
+     29
+    ],
+    "nome": "",
+    "tecla": "0x20"
+   },
+   {
+    "endereco": "0x399ea",
+    "area": [
+     34,
+     167,
+     18,
+     28
+    ],
+    "nome": "",
+    "tecla": "0x20"
+   }
+  ],
+  "locais_por_provincia": {
+   "High Rock": {
+    "com_nome": 34,
+    "reveladas": 0
+   },
+   "Hammerfell": {
+    "com_nome": 34,
+    "reveladas": 0
+   },
+   "Skyrim": {
+    "com_nome": 34,
+    "reveladas": 0
+   },
+   "Morrowind": {
+    "com_nome": 34,
+    "reveladas": 0
+   },
+   "Summurset Isle": {
+    "com_nome": 34,
+    "reveladas": 0
+   },
+   "Valenwood": {
+    "com_nome": 34,
+    "reveladas": 0
+   },
+   "Elsweyr": {
+    "com_nome": 34,
+    "reveladas": 0
+   },
+   "Black Marsh": {
+    "com_nome": 34,
+    "reveladas": 0
+   },
+   "Imperial Province": {
+    "com_nome": 1,
+    "reveladas": 0
+   }
+  },
+  "recursos_GLOBAL.BSA": [
+   {
+    "nome": "AUTOMAP.IMG",
+    "offset": 1117923,
+    "bytes": 64780,
+    "sha256": "9871b3d762f3f5cf15c3e054af053848e8d2b5c6e9cd862127154530b5103b41",
+    "primeiro_quadro": [
+     320,
+     200
+    ],
+    "igual_a_extracao_anterior": null
+   },
+   {
+    "nome": "TAMRIEL.IMG",
+    "offset": 13088244,
+    "bytes": 31495,
+    "sha256": "53efaae50474085e802328c460ba278da6ed22a93591c87c241e50353000d25e",
+    "primeiro_quadro": [
+     320,
+     200
+    ],
+    "igual_a_extracao_anterior": true
+   },
+   {
+    "nome": "HAMERFEL.IMG",
+    "offset": 5911707,
+    "bytes": 21470,
+    "sha256": "74cace8cefeb2d3de30626f57c5f70fb46e789755814d4031b6b1d62fb53ef9c",
+    "primeiro_quadro": [
+     320,
+     200
+    ],
+    "igual_a_extracao_anterior": true
+   },
+   {
+    "nome": "MAPBLINK.CIF",
+    "offset": 8106081,
+    "bytes": 230,
+    "sha256": "0828c9dc7956e085e43f0dea01ae807cef79497ee1d44e76495a9c9595b2e44c",
+    "primeiro_quadro": [
+     18,
+     13
+    ],
+    "igual_a_extracao_anterior": null
+   },
+   {
+    "nome": "MAPOUT.CIF",
+    "offset": 8106311,
+    "bytes": 230,
+    "sha256": "af45e0885d14b33f88b36e5d0e803d6f9f701eceaa41ea1b072647383b559874",
+    "primeiro_quadro": [
+     18,
+     13
+    ],
+    "igual_a_extracao_anterior": null
+   },
+   {
+    "nome": "OUTPROV.CIF",
+    "offset": 10367009,
+    "bytes": 1168,
+    "sha256": "dc7d2cc0514571797511cddcae0e88e50ed10567f738239e0b8ef9d09502ebe2",
+    "primeiro_quadro": [
+     39,
+     7
+    ],
+    "igual_a_extracao_anterior": null
+   },
+   {
+    "nome": "STAFDUNG.CIF",
+    "offset": 12513932,
+    "bytes": 1085,
+    "sha256": "29df0e81be27a71d7437a1137a6e2b131a9dc94987065d30a6f3bfda8b65cdce",
+    "primeiro_quadro": [
+     17,
+     12
+    ],
+    "igual_a_extracao_anterior": null
+   }
+  ]
+ },
+ "manual": [
+  {
+   "arquivo": "Docs/Player Guide.pdf",
+   "sha256": "084d850d63fa3d43faff96a324b3602ade8a36505460c475f4246f87954a66b2",
+   "paginas_impressas": [
+    34,
+    55,
+    56
+   ]
+  },
+  {
+   "arquivo": "Docs/Quick Reference Card.pdf",
+   "sha256": "df42a63ee426bdaea8735c8a880dd86dba386b34996057b9a10ad7bcd871c97a",
+   "uso": "M, Shift+M e aviso sobre o mouse"
+  }
+ ],
+ "secundarias": [
+  {
+   "arquivo": "doc/wiki/Arena_Controls (UESP)",
+   "sha256": "f14d8b1a4d78d46c4e750d75b5dd7396b9f3f8d40defd3026ef49b3015d2073e"
+  }
+ ],
+ "estudos_anteriores": [
+  {
+   "commit": "97b70e5",
+   "integrado_ao_develop": false
+  },
+  {
+   "commit": "788d850",
+   "integrado_ao_develop": false
+  }
+ ],
+ "projeto": [
+  {
+   "arquivo": "js/plugins/Arena_WorldMap.js",
+   "sha256": "a28d53961ff768afacbcaaa807e37d4d3482b48748ff6f7bd8c523670e54d1e1"
+  },
+  {
+   "arquivo": "data/ArenaWorldMap.json",
+   "sha256": "e23cd6db6ae80fd9f4d501a094b7d0700fb40d3bea62a0fdb09f15f5038f05de"
+  },
+  {
+   "arquivo": "doc/plugins/Arena_WorldMap.md",
+   "sha256": "3c2969f9ce2a42eb2a54f79e99fa0cd6cd75738e01028cc6725d5f2ff918fd63"
+  },
+  {
+   "arquivo": "doc/MAPA_E_BUSSOLA.md",
+   "sha256": "354805f5b1ef6d47f5019da053b3ae86d0b3bb289bd142b2c1d85bb625350a49"
+  },
+  {
+   "arquivo": "doc/DIRETIVA_DE_NAVEGACAO.md",
+   "sha256": "088e6de11a31dc2b4bae9f720a4118aeb119be957293762bc00d26f82a61b9ab"
+  },
+  {
+   "arquivo": "doc/evidencias/mapa-mundial/confirmacao.png",
+   "sha256": "506c4b821f80efe403b938aa19b282c93e5e558b19dda36f8d0c66ef5ed678e5"
+  },
+  {
+   "arquivo": "doc/evidencias/mapa-mundial-publicacao/tres-estados.png",
+   "sha256": "c87c8e5b28a91a2972ecf7342479576160120dfd64692f88fd8e6748d60b0b3e"
+  },
+  {
+   "arquivo": "doc/evidencias/mapa-mundial-publicacao/janela-menor.png",
+   "sha256": "cbe07d13f7586db30a398ebcc9cc1d7a1b3c382a36b413246da0656cf997f211"
+  }
+ ]
+}
