@@ -1,0 +1,426 @@
+{
+ "estatico": {
+  "mapa": [
+   388,
+   388
+  ],
+  "semDivergencia": 150544,
+  "divergencias": [],
+  "acessoErrado": [],
+  "familiaDoModulo": {
+   "familias": [
+    275
+   ],
+   "porLado": {
+    "2": {
+     "igual": 62,
+     "diferente": 47,
+     "misto": 9
+    },
+    "4": {
+     "diferente": 56,
+     "misto": 3,
+     "igual": 29
+    },
+    "6": {
+     "diferente": 49,
+     "igual": 41,
+     "misto": 1
+    },
+    "8": {
+     "diferente": 46,
+     "igual": 34,
+     "misto": 3
+    }
+   }
+  },
+  "planoDeMateriais": {
+   "celulasComMarcadorA": 2638,
+   "portas": 380
+  },
+  "placas": [
+   {
+    "id": "inn.sign",
+    "lado": 6,
+    "porta": [
+     313,
+     42
+    ],
+    "retangulo": [
+     15068,
+     1992,
+     15116,
+     2040
+    ],
+    "percentualSobreAproximacao": 46,
+    "faixaVerticalDoVaoCoberta": 24
+   },
+   {
+    "id": "house334.sign",
+    "lado": 6,
+    "porta": [
+     334,
+     45
+    ],
+    "retangulo": [
+     16076,
+     2136,
+     16124,
+     2184
+    ],
+    "percentualSobreAproximacao": 46,
+    "faixaVerticalDoVaoCoberta": 24
+   },
+   {
+    "id": "house336.sign",
+    "lado": 2,
+    "porta": [
+     336,
+     64
+    ],
+    "retangulo": [
+     16176,
+     3036,
+     16224,
+     3084
+    ],
+    "percentualSobreAproximacao": 0,
+    "faixaVerticalDoVaoCoberta": 0
+   },
+   {
+    "id": "house366.sign",
+    "lado": 2,
+    "porta": [
+     366,
+     67
+    ],
+    "retangulo": [
+     17616,
+     3180,
+     17664,
+     3228
+    ],
+    "percentualSobreAproximacao": 0,
+    "faixaVerticalDoVaoCoberta": 0
+   },
+   {
+    "id": "house369.sign",
+    "lado": 2,
+    "porta": [
+     369,
+     88
+    ],
+    "retangulo": [
+     17760,
+     4188,
+     17808,
+     4236
+    ],
+    "percentualSobreAproximacao": 0,
+    "faixaVerticalDoVaoCoberta": 0
+   },
+   {
+    "id": "house373.sign",
+    "lado": 6,
+    "porta": [
+     373,
+     96
+    ],
+    "retangulo": [
+     17948,
+     4584,
+     17996,
+     4632
+    ],
+    "percentualSobreAproximacao": 46,
+    "faixaVerticalDoVaoCoberta": 24
+   }
+  ]
+ },
+ "navegador": "159.0.8154.113",
+ "apoioVisual": {
+  "PALM2.IMG": {
+   "base": [
+    [
+     0,
+     0
+    ]
+   ],
+   "faixasX": {
+    "47..61": 12
+   }
+  },
+  "NFOUNT1D.DFA": {
+   "base": [
+    [
+     0,
+     -1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "faixasX": {
+    "29..67": 25
+   }
+  },
+  "CACTUS1.IMG": {
+   "base": [
+    [
+     0,
+     0
+    ]
+   ],
+   "faixasX": {
+    "14..33": 11
+   }
+  },
+  "CACTUS2.IMG": {
+   "base": [
+    [
+     0,
+     0
+    ]
+   ],
+   "faixasX": {
+    "13..29": 18
+   }
+  },
+  "PALM3.IMG": {
+   "base": [
+    [
+     0,
+     0
+    ]
+   ],
+   "faixasX": {
+    "14..28": 13
+   }
+  },
+  "CACTUS3.IMG": {
+   "base": [
+    [
+     0,
+     0
+    ]
+   ],
+   "faixasX": {
+    "18..28": 17
+   }
+  },
+  "PALM1.IMG": {
+   "base": [
+    [
+     0,
+     0
+    ]
+   ],
+   "faixasX": {
+    "20..31": 14
+   }
+  },
+  "NWELL1.IMG": {
+   "base": [
+    [
+     0,
+     0
+    ]
+   ],
+   "faixasX": {
+    "-10..44": 5
+   }
+  },
+  "NWELL2.IMG": {
+   "base": [
+    [
+     0,
+     0
+    ]
+   ],
+   "faixasX": {
+    "-2..47": 2
+   }
+  }
+ },
+ "palmeira": [
+  {
+   "nome": "entra pela direita, na célula onde o tronco aparece",
+   "antes": [
+    9,
+    365,
+    9
+   ],
+   "tecla": "ArrowLeft",
+   "depois": [
+    9,
+    364,
+    9
+   ],
+   "andou": true
+  },
+  {
+   "nome": "segue para a célula cadastrada",
+   "antes": [
+    9,
+    364,
+    9
+   ],
+   "tecla": "ArrowLeft",
+   "depois": [
+    9,
+    364,
+    9
+   ],
+   "andou": false
+  },
+  {
+   "nome": "entra pela esquerda, na célula sem tronco",
+   "antes": [
+    9,
+    362,
+    9
+   ],
+   "tecla": "ArrowRight",
+   "depois": [
+    9,
+    362,
+    9
+   ],
+   "andou": false
+  }
+ ],
+ "fonte": [
+  {
+   "nome": "fonte (351,177)",
+   "antes": [
+    9,
+    351,
+    175
+   ],
+   "tecla": "ArrowDown",
+   "depois": [
+    9,
+    351,
+    175
+   ],
+   "andou": false
+  },
+  {
+   "nome": "fonte (351,177)",
+   "antes": [
+    9,
+    353,
+    176
+   ],
+   "tecla": "ArrowLeft",
+   "depois": [
+    9,
+    353,
+    176
+   ],
+   "andou": false
+  },
+  {
+   "nome": "fonte (351,177)",
+   "antes": [
+    9,
+    351,
+    178
+   ],
+   "tecla": "ArrowUp",
+   "depois": [
+    9,
+    351,
+    178
+   ],
+   "andou": false
+  },
+  {
+   "nome": "fonte (351,177)",
+   "antes": [
+    9,
+    350,
+    176
+   ],
+   "tecla": "ArrowRight",
+   "depois": [
+    9,
+    350,
+    176
+   ],
+   "andou": false
+  }
+ ],
+ "portao": [
+  {
+   "nome": "atravessa a folha esquerda",
+   "antes": [
+    9,
+    358,
+    384
+   ],
+   "tecla": "ArrowRight",
+   "depois": [
+    9,
+    359,
+    384
+   ],
+   "andou": true
+  },
+  {
+   "nome": "atravessa a folha direita",
+   "antes": [
+    9,
+    362,
+    384
+   ],
+   "tecla": "ArrowLeft",
+   "depois": [
+    9,
+    361,
+    384
+   ],
+   "andou": true
+  },
+  {
+   "nome": "passa para trás do portão",
+   "antes": [
+    9,
+    359,
+    384
+   ],
+   "tecla": "ArrowDown",
+   "depois": [
+    9,
+    359,
+    385
+   ],
+   "andou": true
+  },
+  {
+   "nome": "aciona a corte por trás, andando para o norte",
+   "antes": [
+    9,
+    360,
+    385
+   ],
+   "tecla": "ArrowUp",
+   "depois": [
+    11,
+    81,
+    123
+   ],
+   "andou": true
+  }
+ ],
+ "erros": []
+}

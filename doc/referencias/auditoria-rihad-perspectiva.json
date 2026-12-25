@@ -1,0 +1,639 @@
+{
+ "documento": "doc/AUDITORIA_RIHAD_PERSPECTIVA_COLISAO.md",
+ "data": "2026-12-25",
+ "commitInspecionado": "0552c8deadfb48cc14988c148c70e9668b0dd19b",
+ "mapa": {
+  "id": 9,
+  "arquivo": "data/Map009.json",
+  "tile": 48
+ },
+ "metodo": "Leitura estática mais reprodução focal por teclado em sessão de RAM; saves bloqueados.",
+ "ferramenta": "tools/audit-rihad-perspectiva.cjs",
+ "navegador": "159.0.8154.113",
+ "casos": [
+  {
+   "id": "R1",
+   "classificacao": "confirmado",
+   "impacto": [
+    "bloqueio",
+    "interação"
+   ],
+   "superficie": "porta de frente, sem parede de apoio",
+   "aproximacaoPrevista": "norte",
+   "coordenadas": {
+    "porta": [
+     360,
+     384
+    ],
+    "folha": [
+     [
+      359,
+      384
+     ],
+     [
+      360,
+      384
+     ],
+     [
+      361,
+      384
+     ]
+    ],
+    "piso": "x 356..361, y 383..385"
+   },
+   "eventos": [
+    5,
+    6
+   ],
+   "arquivos": [
+    "data/Map009.json",
+    "tools/rihad-city-route.cjs",
+    "img/characters/!$Arena_Doors_M14_R03.png"
+   ],
+   "esperado": "folha bloqueia e aciona pela frente",
+   "observado": [
+    {
+     "nome": "atravessa a folha esquerda",
+     "antes": [
+      9,
+      358,
+      384
+     ],
+     "tecla": "ArrowRight",
+     "depois": [
+      9,
+      359,
+      384
+     ],
+     "andou": true
+    },
+    {
+     "nome": "atravessa a folha direita",
+     "antes": [
+      9,
+      362,
+      384
+     ],
+     "tecla": "ArrowLeft",
+     "depois": [
+      9,
+      361,
+      384
+     ],
+     "andou": true
+    },
+    {
+     "nome": "passa para trás do portão",
+     "antes": [
+      9,
+      359,
+      384
+     ],
+     "tecla": "ArrowDown",
+     "depois": [
+      9,
+      359,
+      385
+     ],
+     "andou": true
+    },
+    {
+     "nome": "aciona a corte por trás, andando para o norte",
+     "antes": [
+      9,
+      360,
+      385
+     ],
+     "tecla": "ArrowUp",
+     "depois": [
+      11,
+      81,
+      123
+     ],
+     "andou": true
+    }
+   ],
+   "evidencia": [
+    "portao-frente.png",
+    "portao-folha-atravessada.png",
+    "portao-atras.png"
+   ],
+   "correcao": "bloquear as células laterais da folha e limitar o acionamento ao norte",
+   "novoAsset": "não para a colisão; a decidir para o acabamento"
+  },
+  {
+   "id": "R2",
+   "classificacao": "confirmado",
+   "impacto": [
+    "bloqueio"
+   ],
+   "superficie": "objeto de piso",
+   "aproximacaoPrevista": "todas",
+   "coordenadas": [
+    [
+     363,
+     9
+    ],
+    [
+     144,
+     9
+    ],
+    [
+     12,
+     27
+    ],
+    [
+     111,
+     36
+    ],
+    [
+     57,
+     42
+    ],
+    [
+     117,
+     45
+    ],
+    [
+     15,
+     45
+    ],
+    [
+     9,
+     84
+    ],
+    [
+     231,
+     126
+    ],
+    [
+     90,
+     153
+    ],
+    [
+     129,
+     171
+    ],
+    [
+     303,
+     225
+    ]
+   ],
+   "eventoAmostra": 1000,
+   "arquivos": [
+    "data/Map009.json",
+    "doc/mapas/RIHAD_DECOR_CONTRATOS.json",
+    "img/characters/!Arena_Rihad_Props_V01.png"
+   ],
+   "esperado": "bloqueio na célula do tronco",
+   "observado": {
+    "apoioX": {
+     "base": [
+      [
+       0,
+       0
+      ]
+     ],
+     "faixasX": {
+      "47..61": 12
+     }
+    },
+    "passos": [
+     {
+      "nome": "entra pela direita, na célula onde o tronco aparece",
+      "antes": [
+       9,
+       365,
+       9
+      ],
+      "tecla": "ArrowLeft",
+      "depois": [
+       9,
+       364,
+       9
+      ],
+      "andou": true
+     },
+     {
+      "nome": "segue para a célula cadastrada",
+      "antes": [
+       9,
+       364,
+       9
+      ],
+      "tecla": "ArrowLeft",
+      "depois": [
+       9,
+       364,
+       9
+      ],
+      "andou": false
+     },
+     {
+      "nome": "entra pela esquerda, na célula sem tronco",
+      "antes": [
+       9,
+       362,
+       9
+      ],
+      "tecla": "ArrowRight",
+      "depois": [
+       9,
+       362,
+       9
+      ],
+      "andou": false
+     }
+    ]
+   },
+   "evidencia": [
+    "palmeira-celula-do-tronco.png",
+    "palmeira-celula-vazia.png"
+   ],
+   "correcao": "renderOffset [-30,0] no perfil de PALM2",
+   "novoAsset": "não"
+  },
+  {
+   "id": "R3",
+   "classificacao": "confirmado",
+   "impacto": [
+    "orientação",
+    "estético"
+   ],
+   "superficie": "leste e sul",
+   "aproximacaoPrevista": "leste e sul",
+   "coordenadas": [
+    {
+     "id": "inn.sign",
+     "lado": 6,
+     "porta": [
+      313,
+      42
+     ],
+     "retangulo": [
+      15068,
+      1992,
+      15116,
+      2040
+     ],
+     "percentualSobreAproximacao": 46,
+     "faixaVerticalDoVaoCoberta": 24
+    },
+    {
+     "id": "house334.sign",
+     "lado": 6,
+     "porta": [
+      334,
+      45
+     ],
+     "retangulo": [
+      16076,
+      2136,
+      16124,
+      2184
+     ],
+     "percentualSobreAproximacao": 46,
+     "faixaVerticalDoVaoCoberta": 24
+    },
+    {
+     "id": "house336.sign",
+     "lado": 2,
+     "porta": [
+      336,
+      64
+     ],
+     "retangulo": [
+      16176,
+      3036,
+      16224,
+      3084
+     ],
+     "percentualSobreAproximacao": 0,
+     "faixaVerticalDoVaoCoberta": 0
+    },
+    {
+     "id": "house366.sign",
+     "lado": 2,
+     "porta": [
+      366,
+      67
+     ],
+     "retangulo": [
+      17616,
+      3180,
+      17664,
+      3228
+     ],
+     "percentualSobreAproximacao": 0,
+     "faixaVerticalDoVaoCoberta": 0
+    },
+    {
+     "id": "house369.sign",
+     "lado": 2,
+     "porta": [
+      369,
+      88
+     ],
+     "retangulo": [
+      17760,
+      4188,
+      17808,
+      4236
+     ],
+     "percentualSobreAproximacao": 0,
+     "faixaVerticalDoVaoCoberta": 0
+    },
+    {
+     "id": "house373.sign",
+     "lado": 6,
+     "porta": [
+      373,
+      96
+     ],
+     "retangulo": [
+      17948,
+      4584,
+      17996,
+      4632
+     ],
+     "percentualSobreAproximacao": 46,
+     "faixaVerticalDoVaoCoberta": 24
+    }
+   ],
+   "arquivos": [
+    "js/plugins/Arena_RihadDecor.js",
+    "doc/mapas/RIHAD_DECOR_CONTRATOS.json",
+    "doc/mapas/RIHAD_FACHADAS_V01.json"
+   ],
+   "esperado": "suporte na face, ao lado do vão",
+   "observado": "leste sobre o vão e a aproximação; sul com cerca de 38% sobre a face",
+   "evidencia": [
+    "placa-leste-livre.png",
+    "placa-leste-aproximacao.png",
+    "placa-sul.png"
+   ],
+   "correcao": "fixação derivada do rect e do side do módulo",
+   "novoAsset": "não"
+  },
+  {
+   "id": "R4",
+   "classificacao": "confirmado",
+   "impacto": [
+    "estético"
+   ],
+   "superficie": "leste e sul",
+   "aproximacaoPrevista": "leste e sul",
+   "coordenadas": [
+    {
+     "id": "inn.canopy",
+     "module": "awningRustEast",
+     "x": 313,
+     "y": 39
+    },
+    {
+     "id": "house334.canopy",
+     "module": "awningTealEast",
+     "x": 334,
+     "y": 42
+    },
+    {
+     "id": "house336.canopy",
+     "module": "awningRustSouth",
+     "x": 335,
+     "y": 62
+    },
+    {
+     "id": "house366.canopy",
+     "module": "awningTealSouth",
+     "x": 365,
+     "y": 65
+    },
+    {
+     "id": "house369.canopy",
+     "module": "awningRustSouth",
+     "x": 368,
+     "y": 86
+    },
+    {
+     "id": "house373.canopy",
+     "module": "awningTealEast",
+     "x": 373,
+     "y": 93
+    }
+   ],
+   "arquivos": [
+    "doc/mapas/RIHAD_FACHADAS_V01.json",
+    "tools/rihad-facade-props.cjs"
+   ],
+   "esperado": "toldo na face, centrado no vão",
+   "observado": "sul na fileira da cobertura e 24 px à esquerda; leste três fileiras ao norte da porta",
+   "evidencia": [
+    "toldo-sul-366.png",
+    "placa-leste-livre.png"
+   ],
+   "correcao": "reposicionar com a mesma regra de R3",
+   "novoAsset": "não"
+  },
+  {
+   "id": "R5",
+   "classificacao": "confirmado na diferença; causa provável",
+   "impacto": [
+    "estético"
+   ],
+   "superficie": "norte, sul, leste e oeste",
+   "aproximacaoPrevista": "a da face",
+   "coordenadas": {
+    "amostras": {
+     "sul": [
+      336,
+      64
+     ],
+     "leste": [
+      307,
+      21
+     ],
+     "oeste": [
+      323,
+      21
+     ],
+     "norte": [
+      351,
+      53
+     ]
+    },
+    "contagemPorLado": {
+     "2": {
+      "igual": 62,
+      "diferente": 47,
+      "misto": 9
+     },
+     "4": {
+      "diferente": 56,
+      "misto": 3,
+      "igual": 29
+     },
+     "6": {
+      "diferente": 49,
+      "igual": 41,
+      "misto": 1
+     },
+     "8": {
+      "diferente": 46,
+      "igual": 34,
+      "misto": 3
+     }
+    },
+    "legendaLados": {
+     "2": "sul",
+     "4": "oeste",
+     "6": "leste",
+     "8": "norte"
+    }
+   },
+   "arquivos": [
+    "tools/rihad-city-route.cjs",
+    "tools/rihad-architecture.cjs",
+    "doc/mapas/RIHAD_MATERIAIS_M02.json"
+   ],
+   "esperado": "material da parede que recebe a porta",
+   "observado": "mesma família nas 380 seções; 214 com parede vizinha de outra família",
+   "evidencia": [
+    "placa-sul.png",
+    "modulo-leste.png",
+    "modulo-oeste.png",
+    "modulo-norte.png"
+   ],
+   "correcao": "família da parede vizinha no gerador, com amostra por orientação",
+   "novoAsset": "não",
+   "vinculo": "REF08"
+  }
+ ],
+ "semDefeito": {
+  "celulasCoerentes": 150544,
+  "divergencias": [],
+  "portasComAcessoErrado": [],
+  "fonte": [
+   {
+    "nome": "fonte (351,177)",
+    "antes": [
+     9,
+     351,
+     175
+    ],
+    "tecla": "ArrowDown",
+    "depois": [
+     9,
+     351,
+     175
+    ],
+    "andou": false
+   },
+   {
+    "nome": "fonte (351,177)",
+    "antes": [
+     9,
+     353,
+     176
+    ],
+    "tecla": "ArrowLeft",
+    "depois": [
+     9,
+     353,
+     176
+    ],
+    "andou": false
+   },
+   {
+    "nome": "fonte (351,177)",
+    "antes": [
+     9,
+     351,
+     178
+    ],
+    "tecla": "ArrowUp",
+    "depois": [
+     9,
+     351,
+     178
+    ],
+    "andou": false
+   },
+   {
+    "nome": "fonte (351,177)",
+    "antes": [
+     9,
+     350,
+     176
+    ],
+    "tecla": "ArrowRight",
+    "depois": [
+     9,
+     350,
+     176
+    ],
+    "andou": false
+   }
+  ]
+ },
+ "naoReproduzido": [
+  {
+   "hipotese": "poço NWELL1 atravessável na borda esquerda",
+   "medida": {
+    "base": [
+     [
+      0,
+      0
+     ]
+    ],
+    "faixasX": {
+     "-10..44": 5
+    }
+   }
+  }
+ ],
+ "pendente": [
+  "avaliação manual do responsável",
+  "mouse e toque",
+  "pousada, interior da corte e Arredores"
+ ],
+ "sha256": {
+  "inspecionados": {
+   "data/Map009.json": "36cfec15eb6cea465a98192945bb02d4f7b71ad26f314ae98761c6106161464f",
+   "data/Tilesets.json": "efa100de5f0de257e6e20c8532823f9f1240353e5cebd4a01a17efc23abcc135",
+   "js/plugins/Arena_RihadArchitecture.js": "33d673f65167e4331a1a69678a406327c984d0a313f873e49fd5cae89721e313",
+   "js/plugins/Arena_RihadDecor.js": "f27a697c6d15ba57cf942601755914bd3623bbced9b0ebf8d89e1da278944042",
+   "js/plugins/Arena_Rihad.js": "1e849776f958ac8892aa87df65044e0f35677890f73a153ebef6e9db2568fb6e",
+   "js/plugins/MV_ArchitecturePlanes.js": "150de104d76aaeaed85293d6f671477fa9199a2613a41ce1501f27f2a99f1ab1",
+   "doc/mapas/RIHAD_DECOR_CONTRATOS.json": "6a60968cf29c2ae772ee41a147a70d983f4fe2d3cce08775a260278b5a42f69a",
+   "doc/mapas/RIHAD_FACHADAS_V01.json": "14260b3d1ed38ae6993a0c244e8b0edeb72c2e8174bd631fcb6931305d0048ac",
+   "doc/mapas/RIHAD_MATERIAIS_M02.json": "342c47ff62671b034016c1608f7c8f73d446d7267aefe5980f3e7aeea23b384e",
+   "doc/mapas/RIHAD_SINALIZACAO_M02.json": "70fa84f7f491123739ec48b0539fb33287a7198852b28ee2f6f10498ddc8e41c",
+   "tools/rihad-city-route.cjs": "9a119e0431027d38c6092a23c3a465d89eb03c1c3d5fdbd4a9131c6421307381",
+   "tools/rihad-architecture.cjs": "7d8dd044a7854e11c856f06392951961c0b2f8af48a51b569f7157a30ce2709a",
+   "tools/rihad-decor-contracts.cjs": "4016474a6ab14e829cc77ddf1a87bf1c7c1ca8a852504f5c06cf5607a2486a7a",
+   "img/tilesets/Arena_Rihad_Exterior_V01_C.png": "edf82c0d63d859fdebe00832df4fe7395c3b6242e736b6753bdf569d0b625716",
+   "img/tilesets/Arena_Rihad_Lateral_Exterior_V01_D.png": "2bc31048e9d5cf04268debddf6beb62297e5a25b7fa8c1b10a5f2708eb5981f5",
+   "img/tilesets/Arena_Hammerfell_Facades_V01_D.png": "ce0e078561f8a80d3a28542f2df478984e1d85072a16dc525fbfdb984e24e0ae",
+   "img/characters/!Arena_Rihad_Props_V01.png": "2cb042949f9e3ddc8722c1dcf58e7321b9ff826e8bd8b70e52e4174c18c9d948",
+   "img/characters/!$Arena_Rihad_Fountain_Reuse_V01.png": "ac65be9c6c34810d47b2df07ec77ed9d0078086d5b8da8f90f8c1374d6d7389b",
+   "img/characters/!$Arena_Doors_M14_R03.png": "50842de0af87fb0b53bf1b0748d9cc8ccb904befcddb18e51eabe9c8c896d39b"
+  },
+  "evidencias": {
+   "fonte-sul.png": "9a2637675366f47e5b0da0dc56011c69f8448b8efcf42f0ce6d8e9a1fa256471",
+   "medicoes.json": "b41784ddbfbfab2e2ff638cf21dcf0d59d0f6449c66bcfbf23b3c08bde617d7c",
+   "modulo-leste.png": "a22508458d890d64d29bf49a973399d92a22feb067207d68faa60fffbf8f621a",
+   "modulo-norte.png": "80da1e1953e8b602a567a99f1cb99746f66fe1d8b004a17a2cd6ececeb7c351f",
+   "modulo-oeste.png": "a3bbcbf38c3681aa6cf7fedfb11dfba38ff80903837d17e24f8af35b99fcc98a",
+   "modulo-sul.png": "00b4c84511e7a022f6bcad3fcb972f294418c4bdd4ffb3991014a6543fba4029",
+   "palmeira-celula-do-tronco.png": "864e79b22c481b3c10bf1b9047b0742a12f696aebfe2582892415a3c94049929",
+   "palmeira-celula-vazia.png": "b218974c6a02ea141eb0e19ca32ea24cd830536e97c4fe4c919ecc8b7423be25",
+   "placa-leste-aproximacao.png": "16239ff76bc5407d0f5bec6479d1a2153961f0def42700d1973781dc499c22bc",
+   "placa-leste-livre.png": "01025496e41cb662889e156d4c496c0a3b92f4a366b3757eda7acb63a226d947",
+   "placa-sul.png": "67b833e8bd98e0b6a07cb4f12d93ccb76effd43efc5851e88f633402439ddb9f",
+   "portao-atras.png": "66c8198981f521fd1d3ccfbd1e083e45c22d8b9d419f78cc933b8a4cbb2bad64",
+   "portao-folha-atravessada.png": "688b9b237d149e9517d02c8911346622156b5c8b8fdf675619ef67bc3b9800fa",
+   "portao-frente.png": "44f303a9c36ec31ee4baf10c779d4bbf160b75e23305a5937ec85ca0b1ff6317",
+   "toldo-sul-366.png": "6a37da409b6469e56e2787f9a5723de00835d9486726272065d20287aea6f40b"
+  }
+ }
+}
