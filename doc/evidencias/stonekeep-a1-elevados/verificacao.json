@@ -1,0 +1,32 @@
+{
+  "baseDevelop": "97ea6376b7da0cef2a24caa43f3ddff8cf6e9cc3",
+  "scope": "four A1 raised cells and10 cardinal borders, no dungeon-wide re-triage",
+  "tool": "tools/check-stonekeep-a1-raised.py",
+  "stableReportSha256": "f844e789717e4668ed58fbd3b312088c160668382dc37147053ae563c6c21d7d",
+  "twoReadOnlyRunsIdentical": true,
+  "sourceAndRuntimeDataHashesUnchanged": {
+    "data/Map015.json": "4b2af3d9f41d8f8f84c9e5a98a1dae80fece1a0debbaf9ff0c69333d1e9d4831",
+    "data/ArenaStonekeepWhole.json": "5a4cb2ccd4b40f975541854fc88a884752cc33572184f0ebb30fd1bc36d45edb",
+    "data/ArenaRecovery.json": "74c810e5341920dc03149db66d8ec9d50da10ef2dff9372d9b3c2a70e18d5417",
+    "data/Tilesets.json": "efa100de5f0de257e6e20c8532823f9f1240353e5cebd4a01a17efc23abcc135",
+    "doc/mapas/STONEKEEP_A1_OESTE_M02.json": "7bdb6208b8157d0d47243db342dbf9f78180c777a8dd0e536be1d03f633e9d5a",
+    "doc/mapas/STONEKEEP_ACESSOS_FINAIS_M02.json": "d8d208c753d328e9a32b56aa8ce8a9520b1b947f7647bf23dba97f3e3165c176"
+  },
+  "allowedChanges": [
+    "doc/BACKLOG_M02.md",
+    "doc/STONEKEEP_M02_04.md",
+    "tools/check-stonekeep-a1-raised.py",
+    "doc/evidencias/stonekeep-a1-elevados/diagnostico.json",
+    "doc/evidencias/stonekeep-a1-elevados/verificacao.json"
+  ],
+  "newOriginalOrBrowserGameplayObservation": false,
+  "personalSavesAccessed": false,
+  "runtimeOrAssetChange": false,
+  "mapsRebuilt": false,
+  "functionalAndPersistenceTests": "not repeated: no state or functional implementation",
+  "manualTestsAndM02BAL": "pending",
+  "pages": "mq02-test-42bd59e unchanged",
+  "newLinksChecked": 6,
+  "runtimeAndAssetsDiffEmpty": true,
+  "newOriginalExtractionsOrPixelDerivativesCreated": false
+}

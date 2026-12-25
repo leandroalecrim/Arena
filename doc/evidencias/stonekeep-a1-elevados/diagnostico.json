@@ -1,0 +1,891 @@
+{
+  "baseDevelop": "97ea6376b7da0cef2a24caa43f3ddff8cf6e9cc3",
+  "scope": "Only four A1 raised cells MIF83..86,8 and their ten cardinal borders; local graph MIF81..87,4..9",
+  "sources": {
+    "mif": {
+      "file": "39699021.MIF",
+      "sha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b"
+    },
+    "cachedLayersMatchPriorReadback": {
+      "MAP1": {
+        "decodedBytes": 16200,
+        "sha256": "7df7374862e107933652ed9e94069e66df252b9601d46d5347fb4e3bc5e804da"
+      },
+      "FLOR": {
+        "decodedBytes": 16200,
+        "sha256": "b05da0a6335a5166332b4decf83ee2d624a1b683577603ceecbd51be1694f449"
+      }
+    },
+    "priorReadback": "doc/evidencias/stonekeep-acessos-finais-v01/fonte-verificada.json",
+    "heightTables": {
+      "cache": "tmp/stonekeep-review/height-tables-consultation.json",
+      "cacheSha256": "f55109ee83c2f5c72284c384a394f79c649797ac8fbc2f8f1b43070a95cbdb7f",
+      "exeSHA256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+      "unpackedSHA256": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+      "boxArraysOffset": "0x48594",
+      "mirrorOffset": "0x48604"
+    },
+    "heightArraysMirrorMatched": true,
+    "inf": {
+      "file": "STKEEP1.INF",
+      "sha256": "1b8842b438e37d14bc9f9abeea7ff28e629d5b279dca313daa3eee0d58bebd5c",
+      "decodedCacheSha256": "b14320bebf4d760c73f79775119d1420ea8b61d1565dc215f98b5107b208bd63",
+      "cap0": "FLCAS_A1.IMG",
+      "side8": "CASF.SET (declaration #4)",
+      "ceiling": 150,
+      "boxScaleField": null
+    },
+    "formatInterpretation": {
+      "project": "OpenTESArena",
+      "commit": "4f11a858f401ea23b2211e2d0485cadb58b32296",
+      "fileSha256": "6ed666a503ddce27e49c8c4aedf18ca522a88ee61c5337141ee18e771259e378",
+      "limit": "auxiliary format/shape interpretation, not original movement observation"
+    },
+    "reuse": "Existing MIF/INF/EXE consultations only; no fresh extraction, decoding or original asset composition"
+  },
+  "coordinates": {
+    "original": "zero-based MIF X/Y; view u=89-X, v=Y",
+    "map015": "center=(3+3*u,3+3*Y); footprint center+-1",
+    "scale": "one source cell=3x3 tiles; one MV tile=48px",
+    "compass": "MIF X+1 becomes MV west; Y+1 remains south"
+  },
+  "blocks": [
+    {
+      "original": [
+        83,
+        8
+      ],
+      "view": [
+        6,
+        8
+      ],
+      "map015Center": [
+        21,
+        27
+      ],
+      "map1": "0x1008",
+      "flor": "0x0d00",
+      "region": 1,
+      "heightIndex": 0,
+      "thicknessIndex": 2,
+      "baseUnits": 0,
+      "thicknessUnits": 19,
+      "topUnits": 19,
+      "footprint": [
+        20,
+        26,
+        22,
+        28
+      ],
+      "blockedTiles": 9,
+      "classification": "indeterminado",
+      "representation": "confirmed partial-height box projected conservatively as blocked 2D footprint; functional loss not demonstrated",
+      "swimmingClearance": "unknown: offsets do not establish swimmer position/body clearance in a wet chasm"
+    },
+    {
+      "original": [
+        84,
+        8
+      ],
+      "view": [
+        5,
+        8
+      ],
+      "map015Center": [
+        18,
+        27
+      ],
+      "map1": "0x1908",
+      "flor": "0x0d00",
+      "region": 1,
+      "heightIndex": 1,
+      "thicknessIndex": 3,
+      "baseUnits": 12,
+      "thicknessUnits": 25,
+      "topUnits": 37,
+      "footprint": [
+        17,
+        26,
+        19,
+        28
+      ],
+      "blockedTiles": 9,
+      "classification": "indeterminado",
+      "representation": "confirmed partial-height box projected conservatively as blocked 2D footprint; functional loss not demonstrated",
+      "swimmingClearance": "unknown: offsets do not establish swimmer position/body clearance in a wet chasm"
+    },
+    {
+      "original": [
+        85,
+        8
+      ],
+      "view": [
+        4,
+        8
+      ],
+      "map015Center": [
+        15,
+        27
+      ],
+      "map1": "0x1908",
+      "flor": "0x0d00",
+      "region": 1,
+      "heightIndex": 1,
+      "thicknessIndex": 3,
+      "baseUnits": 12,
+      "thicknessUnits": 25,
+      "topUnits": 37,
+      "footprint": [
+        14,
+        26,
+        16,
+        28
+      ],
+      "blockedTiles": 9,
+      "classification": "indeterminado",
+      "representation": "confirmed partial-height box projected conservatively as blocked 2D footprint; functional loss not demonstrated",
+      "swimmingClearance": "unknown: offsets do not establish swimmer position/body clearance in a wet chasm"
+    },
+    {
+      "original": [
+        86,
+        8
+      ],
+      "view": [
+        3,
+        8
+      ],
+      "map015Center": [
+        12,
+        27
+      ],
+      "map1": "0x1008",
+      "flor": "0x0d00",
+      "region": 1,
+      "heightIndex": 0,
+      "thicknessIndex": 2,
+      "baseUnits": 0,
+      "thicknessUnits": 19,
+      "topUnits": 19,
+      "footprint": [
+        11,
+        26,
+        13,
+        28
+      ],
+      "blockedTiles": 9,
+      "classification": "indeterminado",
+      "representation": "confirmed partial-height box projected conservatively as blocked 2D footprint; functional loss not demonstrated",
+      "swimmingClearance": "unknown: offsets do not establish swimmer position/body clearance in a wet chasm"
+    }
+  ],
+  "borders": [
+    {
+      "original": [
+        83,
+        7
+      ],
+      "view": [
+        6,
+        7
+      ],
+      "map015Center": [
+        21,
+        24
+      ],
+      "map1": "0x0000",
+      "flor": "0x0600",
+      "region": 4,
+      "block": [
+        83,
+        8
+      ],
+      "direction": "norte",
+      "classification": "correto na projeção do piso/água aberto",
+      "reachableFromExistingAnchor": true,
+      "roundTripStatic": true,
+      "tileSteps": 9
+    },
+    {
+      "original": [
+        83,
+        9
+      ],
+      "view": [
+        6,
+        9
+      ],
+      "map015Center": [
+        21,
+        30
+      ],
+      "map1": "0x0000",
+      "flor": "0x0d00",
+      "region": 5,
+      "block": [
+        83,
+        8
+      ],
+      "direction": "sul",
+      "classification": "correto na projeção do piso/água aberto",
+      "reachableFromExistingAnchor": true,
+      "roundTripStatic": true,
+      "tileSteps": 19
+    },
+    {
+      "original": [
+        82,
+        8
+      ],
+      "view": [
+        7,
+        8
+      ],
+      "map015Center": [
+        24,
+        27
+      ],
+      "map1": "0x0000",
+      "flor": "0x0d00",
+      "region": 5,
+      "block": [
+        83,
+        8
+      ],
+      "direction": "leste MV",
+      "classification": "correto na projeção do piso/água aberto",
+      "reachableFromExistingAnchor": true,
+      "roundTripStatic": true,
+      "tileSteps": 15
+    },
+    {
+      "original": [
+        84,
+        7
+      ],
+      "view": [
+        5,
+        7
+      ],
+      "map015Center": [
+        18,
+        24
+      ],
+      "map1": "0x0000",
+      "flor": "0x0d00",
+      "region": 5,
+      "block": [
+        84,
+        8
+      ],
+      "direction": "norte",
+      "classification": "correto na projeção do piso/água aberto",
+      "reachableFromExistingAnchor": true,
+      "roundTripStatic": true,
+      "tileSteps": 12
+    },
+    {
+      "original": [
+        84,
+        9
+      ],
+      "view": [
+        5,
+        9
+      ],
+      "map015Center": [
+        18,
+        30
+      ],
+      "map1": "0x0000",
+      "flor": "0x0d00",
+      "region": 5,
+      "block": [
+        84,
+        8
+      ],
+      "direction": "sul",
+      "classification": "correto na projeção do piso/água aberto",
+      "reachableFromExistingAnchor": true,
+      "roundTripStatic": true,
+      "tileSteps": 22
+    },
+    {
+      "original": [
+        85,
+        7
+      ],
+      "view": [
+        4,
+        7
+      ],
+      "map015Center": [
+        15,
+        24
+      ],
+      "map1": "0x0000",
+      "flor": "0x0d00",
+      "region": 5,
+      "block": [
+        85,
+        8
+      ],
+      "direction": "norte",
+      "classification": "correto na projeção do piso/água aberto",
+      "reachableFromExistingAnchor": true,
+      "roundTripStatic": true,
+      "tileSteps": 15
+    },
+    {
+      "original": [
+        85,
+        9
+      ],
+      "view": [
+        4,
+        9
+      ],
+      "map015Center": [
+        15,
+        30
+      ],
+      "map1": "0x0000",
+      "flor": "0x0d00",
+      "region": 5,
+      "block": [
+        85,
+        8
+      ],
+      "direction": "sul",
+      "classification": "correto na projeção do piso/água aberto",
+      "reachableFromExistingAnchor": true,
+      "roundTripStatic": true,
+      "tileSteps": 25
+    },
+    {
+      "original": [
+        86,
+        7
+      ],
+      "view": [
+        3,
+        7
+      ],
+      "map015Center": [
+        12,
+        24
+      ],
+      "map1": "0x0000",
+      "flor": "0x0d00",
+      "region": 5,
+      "block": [
+        86,
+        8
+      ],
+      "direction": "norte",
+      "classification": "correto na projeção do piso/água aberto",
+      "reachableFromExistingAnchor": true,
+      "roundTripStatic": true,
+      "tileSteps": 18
+    },
+    {
+      "original": [
+        86,
+        9
+      ],
+      "view": [
+        3,
+        9
+      ],
+      "map015Center": [
+        12,
+        30
+      ],
+      "map1": "0x0000",
+      "flor": "0x0d00",
+      "region": 5,
+      "block": [
+        86,
+        8
+      ],
+      "direction": "sul",
+      "classification": "correto na projeção do piso/água aberto",
+      "reachableFromExistingAnchor": true,
+      "roundTripStatic": true,
+      "tileSteps": 28
+    },
+    {
+      "original": [
+        87,
+        8
+      ],
+      "view": [
+        2,
+        8
+      ],
+      "map015Center": [
+        9,
+        27
+      ],
+      "map1": "0x0000",
+      "flor": "0x0600",
+      "region": 4,
+      "block": [
+        86,
+        8
+      ],
+      "direction": "oeste MV",
+      "classification": "correto na projeção do piso/água aberto",
+      "reachableFromExistingAnchor": true,
+      "roundTripStatic": true,
+      "tileSteps": 24
+    }
+  ],
+  "access": {
+    "existingAnchor": {
+      "original": [
+        83,
+        4
+      ],
+      "map015": [
+        21,
+        15
+      ],
+      "priorEvidence": "doc/evidencias/m02-stonekeep-a1-oeste/resultado.json"
+    },
+    "localRoiOriginal": [
+      81,
+      4,
+      87,
+      9
+    ],
+    "doorsInLocalRoi": 0,
+    "directCrossingCurrentlyBlocked": true,
+    "localApproachPaths": [
+      {
+        "original": [
+          83,
+          7
+        ],
+        "map015": [
+          [
+            21,
+            15
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            21,
+            17
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            21,
+            19
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            21,
+            23
+          ],
+          [
+            21,
+            24
+          ]
+        ]
+      },
+      {
+        "original": [
+          83,
+          9
+        ],
+        "map015": [
+          [
+            21,
+            15
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            23,
+            15
+          ],
+          [
+            23,
+            16
+          ],
+          [
+            23,
+            17
+          ],
+          [
+            23,
+            18
+          ],
+          [
+            23,
+            19
+          ],
+          [
+            23,
+            20
+          ],
+          [
+            23,
+            21
+          ],
+          [
+            23,
+            22
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            23,
+            26
+          ],
+          [
+            23,
+            27
+          ],
+          [
+            23,
+            28
+          ],
+          [
+            23,
+            29
+          ],
+          [
+            23,
+            30
+          ],
+          [
+            22,
+            30
+          ],
+          [
+            21,
+            30
+          ]
+        ]
+      },
+      {
+        "original": [
+          82,
+          8
+        ],
+        "map015": [
+          [
+            21,
+            15
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            23,
+            15
+          ],
+          [
+            24,
+            15
+          ],
+          [
+            24,
+            16
+          ],
+          [
+            24,
+            17
+          ],
+          [
+            24,
+            18
+          ],
+          [
+            24,
+            19
+          ],
+          [
+            24,
+            20
+          ],
+          [
+            24,
+            21
+          ],
+          [
+            24,
+            22
+          ],
+          [
+            24,
+            23
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            24,
+            26
+          ],
+          [
+            24,
+            27
+          ]
+        ]
+      },
+      {
+        "original": [
+          87,
+          8
+        ],
+        "map015": [
+          [
+            21,
+            15
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            21,
+            17
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            21,
+            19
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            21,
+            23
+          ],
+          [
+            21,
+            24
+          ],
+          [
+            21,
+            25
+          ],
+          [
+            20,
+            25
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            17,
+            25
+          ],
+          [
+            16,
+            25
+          ],
+          [
+            15,
+            25
+          ],
+          [
+            14,
+            25
+          ],
+          [
+            13,
+            25
+          ],
+          [
+            12,
+            25
+          ],
+          [
+            11,
+            25
+          ],
+          [
+            10,
+            25
+          ],
+          [
+            10,
+            26
+          ],
+          [
+            10,
+            27
+          ],
+          [
+            9,
+            27
+          ]
+        ]
+      }
+    ],
+    "detoursSourceCells": [
+      [
+        [
+          83,
+          7
+        ],
+        [
+          82,
+          7
+        ],
+        [
+          82,
+          8
+        ],
+        [
+          82,
+          9
+        ],
+        [
+          83,
+          9
+        ]
+      ],
+      [
+        [
+          86,
+          7
+        ],
+        [
+          87,
+          7
+        ],
+        [
+          87,
+          8
+        ],
+        [
+          87,
+          9
+        ],
+        [
+          86,
+          9
+        ]
+      ]
+    ],
+    "limit": "Static two-sided native tile flags and active water region, no events/physics/resources or new browser/DOS walk simulated. Existing main-to-anchor evidence reused."
+  },
+  "certainty": {
+    "files": "four non-regular raised records on continuous FLOR13; verified height array values and ten open borders",
+    "interpretation": "bases0/12, thickness19/25, tops19/37 according to the existing format interpretation; not a blanket full-height wall",
+    "observed": "No new DOS or browser observation; old adapted access/ghoul evidence does not prove crossing these boxes",
+    "adaptation": "No functional correction justified yet; keep conservative collision. Do not flatten tops or apply the dry base75 underpass rule."
+  },
+  "classificationSummary": {
+    "pendingBlocksIndeterminate": 4,
+    "provenMissingFunctionalPassages": 0,
+    "openBordersMatchingProjection": 10,
+    "notClaimed": "No proof that the boxes are impassable, dispensable or traversable in the original"
+  },
+  "nextBoundedEvidence": {
+    "types": [
+      "0x1008",
+      "0x1908"
+    ],
+    "routeExamples": [
+      [
+        [
+          83,
+          7
+        ],
+        [
+          83,
+          8
+        ],
+        [
+          83,
+          9
+        ]
+      ],
+      [
+        [
+          84,
+          7
+        ],
+        [
+          84,
+          8
+        ],
+        [
+          84,
+          9
+        ]
+      ]
+    ],
+    "need": "Observe both directions, actual water/swimmer height and whether travel is below, above or blocked; use only an isolated existing original checkpoint if available",
+    "conditionalCorrection": "Only a proved connection of one source cell (3x3 footprint), retaining cover/lateral collisions; geometry on-hold in this diagnosis"
+  },
+  "preserved": {
+    "encounters": 180,
+    "doors": 70,
+    "treasures": 22,
+    "restPoints": 6,
+    "runtimeChanged": false,
+    "manualTests": "pending",
+    "M02-BAL": "pending",
+    "pages": "mq02-test-42bd59e unchanged",
+    "personalSavesAccessed": false
+  }
+}
