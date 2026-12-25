@@ -1,10 +1,10 @@
-# Arena_QuestJournal0.2.0 / MV_JournalModel0.1.0
+# Arena_QuestJournal0.2.0 / MV_JournalModel0.1.1
 
 Codex. Dependências diretas: Arena_Quests (e seus contratos Arena_Persistence/config), MV_JournalModel, MV1.6.1. Sem plugins externos, parâmetros ou comandos adicionais. Carregar os dois depois de Arena_Quests. `ArenaQuests.openJournal()` mantém o ponto de entrada do menu e delega para `ArenaQuestJournal.open()`.
 
 MV_JournalModel não conhece IDs do jogo nem o MV: list(definitions,states,filter) filtra apenas quests disponíveis; entry(definition,state) deriva narrativa/passos revelados e status booleano; wrap(text,width,measure) quebra linhas com a função de medição fornecida, incluindo palavras extensas. Entradas não são modificadas. Filtros internos pending/complete/all; rótulos pt-BR.
 
-ArenaQuestJournal lê `ArenaQuestJournal.json` schema1: quests[id,title,narrative[revealAt,text],steps[id,objectiveId,revealAt,doneAt,text,completedText],source]. Somente dados de apresentação: não adicionar condições de progressão/consumo/recompensa aqui. Quest não iniciada ou sem registro não aparece. Notificações de inconsistência MQ01 são consultas, sem recuperação automática disparada pelo diário.
+ArenaQuestJournal lê `ArenaQuestJournal.json` schema1: quests[id,title,narrative[revealAt,text],steps[id,objectiveId,revealAt,doneAt,text,completedText,revealObjectiveId?],source]. `revealObjectiveId` é opcional: além de `revealAt`, o passo só aparece quando esse objetivo já está registrado ou o próprio passo está concluído. Usado na retaliação de MQ02, que depende de `fangTharnVisionRead`. Somente dados de apresentação: não adicionar condições de progressão/consumo/recompensa aqui. Quest não iniciada ou sem registro não aparece. Notificações de inconsistência MQ01 são consultas, sem recuperação automática disparada pelo diário.
 
 API open() cria Scene_ArenaJournal; inspect() expõe modelo/layout transitórios para validação. Navegação em `$gameTemp._arenaJournalView`, não serializada: filtro, seleção por filtro, offsets por quest e contexto. Nenhuma escrita no Game_System/contratos de quest/inventário. A cena mantém uma única superfície de UI; painéis ocultos não têm alvos de entrada.
 

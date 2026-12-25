@@ -171,6 +171,7 @@
         {
           "id": "fang-retaliation",
           "revealAt": 100,
+          "revealObjectiveId": "fangTharnVisionRead",
           "doneAt": 110,
           "text": "Superar a retaliação de Tharn e sair com o primeiro fragmento.",
           "completedText": "Saí de Fang Lair com o primeiro fragmento e superei a retaliação.",
