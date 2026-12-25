@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-12-25T10:59:56.220186+00:00",
+  "url": "https://leandroalecrim.github.io/Arena/",
+  "manifestUrl": "https://leandroalecrim.github.io/Arena/package-manifest.json",
+  "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+  "infrastructureCommit": "026172fabd1492c5b384834a0fb6de5532564370",
+  "workflowRun": "https://github.com/leandroalecrim/Arena/actions/runs/51774066326",
+  "workflowConclusion": "success",
+  "version": "mq02-test-42bd59e",
+  "manifestSha256": "9d3d2ce72474c2f2b38e08e4d82c5323de52b1c8cbfcf7e52ffe84971f9d33ec",
+  "runtimeFiles": 519,
+  "namespace": "arena:m01:save-v1",
+  "debugHub": {
+    "enabled": false,
+    "profile": "player",
+    "sourceSha256": "a6e760e40fabef6bdef55d630dbfad61056e21090f609c455d17740dca5bd461"
+  },
+  "gameplayDelta": [],
+  "infrastructureDelta": [
+    "tools/finalize-pages-package.cjs: exact-policy metadata label",
+    "tools/pages-package-policy.json: one frozen package policy"
+  ],
+  "namespaceOrStorageMigration": false,
+  "manualEvaluation": "pending; not inferred from packaging smoke",
+  "sourceFrozen": true
+}

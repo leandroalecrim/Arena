@@ -1,0 +1,52 @@
+{
+  "kind": "controlled current-version save created by native New Game and Save menu; not historical/personal",
+  "snapshot": {
+    "name": "Elara Pacote",
+    "map": 8,
+    "position": [
+      148,
+      82
+    ],
+    "quest": {
+      "stage": 10,
+      "objectives": {},
+      "completed": false,
+      "receipts": {}
+    },
+    "resources": {
+      "hp": {
+        "current": 100,
+        "maximum": 100,
+        "base": 100,
+        "growth": 0,
+        "modifiers": 0
+      },
+      "mp": {
+        "current": 50,
+        "maximum": 50,
+        "base": 50,
+        "growth": 0,
+        "modifiers": 0
+      },
+      "vigor": {
+        "current": 100,
+        "maximum": 100,
+        "base": 100,
+        "growth": 0,
+        "initialBonus": 0,
+        "modifiers": 0
+      },
+      "level": 1,
+      "baselineLevel": 1,
+      "choices": {},
+      "pending": []
+    },
+    "story": {
+      "mode": "campaign",
+      "phase": "dungeon",
+      "section": 0,
+      "word": 0,
+      "history": []
+    }
+  }
+}
