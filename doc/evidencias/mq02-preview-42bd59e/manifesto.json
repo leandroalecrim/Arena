@@ -1,0 +1,2608 @@
+{
+  "testVersion": "mq02-test-42bd59e",
+  "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+  "recipeSha256": "99d9f2cac64efaa3f8865c97867aa99d4ed4c2e9957135106a0a5a43cf238206",
+  "namespace": "arena:m01:save-v1",
+  "files": [
+    {
+      "path": "data/Actors.json",
+      "bytes": 355,
+      "sha256": "3b3c7f4639a283fe7b8de8af693e09a8710632b211486e057bfae0da5027645d"
+    },
+    {
+      "path": "data/Animations.json",
+      "bytes": 8,
+      "sha256": "b8e8253afaf295f843b2ea16ea38c18571edfad242a0e62dfa0dbcb3e91ad8d3"
+    },
+    {
+      "path": "data/ArenaAbilities.json",
+      "bytes": 630,
+      "sha256": "2b65fbd30dfada92c750506218bb99b61b52b13f3aba647fb21f9bbe9aa6f51b"
+    },
+    {
+      "path": "data/ArenaArchitectureLab.json",
+      "bytes": 2024,
+      "sha256": "c3b315b7ec7f5829d8c0836c08a86a29620e9dfbfeb16c125e92b5f9d5629d13"
+    },
+    {
+      "path": "data/ArenaArtSamples.json",
+      "bytes": 194,
+      "sha256": "f58d8adab237d330ea60cabb897b59658038de96f46110230e86ba220b3b550a"
+    },
+    {
+      "path": "data/ArenaAttributes.json",
+      "bytes": 357,
+      "sha256": "68457a03c3337b5ceddf9546edbc103fd65f1bdc34f25e28350fe7ac7a29d2d1"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "bytes": 9761,
+      "sha256": "3a689e66fe465ab4b7723bfbfffd6dc9b5c4d51eefa078f22d25f66d792553aa"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "bytes": 295763,
+      "sha256": "3b76fc89ad96fbec28bb8e0f794b164a78d946a13637af3919a7ef36b081d46c"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "bytes": 5134,
+      "sha256": "d92eda784a6ccbc162a7a3a6d5a1d4b2d53708f1096e8e67a65dc893c5beb053"
+    },
+    {
+      "path": "data/ArenaCampaign.json",
+      "bytes": 72426,
+      "sha256": "8af212808ed9ef20e74ab1987f6442f9ed6b90fde137ef9a92873964f4180acc"
+    },
+    {
+      "path": "data/ArenaCatalog.json",
+      "bytes": 5560,
+      "sha256": "31d6bebe0f8ced43ce69afa9086c9d2e078c11717279ca903cc398ee98b75742"
+    },
+    {
+      "path": "data/ArenaCharacterVisuals.json",
+      "bytes": 7684,
+      "sha256": "8ec68bf589296108ab1b99f6b4446f50279f39631a1e27fb9b137ce21b081185"
+    },
+    {
+      "path": "data/ArenaCourt.json",
+      "bytes": 3629,
+      "sha256": "d89f26aa8f1dd0e897ce2bcf9ecb654d7fb5ff0b7ae8c963fe48dc8a1207ed08"
+    },
+    {
+      "path": "data/ArenaDebugHub.json",
+      "bytes": 5666,
+      "sha256": "d923a5406ea7a7d393fefeada9bbe1aca08970e7f8b59756dc307d427a1a4a77"
+    },
+    {
+      "path": "data/ArenaDungeon.json",
+      "bytes": 11656,
+      "sha256": "2c989ff605ddd5ae1a1b1efedf19c77bc6718767b404b85acdc80313a376d8e9"
+    },
+    {
+      "path": "data/ArenaEncounters.json",
+      "bytes": 23210,
+      "sha256": "b38eb2d2ee8d5b24b7c8521aa73ab575041fc29a0718c3895eeeef0fb76dce7b"
+    },
+    {
+      "path": "data/ArenaFangCells.json",
+      "bytes": 10312,
+      "sha256": "97eebfa8c4f5a5857a85986c8658730014af4ea5f5286204511d5c01ab8afb7f"
+    },
+    {
+      "path": "data/ArenaFangLava.json",
+      "bytes": 2125,
+      "sha256": "e3e0e3780571c68be85fbcf5f09eb72b938261cd9b7e187bffbe532b95a08f1c"
+    },
+    {
+      "path": "data/ArenaFangLavaStudy.json",
+      "bytes": 2176,
+      "sha256": "e94040db1119b6475c41b59613209d192133cf2254c15a5ac9104fd54e5a2260"
+    },
+    {
+      "path": "data/ArenaGhost.json",
+      "bytes": 3460,
+      "sha256": "3f580401ff6a5143e66a8f4ce8da3710a9091c9f264e5d25da8cea380b9ba62a"
+    },
+    {
+      "path": "data/ArenaGhoul.json",
+      "bytes": 6308,
+      "sha256": "9ba0c47954095d17df23d040fbfc87b43c150f7493faeb0057ee53cdfe807ca2"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "bytes": 19392,
+      "sha256": "d6e9e18b54c745924b9219e6668dec01f12c9561f5ae78e34fcd1107972f80b4"
+    },
+    {
+      "path": "data/ArenaIceGolem.json",
+      "bytes": 3463,
+      "sha256": "516f1a7916fb429ec93816fd67cef532e8cee02431b21a87c519b21d25c09bcb"
+    },
+    {
+      "path": "data/ArenaInventory.json",
+      "bytes": 4252,
+      "sha256": "eddea5c4578069d630d22ff0fb495bd6f0ab3d621565821bfdb189108a89a0f0"
+    },
+    {
+      "path": "data/ArenaIronGolem.json",
+      "bytes": 3720,
+      "sha256": "24f507472cb9ca7e920676f9a06e22162d96551db2b4196ae9387c2fedcd9243"
+    },
+    {
+      "path": "data/ArenaLizardPatrol.json",
+      "bytes": 2142,
+      "sha256": "9d467cbcfe0fa8697a758298c9568567b84ed2ad48fcaa437c46ec1d1e90f37c"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "bytes": 18385,
+      "sha256": "16fb1f6ba7f57872287a5a6f931cf08bee609c5ca24a5f712f9d6115fd0c205d"
+    },
+    {
+      "path": "data/ArenaM02DungeonObjects.json",
+      "bytes": 38078,
+      "sha256": "369404dc34484e8d5abbae93e441a854a77fd2dcaea0efbd1cf6b3c3e5dda1f9"
+    },
+    {
+      "path": "data/ArenaM03Objects.json",
+      "bytes": 3945,
+      "sha256": "efd1905aa5c5233e604471e2596d1b2c34ea790059f41e235c4c275eeae2e435"
+    },
+    {
+      "path": "data/ArenaMinotaur.json",
+      "bytes": 3545,
+      "sha256": "787edb1b0783fd11560dd6945c0b3235884e96f4228ab9c7784c733e58601b68"
+    },
+    {
+      "path": "data/ArenaNPCDialogues.json",
+      "bytes": 18129,
+      "sha256": "d4ede8a4153721ca04db501ceb8dd540486538b4007a94b89dcea98a135e9aa2"
+    },
+    {
+      "path": "data/ArenaNarrative.json",
+      "bytes": 5318,
+      "sha256": "91f5c72b08b67131adca6911d5e869d8d98087927da1468665da6c6235607c35"
+    },
+    {
+      "path": "data/ArenaOrc.json",
+      "bytes": 3735,
+      "sha256": "6583850570d256f10899ce387811c5ae6c458573d99d6259fd9ecf8c7053f3de"
+    },
+    {
+      "path": "data/ArenaProgression.json",
+      "bytes": 311,
+      "sha256": "17be415f813b871e7148f37caaf8341fa9a9035dbd522844e35adb808dcbd56c"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "bytes": 3758,
+      "sha256": "844875fff840d312cc5c7d93c9eb31a62a132d86e2cf26bb0d2b7e3cb5520e71"
+    },
+    {
+      "path": "data/ArenaQuestJournal.json",
+      "bytes": 7087,
+      "sha256": "3287d28556f72733e8c15dea59a6b50bfce9eecad5cb2e4baa13d73ec073d2d1"
+    },
+    {
+      "path": "data/ArenaQuests.json",
+      "bytes": 1952,
+      "sha256": "067366080116330d5d38258b66aa065609daff6d8a079fc994e31f7d1a8faf81"
+    },
+    {
+      "path": "data/ArenaRecovery.json",
+      "bytes": 19138,
+      "sha256": "09fb7255907f10d82428f46546598225c71a387e84596642d1cf2cc0dd36c496"
+    },
+    {
+      "path": "data/ArenaRiaVision.json",
+      "bytes": 2773,
+      "sha256": "da6583d99cf9c4d7098ec8b68365c5936f87f94b80ba8766b833523e69ba488c"
+    },
+    {
+      "path": "data/ArenaRihad.json",
+      "bytes": 86699,
+      "sha256": "15e0a772b3648bdd9738f864f868c81d2734c2ed116123578d0b85c9c94271d8"
+    },
+    {
+      "path": "data/ArenaRihadDirections.json",
+      "bytes": 15726,
+      "sha256": "49fdb611910a72951b330228eb33cee1ee15084f8200774c1ae2befdbe58476f"
+    },
+    {
+      "path": "data/ArenaScenery.json",
+      "bytes": 24997,
+      "sha256": "139bf646e90520ca699d0bbd4ddc5604c298606d8d502441a333b9c5ba6eac87"
+    },
+    {
+      "path": "data/ArenaSkeleton.json",
+      "bytes": 4803,
+      "sha256": "1fc72597389aa2f263c54345a54f5aa98e350f437506f40f194a05f5ac51c450"
+    },
+    {
+      "path": "data/ArenaSnowWolf.json",
+      "bytes": 2896,
+      "sha256": "20aecc56ff6146972428b0bdaf19de7d8ea8401cc2879c9d42a072b7d569c479"
+    },
+    {
+      "path": "data/ArenaSpider.json",
+      "bytes": 3708,
+      "sha256": "b4211f0fa40b23120effb32599b03cf6196c4ec940bc41b4464bf0e9bae7106f"
+    },
+    {
+      "path": "data/ArenaStonekeep.json",
+      "bytes": 1472,
+      "sha256": "b9845a444e1428ea5f3c04940d240bf57a76755afe83a45ae04a0993c1bc5408"
+    },
+    {
+      "path": "data/ArenaStonekeepRuntimeProof.json",
+      "bytes": 23591,
+      "sha256": "4f2a09b5c9d1ebcc18e4457d77bbe9d1e2a68b2481f4d2d1f9bad05eb65fdb67"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "bytes": 130936,
+      "sha256": "4975f639ab89da53ac3eb7abdff4520c3f6874a886c5e43c9be432ed88009768"
+    },
+    {
+      "path": "data/ArenaTroll.json",
+      "bytes": 3557,
+      "sha256": "9bcb54599e8f065e1ae2f9bb0dd4b5533cf9dc96e3bb21b6b91d1fc0fe317aa6"
+    },
+    {
+      "path": "data/ArenaWarrior.json",
+      "bytes": 3180,
+      "sha256": "0cb5b28c945858ca77b633102142d3ae354484d767d1f541301dce8e52a7678a"
+    },
+    {
+      "path": "data/ArenaWolf.json",
+      "bytes": 4805,
+      "sha256": "0dccf54612df0483ae7e18929647a51d14e133cc797d489c217903fd7dc71cac"
+    },
+    {
+      "path": "data/ArenaWorldMap.json",
+      "bytes": 109194,
+      "sha256": "f8d56c4d1a162732b698c9bc420111953b012ab327302486fd24b2614c0bc3d3"
+    },
+    {
+      "path": "data/ArenaWraith.json",
+      "bytes": 3435,
+      "sha256": "0357fd7e34cb56d7eb83f92e5d826e626854dc86ef89f95105964211302eefeb"
+    },
+    {
+      "path": "data/ArenaZombie.json",
+      "bytes": 3363,
+      "sha256": "e8d1adce6e89143f4dfb2d0f1c340c00407f3c5682b1d50cdf2b9ae0ff0b2bbe"
+    },
+    {
+      "path": "data/Armors.json",
+      "bytes": 1469,
+      "sha256": "15df9abe39f9a2c704c6b075b15d1046049f479e5a54016116b98b65c6c2bc3c"
+    },
+    {
+      "path": "data/Classes.json",
+      "bytes": 2748,
+      "sha256": "fa329de89e04f88e3f6149a4387ec7c88c5ffe3286b9bc9d208270b76d0c8ae8"
+    },
+    {
+      "path": "data/CommonEvents.json",
+      "bytes": 100,
+      "sha256": "13ddf8ad5a897f7b4e8b2b8002f3b01fae2bfbfd5783eb52a74b888cf7474be7"
+    },
+    {
+      "path": "data/Enemies.json",
+      "bytes": 12389,
+      "sha256": "454ba322867501d17092bfb18acf96c24fa111d4c4acc60ff8fb60c564b3c506"
+    },
+    {
+      "path": "data/Items.json",
+      "bytes": 5476,
+      "sha256": "f7434a7b822d55f449e6cef5b41bdfdbd73323f86db07e91428de1042e355426"
+    },
+    {
+      "path": "data/Map001.json",
+      "bytes": 4075,
+      "sha256": "3fda552ccc6b426b43f3f9b739dd4a810eedea718ade8ba6c0c6b98d108e742d"
+    },
+    {
+      "path": "data/Map002.json",
+      "bytes": 4988,
+      "sha256": "a4ecc620a84d6dd1fcec940120deeac95ce0596b60446255d2ad7318e3eed693"
+    },
+    {
+      "path": "data/Map003.json",
+      "bytes": 6246,
+      "sha256": "3f47f0bf4ef708835a240d45500fd7a1705b3010284786879dd58e751336010e"
+    },
+    {
+      "path": "data/Map004.json",
+      "bytes": 4905,
+      "sha256": "92dfa9748aa2a2c085e6b852296a36a4917093142f50913173a709b895781482"
+    },
+    {
+      "path": "data/Map005.json",
+      "bytes": 8722,
+      "sha256": "70c15d7fb8c8fb042005a42e5fa85c3b2967ec545e7bf1e749b6b8039da2b2d6"
+    },
+    {
+      "path": "data/Map006.json",
+      "bytes": 4029,
+      "sha256": "80566fbbee42d8f0405108d8f04e352eb1638045c24fc62861e85e54f197e5d4"
+    },
+    {
+      "path": "data/Map007.json",
+      "bytes": 12948,
+      "sha256": "a359c2a32a905d286a1c4e145d9c92093119c61e8f71098cfa02b9b18951d7c2"
+    },
+    {
+      "path": "data/Map008.json",
+      "bytes": 616647,
+      "sha256": "2de8e5e2fc4de6f8acb1afdaacfa47b07e89a622864bd6b51e34decea3449c37"
+    },
+    {
+      "path": "data/Map009.json",
+      "bytes": 2436836,
+      "sha256": "8306b1e18d6172479dc553b92edc5f99d68d3cef3afe9e5f17632a246ca725d8"
+    },
+    {
+      "path": "data/Map010.json",
+      "bytes": 23783,
+      "sha256": "5c7fbf47144e12ef5eee54f2192afa9ac1337f3e845c136f88db4c279c56605c"
+    },
+    {
+      "path": "data/Map011.json",
+      "bytes": 341112,
+      "sha256": "9d58c753224a7905135a05f13e0d5833baf1ead79547d111a3398676f76356d9"
+    },
+    {
+      "path": "data/Map012.json",
+      "bytes": 226662,
+      "sha256": "0680f71cd6099ae63571bbebf9d7394fe749a3537f19d395f1b652f3f7d6e340"
+    },
+    {
+      "path": "data/Map013.json",
+      "bytes": 1486502,
+      "sha256": "6342ae0c0472f5579d91cf6ff9c8ff1028a1d614910ab24d9c4b8bd17022378d"
+    },
+    {
+      "path": "data/Map014.json",
+      "bytes": 1091679,
+      "sha256": "4f4a9afe9338c27aab8bb815631922a2bf19c80a87ecb1d39214e979b0436361"
+    },
+    {
+      "path": "data/Map015.json",
+      "bytes": 2139065,
+      "sha256": "0b8afa2461e88ec0f575ec77899da85848d68ef8621a31eda15ccda96da2adb4"
+    },
+    {
+      "path": "data/Map016.json",
+      "bytes": 4608,
+      "sha256": "2150982434ce9ea3748dd99dc6977e49a305c400dd25d05539e3052e6614250b"
+    },
+    {
+      "path": "data/Map017.json",
+      "bytes": 281111,
+      "sha256": "ce020e85cf59b006e905af391e943698f0e6bd961a0a41fc47910d4af8c4f6ad"
+    },
+    {
+      "path": "data/Map018.json",
+      "bytes": 95235,
+      "sha256": "15216a512a1be505d6618723fe444e5edd5eb8b574b8d2902ba69b3ec3318032"
+    },
+    {
+      "path": "data/Map019.json",
+      "bytes": 84991,
+      "sha256": "c8df110a34486e40e52c0a8d733d99ed4872633e6d18b555a936eb66eb60df97"
+    },
+    {
+      "path": "data/Map020.json",
+      "bytes": 25166,
+      "sha256": "6d8c4c0311c758885511d0a746efffc1dad95b005ed94148f8736e7771650ea5"
+    },
+    {
+      "path": "data/Map021.json",
+      "bytes": 259937,
+      "sha256": "151a9fdfc48060b548f952f4b68b92d26dd9ed47372e3be020621e17bb2356a9"
+    },
+    {
+      "path": "data/Map022.json",
+      "bytes": 295214,
+      "sha256": "33bc53282b150a61c7d0310876ba3eb133192be44385b05538da29608b428671"
+    },
+    {
+      "path": "data/Map023.json",
+      "bytes": 110179,
+      "sha256": "cf0f4f36bd4e6198d8c2b6788ba86e91af23517669e5a75aaf98233784624e95"
+    },
+    {
+      "path": "data/Map024.json",
+      "bytes": 107904,
+      "sha256": "b02764551fbb23d5d178a6dc193ba19d7008adc570a43a9d3e65cef125ac37c6"
+    },
+    {
+      "path": "data/Map025.json",
+      "bytes": 50853,
+      "sha256": "deedfa6258797a29eea9d30f07a0cba976edf58b111d8d0a553e553ad9a9adc2"
+    },
+    {
+      "path": "data/Map026.json",
+      "bytes": 468867,
+      "sha256": "6e58741e2aeb4e5ca534080eb4b8d97ee2b2059052a3b3d77f0d886f3e08dd4d"
+    },
+    {
+      "path": "data/MapInfos.json",
+      "bytes": 2976,
+      "sha256": "e91eee0e9e2b23ebad8d67123ea67c5043d6f6a0b37628d720ccbd4cc7c2bbb6"
+    },
+    {
+      "path": "data/Skills.json",
+      "bytes": 6320,
+      "sha256": "7f881da4f0cdff0661018ce149ba4465edc8a5a6fe0778cf3652c4e18d5c274a"
+    },
+    {
+      "path": "data/States.json",
+      "bytes": 1350,
+      "sha256": "d09d7eee8ca7a00faf52b293db1abb9fabc5130c521945511e66e861fe514760"
+    },
+    {
+      "path": "data/System.json",
+      "bytes": 5247,
+      "sha256": "55ea5e2d91f2cbd9baef5a1736d081c0167bc13c6f92cb05fad0fb46aabacdd2"
+    },
+    {
+      "path": "data/Tilesets.json",
+      "bytes": 270647,
+      "sha256": "ffdb8c5bf3874319a71ed6e14a9a02d51d1fa374c8b7372bf2a2178c5082f27f"
+    },
+    {
+      "path": "data/Troops.json",
+      "bytes": 7223,
+      "sha256": "9672856ae3d00d5a1dc20ce63f5a8105d9b601b6a08476af5134cc42f57183ba"
+    },
+    {
+      "path": "data/Weapons.json",
+      "bytes": 1527,
+      "sha256": "8589c320e9e5c85c54a322dae73052096f44bcb9e9ba747c807dc3da8434ffe4"
+    },
+    {
+      "path": "fonts/gamefont.css",
+      "bytes": 236,
+      "sha256": "84008e9a3650c67213c7464e04ccde5aba26ded8c84e3bbf4b1b042ac31ea707"
+    },
+    {
+      "path": "fonts/mplus-1m-regular.ttf",
+      "bytes": 1541768,
+      "sha256": "7f2096495dab49c7150cd0609f2f8d6b03ebf2fa7561ea34b3cca1e09eb0bae5"
+    },
+    {
+      "path": "img/characters/!$Arena_Chains_M14_R02.png",
+      "bytes": 96219,
+      "sha256": "b00942feaa08b169d1f3a65a7d74916ea77a363d9dd7d4a9eeff96f8994d4ee3"
+    },
+    {
+      "path": "img/characters/!$Arena_Chains_M14_R03.png",
+      "bytes": 46049,
+      "sha256": "26eb877e9344530604c7d06c539dbc8500b8aa7f44b61182c21e736ca53a145a"
+    },
+    {
+      "path": "img/characters/!$Arena_Doors_M14_R02.png",
+      "bytes": 220199,
+      "sha256": "b70cc1b22539198e23c685e086b527af6958d4e7c793c6f224131956fa3b7615"
+    },
+    {
+      "path": "img/characters/!$Arena_Doors_M14_R03.png",
+      "bytes": 123607,
+      "sha256": "50842de0af87fb0b53bf1b0748d9cc8ccb904befcddb18e51eabe9c8c896d39b"
+    },
+    {
+      "path": "img/characters/!$Arena_Fang_ExitFace_V01.png",
+      "bytes": 138798,
+      "sha256": "08e32eb71e2a28f4264011604bf7e5cff204de546b233bb7d44791b7e6c7ea81"
+    },
+    {
+      "path": "img/characters/!$Arena_Fang_baggage_V02.png",
+      "bytes": 27227,
+      "sha256": "3ae9412df4da149b96e03029c9287531de08c39e2dac189dc9e8db0be6a4ff51"
+    },
+    {
+      "path": "img/characters/!$Arena_Fang_barrel_V02.png",
+      "bytes": 17914,
+      "sha256": "f7470b55e7fc4bb27f5d7f571056b3915857e0a8bb0eb48c069973daea17a866"
+    },
+    {
+      "path": "img/characters/!$Arena_Fang_brazier_V02.png",
+      "bytes": 13190,
+      "sha256": "a0111184c3148179723ba5ff757838498968e6b4d1b47c3f67b9be1c39719eeb"
+    },
+    {
+      "path": "img/characters/!$Arena_Fang_equipment_V02.png",
+      "bytes": 16749,
+      "sha256": "b8099a6ecb7879ac686381e81f11a3c3e791e4df0665278595c2c17bbaac3f0a"
+    },
+    {
+      "path": "img/characters/!$Arena_Fang_torch_V02.png",
+      "bytes": 15490,
+      "sha256": "14b533bbc26d7eb4e7b45d7e23b1e8509e1a794bdba1e3abef9e36f344b7ca50"
+    },
+    {
+      "path": "img/characters/!$Arena_Fortress_Door_V01.png",
+      "bytes": 29315,
+      "sha256": "cbc47cc2b2ac32c1174784f3b7858e19cb2b798ad053b5de628f970f24c0b5f5"
+    },
+    {
+      "path": "img/characters/!$Arena_Fortress_IDOOR1_V01.png",
+      "bytes": 28160,
+      "sha256": "69422f16e041bce55cda7e0a2df56790d3bda66e7a1dce6eadff3908c25cf655"
+    },
+    {
+      "path": "img/characters/!$Arena_Fortress_IDOOR2_V01.png",
+      "bytes": 26272,
+      "sha256": "37844eb14c0d4a75b6013effc027f2cfe30fa265bfc8cd5581454deee5f79415"
+    },
+    {
+      "path": "img/characters/!$Arena_Fortress_IDOOR3_V01.png",
+      "bytes": 25141,
+      "sha256": "dd23268f10d1a084009390e8f28aeb9ad9b4feac40e5008ef7fd3226ad983dd6"
+    },
+    {
+      "path": "img/characters/!$Arena_Fortress_IDOOR4_V01.png",
+      "bytes": 23621,
+      "sha256": "32f6516dcac3309b6e5adaa49d3e0a5f81cd669476275029d54453c5b91715c6"
+    },
+    {
+      "path": "img/characters/!$Arena_Fortress_IDOOR6_V01.png",
+      "bytes": 25226,
+      "sha256": "055c3800a46a980dc24beda15a720e9d83965247bd190824da4121713ad5c516"
+    },
+    {
+      "path": "img/characters/!$Arena_Guild_Candle_V01.png",
+      "bytes": 6029,
+      "sha256": "21ffb1fee7f4796aa1ffb4585aad68a8df74743dd967994c7bc92fa8115f4e42"
+    },
+    {
+      "path": "img/characters/!$Arena_Key_M14_R02.png",
+      "bytes": 2333,
+      "sha256": "1b64bc0fb7e3cc214f1550482eb7b7e377132a316b9d72de4fe90678fa6163a7"
+    },
+    {
+      "path": "img/characters/!$Arena_Labyrinthian_Door_V01.png",
+      "bytes": 27365,
+      "sha256": "d6f832bcac52f1cf9e43d0fd02e5d94249330fe2ed0f6d6b455673eec82ba9ce"
+    },
+    {
+      "path": "img/characters/!$Arena_M03_QuestObjects_V01.png",
+      "bytes": 9048,
+      "sha256": "8aba99dc36946e3f606cff4fd184a97000cd04fb38309a554b561d109c8f524a"
+    },
+    {
+      "path": "img/characters/!$Arena_Mine_Brace_V01.png",
+      "bytes": 46992,
+      "sha256": "1a6be5c90e66eae9180493b6b74ac0ef555e5f1fdf46c950a8a9ca1d17a4848d"
+    },
+    {
+      "path": "img/characters/!$Arena_Mine_Grate_V01.png",
+      "bytes": 99492,
+      "sha256": "343b34ffa3e33c530b68bb733284db0d10f733b8debb18f34d5482ff2fd7aa52"
+    },
+    {
+      "path": "img/characters/!$Arena_Mine_SteelDoor_V01.png",
+      "bytes": 107811,
+      "sha256": "9bf89b742bc48af46505d57f2b65479d7bdf7f90fc440c87ffdfaf235c53bc20"
+    },
+    {
+      "path": "img/characters/!$Arena_QuestObjects_V01.png",
+      "bytes": 6308,
+      "sha256": "74c17732e209523c11eb11b916c9e4381aa445dac1a014210a2b87a7be2dcf0e"
+    },
+    {
+      "path": "img/characters/!$Arena_Rihad_Fountain_Reuse_V01.png",
+      "bytes": 12010,
+      "sha256": "ac65be9c6c34810d47b2df07ec77ed9d0078086d5b8da8f90f8c1374d6d7389b"
+    },
+    {
+      "path": "img/characters/!$Arena_Ripple_M14_R02.png",
+      "bytes": 49720,
+      "sha256": "ee4028da11202e090c5a70077607bab8825aa3f4c919051a2b9ef85b3e44db88"
+    },
+    {
+      "path": "img/characters/!$Arena_Stonekeep_Grate_V01.png",
+      "bytes": 86245,
+      "sha256": "2c430b8b86ce9595d3c5c96335ecaa8f76ea787af51c5265faf590a168482568"
+    },
+    {
+      "path": "img/characters/!$Arena_Treasure_M14_R02.png",
+      "bytes": 9124,
+      "sha256": "1baa12110260625ba10d6652ebc22aa91b9c99007588b1a0f58287cbd01cfa4e"
+    },
+    {
+      "path": "img/characters/!$Arena_Treasure_M14_R03.png",
+      "bytes": 11767,
+      "sha256": "5266ae850cb501b4df1900b79015aec76d51926e3c689d0d364988c85d485fe4"
+    },
+    {
+      "path": "img/characters/!Arena_Rihad_Props_V01.png",
+      "bytes": 122182,
+      "sha256": "2cb042949f9e3ddc8722c1dcf58e7321b9ff826e8bd8b70e52e4174c18c9d948"
+    },
+    {
+      "path": "img/characters/$Arena_Blubamka_V01.png",
+      "bytes": 3054,
+      "sha256": "1159f30d107333bd14b659733ab1283df8b3df8068a2f4a29c51231f15305c0c"
+    },
+    {
+      "path": "img/characters/$Arena_Breton_Pilot.png",
+      "bytes": 42937,
+      "sha256": "7727f63219ce63042dbcbbb33f92c012d67571b2478e2f176f155c373c3305c4"
+    },
+    {
+      "path": "img/characters/$Arena_Hammerfell_Artisan_V01.png",
+      "bytes": 37239,
+      "sha256": "7e58b5f3ef195ec8504c9e6baf63e392f6fe3df7be9a67956e140e0b0fd1565d"
+    },
+    {
+      "path": "img/characters/$Arena_Hammerfell_Elder_V01.png",
+      "bytes": 11861,
+      "sha256": "f082e9202ce215a4219d7f53f0e260326284ac2f2af4aabe631892a8af2364ab"
+    },
+    {
+      "path": "img/characters/$Arena_Hammerfell_Guardvariant_V01.png",
+      "bytes": 12589,
+      "sha256": "75f71862a21034629b0656f31fc65e59732573bacd4874bc10ac8676e73f351a"
+    },
+    {
+      "path": "img/characters/$Arena_Hammerfell_Traveler_V01.png",
+      "bytes": 42579,
+      "sha256": "0ba9ef2138219aebeacd7e31b860a9f7e16ad317c7d38860354b2f303b08bfd1"
+    },
+    {
+      "path": "img/characters/$Arena_Rihad_Civilian_V01.png",
+      "bytes": 38624,
+      "sha256": "cf624a570b87ec2de55c5adab21013ee68fbd7695c4cca4e48789080764230c7"
+    },
+    {
+      "path": "img/characters/$Arena_Rihad_Guard_V01.png",
+      "bytes": 14005,
+      "sha256": "8daa0282b6b2f4c36b4172ad6e08c2849e5841acd20f01fa5087309669761c07"
+    },
+    {
+      "path": "img/characters/$Arena_Rihad_Informant_V01.png",
+      "bytes": 4316,
+      "sha256": "18287760a97382a5486c8482a1f8fa6aa42911a001dfb2d3bdd9be0d32e632de"
+    },
+    {
+      "path": "img/characters/$Arena_Rihad_Innkeeper_V01.png",
+      "bytes": 14637,
+      "sha256": "e238b3c531e2e1065e1af75c890d02ad1212922627430fd4dd7621558c62cca4"
+    },
+    {
+      "path": "img/characters/$Arena_Thelen_V01.png",
+      "bytes": 4280,
+      "sha256": "11cea03d7057762d6f7a14486eca3c80671ec57e5a4d941465ed24a4d8b96658"
+    },
+    {
+      "path": "img/characters/$Arena_Winterhold_Guard_V01.png",
+      "bytes": 41341,
+      "sha256": "419d2b98b290c6e53cfaeca7d60fcfa9f5e0277058961c25346c4289cf1fc2e0"
+    },
+    {
+      "path": "img/characters/$Arena_Winterhold_Resident_V01.png",
+      "bytes": 42120,
+      "sha256": "def587d79035304e2ba891dde8ef58c0287d39fc8ff4d19a443b503eea67053b"
+    },
+    {
+      "path": "img/characters/$Arena_Winterhold_Woman_V01.png",
+      "bytes": 42896,
+      "sha256": "c1e645282432ba5d4d3a396c11eb4b8c619faf6a4a7b79c6531f9cf8b3d1eb7b"
+    },
+    {
+      "path": "img/characters/$Arena_argonian_female_base.png",
+      "bytes": 15078,
+      "sha256": "a4fbea2cf03224dacb5076fdda80a018bca6ac8a5293930fa700684e6d03d2f8"
+    },
+    {
+      "path": "img/characters/$Arena_argonian_female_r02.png",
+      "bytes": 16425,
+      "sha256": "5f8780c82496202397bbd4a4b0b6777e15fd7fb5e563079215fffbc14379f0b9"
+    },
+    {
+      "path": "img/characters/$Arena_argonian_female_walk_r02.png",
+      "bytes": 38625,
+      "sha256": "d034c4959bf145bcc67a5e050a8d0636c4bef918429da7c3af46fd2302f84874"
+    },
+    {
+      "path": "img/characters/$Arena_argonian_male_base.png",
+      "bytes": 15220,
+      "sha256": "65f1acca52cae626c329402e1c71231ebf331afec7167df494494d4aac26ba15"
+    },
+    {
+      "path": "img/characters/$Arena_argonian_male_r02.png",
+      "bytes": 16427,
+      "sha256": "83980fc933ad5272eb8ac85181c6393774a73c1732ad55315f6e1b1c7fad3263"
+    },
+    {
+      "path": "img/characters/$Arena_argonian_male_walk_r02.png",
+      "bytes": 41982,
+      "sha256": "0be98630151f93eef2205a5deef07ac56452952e5f28f008e9d740fed3b75e97"
+    },
+    {
+      "path": "img/characters/$Arena_breton_female_r02.png",
+      "bytes": 42644,
+      "sha256": "967c6c9244edd3c8205911e4a62d1d2d9179320e3075dc6d5fc99a5a357a50f0"
+    },
+    {
+      "path": "img/characters/$Arena_breton_male_base.png",
+      "bytes": 13410,
+      "sha256": "e6113615fd866c576f6c4dca13edfe37239bb3bfb616548e1af897225aba88ec"
+    },
+    {
+      "path": "img/characters/$Arena_breton_male_r02.png",
+      "bytes": 12920,
+      "sha256": "6d79ae95ba1ee5f39052da79713d488fc4af3fe1410afa73098ef8d3b41abc52"
+    },
+    {
+      "path": "img/characters/$Arena_breton_male_walk_r02.png",
+      "bytes": 35956,
+      "sha256": "7ed8d70521a3c00bfe55aaea10bf28cdf7f0f64b5f855ddb3f09f965c7cd3dd7"
+    },
+    {
+      "path": "img/characters/$Arena_dark_elf_female_base.png",
+      "bytes": 13745,
+      "sha256": "c1d0e9c4983c766ded9f59b471ab87b85c76e0cb90d47cd4c4fd54eb603ad963"
+    },
+    {
+      "path": "img/characters/$Arena_dark_elf_female_r02.png",
+      "bytes": 13486,
+      "sha256": "93c6dade4a5357b8e8d39bf0ddc5f3f72642b1e5a4213409069e5223ac02f165"
+    },
+    {
+      "path": "img/characters/$Arena_dark_elf_female_walk_r02.png",
+      "bytes": 32528,
+      "sha256": "db083cfe40af5adaafc6edf43bd19976da1b9bd1e96b742b007ea16bffb13fb3"
+    },
+    {
+      "path": "img/characters/$Arena_dark_elf_male_base.png",
+      "bytes": 13735,
+      "sha256": "037e79af19efa8d3d9ccb0af01bf714b63960c73a5dcfe9861ecd69c46eb893e"
+    },
+    {
+      "path": "img/characters/$Arena_dark_elf_male_r02.png",
+      "bytes": 12979,
+      "sha256": "5e38c9de6cee32db60a44a558f3fb6a5b1eb3b77492f1bba227dfa54711d5f9b"
+    },
+    {
+      "path": "img/characters/$Arena_dark_elf_male_walk_r02.png",
+      "bytes": 35474,
+      "sha256": "5ed341ac8f571a0475589afc7598b2ce14dd9bf34b3e1dcf3143b84b59291248"
+    },
+    {
+      "path": "img/characters/$Arena_ghost_float_v01.png",
+      "bytes": 44403,
+      "sha256": "e9756e33847af09e08fd4e2734d355bd259126bf9d758970cdbb2bd540f52f77"
+    },
+    {
+      "path": "img/characters/$Arena_ghoul_walk_v01.png",
+      "bytes": 49561,
+      "sha256": "f0ad48a6010a6aab9d13ae6d7a384bc11a1b274b825669a06422df74257cd16b"
+    },
+    {
+      "path": "img/characters/$Arena_goblin_walk_r02.png",
+      "bytes": 33679,
+      "sha256": "ad925a8d469e4f118f3588ddaca744fe6ab78b34dec1be11334a9c7cb562d724"
+    },
+    {
+      "path": "img/characters/$Arena_hell_hound_walk_v01.png",
+      "bytes": 38868,
+      "sha256": "1761428ef26bbe7d1cdb6d2dacd700bfcec2af7b65a1bda8e621f183db61ab2a"
+    },
+    {
+      "path": "img/characters/$Arena_high_elf_female_base.png",
+      "bytes": 12709,
+      "sha256": "881ccfb2c3681471fcadea5220e9feb5d38e6e30abf41ecfecc449e4731a29b7"
+    },
+    {
+      "path": "img/characters/$Arena_high_elf_female_r02.png",
+      "bytes": 11957,
+      "sha256": "86614c8bc4d02847a9eea843cecd160c5d909ecdbb4c8aae5e06f912f799b579"
+    },
+    {
+      "path": "img/characters/$Arena_high_elf_female_walk_r02.png",
+      "bytes": 30654,
+      "sha256": "f2fb8fbb5d7e7072bb5d7803bd3fef42975d199f114396e269938c921567c2cc"
+    },
+    {
+      "path": "img/characters/$Arena_high_elf_male_base.png",
+      "bytes": 13071,
+      "sha256": "0cc076873632885ec59634ecc50186ffbec83e46bcb204f3121cd4f1899abed8"
+    },
+    {
+      "path": "img/characters/$Arena_high_elf_male_r02.png",
+      "bytes": 12458,
+      "sha256": "a4fc99ef345b5adb18ef8a3cdc6e8c69ec1254130c857ec217030c001041dcc3"
+    },
+    {
+      "path": "img/characters/$Arena_high_elf_male_walk_r02.png",
+      "bytes": 33785,
+      "sha256": "29e2e2e4740e1d432d1cb060d039b24f53c94cab911a174eb290e4b5eddc314d"
+    },
+    {
+      "path": "img/characters/$Arena_ice_golem_walk_v01.png",
+      "bytes": 111318,
+      "sha256": "9b3c749276a9eae741c5898f59b1abf11385f3bb2a1474d3a293c130bb1de23c"
+    },
+    {
+      "path": "img/characters/$Arena_iron_golem_walk_v01.png",
+      "bytes": 113800,
+      "sha256": "c6a10b298ad8d959a0f3bcef97a14582e48633ff38884b01179eec4e358088df"
+    },
+    {
+      "path": "img/characters/$Arena_khajiit_female_base.png",
+      "bytes": 14057,
+      "sha256": "eedace25ed6786dc6f175795b8448ba4caface85db9e641bf1a0f1bab3608ab9"
+    },
+    {
+      "path": "img/characters/$Arena_khajiit_female_r02.png",
+      "bytes": 14705,
+      "sha256": "543034c53b6f349ce50df5520402eca81cc8fd87f427192bfde29bc40a21977e"
+    },
+    {
+      "path": "img/characters/$Arena_khajiit_female_walk_r02.png",
+      "bytes": 35703,
+      "sha256": "724c3a0d9e2f7662b2c77c2529e8d1756467848ea0d824bd4a7eb05403d244a0"
+    },
+    {
+      "path": "img/characters/$Arena_khajiit_male_base.png",
+      "bytes": 13700,
+      "sha256": "c576064597ab37eb6fff295009b9fa91512d89ccc027ed3a76319ad12d12c4e2"
+    },
+    {
+      "path": "img/characters/$Arena_khajiit_male_r02.png",
+      "bytes": 14691,
+      "sha256": "3d471b29ef64e1b3216a24fa3bbc2b8b17e536615a61e1b0016cc8f411734226"
+    },
+    {
+      "path": "img/characters/$Arena_khajiit_male_walk_r02.png",
+      "bytes": 38101,
+      "sha256": "600d8cce0cd1daba202fc474939a7faf4e567478e502091c77f5518009683747"
+    },
+    {
+      "path": "img/characters/$Arena_lizard_man_walk_v01.png",
+      "bytes": 72126,
+      "sha256": "3bcb0ed40e1362d9252d8d14425ece638e435b58ab74148225ad2cde80105d4e"
+    },
+    {
+      "path": "img/characters/$Arena_mage_walk_v01.png",
+      "bytes": 45095,
+      "sha256": "2879c5e5048cb5c031932a59a14a82516798c62d84219a15ba1260dda6750e58"
+    },
+    {
+      "path": "img/characters/$Arena_minotaur_walk_v01.png",
+      "bytes": 54036,
+      "sha256": "42d457f15e7d6d8f883c8298d0af0520501a5cbebd387c86c54ab01746540495"
+    },
+    {
+      "path": "img/characters/$Arena_nord_female_base.png",
+      "bytes": 14352,
+      "sha256": "dec0b625a766def6ec5c46a0e61f33a2b3cc810e939945b59f23a815f405446b"
+    },
+    {
+      "path": "img/characters/$Arena_nord_female_r02.png",
+      "bytes": 13557,
+      "sha256": "790a8f2273029585e1c97dff271ac9c5109a9c6310a37c813fc1cd7a791d58d3"
+    },
+    {
+      "path": "img/characters/$Arena_nord_female_walk_r02.png",
+      "bytes": 34393,
+      "sha256": "02f7c2cb6ebf90c3f85f9b6befe1784ae0576b29f6d40a3b722d7fc5d8efc6ff"
+    },
+    {
+      "path": "img/characters/$Arena_nord_male_base.png",
+      "bytes": 13591,
+      "sha256": "aeb350032d84cbd82e7525e849ec60d23e04be70e0cf0daa24b734ec1f7ec356"
+    },
+    {
+      "path": "img/characters/$Arena_nord_male_r02.png",
+      "bytes": 12985,
+      "sha256": "563655164c734c5538b763fa7f70dcd50d7c7a384d2823673347310462b188c1"
+    },
+    {
+      "path": "img/characters/$Arena_nord_male_walk_r02.png",
+      "bytes": 32577,
+      "sha256": "d339ca2a73d2f4e4b34721140ba786cef0d47ce83ecb4122b0c4e761a5f03eba"
+    },
+    {
+      "path": "img/characters/$Arena_orc_walk_v01.png",
+      "bytes": 49035,
+      "sha256": "bcd2c759b409a1cf1f8cc4bd36ffaaeb4b17d77df89d9b82c479d1b9b5e31174"
+    },
+    {
+      "path": "img/characters/$Arena_rat_walk_r02.png",
+      "bytes": 22721,
+      "sha256": "a5f777b894ecf32234f66a848bf76bf3aff60f397770f878b008577b1bf9a3a1"
+    },
+    {
+      "path": "img/characters/$Arena_redguard_female_base.png",
+      "bytes": 13806,
+      "sha256": "d889da1ff99af47b401c7942d975107f9a0c10e0fbabd196f6b66d79dda24e3e"
+    },
+    {
+      "path": "img/characters/$Arena_redguard_female_r02.png",
+      "bytes": 13554,
+      "sha256": "9d018b7357a9fe247b5d9b4cb07b85bd4e901c358d4073d477cfff5a9765f90a"
+    },
+    {
+      "path": "img/characters/$Arena_redguard_female_walk_r02.png",
+      "bytes": 32243,
+      "sha256": "252009f5c7b121f4a70897d009b20530142d00d730b4354a631f7436e89f9d5c"
+    },
+    {
+      "path": "img/characters/$Arena_redguard_male_base.png",
+      "bytes": 14519,
+      "sha256": "bf7f70b1b7b4f95558bc248018383c7b059cc9b4da3ed63c36e48efb08d910f4"
+    },
+    {
+      "path": "img/characters/$Arena_redguard_male_r02.png",
+      "bytes": 13654,
+      "sha256": "9c4b81a0d6d5db4a59a47c624db5856d08019508119632ae239dc788c9116264"
+    },
+    {
+      "path": "img/characters/$Arena_redguard_male_walk_r02.png",
+      "bytes": 32916,
+      "sha256": "e00e323a7132bd8fc9f0d1ca001d4a2b97c0fb16414513af019e38a54f9dc1c2"
+    },
+    {
+      "path": "img/characters/$Arena_skeleton_walk_v01.png",
+      "bytes": 42399,
+      "sha256": "e5aea50aaf77ec52cce5e7b6b00311329acdee4287bbb3f6eafa9558dae531d8"
+    },
+    {
+      "path": "img/characters/$Arena_snow_wolf_walk_v01.png",
+      "bytes": 43017,
+      "sha256": "54e24d35b348a7ffc2aee5b4386abceead9280d85cfbf7174bf04b5862baed17"
+    },
+    {
+      "path": "img/characters/$Arena_spider_walk_v01.png",
+      "bytes": 95580,
+      "sha256": "a7f68305be9b7a302c746f7a31ae7a743c2c04fdeea2da690eef7071c685b1ff"
+    },
+    {
+      "path": "img/characters/$Arena_troll_walk_v01.png",
+      "bytes": 116929,
+      "sha256": "1f856812d69dfabeec9a44633ea276fe702979fb63f1b30c94944eeacc50b63b"
+    },
+    {
+      "path": "img/characters/$Arena_warrior_walk_v01.png",
+      "bytes": 53673,
+      "sha256": "fe1e004703b5b4fc77931f9ad20417c796e227dc46480e519613c0c65bae98e2"
+    },
+    {
+      "path": "img/characters/$Arena_wolf_walk_v01.png",
+      "bytes": 32097,
+      "sha256": "2fc180d133dc3f5582658587e8f8c5bd192aeaee68c628f22fbfe4d80860fa99"
+    },
+    {
+      "path": "img/characters/$Arena_wood_elf_female_base.png",
+      "bytes": 13765,
+      "sha256": "83012f3b53ed5d99c2ebe53372d121ce71998542ee35295c1959ff483e530162"
+    },
+    {
+      "path": "img/characters/$Arena_wood_elf_female_r02.png",
+      "bytes": 14393,
+      "sha256": "306bd018f1ee2a1fb8a59a6989efeedd45d1008a8bc2d88ebf75b9523f1927c4"
+    },
+    {
+      "path": "img/characters/$Arena_wood_elf_female_walk_r02.png",
+      "bytes": 33339,
+      "sha256": "58c1e70cb91a09d67e669fe9472c6ae77a391df132254c907f8db78201a18748"
+    },
+    {
+      "path": "img/characters/$Arena_wood_elf_male_base.png",
+      "bytes": 13261,
+      "sha256": "a3b7a386ac61b111d971df199072c95842f631dc1ec1917498eae578cb89f2ef"
+    },
+    {
+      "path": "img/characters/$Arena_wood_elf_male_r02.png",
+      "bytes": 13615,
+      "sha256": "7de07fced5a14a774ec470cd2f18ffd915286fa4f6906641dc3a96d5b082e986"
+    },
+    {
+      "path": "img/characters/$Arena_wood_elf_male_walk_r02.png",
+      "bytes": 32463,
+      "sha256": "7411b8282ea7fb59179b679b5f5c51b9ed51a0a9769f8ef58566007f66b01582"
+    },
+    {
+      "path": "img/characters/$Arena_wraith_float_v01.png",
+      "bytes": 58237,
+      "sha256": "1335b9c8f5a4ca4e76b8b95a8011115f3794852df2856535f27f4b9d5a8e06f7"
+    },
+    {
+      "path": "img/characters/$Arena_zombie_walk_v01.png",
+      "bytes": 51203,
+      "sha256": "17214af410884c516a7207c47a61c4e934453f7371835c4a6dad497c68f45208"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_enemy_2_r01.png",
+      "bytes": 82114,
+      "sha256": "e8f6db65e2fb1fbfa527713454619d326083f1433cee6a369cfc65e10a8cece4"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_enemy_3_r01.png",
+      "bytes": 157370,
+      "sha256": "faafe2532a41e1d69d207e767841d9a6220d380c25b7189e6f6128fdaaee2bdc"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_ghost_v01.png",
+      "bytes": 116914,
+      "sha256": "1de4712f437483745926dfd2f49ab233039c8dc86bb711d5b49a31cbbc45fe65"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_ghoul_v01.png",
+      "bytes": 236978,
+      "sha256": "93d099b3c957667bc89dacb58d3c11c661341a33094627b40c7ac92cd6e72c53"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_goblin_r03.png",
+      "bytes": 189621,
+      "sha256": "260415d2e7d19ef47e4fffebcd264febe8fe3221fe24a4d66f89143826c78ac0"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_hell_hound_v01.png",
+      "bytes": 213221,
+      "sha256": "3c64165fe49ccf89d4209ae783ef910a0c21989089031e5ca6b17f9191e2acc8"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_ice_golem_v01.png",
+      "bytes": 267157,
+      "sha256": "ed925cb882ee77f0e2dbae8240d7fb054a172c01b242d302253f6e65bfbef775"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_iron_golem_v01.png",
+      "bytes": 349911,
+      "sha256": "68974372eda7c565f9d869be282553268ada8017ab4ce84f7dba44c3bf8450e8"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_lizard_man_r03.png",
+      "bytes": 342505,
+      "sha256": "9649c60aa4be10f1f0da226eae3fd85a4e6422b6443d53dd2ab73071dd00e5cd"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_mage_v01.png",
+      "bytes": 217556,
+      "sha256": "40094c46624092773f319c4050f79080cc4e815e32017d748a15266b8d9c502b"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_minotaur_v01.png",
+      "bytes": 244986,
+      "sha256": "33a837cc5ad42f4710b9de3e3788727e207e4def41b4bdc8337b6cd079deacfc"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_orc_v01.png",
+      "bytes": 336034,
+      "sha256": "4e2031a1cdb931d261994c376dc63d1c0bb16c43e91180e32b18f2193cb99646"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_rat_r01.png",
+      "bytes": 83131,
+      "sha256": "b3e823dfdecbc01a004e47fb4e168679e898f441b60c69c10b181b563b44a68b"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_rat_r02.png",
+      "bytes": 173937,
+      "sha256": "69b1b1134d2c72ed446a045c9b4203253408af355e5860ca53fe782a9a01ba7b"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_skeleton_v01.png",
+      "bytes": 196590,
+      "sha256": "04aadc9af05bffe82e5251f8f4a672f29c7eb9724aba1118be18cc835c496dca"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_snow_wolf_v01.png",
+      "bytes": 272528,
+      "sha256": "f45cbc0f669aff4e9e53bce789d8a043dff615348c865ac59daf1a9b811d8ac2"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_spider_v01.png",
+      "bytes": 358087,
+      "sha256": "8146a4cdec7b81118cc8d1a671d6ee3b16209d1c0989f703888a201982ddae8c"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_troll_v01.png",
+      "bytes": 300296,
+      "sha256": "f83206f52f1079a60ba99dcb5f1d86f457b2114559fb00e7aca3195ac8437f2a"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_warrior_v01.png",
+      "bytes": 148080,
+      "sha256": "23f3b8ae660d952cb6440dce1a37b2d7adf91ac98203453627a51f5b8473ac40"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_wolf_v01.png",
+      "bytes": 269689,
+      "sha256": "fac82d590cadcde7374e0c9617daf554d22e33b6d6813d191c73a6d4532784fb"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_wraith_v01.png",
+      "bytes": 132470,
+      "sha256": "b1ed8fb27c0a2e97f73fa376285185ccb287c35049098618e32c3ae2c177f798"
+    },
+    {
+      "path": "img/enemies/Arena_Combat_zombie_v01.png",
+      "bytes": 117986,
+      "sha256": "61a6314e3345aa3f1103f853d1875f1cb759f32cfd96812fedc13cc91dc5a793"
+    },
+    {
+      "path": "img/faces/Arena_Blubamka_V01.png",
+      "bytes": 28090,
+      "sha256": "8a57b15419d1431dccb1f3fbdfcefba52a78b08c6e139dad553c9d288a3835ce"
+    },
+    {
+      "path": "img/faces/Arena_Breton_Pilot.png",
+      "bytes": 34051,
+      "sha256": "d6f8afcbabe99cfc5ab2fb61ff0e2f3079f08b49131fda6628177bda1d64e09a"
+    },
+    {
+      "path": "img/faces/Arena_Hammerfell_Artisan_V01.png",
+      "bytes": 29025,
+      "sha256": "85cb53c58bf1d04c0efb10a0629e61fed5bf44ed9d1f4e4e0b505c4e70f1bca4"
+    },
+    {
+      "path": "img/faces/Arena_Hammerfell_Elder_V01.png",
+      "bytes": 28895,
+      "sha256": "7a2fd0f3844b575a9272214d016173dfc35740b1f0e6c511cf298251cd22ae02"
+    },
+    {
+      "path": "img/faces/Arena_Hammerfell_Guardvariant_V01.png",
+      "bytes": 33294,
+      "sha256": "881a355da5cdeb7cafb64e41bb31b5ec41d4ec3795bcf852c7869f723031f3ef"
+    },
+    {
+      "path": "img/faces/Arena_Hammerfell_Traveler_V01.png",
+      "bytes": 31364,
+      "sha256": "1dbad24b527ed99761b675aee0458ba54b00dcdc7fd0274dfd7f8f5779bf766a"
+    },
+    {
+      "path": "img/faces/Arena_Rihad_Civilian_V01.png",
+      "bytes": 29487,
+      "sha256": "b173629e2beb86b728fca09a26e198fe1ded18e9b5a46d18754d755720c24a66"
+    },
+    {
+      "path": "img/faces/Arena_Rihad_Guard_V01.png",
+      "bytes": 33276,
+      "sha256": "2f160f3e6059ab6b4080ab040e03a73a345ab3122535fa177c508c4660d16e5a"
+    },
+    {
+      "path": "img/faces/Arena_Rihad_Informant_V01.png",
+      "bytes": 30787,
+      "sha256": "998403dfb5e32b38edd81007888e5c8adbd688c6689be2c5dac802157671f060"
+    },
+    {
+      "path": "img/faces/Arena_Rihad_Innkeeper_V01.png",
+      "bytes": 32339,
+      "sha256": "be70c677e994e9b7901e7051166ccbcc7d865378f820cf34c68497dd78bab923"
+    },
+    {
+      "path": "img/faces/Arena_Thelen_V01.png",
+      "bytes": 29590,
+      "sha256": "02ec4540e98378af4260a2cc4592437651ef9f84d84868c588beac2b4f9c330b"
+    },
+    {
+      "path": "img/faces/Arena_Winterhold_Guard_V01.png",
+      "bytes": 29019,
+      "sha256": "6178222694e78c62e1b19e979b7e52562bdc2890a8d77fc00f7d1b996d34e431"
+    },
+    {
+      "path": "img/faces/Arena_Winterhold_Resident_V01.png",
+      "bytes": 31104,
+      "sha256": "2c33a21e28d4f25ce97880f175bc4ac5c71f8765648603ab4859642b7a6a0701"
+    },
+    {
+      "path": "img/faces/Arena_Winterhold_Woman_V01.png",
+      "bytes": 30943,
+      "sha256": "b44dd7d4b3166664e13de2f948b250b2c7e055aa89c27192e4a00fcf743fa2be"
+    },
+    {
+      "path": "img/faces/Arena_argonian_female_base.png",
+      "bytes": 37935,
+      "sha256": "de13e0d3f10f6ad6dbbf7a179e68684bbce43240e49863af5866175468bea219"
+    },
+    {
+      "path": "img/faces/Arena_argonian_female_pose_r03.png",
+      "bytes": 38627,
+      "sha256": "cce9bcc430c97ea1e40aeeea85dc2d724e10134762fbe02ca58ac588fc01b334"
+    },
+    {
+      "path": "img/faces/Arena_argonian_female_r02.png",
+      "bytes": 36452,
+      "sha256": "20f9b9ddb18423a6e652834ad34d27a5ff11bd7cfa9d7b69efae7cb583b31cf0"
+    },
+    {
+      "path": "img/faces/Arena_argonian_male_base.png",
+      "bytes": 36810,
+      "sha256": "a83e5f9e692faf3e190b051a926b0009a3b08a851a62c04f7f6e7869581214ba"
+    },
+    {
+      "path": "img/faces/Arena_argonian_male_pose_r03.png",
+      "bytes": 38757,
+      "sha256": "6f80ff5c35ee976f512aafca7ed06e24dd1f55d6c61f50030535e3044555ccf2"
+    },
+    {
+      "path": "img/faces/Arena_argonian_male_r02.png",
+      "bytes": 35626,
+      "sha256": "a7b4b827149912e57c96e8d5db0bbe8095f247bf0ce088c7e620be0f8b262d73"
+    },
+    {
+      "path": "img/faces/Arena_breton_female_r02.png",
+      "bytes": 33058,
+      "sha256": "bf47691e23d4685347abb2c8921709af7bb0d23294d5ea37debdf8d380950a9e"
+    },
+    {
+      "path": "img/faces/Arena_breton_male_base.png",
+      "bytes": 34476,
+      "sha256": "3e1aeb91c09c93406c6660f9b0313a63bfa8763721e5dc2b570666d5142384bd"
+    },
+    {
+      "path": "img/faces/Arena_breton_male_r02.png",
+      "bytes": 34473,
+      "sha256": "b39d01d5606478890e2ac0a3186fb3bac3330dce1f5b57a4f0ea98272de33e91"
+    },
+    {
+      "path": "img/faces/Arena_dark_elf_female_base.png",
+      "bytes": 35837,
+      "sha256": "f682e72d6dd194fa04afb29415686b39b8d824485441cf01277d6a5ee7a951a2"
+    },
+    {
+      "path": "img/faces/Arena_dark_elf_female_r02.png",
+      "bytes": 35446,
+      "sha256": "253fbb6aa25f2dbb72ff445d24c3cc72c8f609c0f58067d3e5d032d45319a23e"
+    },
+    {
+      "path": "img/faces/Arena_dark_elf_male_base.png",
+      "bytes": 32821,
+      "sha256": "bee0978d11530b0ef298da349d9c7a8dc346c1c2b1b039ae921c699432f654e3"
+    },
+    {
+      "path": "img/faces/Arena_dark_elf_male_r02.png",
+      "bytes": 29316,
+      "sha256": "e666aef6a5c16edaf0227e09b0e16fb139059735d64413bbe43645677cea37cc"
+    },
+    {
+      "path": "img/faces/Arena_high_elf_female_base.png",
+      "bytes": 32885,
+      "sha256": "f1bd00e903965933b3f95c5f07eed5956bb88f280c846ebe9d50a1d1ba0641a8"
+    },
+    {
+      "path": "img/faces/Arena_high_elf_female_r02.png",
+      "bytes": 32852,
+      "sha256": "74ba4e1263128d0af40204dd64d0514c97989ce993fc77f9f7dbc8e24e659a90"
+    },
+    {
+      "path": "img/faces/Arena_high_elf_male_base.png",
+      "bytes": 32703,
+      "sha256": "a08fc9c3b4dbb64f002cea306956b10cf1993132eab5368e80e42c5eaaef4e1c"
+    },
+    {
+      "path": "img/faces/Arena_high_elf_male_r02.png",
+      "bytes": 32851,
+      "sha256": "72a09646c005e0e5edc649bd18c3b6ac26ef5a7f84fba2b8977fb7441906c8a0"
+    },
+    {
+      "path": "img/faces/Arena_khajiit_female_base.png",
+      "bytes": 36574,
+      "sha256": "dc63a59d4fd2f51267f7d26caa994855f9a3ed019bb798b741a89d0af1a2e970"
+    },
+    {
+      "path": "img/faces/Arena_khajiit_female_pose_r03.png",
+      "bytes": 34337,
+      "sha256": "b6be187944803bce3b6bc868947792c6191b714d40fb1e94339dddf06df37020"
+    },
+    {
+      "path": "img/faces/Arena_khajiit_female_r02.png",
+      "bytes": 31486,
+      "sha256": "fce84261635df368cca80f5b85e651e0f984eb89cc92266733922b4c90c09c27"
+    },
+    {
+      "path": "img/faces/Arena_khajiit_male_base.png",
+      "bytes": 31874,
+      "sha256": "584b376b13badd3fa96a4825087fbbc7e08ad8fb1e2e382f3cb6b368f5754f30"
+    },
+    {
+      "path": "img/faces/Arena_khajiit_male_pose_r03.png",
+      "bytes": 32364,
+      "sha256": "5dbf7182638e7e7674f053297588ddbda6140016c7a6b767daa4a1c10acc0a7e"
+    },
+    {
+      "path": "img/faces/Arena_khajiit_male_r02.png",
+      "bytes": 31402,
+      "sha256": "519691b6890c3156407182093a694d9ff80f5d7c198ee19d7bc19b73dbbd7afa"
+    },
+    {
+      "path": "img/faces/Arena_nord_female_base.png",
+      "bytes": 36309,
+      "sha256": "1bc87d27ca03ce91a746aa59bfacc7f859d9a079131a282ef1a290172292ddd3"
+    },
+    {
+      "path": "img/faces/Arena_nord_female_r02.png",
+      "bytes": 35241,
+      "sha256": "217f340e04bed6d40941594e32f3b1d33f1621176af4e2afaaac0d364c53f350"
+    },
+    {
+      "path": "img/faces/Arena_nord_male_base.png",
+      "bytes": 31986,
+      "sha256": "6f77bb8b504120d58e21b0172c9ebcbcf64b9ff5d42ee4499f9f1afe9616c6f6"
+    },
+    {
+      "path": "img/faces/Arena_nord_male_r02.png",
+      "bytes": 32044,
+      "sha256": "5b658ec7a16e96783a6a0b57a09771cc036f3b3afd064e76efba42618c9de517"
+    },
+    {
+      "path": "img/faces/Arena_redguard_female_base.png",
+      "bytes": 31708,
+      "sha256": "52d411b11dbbf8bca41d1db7bd9c4ef0fad45964de8e39ac91013f6dc19264d7"
+    },
+    {
+      "path": "img/faces/Arena_redguard_female_r02.png",
+      "bytes": 32742,
+      "sha256": "f96d981c1381735b5032087806a82026d692b69e7c59e3401007df821f200d8d"
+    },
+    {
+      "path": "img/faces/Arena_redguard_male_base.png",
+      "bytes": 29885,
+      "sha256": "8350d482bd25ab39a2d1d36c91334e9ac017050af2d60406a347315d62dbc0d3"
+    },
+    {
+      "path": "img/faces/Arena_redguard_male_r02.png",
+      "bytes": 29385,
+      "sha256": "7f71f9a4e0e33f5bd631645eb3210a9ed12f147a31ac04bd1474c243ac09332a"
+    },
+    {
+      "path": "img/faces/Arena_wood_elf_female_base.png",
+      "bytes": 37650,
+      "sha256": "acaff2ab6fd44516e0c1d491b68e9eeb56533f584633947c2fd9f16a5f0e9629"
+    },
+    {
+      "path": "img/faces/Arena_wood_elf_female_r02.png",
+      "bytes": 38092,
+      "sha256": "467ff24bcb8a5db2ae29e093ed9adbe4479f0063790addc08ec4141d2ad8a4e5"
+    },
+    {
+      "path": "img/faces/Arena_wood_elf_male_base.png",
+      "bytes": 33800,
+      "sha256": "191cd084e9a40cc8a07a549b3100ba68743d3a46933b1a35d033a396b96bb5cc"
+    },
+    {
+      "path": "img/faces/Arena_wood_elf_male_r02.png",
+      "bytes": 32509,
+      "sha256": "2e9361c5df3ff908ee56c41aa347623e91efd4ac572b85d405a10da2f8125b17"
+    },
+    {
+      "path": "img/pictures/Arena_Fortress_Panels_V01.png",
+      "bytes": 427038,
+      "sha256": "c8b3263e81a6e2c5c343b125422638bada89c38eb23bf1508933947aa18778d1"
+    },
+    {
+      "path": "img/pictures/Arena_Guild_Window_MU2_V01.png",
+      "bytes": 14565,
+      "sha256": "cf421c5583cdee0ddaf4e79de50019524bebaf5d3ff080f8ccf90b975ba56a89"
+    },
+    {
+      "path": "img/pictures/Arena_M03_Circulation_V01.png",
+      "bytes": 39637,
+      "sha256": "e253fa5a6c1840fee55229f0313c0d932838fe75b064d9279edb260080fd6a7f"
+    },
+    {
+      "path": "img/pictures/Arena_M03_QuestIcons_V01.png",
+      "bytes": 8125,
+      "sha256": "28c114e8834d6f0370d3cdcdf7b1bc520f2768c06f2c34d2f25ef39e357b5f65"
+    },
+    {
+      "path": "img/pictures/Arena_MQ02_Ria_piloto_v01.png",
+      "bytes": 2501163,
+      "sha256": "a086741174e75d106c0e5658b860e4d80ca5b0912f6a73e116cac5342f93d431"
+    },
+    {
+      "path": "img/pictures/Arena_Rihad_Outskirts_Battle_V01.png",
+      "bytes": 639117,
+      "sha256": "ad86f3c9e3fcf606f13b028707226e28c70cf7468e8a288f5b28081f6e1adb34"
+    },
+    {
+      "path": "img/pictures/Arena_argonian_female_base_side.png",
+      "bytes": 8575,
+      "sha256": "49c0286d1a91f5a122a3f50aadc7db87b6edd49ab418dd1613e0760f82bddbb7"
+    },
+    {
+      "path": "img/pictures/Arena_argonian_female_r02_side.png",
+      "bytes": 9059,
+      "sha256": "105f613401de06fdd5a8d70ae7daad9cebcde82d97bbd8b14a54003f71f69007"
+    },
+    {
+      "path": "img/pictures/Arena_argonian_male_base_side.png",
+      "bytes": 7974,
+      "sha256": "a9ca5735db695fb1b3976645e3608c344020cde5935b599cecde836d0bc950ac"
+    },
+    {
+      "path": "img/pictures/Arena_argonian_male_r02_side.png",
+      "bytes": 8678,
+      "sha256": "ecbb8d575dcd83435e40c7b018720a6c6740e7c50be0f3ecd7620007ae8935b0"
+    },
+    {
+      "path": "img/pictures/Arena_breton_female_r02_side.png",
+      "bytes": 7215,
+      "sha256": "a73356117ba9ba00cc2ef85b48b711c1dd080b68e81bc6fceccffacf4a054db0"
+    },
+    {
+      "path": "img/pictures/Arena_breton_male_base_side.png",
+      "bytes": 8202,
+      "sha256": "20bc3df063e0df3d79bf197440dd788d5a5513be523a597e729fc8510d2bb874"
+    },
+    {
+      "path": "img/pictures/Arena_breton_male_r02_side.png",
+      "bytes": 7629,
+      "sha256": "ca9e47f01e3665b1fce52c671a511a5a6c8ca41138fbf625be5c9d1e72cf1a2c"
+    },
+    {
+      "path": "img/pictures/Arena_dark_elf_female_base_side.png",
+      "bytes": 8569,
+      "sha256": "f5db47fdc7c9a8102fb52c2b6d698151c9fd46e88f89b16b1d3acb06e6163846"
+    },
+    {
+      "path": "img/pictures/Arena_dark_elf_female_r02_side.png",
+      "bytes": 8016,
+      "sha256": "cd40c821d55e1d0baf89b9992eb539536b99c95d2120fa51d08c7be4988bfe05"
+    },
+    {
+      "path": "img/pictures/Arena_dark_elf_male_base_side.png",
+      "bytes": 8479,
+      "sha256": "d86879a8e0246c1979ebaec9c75eb930edff321755103a0de7be5b639e320771"
+    },
+    {
+      "path": "img/pictures/Arena_dark_elf_male_r02_side.png",
+      "bytes": 8007,
+      "sha256": "ce6bc8fc5c942ad549ce724b44dccbfd47a6c16117a2055f195e290f60ab64c5"
+    },
+    {
+      "path": "img/pictures/Arena_high_elf_female_base_side.png",
+      "bytes": 8562,
+      "sha256": "170f4a0c66bcb10092114080b26b82756073096d20a70b70a4f2509a586f9202"
+    },
+    {
+      "path": "img/pictures/Arena_high_elf_female_r02_side.png",
+      "bytes": 7881,
+      "sha256": "1ff5320ac52b50f882a3aa0ec3368e0226126e03e7a262f37a39091932dfa18b"
+    },
+    {
+      "path": "img/pictures/Arena_high_elf_male_base_side.png",
+      "bytes": 8304,
+      "sha256": "263947e1265fe6820eebfc6b92962b9b58134b06d55783669eae24d83192e154"
+    },
+    {
+      "path": "img/pictures/Arena_high_elf_male_r02_side.png",
+      "bytes": 7776,
+      "sha256": "9df88d24b85a18077d55c8af394a952b83cf1bce2fce22728b60e992ac417ca6"
+    },
+    {
+      "path": "img/pictures/Arena_intro_I01_r02.png",
+      "bytes": 1123493,
+      "sha256": "4e429dd925db57b0c89249cb90b23fdcbab216ce95fd47b59467ea2a3840a2fc"
+    },
+    {
+      "path": "img/pictures/Arena_intro_I02_r02.png",
+      "bytes": 1161592,
+      "sha256": "0676da5710edd8945c5044a2f8cfb4cd7fc0737ef5f676670af9f7f99c39b242"
+    },
+    {
+      "path": "img/pictures/Arena_intro_I03_r02.png",
+      "bytes": 1046231,
+      "sha256": "12a3164e546f5982eca6c4687459742c858864c5686ed4de70355d074359d265"
+    },
+    {
+      "path": "img/pictures/Arena_intro_I04_r02.png",
+      "bytes": 1156631,
+      "sha256": "b4131c21aedd848df1e5691d70f24f5abd4e1879d0a07b7079548ce1236dddb3"
+    },
+    {
+      "path": "img/pictures/Arena_intro_I05_r02.png",
+      "bytes": 1098709,
+      "sha256": "d654bf1275fbde4f6bc8a89112d201fed7441c128c9f27c261dca836b67cdbaf"
+    },
+    {
+      "path": "img/pictures/Arena_intro_R01_r02.png",
+      "bytes": 1121096,
+      "sha256": "f05856aefdb95a393c0ce447eebf31175f2f28dcc250bb50cfac706769d09722"
+    },
+    {
+      "path": "img/pictures/Arena_intro_R02_r02.png",
+      "bytes": 1064739,
+      "sha256": "441f7ae99b7ea370dad6b6842cdd8fea37f8dcc5747b80d1fecf286856a895a2"
+    },
+    {
+      "path": "img/pictures/Arena_intro_R03_r02.png",
+      "bytes": 1147085,
+      "sha256": "924417569480bbc7ea6f16a855648ec7571dca5957441a1dc6ab2c839ae8567d"
+    },
+    {
+      "path": "img/pictures/Arena_intro_R04_r02.png",
+      "bytes": 1161909,
+      "sha256": "ccd7be384e62f4e422c26665bc9f2064c864adb3839302be2f237e9cfce635d7"
+    },
+    {
+      "path": "img/pictures/Arena_intro_R05_r02.png",
+      "bytes": 1121450,
+      "sha256": "67575e96cf195caf05f2c2e86d61d46f06fa34b49dcdb37540478d6656435282"
+    },
+    {
+      "path": "img/pictures/Arena_intro_R06_r02.png",
+      "bytes": 1234593,
+      "sha256": "9d5af280cac4d20e9718aa55e8bcd98ea1d4116d052103d8add63b2f712d996c"
+    },
+    {
+      "path": "img/pictures/Arena_intro_R07_r02.png",
+      "bytes": 1011282,
+      "sha256": "37b8888dfeca95fa63e9f3a4721b20d2c7d94436ba4e740e9c1ea237ae9b429f"
+    },
+    {
+      "path": "img/pictures/Arena_intro_R08_r02.png",
+      "bytes": 1154077,
+      "sha256": "ba20a514404df85294cebb36d8d23bcf99b4526b22a4c2b9eaa39c6c60d77209"
+    },
+    {
+      "path": "img/pictures/Arena_intro_R09_r02.png",
+      "bytes": 1184741,
+      "sha256": "dc1c8b39194c73b9265a634dbab47b63f4f81476a54f3a7ec30894128c24d2a1"
+    },
+    {
+      "path": "img/pictures/Arena_khajiit_female_base_side.png",
+      "bytes": 8502,
+      "sha256": "aa95340babdeebff2cfe06537cde3194bf460983c6dac4e2225b1b6d41be32a3"
+    },
+    {
+      "path": "img/pictures/Arena_khajiit_female_r02_side.png",
+      "bytes": 8330,
+      "sha256": "19d50a4f1e5badf10655a18e19caab545d453602fd36c9ebb889adad659d688a"
+    },
+    {
+      "path": "img/pictures/Arena_khajiit_male_base_side.png",
+      "bytes": 7631,
+      "sha256": "22c3670965f493e15406e176a8a840df9d239395cb0c6bec52c4e195735d3e7f"
+    },
+    {
+      "path": "img/pictures/Arena_khajiit_male_r02_side.png",
+      "bytes": 8145,
+      "sha256": "22e4ed978eebcbdd0a188366794ef2e08c1ef11cccf8c47247f05fd7d03f3e27"
+    },
+    {
+      "path": "img/pictures/Arena_material_couro_v01.png",
+      "bytes": 10686,
+      "sha256": "e06ccb84157e35c7b41b7585fbd14db92e3e6b2b81def47ef9ea18479b4f052e"
+    },
+    {
+      "path": "img/pictures/Arena_material_malha_v01.png",
+      "bytes": 12927,
+      "sha256": "c44e0b060cb3c3343d61911146475fd5637ae21166d14ee536f9218bac3b9414"
+    },
+    {
+      "path": "img/pictures/Arena_nord_female_base_side.png",
+      "bytes": 8808,
+      "sha256": "4ff12a46d02cc5ef6f66b2910dd666ba392809ed4f1f4eb01e96143469794199"
+    },
+    {
+      "path": "img/pictures/Arena_nord_female_r02_side.png",
+      "bytes": 8123,
+      "sha256": "cd2b7d1cc10ced977dae13a0ed8aa2ecc2297fd4b70a83989b212d65667c14e5"
+    },
+    {
+      "path": "img/pictures/Arena_nord_male_base_side.png",
+      "bytes": 8208,
+      "sha256": "7414f5da8f47eb87717205466275ace172453b5efdf5d1a8d09f6c948de3dac1"
+    },
+    {
+      "path": "img/pictures/Arena_nord_male_r02_side.png",
+      "bytes": 7726,
+      "sha256": "aad10ba48f147ddb54f32c9dc2ce8a79b3475370572f2bf888e1061021f3a98e"
+    },
+    {
+      "path": "img/pictures/Arena_redguard_female_base_side.png",
+      "bytes": 8823,
+      "sha256": "08835feb64ad6394df1d1f0ae44ef6c2d0635ac926e01290c55147f1cca8bde4"
+    },
+    {
+      "path": "img/pictures/Arena_redguard_female_r02_side.png",
+      "bytes": 8329,
+      "sha256": "0613e19e5b56c2f7d0efd3556950ee963bd2ee1e71cad95c9c335991556f91e9"
+    },
+    {
+      "path": "img/pictures/Arena_redguard_male_base_side.png",
+      "bytes": 8145,
+      "sha256": "829302d5fa402a59b9195ce1b4b6b631e9cece7eecfdb4299c38d433034fbc29"
+    },
+    {
+      "path": "img/pictures/Arena_redguard_male_r02_side.png",
+      "bytes": 7630,
+      "sha256": "64b8952af2d52ec154404e2dd83f6780ada8b04ff169931226e65ccddd858c33"
+    },
+    {
+      "path": "img/pictures/Arena_weapon_dagger_r02.png",
+      "bytes": 1048,
+      "sha256": "ea021d88bc2910d9123df24bc94aa22b083a4f89d528eb28b60536e31cd414cb"
+    },
+    {
+      "path": "img/pictures/Arena_weapon_sword_r02.png",
+      "bytes": 1479,
+      "sha256": "73b3bd35c2d563e42dfed6ab50877f75443eb77c26624ad5a38429fb20ec3c95"
+    },
+    {
+      "path": "img/pictures/Arena_wood_elf_female_base_side.png",
+      "bytes": 8615,
+      "sha256": "d2ec4fc332f0f0990e5f184c287e464ccde76c9fdda2cf7831050b3ca3451926"
+    },
+    {
+      "path": "img/pictures/Arena_wood_elf_female_r02_side.png",
+      "bytes": 8762,
+      "sha256": "7913d5704aa04621eff6bdf811cc15296f0faaf40719e796d8f4a2c72b962445"
+    },
+    {
+      "path": "img/pictures/Arena_wood_elf_male_base_side.png",
+      "bytes": 8281,
+      "sha256": "ada7f4110acb0e7c42e7dbd098523bd944d8ea2089d728d4b592e5a2602a3260"
+    },
+    {
+      "path": "img/pictures/Arena_wood_elf_male_r02_side.png",
+      "bytes": 8264,
+      "sha256": "94b3858e4a006af8f6d6f97c6ae8f4c55d540f72369da620176f29eb8b6f3b75"
+    },
+    {
+      "path": "img/pictures/arena_breta_costas_v01.png",
+      "bytes": 3983,
+      "sha256": "c0e46fbdcfa925bdec36862aec27996d2b519a0a645f0143f78966d064cac832"
+    },
+    {
+      "path": "img/pictures/arena_breta_frente_v01.png",
+      "bytes": 4110,
+      "sha256": "876d4006c66db21f6ea8d9d14aaaebf669c401d69588dd9bee44b199ba0b0c11"
+    },
+    {
+      "path": "img/pictures/arena_breta_lateral_v01.png",
+      "bytes": 7882,
+      "sha256": "86b9de8c63467067ba7d8bb6970f780b6de3b48c949ddc1c46e6e69ed46e14ad"
+    },
+    {
+      "path": "img/pictures/arena_breta_retrato_v01.png",
+      "bytes": 30981,
+      "sha256": "0bfece512090b639f2bd2903674e777da14f68f1daba6d3c4b25153f21e6a724"
+    },
+    {
+      "path": "img/pictures/arena_dungeon_estudo_r02.png",
+      "bytes": 517476,
+      "sha256": "d73c2820e8a69f2458425f85da566752b6b73c7a2784c4e4cebb4474a2e17579"
+    },
+    {
+      "path": "img/pictures/arena_icones_v01.png",
+      "bytes": 4934,
+      "sha256": "2ee86a876fd4bd904f62218d11ebb8d2691d51e45b1b3e701269dd980e6c31a5"
+    },
+    {
+      "path": "img/pictures/arena_platform_r03.png",
+      "bytes": 48076,
+      "sha256": "50ff368f84a6fc0067717bb30471b165ddaa9f46b0bba8181a288d02abb728c3"
+    },
+    {
+      "path": "img/pictures/arena_rato_bote_r03.png",
+      "bytes": 23480,
+      "sha256": "da8cd24d4209da4dd71901521c159b466eda0a38ecc8d0d4182bd6f4ce8a88f0"
+    },
+    {
+      "path": "img/pictures/arena_rato_respiracao_v01.png",
+      "bytes": 16738,
+      "sha256": "d872872268c5e695c27c37794b258b8ecf99325275d42bbb9b20627ca3b577b8"
+    },
+    {
+      "path": "img/pictures/arena_ria_narrativa_r02.png",
+      "bytes": 664843,
+      "sha256": "e3b60a23eeb8c57d7b662f91a5d95a90de78a2afbca71da77cf4d1989fad6983"
+    },
+    {
+      "path": "img/pictures/arena_ria_sonho_v01.png",
+      "bytes": 819337,
+      "sha256": "d7a2b321260e68b85e1bcc6cf8db777cca18fc12f46055e99801d133a6f1d86d"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_argonian_female_r01.png",
+      "bytes": 101804,
+      "sha256": "895176070c4c0bc924b7825a049b6bf7c1143102636a92fe75105093b76ebbec"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_argonian_female_r03.png",
+      "bytes": 374498,
+      "sha256": "932402c4ad2b7c471dcea5fbcb223137dfa59b965cc2f3087253cf60fb0e68a9"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_argonian_male_r01.png",
+      "bytes": 102847,
+      "sha256": "e2dec9772b6d5a167157087d94af5aff5f7f4c0393ef92e6cc3026d97da201f3"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_argonian_male_r03.png",
+      "bytes": 393994,
+      "sha256": "6052e8ad8c11bc8d2a4c0fed51d600cacfd52faed2c247c6f3ad7db5207f8c4a"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_breton-female_r01.png",
+      "bytes": 89387,
+      "sha256": "b39041aac80a8dd54acc79326d415f83a931e73c791a407a4e654ae157ca52af"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_breton_female_r02.png",
+      "bytes": 340283,
+      "sha256": "d46343f5af25c51376c299a02f8837c2cffd0473deaecc41e158684ae482bc41"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_breton_male_r01.png",
+      "bytes": 91433,
+      "sha256": "7183db9195b8329ece5db464ffbdc5f1b890e1c404c1ac5affd233dd57d6c4b7"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_breton_male_r03.png",
+      "bytes": 386922,
+      "sha256": "bf3252e2bdbba784decfe034380cf96f1e49aad1fcdde85dd641b8c13a90163b"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_dark_elf_female_r01.png",
+      "bytes": 95219,
+      "sha256": "ae6a8366c675d354502bc24be28e6d3ea8d6389f56fe35a3dccf2d19f239d5be"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_dark_elf_female_r03.png",
+      "bytes": 360235,
+      "sha256": "3df79c7de3b1e851ffaad2eab0f35f1b8b92cc8a518fd68369739b8c29d2713c"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_dark_elf_male_r01.png",
+      "bytes": 95140,
+      "sha256": "449ea2fca205235b0bc004b29c81a6b56fedf8e4b132ce4ed104615af3bd2773"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_dark_elf_male_r03.png",
+      "bytes": 355140,
+      "sha256": "2b9d7e69c88b44e31b42271da4269cf3ed31fa357fab5aaba86f706d5b308301"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_high_elf_female_r01.png",
+      "bytes": 90970,
+      "sha256": "3cb749d712c9bb51aa16682421ce54f80f417a243936151460c3aaa7ffe09ced"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_high_elf_female_r03.png",
+      "bytes": 375290,
+      "sha256": "e935c610ee7ddfd2d311cd9c3e1900044039dd1b1597a0c02c6682b5490d67ea"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_high_elf_male_r01.png",
+      "bytes": 94268,
+      "sha256": "12448873c0009eb7280ddad85005a920d6b465e7f88eaaf75ab45888caf5d5c8"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_high_elf_male_r03.png",
+      "bytes": 375646,
+      "sha256": "c2c913292b0e47a4c1351be13a75c0e72e3e7338aec84d455d9045a5382f6ab6"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_khajiit_female_r01.png",
+      "bytes": 98137,
+      "sha256": "d862c1ef88ea9fd54483c647be8e386ad15c63027e201732efb43c9589e83196"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_khajiit_female_r03.png",
+      "bytes": 389053,
+      "sha256": "793069cf887a9b82aa596b9ca8a8b7de82e6540f8eb7453856f4f937f141cc64"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_khajiit_male_r01.png",
+      "bytes": 100415,
+      "sha256": "eb09d163e25875dd2cfbdfe15730934c140b34941335d459c1e8113a2c3ad4e2"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_khajiit_male_r03.png",
+      "bytes": 372187,
+      "sha256": "73c99372e205c356d0df973df9dd3fa16360f5e21d270a2c654d17b5b3414e7d"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_nord_female_r01.png",
+      "bytes": 97864,
+      "sha256": "e555a412712b4d78be08e1cfd6e2e8699d478569ce36d318adaedbcae6030334"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_nord_female_r03.png",
+      "bytes": 388943,
+      "sha256": "95492dec3640d458d8ce97c5ee7d26b93299a4e93b778fcb0b1869bcdc1d1362"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_nord_male_r01.png",
+      "bytes": 94133,
+      "sha256": "fbd53cf2d27d82fda60703b42b5cf7a32b940b1f87f71cab027cd9610217b60f"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_nord_male_r03.png",
+      "bytes": 374889,
+      "sha256": "51b7b44736d4c9bc8a7e3d54e5776d371edaee3b2f7e6b07daaa56c5b65046b7"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_redguard_female_r01.png",
+      "bytes": 91054,
+      "sha256": "b917ea325afd1374b056d9f4e79c955b25e1ecbd829a135cfa56b34d88551b80"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_redguard_female_r03.png",
+      "bytes": 348281,
+      "sha256": "48d6fa890b4d8416233002a558d1d0e88bdae6681b9ff68c8553b2fe5a1ee1c9"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_redguard_male_r01.png",
+      "bytes": 92883,
+      "sha256": "0d93a33f525aa3cc5609577375d47ef047c071967a8f3d4fed4b39320b40b54a"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_redguard_male_r03.png",
+      "bytes": 363145,
+      "sha256": "b7ca5cd58ac3757c8c0c3e057abccadbb12a78763d81cf0622fe31f7d138e506"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_wood_elf_female_r01.png",
+      "bytes": 98042,
+      "sha256": "18a50ad7556c2d9154c7bd2396d4ca772d3b4647787fcbd46f15be199a8a2e95"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_wood_elf_female_r03.png",
+      "bytes": 389800,
+      "sha256": "e562e1e4813ae6985e9b25e75f38031d0bcdac13b114b9c9e97e885a147a91a3"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_wood_elf_male_r01.png",
+      "bytes": 91217,
+      "sha256": "65cf829fd9942a8c62973e882a582a291da9e2ace8d9e2445a092d05b656d17e"
+    },
+    {
+      "path": "img/sv_actors/Arena_Combat_wood_elf_male_r03.png",
+      "bytes": 382927,
+      "sha256": "50be323bd1950f31115e180aedb9c4d87cdfa8aabd3b0e89323304fc9fe3329f"
+    },
+    {
+      "path": "img/sv_actors/Arena_argonian_female_base.png",
+      "bytes": 67711,
+      "sha256": "86e51c517c5e4e2956efc8564085547dace6f149b101a5d9e9023b4c78c7aaf0"
+    },
+    {
+      "path": "img/sv_actors/Arena_argonian_female_r02.png",
+      "bytes": 70452,
+      "sha256": "acf2753e6692adef412913ffa44145eee902f290fb1ca74b444a79d807553ebe"
+    },
+    {
+      "path": "img/sv_actors/Arena_argonian_male_base.png",
+      "bytes": 63670,
+      "sha256": "496d657bbf0c942e025711a4bbb5170f9add27468c877ee7d5e1ef0dab83b75e"
+    },
+    {
+      "path": "img/sv_actors/Arena_argonian_male_r02.png",
+      "bytes": 68262,
+      "sha256": "ce89da563df850c1ab9b388a15e6416e9e83d015874ef20cac9f2f1a6d9e6159"
+    },
+    {
+      "path": "img/sv_actors/Arena_breton_female_base.png",
+      "bytes": 61986,
+      "sha256": "7540bb6e49700bd20327d054ee3097203f2496ac15835cb47214f52436e9eb09"
+    },
+    {
+      "path": "img/sv_actors/Arena_breton_female_r02.png",
+      "bytes": 56979,
+      "sha256": "fba6b01fcaca01f12092509fc14dc3a20456521c2f447cf0aad7fe91e0543df3"
+    },
+    {
+      "path": "img/sv_actors/Arena_breton_male_base.png",
+      "bytes": 65376,
+      "sha256": "283d615f4f5c64423da1af680d722fd6fc3fd61fad66c7b862749c855c2bf962"
+    },
+    {
+      "path": "img/sv_actors/Arena_breton_male_r02.png",
+      "bytes": 61211,
+      "sha256": "cc82e3922d6e8e064cafc75d495de41b545916d9026079fda5a7f6beac0a66c3"
+    },
+    {
+      "path": "img/sv_actors/Arena_dark_elf_female_base.png",
+      "bytes": 68150,
+      "sha256": "779e4228f800e80647cbb0d35f01211af3ede0d64f4353e6d885385d453594b7"
+    },
+    {
+      "path": "img/sv_actors/Arena_dark_elf_female_r02.png",
+      "bytes": 63418,
+      "sha256": "8da65335634290958e24804995a5393cb349a543e44e0b32c2ec558a3cc0327b"
+    },
+    {
+      "path": "img/sv_actors/Arena_dark_elf_male_base.png",
+      "bytes": 67763,
+      "sha256": "b5fcaefed2584cfb6e7b3c9b75dd4178140a61b03ac83cb3723028d240bd7a31"
+    },
+    {
+      "path": "img/sv_actors/Arena_dark_elf_male_r02.png",
+      "bytes": 63900,
+      "sha256": "eeb0bfd975a0eb8871549481328b15a294c3c21668bc4f8ed2715317c1dfe07c"
+    },
+    {
+      "path": "img/sv_actors/Arena_high_elf_female_base.png",
+      "bytes": 67185,
+      "sha256": "a039a7745c32f1671c708d9a6b41ee18498696c210d4a3fd19ed5d29bacccb77"
+    },
+    {
+      "path": "img/sv_actors/Arena_high_elf_female_r02.png",
+      "bytes": 62192,
+      "sha256": "3f8064321345a6908c02aa029541ee460d9e5ae6b9261583f1b3394b6b6c85c8"
+    },
+    {
+      "path": "img/sv_actors/Arena_high_elf_male_base.png",
+      "bytes": 65818,
+      "sha256": "ecbf826d35c4509f4507cbebdbd926052bbe14eddbdfbfda5d059fb282e2df5b"
+    },
+    {
+      "path": "img/sv_actors/Arena_high_elf_male_r02.png",
+      "bytes": 61990,
+      "sha256": "c38144195f8590ce9a8d0742f4218bb0fc31612c7fed0e2cd459205cb8add7c4"
+    },
+    {
+      "path": "img/sv_actors/Arena_khajiit_female_base.png",
+      "bytes": 67090,
+      "sha256": "5281a3f756c04a368ef3822f3ffcacae33e7e265fa5cb3d77011f315146bc830"
+    },
+    {
+      "path": "img/sv_actors/Arena_khajiit_female_r02.png",
+      "bytes": 65436,
+      "sha256": "40ca8176077f0b7f353eafef6efa5348a729db6b67c7692bb0032ec29280a0f8"
+    },
+    {
+      "path": "img/sv_actors/Arena_khajiit_male_base.png",
+      "bytes": 61295,
+      "sha256": "01ddba9f1335b8a9b4710d3b84eb568323e6d0ee96c86754ff9ea56ea04d8e14"
+    },
+    {
+      "path": "img/sv_actors/Arena_khajiit_male_r02.png",
+      "bytes": 64270,
+      "sha256": "a190ed4c4c32062ad74aa793eb8aa81eefe06fc4840722343a34edfe80e1c1ba"
+    },
+    {
+      "path": "img/sv_actors/Arena_nord_female_base.png",
+      "bytes": 69301,
+      "sha256": "70f90b9848d59730871785f79cbce07237d99b8707a88e0e8ada7ba390956c83"
+    },
+    {
+      "path": "img/sv_actors/Arena_nord_female_r02.png",
+      "bytes": 64306,
+      "sha256": "e2c3dc1905c418ab074c0b70ec768c82fbffb09e5bd4ac50b6ae8615c3ff5c43"
+    },
+    {
+      "path": "img/sv_actors/Arena_nord_male_base.png",
+      "bytes": 65402,
+      "sha256": "b64c6f2190d45d515cb2428eaf8772af72974ae848eaebb750d4da70f80fb5f5"
+    },
+    {
+      "path": "img/sv_actors/Arena_nord_male_r02.png",
+      "bytes": 62057,
+      "sha256": "e83adba251a94710b0098b927d364fc4ec74372543937c65adc891d41ff06087"
+    },
+    {
+      "path": "img/sv_actors/Arena_redguard_female_base.png",
+      "bytes": 69587,
+      "sha256": "b4e04295fe93d1b1a071e667d9a7bcb6c5b92a53f26002ba7c5d2894f77fc282"
+    },
+    {
+      "path": "img/sv_actors/Arena_redguard_female_r02.png",
+      "bytes": 65929,
+      "sha256": "09ee972db6e572cf834c2ad539142a19307c321ed513c089387349571a8eb46d"
+    },
+    {
+      "path": "img/sv_actors/Arena_redguard_male_base.png",
+      "bytes": 65656,
+      "sha256": "3b7df1940f50f9a4b601d434b9c32a702041d10f3efad121387e016592b13bc7"
+    },
+    {
+      "path": "img/sv_actors/Arena_redguard_male_r02.png",
+      "bytes": 61614,
+      "sha256": "c548d1ef66ef94e709be10269ec30e934f533d8b634f0f5668dbb3dff21fac09"
+    },
+    {
+      "path": "img/sv_actors/Arena_wood_elf_female_base.png",
+      "bytes": 67548,
+      "sha256": "4d6854c565e58f444ac5720f4eca377422f04399f16e2e7e07edf6c6634bc51f"
+    },
+    {
+      "path": "img/sv_actors/Arena_wood_elf_female_r02.png",
+      "bytes": 67749,
+      "sha256": "1a45ed3006eddfa63977ef5c6084196b52019038d1bb87e5edbafdd8e5ed2224"
+    },
+    {
+      "path": "img/sv_actors/Arena_wood_elf_male_base.png",
+      "bytes": 66068,
+      "sha256": "26d7aa05a7b4b3ee4128704a6b62823f65f49edc78952b52fac13a4b1ab43ae8"
+    },
+    {
+      "path": "img/sv_actors/Arena_wood_elf_male_r02.png",
+      "bytes": 65219,
+      "sha256": "17eb4ecc4ef6cfa263effecc01f945c4d5e94d5b7b95095c3b7c93c227e6cc6c"
+    },
+    {
+      "path": "img/tilesets/Arena_Dungeon_M14.png",
+      "bytes": 290242,
+      "sha256": "0857bbd38f0b04850bb730a56e8eea9b441971a4c9a5f328a57360ed4a99597f"
+    },
+    {
+      "path": "img/tilesets/Arena_Dungeon_M14_R02.png",
+      "bytes": 295936,
+      "sha256": "980b9e6dd8b6830be3221dd0868873a8e20274003eca838787e4f914eccc6fe2"
+    },
+    {
+      "path": "img/tilesets/Arena_Dungeon_M14_R03.png",
+      "bytes": 241633,
+      "sha256": "9e6cf57861546812ed03e518b2e2715a4eafd53c4e9713768d95e46cea7a8e9a"
+    },
+    {
+      "path": "img/tilesets/Arena_Fang_Lava_V01_A1.png",
+      "bytes": 89578,
+      "sha256": "545ab26b97deafd98dee43fcad173c93c86ecab48d80e14f25668b766936efb9"
+    },
+    {
+      "path": "img/tilesets/Arena_Fang_Mine_V01_C.png",
+      "bytes": 301189,
+      "sha256": "290b3c72cf618a82d693dce5fd12ad6dbaf14e6104cae13c367d56a451784ddb"
+    },
+    {
+      "path": "img/tilesets/Arena_Fortress_Ice_V01_C.png",
+      "bytes": 225169,
+      "sha256": "f0b597b32ebce38fbe0a0d58bed580dba1c23842d0cabad36eb808a326845e0a"
+    },
+    {
+      "path": "img/tilesets/Arena_Hammerfell_Facades_V01_D.png",
+      "bytes": 75753,
+      "sha256": "ce0e078561f8a80d3a28542f2df478984e1d85072a16dc525fbfdb984e24e0ae"
+    },
+    {
+      "path": "img/tilesets/Arena_Hammerfell_Interior_Decor_V01_D.png",
+      "bytes": 86146,
+      "sha256": "c89b7d48ee6fb4c591661f36878cf01520ed508cf38518559fc8077a0c8ae4e9"
+    },
+    {
+      "path": "img/tilesets/Arena_Inn_Bed_V01_E.png",
+      "bytes": 9482,
+      "sha256": "88281d77331f3e983a141f91c3fe2676cea131d7e99341ea207173b417a7283b"
+    },
+    {
+      "path": "img/tilesets/Arena_Labyrinthian_V01_C.png",
+      "bytes": 149926,
+      "sha256": "71e82ec0d03067565a43b77bdb751902e96d18b08549c9dc0914a728609e601a"
+    },
+    {
+      "path": "img/tilesets/Arena_M02_Scenery_V01_E.png",
+      "bytes": 46726,
+      "sha256": "d5bd2a789259e53890f07d2226734c59f12b122a4f56153f0421bfe8323b8cb0"
+    },
+    {
+      "path": "img/tilesets/Arena_Mine_Objects_V01_D.png",
+      "bytes": 165384,
+      "sha256": "bdb78e36c71f35038831cfbf81d41b737dd51ec65428497560212f3ceefe62ff"
+    },
+    {
+      "path": "img/tilesets/Arena_Prison_R04.png",
+      "bytes": 50168,
+      "sha256": "7408b6ee557ebbd1f02af77c46b810b9b6befa5f67818befcbb3a7068fc7c487"
+    },
+    {
+      "path": "img/tilesets/Arena_Rihad_Exterior_V01_C.png",
+      "bytes": 380358,
+      "sha256": "edf82c0d63d859fdebe00832df4fe7395c3b6242e736b6753bdf569d0b625716"
+    },
+    {
+      "path": "img/tilesets/Arena_Rihad_Interiors_V01_C.png",
+      "bytes": 192879,
+      "sha256": "2ddbecfb5d76ced64f7efef8aea6cea95fd1066a59f512e103ba2f6c7d6ea717"
+    },
+    {
+      "path": "img/tilesets/Arena_Rihad_Interiors_V01_D.png",
+      "bytes": 42078,
+      "sha256": "6314bdda32e6698c738ec34e78edeab70e90d17c03a9f4f03117ef1d865abc06"
+    },
+    {
+      "path": "img/tilesets/Arena_Rihad_Lateral_Exterior_V01_D.png",
+      "bytes": 96522,
+      "sha256": "2bc31048e9d5cf04268debddf6beb62297e5a25b7fa8c1b10a5f2708eb5981f5"
+    },
+    {
+      "path": "img/tilesets/Arena_Rihad_Lateral_Interior_V01_D.png",
+      "bytes": 109467,
+      "sha256": "8374e3e3af1daf9bfbd5137d416d4b9c5aaece326df5ed1576e68385e890e885"
+    },
+    {
+      "path": "img/tilesets/Arena_Shared_Castle_Stone_V01_C.png",
+      "bytes": 229641,
+      "sha256": "2c88cd935b7a56ad4fcde0675ea410020c692d678f45fd2b146c596e5c3892fd"
+    },
+    {
+      "path": "img/tilesets/Arena_Stone_M01.png",
+      "bytes": 14589,
+      "sha256": "fd2825c59e2a4c4d90dc6be0d7beb9505b0ba2c0d22ed9e52556c4c76a11833c"
+    },
+    {
+      "path": "img/tilesets/Arena_Stonekeep_KL_V01_D.png",
+      "bytes": 65420,
+      "sha256": "6c6535107750a0ba7b6e6303b8695be784efce47b9b5f716b5925dc25ec23e49"
+    },
+    {
+      "path": "img/tilesets/Arena_Water_M14_R02_A1.png",
+      "bytes": 22264,
+      "sha256": "9169e7d999e9d1e880cc76b2a705815b91b3f00b9a874dd031c5e421a0078de4"
+    },
+    {
+      "path": "img/tilesets/Arena_Winterhold_Guild_V01_C.png",
+      "bytes": 42787,
+      "sha256": "3144d8ad9094ec0b06091167f7dca15c105318ddb0fb6cbd81a18c9ebda247f3"
+    },
+    {
+      "path": "img/tilesets/Arena_Winterhold_Guild_V01_D.png",
+      "bytes": 103028,
+      "sha256": "70bf08d20f1b7e16e951292a17c277d41adf8cb3104528186fc7ca3c80d02416"
+    },
+    {
+      "path": "img/tilesets/Arena_Winterhold_V01_C.png",
+      "bytes": 230639,
+      "sha256": "08aa5e713da7d5c9f24a0c2a21d76ea8513519ef2de4ac75dbef6af9e78f268a"
+    },
+    {
+      "path": "img/tilesets/Arena_Winterhold_V01_D.png",
+      "bytes": 160379,
+      "sha256": "18563f8e43e4e38aa62b09b767ba501e0f455a36e538f78c951b2a58f346d389"
+    },
+    {
+      "path": "img/titles1/Arena_title_v01.png",
+      "bytes": 2046065,
+      "sha256": "9dc35345fd48f40a42c4acfd3321009cd300e2b94b49caaf60b2bec7242e7e7a"
+    },
+    {
+      "path": "img/titles2/Arena_logo_v01.png",
+      "bytes": 196422,
+      "sha256": "6b8f3765cb2502c242d500b66660e4bb6550295216863c78433608a2a2874a3f"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1590,
+      "sha256": "77f0bfbd127b99d4f609dad9e1d67e1e97d4e7b4d0de9d10c19c447702f0b11a"
+    },
+    {
+      "path": "js/libs/fpsmeter.js",
+      "bytes": 7571,
+      "sha256": "fec43a13a522dafe9c28c3d30635a275af350edf3423de0349fb6fb9c01e9450"
+    },
+    {
+      "path": "js/libs/iphone-inline-video.browser.js",
+      "bytes": 3664,
+      "sha256": "688ce9e9460d08399b898519b6d6811f8bd6722369e266b1f2761002be608f72"
+    },
+    {
+      "path": "js/libs/lz-string.js",
+      "bytes": 6702,
+      "sha256": "7acc5ae524455fb67dee09375b4246386241f7dc4708dcdf8af0e78ca8267de7"
+    },
+    {
+      "path": "js/libs/pixi-picture.js",
+      "bytes": 22927,
+      "sha256": "f0e2af6190f2c53361047379ff0ae041568097f1b5beadcad28012f0aa5a99bb"
+    },
+    {
+      "path": "js/libs/pixi-tilemap.js",
+      "bytes": 42752,
+      "sha256": "7401aeac40f9af7f7e777ce7a03a99c39571fa744fdb97add34732d7f8984e06"
+    },
+    {
+      "path": "js/libs/pixi.js",
+      "bytes": 1295220,
+      "sha256": "47097d24b261679366419f9e36196a3303c35fa3d06d0518edb7f1ab5417def0"
+    },
+    {
+      "path": "js/main.js",
+      "bytes": 270,
+      "sha256": "dcab1427f95c4bcedf1ed595b828d0c423d4c8d1767452c9a4e651a9c07a3ab9"
+    },
+    {
+      "path": "js/plugins.js",
+      "bytes": 9522,
+      "sha256": "a12c001a2e15aa870b82095bb6daec3f59fbecf94fa0ae91595d3ac2beb333e7"
+    },
+    {
+      "path": "js/plugins/Arena_Abilities.js",
+      "bytes": 24499,
+      "sha256": "87ec4455ff79a425ce613e8c3875a93603460ab3a7fe6f13960f9cc4d6d521f0"
+    },
+    {
+      "path": "js/plugins/Arena_AbilityLab.js",
+      "bytes": 10120,
+      "sha256": "ddbb105814df854868209235cfc3cd0541062027fbca44050130fe2732a93d42"
+    },
+    {
+      "path": "js/plugins/Arena_ArchitectureLab.js",
+      "bytes": 26698,
+      "sha256": "94e6f69c14411e9690f687fb2f24842e32d365ec15a521fa1e399c96eb952d0a"
+    },
+    {
+      "path": "js/plugins/Arena_ArtPreview.js",
+      "bytes": 6841,
+      "sha256": "a7baa83d9124a50bb036f08293c8c48cf8dcf59d2f7f7197938d2f8495766979"
+    },
+    {
+      "path": "js/plugins/Arena_Attributes.js",
+      "bytes": 27888,
+      "sha256": "3cda951863d4db79cf4ddb0fa9ebc5605f808da748e3426100c62823ca61cd4b"
+    },
+    {
+      "path": "js/plugins/Arena_BalanceLab.js",
+      "bytes": 9818,
+      "sha256": "a1250120da50f362ed17e27c8d08eb440b3a8dfda6cea37140c03d9208dcfc70"
+    },
+    {
+      "path": "js/plugins/Arena_Battle.js",
+      "bytes": 15411,
+      "sha256": "ea815e6451e18eeab0a2cfff1c0ff45f146e340bfa22d81e7fb074055b648da6"
+    },
+    {
+      "path": "js/plugins/Arena_BattleMotion.js",
+      "bytes": 10780,
+      "sha256": "622472deb6b83127f3a6a077987bc77ae5360c6c3a9ac3b82fcecfc64f14db00"
+    },
+    {
+      "path": "js/plugins/Arena_BattleUI.js",
+      "bytes": 43205,
+      "sha256": "1acd8f6e6df2319fea7f46cc9d48e3f9663ff73fb28b72baae55ab980c48517b"
+    },
+    {
+      "path": "js/plugins/Arena_CampaignConfig.js",
+      "bytes": 2153,
+      "sha256": "4506f63631ee5ad067fbea248a54c11b72bfd6e2d68d545ee0a614dfcefb324a"
+    },
+    {
+      "path": "js/plugins/Arena_CharacterCreation.js",
+      "bytes": 17766,
+      "sha256": "4e458fbfa79561e6ce3861de06891c6dc49ef205fbafcf6d664c897fe5e04030"
+    },
+    {
+      "path": "js/plugins/Arena_Continuation.js",
+      "bytes": 23549,
+      "sha256": "fcbf2fd3888897b4b12ea4da954de72113ce8809bc5ce57538e0097c330d5ee6"
+    },
+    {
+      "path": "js/plugins/Arena_Court.js",
+      "bytes": 9288,
+      "sha256": "e2a4e43cffa3df121de04e2f59345602ebf8ec5e5464fbffa76bc42b75814fe2"
+    },
+    {
+      "path": "js/plugins/Arena_CourtDelivery.js",
+      "bytes": 5283,
+      "sha256": "38c96972c856f31b0db7b1e117fded621a86b21de4a26549e3b4ccd02f7208a7"
+    },
+    {
+      "path": "js/plugins/Arena_DebugHub.js",
+      "bytes": 10904,
+      "sha256": "8d4d13367aa89e60ad64448c9314c07dc3c8a94a717ff7c2bf58f0d73afb98b9"
+    },
+    {
+      "path": "js/plugins/Arena_Dungeon.js",
+      "bytes": 9782,
+      "sha256": "e73caf6a162b3bc2f68cc5797cb4028cbd8b0ba6e5722ff9940e1a0310b04030"
+    },
+    {
+      "path": "js/plugins/Arena_Encounters.js",
+      "bytes": 25502,
+      "sha256": "b5c93e488140e7d819f62da968d00a175c7247484bea318001767849e6528b3d"
+    },
+    {
+      "path": "js/plugins/Arena_FangCells.js",
+      "bytes": 26456,
+      "sha256": "ac7265b737dfabe5f48ddceaa9d2abcde145e519d523576ad35586587f495bdf"
+    },
+    {
+      "path": "js/plugins/Arena_FangLava.js",
+      "bytes": 8014,
+      "sha256": "4ca928ef42bfc77e394f1349e0fafc4852530c0acac7428ff8707c113afd18e0"
+    },
+    {
+      "path": "js/plugins/Arena_FangLavaStudy.js",
+      "bytes": 4542,
+      "sha256": "4b512f08a627744d2d2e0c0735dc10cc385ab1b9e97a797c4811a97dc9402021"
+    },
+    {
+      "path": "js/plugins/Arena_Ghost.js",
+      "bytes": 9302,
+      "sha256": "95ee493e91cbb8b2aa45ec1c5e1a746de83608ea409e5d2ef903bd43283f6201"
+    },
+    {
+      "path": "js/plugins/Arena_Ghoul.js",
+      "bytes": 2679,
+      "sha256": "bb0c2996eac29b23da4e809646cff003c6b87ea16a6a683e4768042c0e4d03ef"
+    },
+    {
+      "path": "js/plugins/Arena_HammerfellDungeon39.js",
+      "bytes": 7914,
+      "sha256": "e6d26f4bcfae8193bfa105cb930ff292075c418d6feb1b433c49cb1c5c8f2f84"
+    },
+    {
+      "path": "js/plugins/Arena_Inventory.js",
+      "bytes": 42159,
+      "sha256": "7459a07e0e1b70631ab8acba085cf107020a3337fddd043a5bec2ddba9280fcc"
+    },
+    {
+      "path": "js/plugins/Arena_LizardPatrol.js",
+      "bytes": 4006,
+      "sha256": "4cc313f197d2d36d966958d27ea21809130b884c871bb778a017421ce3e84c9d"
+    },
+    {
+      "path": "js/plugins/Arena_Loot.js",
+      "bytes": 16773,
+      "sha256": "e0a6e408d65ed003a8d6d237f3e51a6a1c2069d9f2323b6ddea120c1655f1ff2"
+    },
+    {
+      "path": "js/plugins/Arena_M02DungeonObjects.js",
+      "bytes": 2828,
+      "sha256": "52b4aeb464fcf5ddcbc5af2b50549d1044bd2cb8574231ee687458fd2077c48e"
+    },
+    {
+      "path": "js/plugins/Arena_Minotaur.js",
+      "bytes": 4930,
+      "sha256": "959c366f66ebaadd89483c22fc042adb43fc9b4aa826ffb3bdd7a08329d2add1"
+    },
+    {
+      "path": "js/plugins/Arena_NPCDialogues.js",
+      "bytes": 4864,
+      "sha256": "10e6725bf0672098f6c0b40e7b8dcdd470b319c60766a17a8ee35d5199fc3ff2"
+    },
+    {
+      "path": "js/plugins/Arena_Narrative.js",
+      "bytes": 16082,
+      "sha256": "86aa0262d4236155879dbd1011e96b09ab36b10932fda84e5dca656b9f4ef174"
+    },
+    {
+      "path": "js/plugins/Arena_Orc.js",
+      "bytes": 4026,
+      "sha256": "00058d2c06e1e7721c0ce70eadb4f2e8c129c958b0699119805bd9efb1e1eae8"
+    },
+    {
+      "path": "js/plugins/Arena_Persistence.js",
+      "bytes": 10861,
+      "sha256": "a6029eb94aa9d48374f8535a0687786685a27ed4f8dcba13f666dc3fa85bcc60"
+    },
+    {
+      "path": "js/plugins/Arena_QuestJournal.js",
+      "bytes": 19818,
+      "sha256": "1cf530ce244016ad668da4a9dd47d2b01ad31ca9c1bfe4cab7457fcdfeb9f5b9"
+    },
+    {
+      "path": "js/plugins/Arena_QuestNotices.js",
+      "bytes": 7490,
+      "sha256": "e2885fbbfe2f6d420365e10767ae443d9127e61a6ffb6671b13b41a1a213df02"
+    },
+    {
+      "path": "js/plugins/Arena_Quests.js",
+      "bytes": 10212,
+      "sha256": "ac70847b5b203b0c923f64856395d03d179035dd50561a9831f3b2aade62ebcd"
+    },
+    {
+      "path": "js/plugins/Arena_Recovery.js",
+      "bytes": 21756,
+      "sha256": "bcefcebad87991a861c8098e6757c8e0d91f1e263d479bf2350b1e50487315ed"
+    },
+    {
+      "path": "js/plugins/Arena_Resources.js",
+      "bytes": 16143,
+      "sha256": "9bc824c797fb42af6e854e446081d9232ad2a35b7d0ac27f8cfbcab7b123ac30"
+    },
+    {
+      "path": "js/plugins/Arena_RiaVision.js",
+      "bytes": 4926,
+      "sha256": "7fc725b26e7076c87a67760ce786c1117a7bf91a58afad936d9a95442acf6bfe"
+    },
+    {
+      "path": "js/plugins/Arena_Rihad.js",
+      "bytes": 21019,
+      "sha256": "3a8d442e1fd22f51fab1fcf8c8a65b34a85e7427a5ca1f0a5c763060bb71621f"
+    },
+    {
+      "path": "js/plugins/Arena_RihadArchitecture.js",
+      "bytes": 4167,
+      "sha256": "ff94ba1131a4922d96b72eb734b1084d44ffc5d58fc0756cac3f3de72bacdf8c"
+    },
+    {
+      "path": "js/plugins/Arena_RihadDecor.js",
+      "bytes": 6375,
+      "sha256": "e97d508e473c0f0f23461e9fe141059a1208f1b0f2c6e8b0b50dbfad3e6f0937"
+    },
+    {
+      "path": "js/plugins/Arena_RihadDirections.js",
+      "bytes": 7892,
+      "sha256": "2a2294b01c1fb1db582e9a7c6ce3c42fed6e28a35dd89ac277c1d938a6249870"
+    },
+    {
+      "path": "js/plugins/Arena_Runtime.js",
+      "bytes": 1178,
+      "sha256": "8cf6b175db4e00eef765432f4435f9c68045112495d5796541f8fed79b338083"
+    },
+    {
+      "path": "js/plugins/Arena_Scenery.js",
+      "bytes": 1857,
+      "sha256": "6151ff529ac99d1744ca3b0ae8237d72315198607d17f14e1cfe1c2127e632a0"
+    },
+    {
+      "path": "js/plugins/Arena_Skeleton.js",
+      "bytes": 4197,
+      "sha256": "b82fa35c55c9f644d69fecc21bca04d6db357e8eab22c25545fbae9172f4b9a6"
+    },
+    {
+      "path": "js/plugins/Arena_Spider.js",
+      "bytes": 4847,
+      "sha256": "00799490ad0250948644029a84672f6412ec866a52b4b846ba0857ca990da0e5"
+    },
+    {
+      "path": "js/plugins/Arena_Stonekeep.js",
+      "bytes": 10466,
+      "sha256": "c5df01f3cae053acb5fc53dcf7021b7a720b5703ff268dd667045a54f17fce77"
+    },
+    {
+      "path": "js/plugins/Arena_StonekeepAccess.js",
+      "bytes": 6531,
+      "sha256": "042ad889ff5f0efaf97e9fb3695b2daf65850e61082eed003d0b792eb1923974"
+    },
+    {
+      "path": "js/plugins/Arena_StonekeepRuntimeProof.js",
+      "bytes": 9107,
+      "sha256": "35feac7abcdb06e39478724fdf213069a81f148be1bdfc336adc5787363b6362"
+    },
+    {
+      "path": "js/plugins/Arena_StonekeepWhole.js",
+      "bytes": 13669,
+      "sha256": "703b04faaf80bcd784ef62798c7ce963ebf7f813690e730c369af6e98d78583b"
+    },
+    {
+      "path": "js/plugins/Arena_TechnicalPreview.js",
+      "bytes": 5495,
+      "sha256": "6daca435eb821af291220809f6c06b72b24291bca1a5cf2de2f4af7d8eef3a35"
+    },
+    {
+      "path": "js/plugins/Arena_TitleArt.js",
+      "bytes": 2122,
+      "sha256": "74df0e4d58b74d534c4dc115bc05f21fa099e7b2b747e7cc2dfb6ecdba88a3a8"
+    },
+    {
+      "path": "js/plugins/Arena_Wolf.js",
+      "bytes": 2764,
+      "sha256": "a9dfe3550c8384de8bca15df63abd5b070b95b98a92ca60fc145fac5d69842e7"
+    },
+    {
+      "path": "js/plugins/Arena_WorldMap.js",
+      "bytes": 18108,
+      "sha256": "2f537e3de51c0c14f2de983256f1748d4530b5d75e871c7ea9255bf2c629c97f"
+    },
+    {
+      "path": "js/plugins/Community_Basic.js",
+      "bytes": 4105,
+      "sha256": "30a0f7ab476384f14271c1e0694b45ba0069e8702d5f2f4afa64e148f340c2d6"
+    },
+    {
+      "path": "js/plugins/MV_AbilityRules.js",
+      "bytes": 478,
+      "sha256": "fcee8e2f32e42bdb8c68922766f0714514977b68b20fe44dea61b6f5be35b77d"
+    },
+    {
+      "path": "js/plugins/MV_ArchitecturePlanes.js",
+      "bytes": 2125,
+      "sha256": "2b4e6f9f8046d980cc20d0695175662ef4260111735d14cea7fea3770eef05d0"
+    },
+    {
+      "path": "js/plugins/MV_AttributePoints.js",
+      "bytes": 3008,
+      "sha256": "bb1cfb502780a56dcdb0fac2e0b968f84b98021a8cae0835af4daa9f165b36ab"
+    },
+    {
+      "path": "js/plugins/MV_BattleSlots.js",
+      "bytes": 944,
+      "sha256": "bd8dd59a2b1c5baf53ca7ca15d5d7e9e317c2fe0113e7f30346d47eb47deb744"
+    },
+    {
+      "path": "js/plugins/MV_CampaignConfig.js",
+      "bytes": 4333,
+      "sha256": "913cfb66107ae03b6a5d7ebc8470ab8d3af8d22104b0b0003795f5800fd799bd"
+    },
+    {
+      "path": "js/plugins/MV_ChapterContinuation.js",
+      "bytes": 2179,
+      "sha256": "fe761001d0ad74ec2463794166e54f30b72db0195d4fdf15579cbb6c620353e6"
+    },
+    {
+      "path": "js/plugins/MV_CharacterRules.js",
+      "bytes": 2242,
+      "sha256": "ccbb77b1e7cc4a19780cb2a02cc2f55ddeff76c29136dfe32a4870ad95f92624"
+    },
+    {
+      "path": "js/plugins/MV_EncounterRules.js",
+      "bytes": 3063,
+      "sha256": "f3a5c8ff74f98ecd0ec430d3daf98a571c789e58149c23fcdd5f3be290396a65"
+    },
+    {
+      "path": "js/plugins/MV_EquipmentTransaction.js",
+      "bytes": 715,
+      "sha256": "fce8e9098afe6cac23e2843f8fdcf81fc23a11d54a4b97868792c5f3b1f695b0"
+    },
+    {
+      "path": "js/plugins/MV_JournalModel.js",
+      "bytes": 1869,
+      "sha256": "608ea18b6a6039a21e1cfceab7e3bea16f7682bea646c2eefc693bc9b07fbdc1"
+    },
+    {
+      "path": "js/plugins/MV_LootRules.js",
+      "bytes": 1890,
+      "sha256": "1f846c3a1b3fae60f451bf9a99a1955f79a194613724fc686a2f129e9519b9fd"
+    },
+    {
+      "path": "js/plugins/MV_MotionTimeline.js",
+      "bytes": 1828,
+      "sha256": "9bbe3d084ec0eb1e4b3745b510eeb9e79a9004df5423e327348584d7cf5cb878"
+    },
+    {
+      "path": "js/plugins/MV_NarrativePages.js",
+      "bytes": 846,
+      "sha256": "7a05b1b06adab41cecc7d3f62db7e28ceb08fe17681a022d8400851a9e77c1be"
+    },
+    {
+      "path": "js/plugins/MV_QuestRules.js",
+      "bytes": 998,
+      "sha256": "bb06e01c69dc874bdb835b319f807c7f8650d65b407d30df3a1157196186fc1a"
+    },
+    {
+      "path": "js/plugins/MV_ResourceProgression.js",
+      "bytes": 992,
+      "sha256": "765d3759e11e9d0f502399ba385ee935f44be6b5b63764243713f1b8fa52ad21"
+    },
+    {
+      "path": "js/plugins/MV_StateStore.js",
+      "bytes": 6916,
+      "sha256": "0a5b7872cb39289e12b3827925e79bf5b6faf91c9c122c2270095b5abc714517"
+    },
+    {
+      "path": "js/plugins/MV_WebStorageNamespace.js",
+      "bytes": 1192,
+      "sha256": "27ed0c6bfea9cf1c4e9b00edff21b95d8de85b8f537fed7bae89b3139aca8645"
+    },
+    {
+      "path": "js/rpg_core.js",
+      "bytes": 235076,
+      "sha256": "f71588c54ae6297dc4d7c76e766cef95ce1740841d768416c7c89a9e4f149427"
+    },
+    {
+      "path": "js/rpg_managers.js",
+      "bytes": 81146,
+      "sha256": "f66d4c2e373e54e7a5eb8b41333e84c78cfcdfbaf9ee01b44c1e147b4500b50b"
+    },
+    {
+      "path": "js/rpg_objects.js",
+      "bytes": 293675,
+      "sha256": "fab28889ad05f039f7d1245779a812e4bee798cea636b3e71e2cb2e581234a8b"
+    },
+    {
+      "path": "js/rpg_scenes.js",
+      "bytes": 78715,
+      "sha256": "a6284a87d956716080bf79169ee72132af58bbea5ee64b9e9895e968a3035b10"
+    },
+    {
+      "path": "js/rpg_sprites.js",
+      "bytes": 77867,
+      "sha256": "049b22dff2126d030fa67f3d59a385e00de5ee5d23151f5d7085c60756fe71be"
+    },
+    {
+      "path": "js/rpg_windows.js",
+      "bytes": 176619,
+      "sha256": "e79b1e9fef61ceb7bf25bedb1e8dded8729a92983a3450c19e8043dc61ecc918"
+    }
+  ],
+  "debugHub": {
+    "enabled": false,
+    "profile": "player",
+    "sourceSha256": "a6e760e40fabef6bdef55d630dbfad61056e21090f609c455d17740dca5bd461"
+  }
+}

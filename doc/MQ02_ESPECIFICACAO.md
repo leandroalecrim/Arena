@@ -2,7 +2,7 @@
 
 ## Roteiro integrado de MQ02 no Chrome
 
-**Prévia selecionada para a avaliação atual:** fonte congelada `42bd59eeae94b13a634d9976557a75d0b357252f`, versão `mq02-test-42bd59e`, [registro e URL vigentes](PAGES_INFRA.md#pacote-congelado-42bd59e). Testes manuais continuam pendentes; usar os pontos de retomada abaixo, sem atribuir resultados desta versão às antigas.
+**Prévia publicada para a avaliação atual:** fonte congelada `42bd59eeae94b13a634d9976557a75d0b357252f`, versão `mq02-test-42bd59e`, [registro e URL vigentes](PAGES_INFRA.md#pacote-congelado-42bd59e). Testes manuais continuam pendentes; usar os pontos de retomada abaixo, sem atribuir resultados desta versão às antigas.
 
 **Referência histórica de 01/12/2026:** [prévia pública](https://tjsp-lalecrim.github.io/Arena/) com fonte `7798d59081993cda97c7fae948c86c2c4243eb3f`; main auditada `e3265ed` tinha o mesmo conteúdo selecionado para o pacote. Os objetos acrescentados depois dessa revisão ainda aguardam publicação agrupada; não atribuir seus testes à prévia anterior. [Manifesto/revisões](evidencias/m02-revisao-fechamento/revisoes.json). O [backlog vigente](BACKLOG_M02.md) distingue requisitos não atendidos, ressalvas propostas e qualidade. Não há candidata final aprovada nesta revisão.
 
