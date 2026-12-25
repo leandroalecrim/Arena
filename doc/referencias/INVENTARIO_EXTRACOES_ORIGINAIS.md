@@ -192,3 +192,7 @@ Os encaminhamentos abaixo são possibilidades condicionais, não tarefas iniciad
 **Atualização LTR posterior:** `tools/extract-spellsword-ltr.py` foi executado somente para referências em `tmp/`, sem executar os fluxos de gravação do CHN ou Mage. Fontes somente lidas, nenhuma imagem produzida para o jogo ou pixel original versionado. Limites em [SPELLSWORD_EXTRACAO_LTR.md](../SPELLSWORD_EXTRACAO_LTR.md).
 
 **Atualização das camadas humanas:** somente8 CFA/36 quadros frontais foram reproduzidos nesta etapa. Fontes apenas lidas; pixels somente em `tmp/`, sem composição com corpos. Equipamento, seleção e desenho continuam questões distintas das pesquisas originais; não houve teste do jogo nem produção/aprovação de arte.
+
+## Pesquisa de alinhamento SWORD/CHN/LTR integrada
+
+[Relatório](../SPELLSWORD_ALINHAMENTO_SWORD.md) · [manifesto](../evidencias/spellsword-sword-alinhamento.json) · [revisão focal](../evidencias/revisao-alinhamento-spellsword.json), origem `248cf16`. Trata do uso inferido de seis recursos existentes, não de uma nova extração: **55 conjuntos e contagens de quadros preservados**. Hashes das fontes,16 trechos de bytes,índice/cabeçalhos dos6 CFA e4 cálculos conferidos somente para leitura. Nenhum pixel foi decodificado, composto ou versionado nesta revisão. O significado das rotinas continua interpretação estática do autor, sem observação visual do DOS ou autorização para animar/alterar o Spellsword v02.
