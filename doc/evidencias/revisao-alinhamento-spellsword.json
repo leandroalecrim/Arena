@@ -1,0 +1,137 @@
+{
+  "sourceBranch": "feature/opcional-hammerfell39-spellsword-alinhamento",
+  "sourceCommit": "248cf16c623e165d14689d842e6df37dd8429ea8",
+  "integrationBase": "6402a26f39ff3b7881f2f2db6e516eda17445425",
+  "method": "read-only hash/index/header/recorded-byte and arithmetic checks, reusing existing BSA index reader; no disassembly, decoding, composition or gameplay",
+  "manifestSha256": "4adb102ad0c4d3fe387a7c086cf4991456f684b8f9d206eb5b27253c81a1078e",
+  "sourceHashesMatched": {
+    "ACD.EXE descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+    "GLOBAL.BSA": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d"
+  },
+  "executableSnippets": [
+    {
+      "at": "0x1b93",
+      "bytesMatched": 8
+    },
+    {
+      "at": "0x1bc1",
+      "bytesMatched": 16
+    },
+    {
+      "at": "0x1bd4",
+      "bytesMatched": 9
+    },
+    {
+      "at": "0x1c03",
+      "bytesMatched": 50
+    },
+    {
+      "at": "0x1cb0",
+      "bytesMatched": 62
+    },
+    {
+      "at": "0x1a31",
+      "bytesMatched": 43
+    },
+    {
+      "at": "0xbfee",
+      "bytesMatched": 24
+    },
+    {
+      "at": "0xc0ce",
+      "bytesMatched": 35
+    },
+    {
+      "at": "0xc178",
+      "bytesMatched": 7
+    },
+    {
+      "at": "0xc1f3",
+      "bytesMatched": 43
+    },
+    {
+      "at": "0xc55c",
+      "bytesMatched": 40
+    },
+    {
+      "at": "0xc5a1",
+      "bytesMatched": 24
+    },
+    {
+      "at": "0xc5c7",
+      "bytesMatched": 44
+    },
+    {
+      "at": "0xc630",
+      "bytesMatched": 18
+    },
+    {
+      "at": "0xe032",
+      "bytesMatched": 19
+    },
+    {
+      "at": "0x229a1",
+      "bytesMatched": 6
+    }
+  ],
+  "archiveResources": [
+    {
+      "name": "01SWORD.CFA",
+      "bytes": 754,
+      "sha256": "c39b4d38be01b7aa4edb9a0930626b1555f763fb14a4afdc98627c452219b129",
+      "headerVerified": true
+    },
+    {
+      "name": "11SWORD.CFA",
+      "bytes": 761,
+      "sha256": "34ac2a95d6ed4a52f032d61488ac0809d29d005cbc2bf0e0f44671cac4fb08ec",
+      "headerVerified": true
+    },
+    {
+      "name": "01CHNATT.CFA",
+      "bytes": 6052,
+      "sha256": "07238bb87b3560cc68fefbd13ebe3a4d3f72740a57b8d4bf65f62127cb29a349",
+      "headerVerified": true
+    },
+    {
+      "name": "11CHNATT.CFA",
+      "bytes": 6811,
+      "sha256": "099d92eb01eaf3637bc520d161f774fe2f269337a05b0770e64cf36e9e91c650",
+      "headerVerified": true
+    },
+    {
+      "name": "01LTRATT.CFA",
+      "bytes": 6199,
+      "sha256": "45870f126f8b80ca0b382b54fe3c65f28996ae6754bcc92125116bf4c81b13f2",
+      "headerVerified": true
+    },
+    {
+      "name": "11LTRATT.CFA",
+      "bytes": 5016,
+      "sha256": "5c730d741fbdc9f547fc5dcbfc2a6b51556ee9990f9229cdfad765371041fb5a",
+      "headerVerified": true
+    }
+  ],
+  "arithmeticRowsVerified": 4,
+  "catalogConsistency": true,
+  "interpretation": "the code meanings remain the author static interpretation; byte matching is not independent gameplay observation",
+  "OpenTESArena": "commit db340fcd27dd3725d924606015a5923f7391a94b recorded by author; claim not independently reproduced in this review",
+  "originalExecution": false,
+  "newExtractionOrComposition": false,
+  "personalSavesAccessedOrMigrated": false,
+  "manualTests": "pending",
+  "runtimeChanges": false,
+  "pagesVersionPreserved": "mq02-test-42bd59e",
+  "documentChecks": {
+    "jsonIndexes": 3,
+    "localLinksChecked": 207,
+    "indexResearches": 8,
+    "extractionSetsUnchanged": 55,
+    "catalogResourcesUnchanged": 54,
+    "observationsStillEmpty": true,
+    "authorManifestUnchanged": true,
+    "authorReportPreserved": true,
+    "runtimeAndInfrastructureDiffEmpty": true,
+    "manualOrGameTestsExecuted": false
+  }
+}

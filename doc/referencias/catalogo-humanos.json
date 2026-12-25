@@ -2291,6 +2291,12 @@
    "tema": "Dano e derrota",
    "leitura": "Sem quadros próprios: efeito BLOODEXP no golpe de arma e DEADBODY após a derrota",
    "fonte": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md"
+  },
+  {
+   "nivel": 2,
+   "tema": "Alinhamento SWORD com CHN/LTR",
+   "leitura": "Mesmo índice quadro-6, espada registrada/desenhada depois do corpo; dx entre centros = Xs-Xc+4 e dy entre bases = (Ys+Hs)-(Yc+Hc)+14 antes da projeção. Sem resultado visual observado ou duração/impacto confirmados.",
+   "fonte": "doc/SPELLSWORD_ALINHAMENTO_SWORD.md"
   }
  ],
  "outraImplementacao": {
@@ -2593,5 +2599,16 @@
    "recortes, vãos e irregularidades originais preservados; origem de cabeçalho não aplicada ao PNG",
    "sem composição de personagens, arte/animação ou aprovação de propostas"
   ]
+ },
+ "atualizacaoAlinhamentoSWORD": {
+  "origem": "248cf16c623e165d14689d842e6df37dd8429ea8",
+  "branch": "feature/opcional-hammerfell39-spellsword-alinhamento",
+  "baseIntegracao": "6402a26f39ff3b7881f2f2db6e516eda17445425",
+  "documento": "doc/SPELLSWORD_ALINHAMENTO_SWORD.md",
+  "manifesto": "doc/evidencias/spellsword-sword-alinhamento.json",
+  "verificacao": "doc/evidencias/revisao-alinhamento-spellsword.json",
+  "estado": "pesquisa documental integrada; interpretação estática, sem resultado visual observado no original",
+  "verificado": "hashes das duas fontes,16 trechos registrados,6 recursos com cabeçalhos e4 linhas aritméticas; sem executar/decodificar/compor o jogo",
+  "limites": "duração, impacto, escala efetiva, espelhamento e aparência no DOS não confirmados; não autoriza produção nem alteração da v02"
  }
 }

@@ -1161,6 +1161,15 @@
    "ref": "f5bb37f82e59c59e9fd42a362bf301d5f9b54a98",
    "documento": "doc/HUMANOS_EXTRACAO_CAMADAS.md",
    "manifesto": "doc/evidencias/humanos-camadas-extracao.json"
+  },
+  {
+   "tema": "Spellsword: alinhamento SWORD/CHN/LTR",
+   "integradaAoDevelop": true,
+   "reunidaNaConsolidacao": true,
+   "ref": "248cf16c623e165d14689d842e6df37dd8429ea8",
+   "documento": "doc/SPELLSWORD_ALINHAMENTO_SWORD.md",
+   "manifesto": "doc/evidencias/spellsword-sword-alinhamento.json",
+   "tipo": "leitura estática; nenhuma nova extração"
   }
  ],
  "ferramentas": [
@@ -1353,5 +1362,16 @@
    "recortes, vãos e irregularidades originais preservados; origem de cabeçalho não aplicada ao PNG",
    "sem composição de personagens, arte/animação ou aprovação de propostas"
   ]
+ },
+ "atualizacaoAlinhamentoSWORD": {
+  "origem": "248cf16c623e165d14689d842e6df37dd8429ea8",
+  "branch": "feature/opcional-hammerfell39-spellsword-alinhamento",
+  "baseIntegracao": "6402a26f39ff3b7881f2f2db6e516eda17445425",
+  "documento": "doc/SPELLSWORD_ALINHAMENTO_SWORD.md",
+  "manifesto": "doc/evidencias/spellsword-sword-alinhamento.json",
+  "verificacao": "doc/evidencias/revisao-alinhamento-spellsword.json",
+  "estado": "pesquisa documental integrada; interpretação estática, sem resultado visual observado no original",
+  "verificado": "hashes das duas fontes,16 trechos registrados,6 recursos com cabeçalhos e4 linhas aritméticas; sem executar/decodificar/compor o jogo",
+  "limites": "duração, impacto, escala efetiva, espelhamento e aparência no DOS não confirmados; não autoriza produção nem alteração da v02"
  }
 }
