@@ -595,11 +595,37 @@
     ],
     "infCommand": "+2",
     "identifiedAs": "Chave de ferro; wiki + tabela de nomes originais, sem dedução pela aparência",
-    "state": "missing optional collectible source in adaptation; exact eligible lock/group and use semantics unconfirmed",
-    "specificDoorLinkConfirmed": false,
+    "state": "Original grant, equality eligibility and one-key consumption established by focal static reading; optional collectible/use still absent in adaptation; original save/reset unconfirmed",
+    "specificDoorLinkConfirmed": true,
     "primaryCampaignKeyRequirement": false,
     "runtimeChanges": false,
-    "evidence": "doc/evidencias/stonekeep-chave-opcional/diagnostico.json",
-    "nextDependency": "focal original key-use eligibility/consumption evidence or explicit project adaptation decision; no item/event/door rule created"
+    "evidence": "doc/evidencias/stonekeep-chave-regra-original/rastreamento.json",
+    "nextDependency": "Explicit scoped implementation/adaptation of optional collectible and consumable door use alongside existing Forçar a porta; original auxiliary gate and save/reset remain limited",
+    "linkEvidenceKind": "Static original executable path, normal door context with E3A1 zero; not observed DOS gameplay",
+    "eligibleLockByte": 2,
+    "eligibleOriginalDoors": [
+      [
+        10,
+        33
+      ],
+      [
+        21,
+        42
+      ],
+      [
+        29,
+        42
+      ],
+      [
+        39,
+        44
+      ],
+      [
+        12,
+        46
+      ]
+    ],
+    "consumption": "One matching key slot consumed; selected lock coordinate invalidated in loaded state",
+    "previousEvidence": "doc/evidencias/stonekeep-chave-opcional/diagnostico.json"
   }
 }
