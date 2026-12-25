@@ -1,5 +1,13 @@
 # M02 — revisão de fechamento (01/12/2026)
 
+## M02-04C — triagem A1 delimitada, sem alteração funcional
+
+A pendência foi localizada em **quatro células MIF(83…86,8)**, Map015 centros(21,27)/(18,27)/(15,27)/(12,27), e não em toda A1. [Tabela, fronteiras e próximo recorte](STONEKEEP_M02_04.md#a1--triagem-delimitada-dos-quatro-blocos-elevados). Bases0/12, espessuras19/25 e topos19/37; os36tiles atuais continuam sólidos. Dez fronteiras e dois contornos abertos conferem no grafo local. A diferença de representação é comprovada, mas **a passagem direta/retorno continua indeterminada nos quatro registros**: faltam cota/folga do nadador e observação focal dos dois tipos. Nenhuma passagem funcional ausente comprovada, nenhuma correção autorizada por aparência;180encontros/70portas/22tesouros/6refúgios preservados.
+
+Próximo recorte de A1: observação controlada de MIF(83,7→9) e(84,7→9), ida/volta, somente com referência original isolada acessível; não pedir nova avaliação manual do responsável como condição deste diagnóstico. Sem evidência suficiente, manter a pendência. Volume aquático(67,26), volume seco(15,79), refúgio(50,60), chave opcional e demais registros permanecem com suas próprias limitações, sem nova pesquisa nesta tarefa. Testes manuais e M02-BAL adiados; Pages congelado em `mq02-test-42bd59e`; sem conclusão de Stonekeep/M02.
+
+**Direção de planejamento confirmada:** após encerrar as pendências necessárias de Stonekeep, o responsável quer retomar a geração de assets. Registrar a sequência no planejamento não inicia produção artística, M03 ou incorporação de propostas visuais nesta triagem.
+
 ## Fang Lair — triagem geométrica integrada
 
 Base360dfb7, feature `feature/m02-fang-geometria-restante`. [Fonte única: matriz](mapas/FANG_COBERTURA_M02.json) · [classificações/evidências/acesso](FANG_CELAS_M02_06A.md#triagem-geométrica-vigente). Map013:3970→4000células-fonte com piso parcial/integral (24secas/6poço); três BRACE colocados,44/44representados; barril existente no nicho3,60 e TORCHPST reutilizado em16,83.61diagonais têm ligações locais preservadas sem alteração. Nove paredes do nível1 e dez LOCK10 do nível2 classificados como sólidos, não portas ausentes.95encontros/19tesouros mantidos; não é conclusão geométrica.
@@ -109,7 +117,7 @@ Antes do fechamento, o responsável decide as ressalvas R nominalmente e o alcan
 
 ## Próximo trabalho enquanto os testes estão adiados
 
-**M02-04C — concluir a triagem geométrica remanescente**, sem confundir180/180 contatos com mapa integral. A3/C3 já têm ligações inferiores verificadas; permanecem os blocos elevados de A1, águas/alturas/diagonais incertas e refúgio(50,60) com identificação confirmada e acesso sobre volumes ainda não comprovado (diagnóstico delimitado registrado). Os quatro tesouros de A3 foram anexados, sem alteração geométrica. Conferir primeiro essas pendências delimitadas pelas fontes; registrar a classificação funcional antes de abrir mais volumes. Depois, concluir a triagem geométrica/props de Fang Lair e realizar M02-BAL na rodada integrada. Nenhuma produção M03 ou de polimento é iniciada nesta tarefa.
+**M02-04C — resolver as evidências geométricas remanescentes**, sem confundir180/180 contatos com mapa integral. A3/C3 já têm ligações inferiores verificadas; os quatro blocos elevados de A1 estão delimitados/classificados, com travessia direta ainda indeterminada, não aguardando nova triagem geral. Permanecem águas/alturas/diagonais incertas e refúgio(50,60) com identificação confirmada e acesso sobre volumes ainda não comprovado (diagnóstico delimitado registrado). Os quatro tesouros de A3 foram anexados, sem alteração geométrica. Conferir primeiro essas pendências delimitadas pelas fontes; registrar a classificação funcional antes de abrir mais volumes. Depois, concluir a triagem geométrica/props de Fang Lair e realizar M02-BAL na rodada integrada. Nenhuma produção M03 ou de polimento é iniciada nesta tarefa.
 
 **Trabalho paralelo preservado:** `feature/qualidade-comparacao-equipamentos` de Claude, em worktree própria, não foi incorporada. `Arena_Inventory.js`, seu documento e seus testes não fazem parte desta correção. O delta de circulação fica no gerador de Stonekeep, cobertura local e `Arena_StonekeepAccess`; a conferência de arquivos não encontrou sobreposição com o delta daquela branch. Pages, tag/release e testes manuais permanecem em etapas próprias.
 
