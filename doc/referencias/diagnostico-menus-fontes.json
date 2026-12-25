@@ -1,0 +1,162 @@
+{
+ "documento": "doc/DIAGNOSTICO_MENUS_PERSONAGEM_INVENTARIO.md",
+ "data": "2026-12-25",
+ "base": "6402a26f39ff3b7881f2f2db6e516eda17445425",
+ "branch": "feature/qualidade-diagnostico-menus",
+ "escopo": "Diagnóstico documental; sem execução do original ou do projeto, sem novas extrações.",
+ "original": [
+  {
+   "arquivo": "D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/ARENA/READ.ME",
+   "sha256": "598f9022107b36dd9142ce437d13f502b8708d6aa94b20bf6a8015fb116f7d3a",
+   "uso": "Versão 1.05: consultado, sem conclusão própria",
+   "acesso": "somente leitura"
+  },
+  {
+   "arquivo": "D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/ARENA/README.TXT",
+   "sha256": "e91d209e2ac929649649bc0f44201bc00eb1597f3d71267d554d845db72d2bd2",
+   "uso": "Versão 1.07: teclas de rolagem do inventário",
+   "acesso": "somente leitura"
+  },
+  {
+   "arquivo": "D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/Docs/Manual.pdf",
+   "sha256": "3b2337481e95af1325680a9496f692178483064eb0a973105680b74197abb00c",
+   "uso": "Controles e equipar por clique",
+   "acesso": "somente leitura"
+  },
+  {
+   "arquivo": "D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/Docs/Player Guide.pdf",
+   "sha256": "084d850d63fa3d43faff96a324b3602ade8a36505460c475f4246f87954a66b2",
+   "uso": "Páginas impressas 13–18, 31, 32 e 44",
+   "acesso": "somente leitura"
+  },
+  {
+   "arquivo": "D:/SteamLibrary/steamapps/common/The Elder Scrolls Arena/Docs/Quick Reference Card.pdf",
+   "sha256": "df42a63ee426bdaea8735c8a880dd86dba386b34996057b9a10ad7bcd871c97a",
+   "uso": "Cores do retrato e aviso sobre o mouse",
+   "acesso": "somente leitura"
+  }
+ ],
+ "wiki": {
+  "observacao": "Fonte secundária; pasta local ignorada pelo Git no repositório principal.",
+  "arquivos": [
+   {
+    "arquivo": "doc/wiki/Arena_Attributes - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+    "sha256": "29cb57c762850428992c2cfdad93729158bb7067ca0cbdc1fc6ff48486bee316"
+   },
+   {
+    "arquivo": "doc/wiki/Arena_Controls - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+    "sha256": "f14d8b1a4d78d46c4e750d75b5dd7396b9f3f8d40defd3026ef49b3015d2073e"
+   },
+   {
+    "arquivo": "doc/wiki/Arena_Equipment - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+    "sha256": "76490ec5ab78713bc88a5c23101369628f8654267b569ef8280aa4fdf911343b"
+   },
+   {
+    "arquivo": "doc/wiki/Arena_Magic Items - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+    "sha256": "82930511b8b73ce710107590c1c0c0b95c2f99dab792564830da657e4a7aeb7e"
+   },
+   {
+    "arquivo": "doc/wiki/Arena_Potions - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+    "sha256": "c0a436df1af7d980582e5c1151c4ac23b070cfec774519acc6ef6f6129d6beee"
+   },
+   {
+    "arquivo": "doc/wiki/Arena_Unofficial FAQ - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+    "sha256": "c54ecc972c757e8cbb97562ae010b748dcabbd839d9c075b1836f3082f90473e"
+   }
+  ]
+ },
+ "projeto": [
+  {
+   "arquivo": "js/plugins/Arena_Inventory.js",
+   "blobGit": "e2b100a4b83d8400c2bc501ee87cd5263d90622f"
+  },
+  {
+   "arquivo": "js/plugins/Arena_Recovery.js",
+   "blobGit": "e71eeceebbb977e70eeef215446c37992132ebc4"
+  },
+  {
+   "arquivo": "js/plugins/Arena_BattleUI.js",
+   "blobGit": "c90dea487a488b5e7454206d9bc6d9840e9c0de3"
+  },
+  {
+   "arquivo": "js/rpg_scenes.js",
+   "blobGit": "40d2f2f0eeefe9c89f1eeea3d7ee07f3846961ee"
+  },
+  {
+   "arquivo": "data/Items.json",
+   "blobGit": "7153a3a88cf8e6a1e3a84ab296508539a00090bc"
+  },
+  {
+   "arquivo": "data/Actors.json",
+   "blobGit": "1d7940785143280ca8b8d29c2df23fee9f1c92b8"
+  },
+  {
+   "arquivo": "data/System.json",
+   "blobGit": "87966709189c9ba5724df6af63b9b665cf4ccb8c"
+  },
+  {
+   "arquivo": "doc/evidencias/m01-17-r02/inventario-barras-depois.png",
+   "blobGit": "261d7bf701d2f501499f6c8973a551f8d51137b7"
+  },
+  {
+   "arquivo": "doc/evidencias/m01-17-r02/janela-menor.png",
+   "blobGit": "07e305ff39ccdb18e54102671193f24adfe6615b"
+  },
+  {
+   "arquivo": "doc/evidencias/m01-17-r02/telas-menores.json",
+   "blobGit": "7dfc117adb9da54ee378a2c10939f7de478fe94d"
+  },
+  {
+   "arquivo": "doc/evidencias/qualidade-analise-menu/status.png",
+   "blobGit": "e71a6b0527e3f2cab02f092fe276b353b251df50"
+  },
+  {
+   "arquivo": "doc/evidencias/qualidade-analise-menu/menu.png",
+   "blobGit": "4e53d3eb8ec653070263f8fc6ce7b631b5ac651f"
+  },
+  {
+   "arquivo": "doc/evidencias/qualidade-comparacao-equipamentos/depois-aumento-816x624.png",
+   "blobGit": "40f1316ac4864d862701e1294a1554a4c1c10cda"
+  }
+ ],
+ "documentosDoProjeto": [
+  "doc/INTERFACE.md",
+  "doc/PERSONAGEM.md",
+  "doc/INVENTARIO_E_EQUIPAMENTOS_M01_12.md",
+  "doc/DIRETIVA_DE_NAVEGACAO.md",
+  "doc/ANALISE_MENU_PRINCIPAL_QUALIDADE.md",
+  "doc/REFINAMENTOS_POS_INTEGRACAO_M01.md",
+  "doc/ROTEIRO_AVALIACAO_QUALIDADE.md",
+  "doc/DIRETRIZES_DE_ADAPTACAO.md",
+  "doc/BASE_DO_PROJETO.md",
+  "doc/MOBILE_01.md"
+ ],
+ "propostasPendentesConsultadas": [
+  {
+   "branch": "feature/qualidade-prototipo-menu",
+   "commit": "529350a274c5dedddb8ada58397c13951e985475",
+   "alterada": false
+  },
+  {
+   "branch": "feature/qualidade-paleta-menus",
+   "commit": "9d36e340a8f7603604b48b79f4825f4d26add9c8",
+   "alterada": false
+  },
+  {
+   "branch": "feature/qualidade-janela-desktop",
+   "commit": "89af1812514fce29b591a8a8f988f5c7850f90a7",
+   "alterada": false
+  }
+ ],
+ "divergencias": [
+  {
+   "tema": "Gesto para equipar",
+   "manualEGuia": "clique esquerdo equipa",
+   "wiki": "clique seleciona, duplo clique equipa",
+   "situacao": "não observado no original"
+  }
+ ],
+ "naoConsultado": [
+  "Battlespire"
+ ]
+}
