@@ -1,0 +1,306 @@
+{
+  "baseDevelop": "7933c5939a2bca87cdf7d164bf0ea4336e3dea78",
+  "baseMain": "e2346e6a0ce84fbb886e324c99fd0f18138b6cfc",
+  "branch": "feature/m02-stonekeep-chave-regra-original",
+  "method": "Focal static x86 16-bit reading; no original execution/emulator, no personal save access",
+  "original": {
+    "version": "Arena CD-ROM V1.07, version attribution inherited from matching input hash",
+    "ACD.EXE": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+    "unpackedLoadImage": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+    "unpackedBytes": 305520,
+    "39699021.MIF": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+    "GLOBAL.BSA": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d"
+  },
+  "offsetConvention": "Linear file offsets in existing raw unpacked load image; not packed EXE offsets or runtime relocated segment addresses. DS base in this image 0x3ba00. Half-open ranges.",
+  "disassembler": {
+    "name": "capstone",
+    "version": "5.0.3",
+    "mode": "CS_ARCH_X86 / CS_MODE_16",
+    "location": "tmp/research-deps, task-local only"
+  },
+  "ranges": [
+    {
+      "purpose": "triggerLookupAndPlusParser",
+      "start": "0x6be",
+      "endExclusive": "0x73a",
+      "sha256": "e0f3e89605e024684f53daf348739002ad0ffb040aee94c259849ba11d7be10b"
+    },
+    {
+      "purpose": "decimalParser",
+      "start": "0x52ba",
+      "endExclusive": "0x52f2",
+      "sha256": "dbbf3bd65a3a5603409365f259b0d30e118f3643253b13487eb3563b2c1adf00"
+    },
+    {
+      "purpose": "rawFileRead",
+      "start": "0x6c10",
+      "endExclusive": "0x6c25",
+      "sha256": "36c4d90b6aeafc73ad6d5e76cb78697dc7c010c6297543655f7b71f370037366"
+    },
+    {
+      "purpose": "lockAndTriggerLoader",
+      "start": "0xe930",
+      "endExclusive": "0xe983",
+      "sha256": "b419c1fe2457cf099dbbc771407c3128f163a66bbc7c88a6a05d41faad5eca64"
+    },
+    {
+      "purpose": "chunkReader",
+      "start": "0xeac6",
+      "endExclusive": "0xeae4",
+      "sha256": "dbae707ae1fc1aafce8de886c87a6b9b7b2030f1b4d7e5244e87069f433c3cb0"
+    },
+    {
+      "purpose": "flatItemAssignment",
+      "start": "0xed12",
+      "endExclusive": "0xed2e",
+      "sha256": "300fc45f1c018cee709207be855a6090aec3c2ee2293fe59f9acec20019a64d6"
+    },
+    {
+      "purpose": "grant",
+      "start": "0x248b3",
+      "endExclusive": "0x248db",
+      "sha256": "501fef11a082dbc9c2702c7bfe004da1c09bdd177ed1f1bcb502180a0b4220c3"
+    },
+    {
+      "purpose": "grantFarAdapter",
+      "start": "0x19456",
+      "endExclusive": "0x1945c",
+      "sha256": "fab95bc888a3800a44027279a06333a3571c1ce83da1ea275ef11735d0b2203f"
+    },
+    {
+      "purpose": "nameAndMessage",
+      "start": "0x24dd1",
+      "endExclusive": "0x24e2f",
+      "sha256": "dffb7104113337b7620eaec2a65931d164b8a607640ccbc1cf8de3d723ab0b8a"
+    },
+    {
+      "purpose": "pickupAndSourceRemoval",
+      "start": "0x29ac7",
+      "endExclusive": "0x29b1c",
+      "sha256": "3372eab632de7c3b519f50cd36776f68f6b5c4a2b3fb6e0a72e08f5d6ec091b4"
+    },
+    {
+      "purpose": "coordinateAdapter",
+      "start": "0x29bf2",
+      "endExclusive": "0x29c0e",
+      "sha256": "c87b6eeed150518987318d6ef414e6f2f518a7571dc51979b462a312061881c9"
+    },
+    {
+      "purpose": "doorCheck",
+      "start": "0x28d0b",
+      "endExclusive": "0x28d43",
+      "sha256": "2c6c6632873b873ce6664224b96b1b4ddfb65d73d1eb1c9918ca53c31c0380fc"
+    },
+    {
+      "purpose": "doorSuccessCaller",
+      "start": "0x28c7f",
+      "endExclusive": "0x28ca6",
+      "sha256": "a15480ecf88105da2d26a2d78a18059b2f5b21da62c8e8e7ac3da2c19e979e1f"
+    }
+  ],
+  "key": {
+    "original": [
+      40,
+      30
+    ],
+    "map015Center": [
+      150,
+      93
+    ],
+    "flat": "KEY.IMG / ITEM1",
+    "trigger": [
+      40,
+      30,
+      8,
+      255
+    ],
+    "command": "+2",
+    "grantedRawId": 2,
+    "nameIndex": 1,
+    "identity": "Chave de ferro",
+    "ownership": "12 byte slots DS:0652..065D, free sentinel C5; grant writes raw AL into first free slot",
+    "sourceUpdate": "Matched TRIG coordinates set FFFF; loaded flat cleared before item dispatch",
+    "eligibility": "Find active LOCK by coordinate pair, then compare LOCK third byte directly with 12 ownership bytes (REPNE SCASB); gate E3A1 must be zero",
+    "consumption": "One matched ownership slot replaced by C5; matched LOCK coordinates replaced by FFFF; opening sets MAP1 bit0200",
+    "nameModuloOnly": "(rawId-1)%12 is used in name formatter, not a proven normalization of lock eligibility"
+  },
+  "locks": [
+    {
+      "original": [
+        39,
+        44
+      ],
+      "map015Center": [
+        153,
+        135
+      ],
+      "lockByte": 2,
+      "logicalId": "stonekeep.access.door.mif39.44",
+      "acceptsKey2InExaminedStaticPath": true,
+      "runtimeRuleUnchanged": "forceableOrdinary"
+    },
+    {
+      "original": [
+        39,
+        49
+      ],
+      "map015Center": [
+        153,
+        150
+      ],
+      "lockByte": 3,
+      "logicalId": "stonekeep.access.door.mif39.49",
+      "acceptsKey2InExaminedStaticPath": false,
+      "runtimeRuleUnchanged": "forceableOrdinary"
+    },
+    {
+      "original": [
+        39,
+        61
+      ],
+      "map015Center": [
+        153,
+        186
+      ],
+      "lockByte": 3,
+      "logicalId": "stonekeep.c2n.door.mif39.61",
+      "acceptsKey2InExaminedStaticPath": false,
+      "runtimeRuleUnchanged": "forceableOrdinary"
+    },
+    {
+      "original": [
+        65,
+        68
+      ],
+      "map015Center": [
+        75,
+        207
+      ],
+      "lockByte": 1,
+      "logicalId": "stonekeep.c1n.door.mif65.68",
+      "acceptsKey2InExaminedStaticPath": false,
+      "runtimeRuleUnchanged": "forceableOrdinary"
+    },
+    {
+      "original": [
+        29,
+        42
+      ],
+      "map015Center": [
+        183,
+        129
+      ],
+      "lockByte": 2,
+      "logicalId": "stonekeep.b3.door.mif29.42",
+      "acceptsKey2InExaminedStaticPath": true,
+      "runtimeRuleUnchanged": "forceableOrdinary"
+    },
+    {
+      "original": [
+        25,
+        46
+      ],
+      "map015Center": [
+        195,
+        141
+      ],
+      "lockByte": 1,
+      "logicalId": "stonekeep.b3.door.mif25.46",
+      "acceptsKey2InExaminedStaticPath": false,
+      "runtimeRuleUnchanged": "forceableOrdinary"
+    },
+    {
+      "original": [
+        10,
+        33
+      ],
+      "map015Center": [
+        240,
+        102
+      ],
+      "lockByte": 2,
+      "logicalId": "stonekeep.b3.door.mif10.33",
+      "acceptsKey2InExaminedStaticPath": true,
+      "runtimeRuleUnchanged": "forceableOrdinary"
+    },
+    {
+      "original": [
+        12,
+        46
+      ],
+      "map015Center": [
+        234,
+        141
+      ],
+      "lockByte": 2,
+      "logicalId": "stonekeep.b3.door.mif12.46",
+      "acceptsKey2InExaminedStaticPath": true,
+      "runtimeRuleUnchanged": "forceableOrdinary"
+    },
+    {
+      "original": [
+        21,
+        42
+      ],
+      "map015Center": [
+        207,
+        129
+      ],
+      "lockByte": 2,
+      "logicalId": "stonekeep.b3.door.mif21.42",
+      "acceptsKey2InExaminedStaticPath": true,
+      "runtimeRuleUnchanged": "forceableOrdinary"
+    },
+    {
+      "original": [
+        51,
+        15
+      ],
+      "map015Center": [
+        117,
+        48
+      ],
+      "lockByte": 1,
+      "logicalId": "stonekeep.access.door.mif51.15",
+      "acceptsKey2InExaminedStaticPath": false,
+      "runtimeRuleUnchanged": "forceableOrdinary"
+    },
+    {
+      "original": [
+        54,
+        19
+      ],
+      "map015Center": [
+        108,
+        60
+      ],
+      "lockByte": 1,
+      "logicalId": "stonekeep.access.door.mif54.19",
+      "acceptsKey2InExaminedStaticPath": false,
+      "runtimeRuleUnchanged": "forceableOrdinary"
+    },
+    {
+      "original": [
+        51,
+        19
+      ],
+      "map015Center": [
+        117,
+        60
+      ],
+      "lockByte": 1,
+      "logicalId": "stonekeep.access.door.mif51.19",
+      "acceptsKey2InExaminedStaticPath": false,
+      "runtimeRuleUnchanged": "forceableOrdinary"
+    }
+  ],
+  "limitations": [
+    "Static interpretation of the identified original path, not observed DOS gameplay",
+    "E3A1 nonzero rejects key path; setter context/semantic purpose not fully identified in this focal research",
+    "Disk save serialization, reload/reset lifecycle, capacity/full-inventory edge case and other key IDs not established",
+    "No dynamic observation of pickup, successful door interaction or persistence",
+    "OpenTESArena prior interpretation is auxiliary only; not used as evidence of original consumption"
+  ],
+  "history": "doc/evidencias/stonekeep-chave-opcional/diagnostico.json",
+  "runtimeChanges": false
+}
