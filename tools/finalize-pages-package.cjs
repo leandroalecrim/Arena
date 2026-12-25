@@ -22,7 +22,14 @@ let manifestBytes = fs.readFileSync(manifestPath);
 const manifest = JSON.parse(manifestBytes);
 
 assert.equal(manifest.sourceCommit, sourceCommit);
-assert.equal(manifest.testVersion, policy.testVersion);
+// An explicitly approved preview label is packaging metadata, never a save ID.
+// Keep the frozen source recipe intact and retain all previous policy behavior.
+if (policy.recipeTestVersion !== undefined) {
+    assert.match(policy.testVersion, /^[a-zA-Z0-9._-]+$/);
+    assert([policy.recipeTestVersion, policy.testVersion].includes(manifest.testVersion), 'Unexpected source recipe version');
+} else {
+    assert.equal(manifest.testVersion, policy.testVersion);
+}
 assert.equal(manifest.namespace, 'arena:m01:save-v1');
 
 if (policy.crlfFiles.length > 0) {
@@ -43,10 +50,16 @@ if (policy.crlfFiles.length > 0) {
         const bytes = fs.readFileSync(path.join(pkg, file));
         return {path: file, bytes: bytes.length, sha256: hash(bytes)};
     });
+    manifest.testVersion = policy.testVersion;
     manifestBytes = Buffer.from(JSON.stringify(manifest, null, 2) + '\n');
     assert.equal(hash(manifestBytes), policy.manifestSha256, 'Normalized package differs from the approved manifest');
     fs.writeFileSync(manifestPath, manifestBytes);
 } else {
+    if (policy.recipeTestVersion !== undefined) {
+        manifest.testVersion = policy.testVersion;
+        manifestBytes = Buffer.from(JSON.stringify(manifest, null, 2) + '\n');
+    }
     assert.equal(hash(manifestBytes), policy.manifestSha256, 'Package differs from the approved manifest');
+    if (policy.recipeTestVersion !== undefined) fs.writeFileSync(manifestPath, manifestBytes);
 }
 console.log('Approved manifest matched for ' + sourceCommit + ': ' + policy.manifestSha256);
