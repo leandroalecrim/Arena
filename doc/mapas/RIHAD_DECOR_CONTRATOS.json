@@ -2,6 +2,8 @@
   "schemaVersion": 1,
   "collisionTile": 767,
   "reservedTile": "Última célula transparente do atlas D; flags15, usada na camada2 somente nas bases explícitas dos Map009/011/018. Não reutilizar para arte.",
+  "northOnlyTile": 766,
+  "northOnlyReason": "Penúltima célula transparente do atlas D; flags7 (sul, oeste e leste bloqueados, norte livre), usada na camada2 somente nas frontCells explícitas. Não reutilizar para arte.",
   "profiles": {
     "floorSingle": {
       "cells": [
@@ -37,6 +39,25 @@
       ],
       "reason": "Bacia e pedestal ocupam2x2. Deslocamento visual+24px em X alinha o centro da exportação96x144 à união dos quatro tiles; evento lógico e Y de profundidade preservados."
     },
+    "courtGate": {
+      "cells": [
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "frontCells": [
+        [
+          0,
+          0
+        ]
+      ],
+      "reason": "Folha fechada de três tiles, com apoio na fileira do evento. Laterais sólidas; o centro mantém o acesso existente e só abre para o norte, lado da aproximação. A projeção na fileira acima não bloqueia o chão."
+    },
     "trunk": {
       "cells": [
         [
@@ -45,6 +66,19 @@
         ]
       ],
       "reason": "Somente tronco/base no chão; copa livre sobre os tiles vizinhos."
+    },
+    "trunkPalm2": {
+      "cells": [
+        [
+          0,
+          0
+        ]
+      ],
+      "renderOffset": [
+        -30,
+        0
+      ],
+      "reason": "PALM2: tronco desenhado fora do eixo do quadro96x144, centro54px a partir da célula. Deslocamento visual−30px em X o alinha ao centro24px; base, evento lógico e Y de profundidade preservados."
     },
     "table": {
       "cells": [
@@ -169,8 +203,11 @@
     "CACTUS3.IMG": "floorSingle",
     "NFOUNT1D.DFA": "urbanFountain",
     "PALM1.IMG": "trunk",
-    "PALM2.IMG": "trunk",
+    "PALM2.IMG": "trunkPalm2",
     "PALM3.IMG": "trunk"
+  },
+  "access": {
+    "courtDoor": "courtGate"
   },
   "facade": {
     "awningRustSouth": "suspended",

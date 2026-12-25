@@ -6,7 +6,7 @@ function add(map,id,category,type,x,y){
  const s=spec(),profile=s[category][type],p=s.profiles[profile];if(!p)throw Error('Missing decor profile '+category+'/'+type);
  if(!map.arenaDecor)map.arenaDecor=[];
  if(map.arenaDecor.some(v=>v.id===id))throw Error('Duplicate decor '+id);
- map.arenaDecor.push({id,category,type,profile,x,y,cells:p.cells.map(([dx,dy])=>[x+dx,y+dy]),...(p.renderOffset?{renderOffset:p.renderOffset}:{} )});
+ map.arenaDecor.push({id,category,type,profile,x,y,cells:p.cells.map(([dx,dy])=>[x+dx,y+dy]),...(p.frontCells?{frontCells:p.frontCells.map(([dx,dy])=>[x+dx,y+dy])}:{}),...(p.renderOffset?{renderOffset:p.renderOffset}:{} )});
 }
 function sign(map,p,atlas,module){
  if(module.w!==1||module.h!==1)throw Error('Sign requires an explicit 1x1 module: '+p.id);
@@ -26,6 +26,12 @@ function finalize(map){
   map.data[i]=s.collisionTile;cells.add(x+','+y);
  }
  t.flags[s.collisionTile]=15;
+ // Access cells of a closed leaf: native passage only through their north edge.
+ for(const p of map.arenaDecor||[])for(const[x,y]of p.frontCells||[]){
+  if(x<0||y<0||x>=map.width||y>=map.height)throw Error('Decor access out of bounds '+p.id);
+  const i=2*n+y*map.width+x;if(map.data[i]&&map.data[i]!==s.northOnlyTile)throw Error('Decor access layer occupied '+p.id);
+  map.data[i]=s.northOnlyTile;t.flags[s.northOnlyTile]=7;
+ }
  map.arenaDecorBlocked=[...cells].map(k=>k.split(',').map(Number));
  map.arenaDecorRevision=1;
  fs.writeFileSync(path.join(root,'data/Tilesets.json'),'[\n'+sets.map(v=>JSON.stringify(v)).join(',\n')+'\n]\n');

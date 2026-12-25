@@ -1,0 +1,417 @@
+{
+ "modo": "portao",
+ "base": "0552c8deadfb48cc14988c148c70e9668b0dd19b",
+ "estatico": {
+  "passagemAlterada": [
+   {
+    "celula": [
+     359,
+     384
+    ],
+    "antes": 0,
+    "depois": 15
+   },
+   {
+    "celula": [
+     360,
+     384
+    ],
+    "antes": 0,
+    "depois": 7
+   },
+   {
+    "celula": [
+     361,
+     384
+    ],
+    "antes": 0,
+    "depois": 15
+   }
+  ],
+  "eventosIguais": true,
+  "regioesIguais": true,
+  "desenhoIgual": true
+ },
+ "lateralEsquerda": {
+  "de": [
+   358,
+   384
+  ],
+  "tecla": "ArrowRight",
+  "para": [
+   9,
+   358,
+   384,
+   6
+  ]
+ },
+ "lateralDireita": {
+  "de": [
+   362,
+   384
+  ],
+  "tecla": "ArrowLeft",
+  "para": [
+   9,
+   362,
+   384,
+   4
+  ]
+ },
+ "descidaEsquerda": {
+  "de": [
+   359,
+   383
+  ],
+  "tecla": "ArrowDown",
+  "para": [
+   9,
+   359,
+   383,
+   2
+  ]
+ },
+ "descidaDireita": {
+  "de": [
+   361,
+   383
+  ],
+  "tecla": "ArrowDown",
+  "para": [
+   9,
+   361,
+   383,
+   2
+  ]
+ },
+ "subidaEsquerda": {
+  "de": [
+   359,
+   385
+  ],
+  "tecla": "ArrowUp",
+  "para": [
+   9,
+   359,
+   385,
+   8
+  ]
+ },
+ "subidaDireita": {
+  "de": [
+   361,
+   385
+  ],
+  "tecla": "ArrowUp",
+  "para": [
+   9,
+   361,
+   385,
+   8
+  ]
+ },
+ "porTras": {
+  "de": [
+   360,
+   385
+  ],
+  "tecla": "ArrowUp",
+  "para": [
+   9,
+   360,
+   385,
+   8
+  ]
+ },
+ "entradaMantida": [
+  11,
+  81,
+  123,
+  8
+ ],
+ "saidaMantida": [
+  9,
+  360,
+  381,
+  8
+ ],
+ "reaproximacao": [
+  [
+   9,
+   360,
+   382,
+   2
+  ],
+  [
+   9,
+   360,
+   383,
+   2
+  ],
+  [
+   11,
+   81,
+   123,
+   8
+  ]
+ ],
+ "clique": [
+  {
+   "de": [
+    360,
+    381
+   ],
+   "alvo": [
+    360,
+    384
+   ],
+   "toque": false,
+   "rota": [
+    "9:360,381",
+    "9:360,382",
+    "9:360,383",
+    "9:360,384",
+    "11:81,123"
+   ],
+   "para": [
+    11,
+    81,
+    123,
+    8
+   ]
+  },
+  {
+   "de": [
+    357,
+    383
+   ],
+   "alvo": [
+    360,
+    384
+   ],
+   "toque": true,
+   "rota": [
+    "9:357,383",
+    "9:358,383",
+    "9:359,383",
+    "9:360,383",
+    "9:360,384",
+    "11:81,123"
+   ],
+   "para": [
+    11,
+    81,
+    123,
+    8
+   ]
+  },
+  {
+   "de": [
+    360,
+    385
+   ],
+   "alvo": [
+    360,
+    384
+   ],
+   "toque": false,
+   "rota": [
+    "9:360,385",
+    "9:359,385",
+    "9:358,385",
+    "9:358,384",
+    "9:358,383",
+    "9:359,383",
+    "9:360,383",
+    "9:360,384",
+    "11:81,123"
+   ],
+   "para": [
+    11,
+    81,
+    123,
+    8
+   ]
+  },
+  {
+   "de": [
+    360,
+    385
+   ],
+   "alvo": [
+    360,
+    384
+   ],
+   "toque": true,
+   "rota": [
+    "9:360,385",
+    "9:359,385",
+    "9:358,385",
+    "9:358,384",
+    "9:358,383",
+    "9:359,383",
+    "9:360,383",
+    "9:360,384",
+    "11:81,123"
+   ],
+   "para": [
+    11,
+    81,
+    123,
+    8
+   ]
+  },
+  {
+   "de": [
+    358,
+    384
+   ],
+   "alvo": [
+    359,
+    384
+   ],
+   "toque": false,
+   "rota": [
+    "9:358,384"
+   ],
+   "para": [
+    9,
+    358,
+    384,
+    6
+   ]
+  },
+  {
+   "de": [
+    362,
+    384
+   ],
+   "alvo": [
+    361,
+    384
+   ],
+   "toque": true,
+   "rota": [
+    "9:362,384"
+   ],
+   "para": [
+    9,
+    362,
+    384,
+    4
+   ]
+  }
+ ],
+ "semCondicao": [
+  {
+   "de": [
+    360,
+    383
+   ],
+   "tecla": "ArrowDown",
+   "para": [
+    9,
+    360,
+    384,
+    2
+   ]
+  },
+  {
+   "tecla": "ArrowDown",
+   "para": [
+    9,
+    360,
+    384,
+    2
+   ]
+  },
+  {
+   "tecla": "ArrowLeft",
+   "para": [
+    9,
+    360,
+    384,
+    4
+   ]
+  },
+  {
+   "tecla": "ArrowRight",
+   "para": [
+    9,
+    360,
+    384,
+    6
+   ]
+  },
+  {
+   "tecla": "ArrowUp",
+   "para": [
+    9,
+    360,
+    383,
+    8
+   ]
+  }
+ ],
+ "retomada": [
+  {
+   "guardada": [
+    359,
+    384
+   ],
+   "retomada": [
+    359,
+    385
+   ],
+   "alcancaRihad": true
+  },
+  {
+   "guardada": [
+    361,
+    384
+   ],
+   "retomada": [
+    361,
+    385
+   ],
+   "alcancaRihad": true
+  },
+  {
+   "guardada": [
+    360,
+    384
+   ],
+   "retomada": [
+    360,
+    384
+   ],
+   "alcancaRihad": true
+  },
+  {
+   "guardada": [
+    360,
+    385
+   ],
+   "retomada": [
+    360,
+    385
+   ],
+   "alcancaRihad": true
+  },
+  {
+   "guardada": [
+    360,
+    381
+   ],
+   "retomada": [
+    360,
+    381
+   ],
+   "alcancaRihad": true
+  }
+ ],
+ "recursosPreservados": true,
+ "navegador": "159.0.8154.113",
+ "erros": [],
+ "conferido": true
+}

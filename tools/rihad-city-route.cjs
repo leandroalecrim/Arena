@@ -125,7 +125,10 @@ function build(map, config, recovery) {
     require('./rihad-facade-props.cjs')(map);
     require('./rihad-lateral-entries.cjs')(map,'urban');
     require('./rihad-entrance-assembly.cjs')(map);
-    require('./rihad-decor-contracts.cjs').finalize(map);
+    const contracts = require('./rihad-decor-contracts.cjs');
+    const courtDoor = position('courtDoor');
+    contracts.add(map, 'rihad.court.gate', 'access', 'courtDoor', courtDoor.x, courtDoor.y);
+    contracts.finalize(map);
     fs.writeFileSync(path.join(root, 'data/ArenaRecovery.json'), JSON.stringify(recovery, null, 2) + '\n');
 }
 
