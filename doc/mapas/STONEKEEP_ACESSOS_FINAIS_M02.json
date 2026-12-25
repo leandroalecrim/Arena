@@ -574,5 +574,32 @@
     "evidence": "doc/evidencias/stonekeep-refugio-5060/diagnostico.json",
     "diagram": "doc/evidencias/stonekeep-refugio-5060/planta-local.png",
     "runtimeChanges": false
+  },
+  "optionalKeyDiagnosis": {
+    "original": [
+      40,
+      30
+    ],
+    "map015Center": [
+      150,
+      93
+    ],
+    "sourceFlat": "KEY.IMG",
+    "rawMap1": "0x8005",
+    "rawFlor": "0x0500",
+    "trigger": [
+      40,
+      30,
+      8,
+      255
+    ],
+    "infCommand": "+2",
+    "identifiedAs": "Chave de ferro; wiki + tabela de nomes originais, sem dedução pela aparência",
+    "state": "missing optional collectible source in adaptation; exact eligible lock/group and use semantics unconfirmed",
+    "specificDoorLinkConfirmed": false,
+    "primaryCampaignKeyRequirement": false,
+    "runtimeChanges": false,
+    "evidence": "doc/evidencias/stonekeep-chave-opcional/diagnostico.json",
+    "nextDependency": "focal original key-use eligibility/consumption evidence or explicit project adaptation decision; no item/event/door rule created"
   }
 }

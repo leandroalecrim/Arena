@@ -1,0 +1,30 @@
+{
+  "baseDevelop": "07ad1e3ecc44ddac6e38b4d67fee230f5d2d26bb",
+  "manifest": "doc/evidencias/stonekeep-chave-opcional/diagnostico.json",
+  "manifestSha256LF": "8c73f054f5ee98ca37a43945a5c5f2f0c6b441898d762355a2445335c034333b",
+  "records": {
+    "keyFlat": 1,
+    "keyTriggerAtSource": 1,
+    "doorsWithLocks": 12,
+    "lockDistribution": {
+      "1": 5,
+      "2": 5,
+      "3": 2
+    },
+    "projectIronKeyItemAndEventAbsent": true,
+    "keyVisualRegistryEntryAbsent": true,
+    "originalSpecificDoorLinkConfirmed": false
+  },
+  "matrixChange": "diagnostic metadata only; removing optionalKeyDiagnosis yields exact base data",
+  "generatorConsumers": "No reference to optionalKeyDiagnosis in runtime or generators; source routes/hash/locks unchanged",
+  "rawExtractionIgnored": true,
+  "originalGameExecuted": false,
+  "A1ResearchRepeated": false,
+  "personalSavesAccessed": false,
+  "functionalGameTestsExecuted": false,
+  "staticAccess": "key only;91tile steps in both door models, no locked door used; not gameplay",
+  "primaryRouteEvidence": "reused; deliberately restrictive exploratory probe is not a reproduced game failure",
+  "Pages": "mq02-test-42bd59e unchanged",
+  "runtimeAndToolsDiffEmpty": true,
+  "newLinksChecked": 4
+}
