@@ -1,5 +1,44 @@
 # M02-04 — Stonekeep: cobertura funcional e histórico
 
+## A1 — tentativa de observação original, bloqueio de execução visual
+
+**Base develop `1e819e2004e222c82c3943213c5a17c96bf0c3b2`, referência main `6990cb2`, feature `feature/m02-stonekeep-a1-observacao-original`.** Investigação somente do executável original para os dois tipos representativos, sem alteração da adaptação. **Resultado: não foi possível reconhecer uma cena jogável; os quatro blocos continuam indeterminados.** A execução focal foi encerrada, sem investigação ampla ou solicitação de teste ao responsável.
+
+### Ambiente e preparação da sessão
+
+- **Original:** Arena CD-ROMV1.07 da instalação já identificada pelo ACD.EXE SHA-256 `40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d`. MIF39699021 SHA-256 `4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b`. O manifesto inclui também GLOBAL.BSA; não se usou uma reimplementação como observação.
+- **Ambiente:** Windows NT10.0.19045.0; DOSBox0.74 da instalação, SHA-256 `e09f78e60b5be25a6af0381b71a90b8aa625f2ea42ecd427638edf2abb7130f0`. Janela,25000cycles, renderer `surface`; captura retornada428×345.
+- **Cópia privada:** `tmp/original-a1-session/` nesta worktree, ignorada pelo Git.141 arquivos de recursos copiados e conferidos por hash;136 arquivos de estado excluídos sem ler seus conteúdos: extensões numéricas, NAMES.DAT, CHARACTR.REC e prefixo SAVE. NAMES.DAT foi inicializado somente na cópia a partir do template fornecido NAMES.CLR. Nenhum save existente foi importado ou carregado.
+- **Montagem:** C gravável e D como CD-ROM apontam ambos apenas à ARENA da cópia. ARENADATA aponta a C. DOSBox.exe/SDL.dll/SDL_net.dll também foram copiados; logs, mapper e capturas usam tmp. A instalação original não foi montada pela configuração validada. Nenhum mapa, executável, altura, colisão ou física foi editado; nenhuma passagem livre foi ativada.
+- **Método de abertura:** `DOSBox.exe -noconsole -conf <sessão>\research.conf`, diretório de trabalho `<sessão>\DOSBox`. Configuração derivada da instalada, alterando somente montagem/ARENADATA e apresentação/captura/mapper. Hash da configuração e comando do ACD registrados no [manifesto](evidencias/stonekeep-a1-original/observacao.json); configuração e arquivos originais permanecem só em tmp.
+
+**Intercorrência da preparação preservada:** a primeira gravação da configuração falhou por substituição regex de um caminho Windows. O comando seguinte iniciou o processo privado21264 sem o arquivo pretendido; ele foi encerrado, sem controle de jogo ou inferência de comportamento. A configuração foi corrigida e validada antes da tentativa focal9256. Os136 arquivos de estado originais conservaram seus metadados e datas anteriores à criação da sessão; os141 recursos da origem e da cópia continuam com os hashes esperados. Não atribuir a falha de preparação a colisão ou comportamento do jogo.
+
+### Tentativa focal e confirmação de posição
+
+A janela retornada para o executável privado foi selecionada unicamente pela API de controle de Windows; seu título indicou **DOSBox0.74 / Program: ACD**. A primeira captura não correspondia ao cliente esperado e foi descartada, sem usar suas coordenadas. Após nova seleção/ativação, a moldura da janela do DOSBox apareceu, mas a área do jogo permaneceu preta. Uma única tecla **Esc** foi enviada para dispensar eventual abertura; nova captura continuou preta. Não foram enviados comandos de deslocamento, câmera, salto, mergulho, teleporte ou salvar/carregar.
+
+**Posição, orientação e estado do personagem não estabelecidos.** Nenhuma personagem ou checkpoint foi criado/carregado; nenhum posicionamento técnico foi aplicado. As coordenadas abaixo são os alvos do diagnóstico, não posições observadas. Sem correspondência cenário↔posição, não há base para afirmar entrada, retorno ou bloqueio físico.
+
+| Tipo e alvo | Sentido pretendido | Resultado observado | Classificação |
+| --- | --- | --- | --- |
+|0x1008, MIF(83,8) |(83,7) →(83,8) →(83,9) | Deslocamento não tentado: cena/posição não identificadas | **Indeterminado**, não é prova de passagem bloqueada |
+|0x1008, MIF(83,8) |(83,9) →(83,8) →(83,7) | Retorno não observado, pelo mesmo bloqueio visual | **Indeterminado** |
+|0x1908, MIF(84,8) |(84,7) →(84,8) →(84,9) | Deslocamento não tentado: cena/posição não identificadas | **Indeterminado**, não é prova de passagem permitida |
+|0x1908, MIF(84,8) |(84,9) →(84,8) →(84,7) | Retorno não observado, pelo mesmo bloqueio visual | **Indeterminado** |
+
+**Sob o volume, subida ou outro comportamento:** nenhum foi observado em qualquer sentido. Não houve deslocamento de câmera que pudesse ser confundido com travessia. O título confirma que o emulador reportou ACD; não confirma carregamento de Stonekeep, posição ou funcionamento jogável.
+
+### Evidência, limite e consequência
+
+[Captura da janela preta](evidencias/stonekeep-a1-original/janela-original-preta.jpg) · [metadados da janela](evidencias/stonekeep-a1-original/janela.json) · [manifesto e quatro resultados](evidencias/stonekeep-a1-original/observacao.json) · [stdout](evidencias/stonekeep-a1-original/stdout.txt) · [stderr](evidencias/stonekeep-a1-original/stderr.txt) · [verificação focal](evidencias/stonekeep-a1-original/verificacao.json).
+
+O log identifica a configuração privada e registra `Warning: file creation failed: D:\RPG Maker MV\Projects\Arena`. A causa da janela preta **não foi determinada**; não atribuir causalidade a esse aviso, renderer, áudio ou geometria. A captura sustenta somente o bloqueio da observação, **não a aparência ou colisão do trecho**. A tentativa foi interrompida nesse ponto, sem investigação ampla de drivers, emulação, executável ou formato de saves. Somente os processos da cópia foram encerrados; não ficaram sessões de pesquisa ativas.
+
+**Impacto:** MIF(83,8)/(84,8) permanecem indeterminados. MIF(85,8)/(86,8) também permanecem indeterminados: compartilhar a codificação não autoriza inferir travessia. Nenhuma divergência funcional foi comprovada e **nenhum ajuste da adaptação é justificável nesta entrega**. Manter os36 tiles bloqueados e os contornos existentes. Outra tentativa espacial depende primeiro de uma execução/captura isolada que mostre o original e permita reconhecer o personagem, sem corrigir física/mapas ou usar passagem livre. Isso não vira teste obrigatório do responsável nem autoriza investigação geral por associação.
+
+Nenhum executável, save, recurso extraído ou configuração original foi versionado. Foram retidos somente relatório, manifestos, logs de inicialização e a captura necessária ao bloqueio. Jogo adaptado, contagens, persistência e propostas visuais permanecem intactos; Pages continua `mq02-test-42bd59e`. Testes manuais e M02-BAL seguem adiados; Stonekeep/M02 não concluídos.
+
 ## A1 — triagem delimitada dos quatro blocos elevados
 
 **Base `origin/develop 97ea6376b7da0cef2a24caa43f3ddff8cf6e9cc3`, feature `feature/m02-stonekeep-a1-diagnostico`. Diagnóstico, sem correção de geometria.** A pendência explícita está em `underStructureCandidates` de [A1 oeste](mapas/STONEKEEP_A1_OESTE_M02.json) e nos quatro registros A1 de `preserved` da [matriz de acessos](mapas/STONEKEEP_ACESSOS_FINAIS_M02.json): **MIF(83…86,8)**. Não abrange todas as elevações de A1, os volumes(67,26)/(15,79), o candidato de refúgio(50,60) ou outra dungeon.

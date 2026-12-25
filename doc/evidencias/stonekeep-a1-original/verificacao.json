@@ -1,0 +1,26 @@
+{
+  "baseDevelop": "1e819e2004e222c82c3943213c5a17c96bf0c3b2",
+  "referenceMain": "6990cb2f08779563731bfc0f2537d5477a5b746d",
+  "manifest": "doc/evidencias/stonekeep-a1-original/observacao.json",
+  "manifestSha256LF": "2c2ac185057a86d1832b1847bebb5fd96b428e66b7a52c149f1ee0a9e44c0fe5",
+  "resultRows": 4,
+  "spatialResultsObserved": 0,
+  "blackJpegFormatDimensionsAndHashVerified": true,
+  "imageDimensions": [
+    428,
+    345
+  ],
+  "imageRecompressed": false,
+  "sourceAssetsMatched": 141,
+  "sourceStateMetadataUnchanged": 136,
+  "newStateFilesInPrivateCopy": [],
+  "personalSaveContentsRead": false,
+  "originalFilesVersioned": false,
+  "gameTestsAdaptedExecuted": false,
+  "codeMapsAssetsChanges": false,
+  "Pages": "mq02-test-42bd59e unchanged",
+  "localLinksChecked": 9,
+  "runtimeAndToolsDiffEmpty": true,
+  "privateSessionIgnored": true,
+  "allowedChanges": "Only operational documents, research manifests, startup logs and black-window screenshot"
+}

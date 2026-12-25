@@ -1,0 +1,219 @@
+{
+  "baseDevelop": "1e819e2004e222c82c3943213c5a17c96bf0c3b2",
+  "referenceMain": "6990cb2f08779563731bfc0f2537d5477a5b746d",
+  "scope": "Only original A1 representative volumes83,8 and84,8, each direction; no adapted runtime change",
+  "original": {
+    "version": "Arena CD-ROM V1.07, previously identified for this exact installed ACD hash",
+    "executable": {
+      "file": "ACD.EXE",
+      "bytes": 174429,
+      "sha256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d"
+    },
+    "map": {
+      "file": "39699021.MIF",
+      "bytes": 9924,
+      "sha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b"
+    },
+    "archive": {
+      "file": "GLOBAL.BSA",
+      "bytes": 16802136,
+      "sha256": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d"
+    }
+  },
+  "environment": {
+    "emulator": {
+      "name": "DOSBox 0.74",
+      "exeSha256": "e09f78e60b5be25a6af0381b71a90b8aa625f2ea42ecd427638edf2abb7130f0"
+    },
+    "host": "Windows NT10.0.19045.0; original DOS executable under DOSBox, not OpenTESArena",
+    "cpuCycles": 25000,
+    "renderer": "surface",
+    "fullscreen": false,
+    "window": {
+      "app": "process:D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-a1-observacao-original\\tmp\\original-a1-session\\DOSBox\\DOSBox.exe",
+      "id": 1116252,
+      "title": "DOSBox 0.74, Cpu speed:    25000 cycles, Frameskip  0, Program:      ACD"
+    },
+    "capturedSize": [
+      428,
+      345
+    ],
+    "sessionId": 7,
+    "targetProcessId": 9256
+  },
+  "preparation": {
+    "session": "tmp/original-a1-session",
+    "gameAssetsCopied": 141,
+    "stateFilesExcludedWithoutReadingContents": 136,
+    "newNamesFile": "NAMES.DAT initialized in private copy from supplied NAMES.CLR, not personal NAMES.DAT",
+    "originalMounted": false,
+    "mounts": "C writable and D CD-ROM both point only to the private copy",
+    "configSha256": "9361595ae69bd0c9a6b541ad57ab152ada0ad6f035ab3e6fcab977c0ada228a3",
+    "configChanges": "Only explicit private mount/ARENADATA paths and display/capture/mapper settings; no map, executable, collision, height or physics patch",
+    "emulatorAndDllsCopied": true,
+    "freshCharacterCreated": false,
+    "checkpointLoaded": false,
+    "technicalPositionPreparation": false,
+    "autoexecCommand": "ACD -Ssbpdig.adv -IOS220 -IRQS7 -DMAS1 -Mgenmidi.adv -IOM330 -IRQM2 -DMAM1",
+    "configurationSource": "Installed DOSBox-0.74/arena.conf, read only; source CPU/device/memory settings retained",
+    "originalConfigSha256": "1906ff250b49117818644416c6ca343c5c00ab96b877481f99a602d09b8ade6d"
+  },
+  "attempt": {
+    "prelaunchError": "Python regex replacement failed on Windows backslashes; the following shell line started PID21264 without the intended config. No controls/capture or gameplay inference; own process stopped. Configuration recreated and validated before the focal launch.",
+    "focalLaunch": "PID9256, 2026-12-25 13:40:20 local, private DOSBox with -noconsole -conf private/research.conf",
+    "programReported": "ACD in the returned DOSBox window title",
+    "captureRecovery": "Initial capture did not correspond to the expected client; discarded. Window uniquely reselected/activated; recovered capture shows black game client.",
+    "control": "One Escape to dismiss opening; no displacement, camera, teleport, save/load or collision input",
+    "finalResult": "Window remained black; original scene, player location, orientation and traversal could not be recognized",
+    "cause": "unknown; file-creation warning in log recorded, not proven to cause the black image",
+    "stopped": "Only own private processes21264/9256 were targeted for termination when present, with executable-path check; both confirmed absent. No wider investigation."
+  },
+  "results": [
+    {
+      "type": "0x1008",
+      "routeOriginal": [
+        [
+          83,
+          7
+        ],
+        [
+          83,
+          8
+        ],
+        [
+          83,
+          9
+        ]
+      ],
+      "playerPosition": "not established",
+      "orientation": "not established",
+      "state": "no recognizable player/menu/scenario; no save loaded",
+      "movementAttempted": false,
+      "passage": "not observed, neither blocked nor allowed established",
+      "underOverOrOther": "not observed",
+      "classification": "indeterminado",
+      "reason": "Original program window remained black after activation recovery and one Escape; location could not be confirmed"
+    },
+    {
+      "type": "0x1008",
+      "routeOriginal": [
+        [
+          83,
+          9
+        ],
+        [
+          83,
+          8
+        ],
+        [
+          83,
+          7
+        ]
+      ],
+      "playerPosition": "not established",
+      "orientation": "not established",
+      "state": "no recognizable player/menu/scenario; no save loaded",
+      "movementAttempted": false,
+      "passage": "not observed, neither blocked nor allowed established",
+      "underOverOrOther": "not observed",
+      "classification": "indeterminado",
+      "reason": "Original program window remained black after activation recovery and one Escape; location could not be confirmed"
+    },
+    {
+      "type": "0x1908",
+      "routeOriginal": [
+        [
+          84,
+          7
+        ],
+        [
+          84,
+          8
+        ],
+        [
+          84,
+          9
+        ]
+      ],
+      "playerPosition": "not established",
+      "orientation": "not established",
+      "state": "no recognizable player/menu/scenario; no save loaded",
+      "movementAttempted": false,
+      "passage": "not observed, neither blocked nor allowed established",
+      "underOverOrOther": "not observed",
+      "classification": "indeterminado",
+      "reason": "Original program window remained black after activation recovery and one Escape; location could not be confirmed"
+    },
+    {
+      "type": "0x1908",
+      "routeOriginal": [
+        [
+          84,
+          9
+        ],
+        [
+          84,
+          8
+        ],
+        [
+          84,
+          7
+        ]
+      ],
+      "playerPosition": "not established",
+      "orientation": "not established",
+      "state": "no recognizable player/menu/scenario; no save loaded",
+      "movementAttempted": false,
+      "passage": "not observed, neither blocked nor allowed established",
+      "underOverOrOther": "not observed",
+      "classification": "indeterminado",
+      "reason": "Original program window remained black after activation recovery and one Escape; location could not be confirmed"
+    }
+  ],
+  "visualEvidence": {
+    "file": "doc/evidencias/stonekeep-a1-original/janela-original-preta.jpg",
+    "sha256": "e6dcf46986cfba1c20e7c44563682029dadabc73994afdf247b60a1b22f17a71",
+    "purpose": "Evidence of observation blocker only; not visual proof of any crossing",
+    "format": "JPEG, original Computer Use payload; extension corrected without recompression"
+  },
+  "logs": {
+    "stdout": {
+      "file": "doc\\evidencias\\stonekeep-a1-original\\stdout.txt",
+      "bytes": 512,
+      "sha256": "768aa3e57e0b7ad12b66ee77d06802d3ea5132af15f31679ebf634015e98f244",
+      "rawPrivateBytes": 520,
+      "rawPrivateSha256": "2a5a2db927d177325559dec492652da36401ee9e219db203e7b34c0d6abeba21",
+      "textTransform": "UTF-8 LF for versioned text; raw log remains in ignored session"
+    },
+    "stderr": {
+      "file": "doc\\evidencias\\stonekeep-a1-original\\stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rawPrivateBytes": 0,
+      "rawPrivateSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "textTransform": "UTF-8 LF for versioned text; raw log remains in ignored session"
+    }
+  },
+  "preservation": {
+    "originalAndPrivateAssetHashesStillMatch": 141,
+    "originalStateMetadataUnchanged": 136,
+    "personalSavesCopiedOrMigrated": false,
+    "personalSavesModified": false,
+    "privateNumericStateFilesGenerated": [],
+    "originalDerivativesVersioned": false,
+    "mapsPhysicsFreePassModified": false,
+    "adaptedRuntimeModified": false,
+    "Pages": "mq02-test-42bd59e unchanged",
+    "sourceStateLastWritePredatesSessionCreation": true,
+    "sourceStateMetadataBaseline": "Before the validated focal launch; original state timestamps also predate creation of this private session",
+    "personalSaveContentsReadByResearchTools": false
+  },
+  "impact": {
+    "83,8": "indeterminado",
+    "84,8": "indeterminado",
+    "85,8": "indeterminado; no inference from matching84,8 type",
+    "86,8": "indeterminado; no inference from matching83,8 type"
+  },
+  "smallestJustifiableChange": "None. No functional divergence proved by original gameplay; retain36 blocked adapted tiles and all existing contours. A future bounded original execution/capture repair must precede another location/traversal attempt.",
+  "manualOwnerTests": "remain postponed; no request or approval inferred"
+}
