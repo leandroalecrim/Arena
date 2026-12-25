@@ -1,0 +1,422 @@
+{
+  "baseDevelop": "07ad1e3ecc44ddac6e38b4d67fee230f5d2d26bb",
+  "scope": "Only optional key40,30, its trigger and the12 explicit lock candidates; no runtime implementation",
+  "sources": {
+    "mif": {
+      "file": "39699021.MIF",
+      "sha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b"
+    },
+    "layersReused": {
+      "MAP1": {
+        "decodedBytes": 16200,
+        "sha256": "7df7374862e107933652ed9e94069e66df252b9601d46d5347fb4e3bc5e804da"
+      },
+      "FLOR": {
+        "decodedBytes": 16200,
+        "sha256": "b05da0a6335a5166332b4decf83ee2d624a1b683577603ceecbd51be1694f449"
+      }
+    },
+    "inf": {
+      "file": "STKEEP1.INF",
+      "archiveSha256": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+      "entryOffset": 12657582,
+      "entryBytes": 3411,
+      "entrySha256": "1b8842b438e37d14bc9f9abeea7ff28e629d5b279dca313daa3eee0d58bebd5c",
+      "decodedCacheSha256": "b14320bebf4d760c73f79775119d1420ea8b61d1565dc215f98b5107b208bd63"
+    },
+    "executable": {
+      "file": "ACD.EXE",
+      "version": "Arena CD-ROM V1.07 previously identified by this exact hash",
+      "sha256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+      "existingUnpackedSha256": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca"
+    },
+    "wiki": {
+      "file": "doc/wiki/Arena_Fang Lair (quest) - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+      "page": 2,
+      "sha256": "623b7ff191c51f47176f02b4fae35a9b51f953d37c71fb6445a0b711cb55c1ae",
+      "reading": "Iron key on island40,30, optional for parchment, can open one of several locked residential doors; no coordinate mapping supplied"
+    },
+    "auxiliaryCode": {
+      "project": "OpenTESArena",
+      "localFileHashes": {
+        "INFFile.cpp": "1d9769ab1aee6d0db0eab5c0bd93932e22905bf6be53b2361d4b6dca0a4f1321",
+        "MapGeneration.cpp": "6ed666a503ddce27e49c8c4aedf18ca522a88ee61c5337141ee18e771259e378",
+        "ExeData.cpp": "24c57c018bbac9de583be48b10104b8150571c300510c27aa06cbd7ce1e0ceb1",
+        "acdExeStrings.txt": "51c248b281c65690b218b600f32f70c23ae9da4e502eed2709007b67225949b7"
+      },
+      "reading": "INF +n parsed as key selector with revisedID=(n-1)%12; lock builder separately reads lockLevel. This is auxiliary format interpretation, not original use behavior.",
+      "recordedMapGenerationAndExeDataCommit": "4f11a858f401ea23b2211e2d0485cadb58b32296",
+      "INFFileCacheCommit": null,
+      "INFFileCacheProvenanceLimit": "Existing Rihad consultation copy identified by hash; exact upstream commit not independently verified in this review."
+    }
+  },
+  "key": {
+    "original": [
+      40,
+      30
+    ],
+    "view": [
+      49,
+      30
+    ],
+    "map015Center": [
+      150,
+      93
+    ],
+    "footprint": [
+      149,
+      92,
+      151,
+      94
+    ],
+    "historicalMap012": [
+      126,
+      93
+    ],
+    "coordinateRule": "MIF base zero; MV=(3+3*(89-X),3+3*Y), X mirrored,3x3 tiles/source cell",
+    "map1": "0x8005",
+    "flor": "0x0500",
+    "flat": 5,
+    "resource": "KEY.IMG",
+    "infItemMarker": 1,
+    "trigger": [
+      40,
+      30,
+      8,
+      255
+    ],
+    "text8": "+2",
+    "identification": "Chave de ferro; original generic key visual, identity corroborated by wiki and name table",
+    "nameEvidence": {
+      "arrayOffset": "0x3ee2b",
+      "selectedEntryOffset": "0x3ee33",
+      "interpretedZeroBasedIndex": 1,
+      "literal": "an Iron"
+    },
+    "observedOriginalGameplay": false
+  },
+  "focalExtraction": {
+    "reason": "Corroborate iron name and generic key/door message references using existing named offsets; no general executable investigation",
+    "method": "NUL-terminated strings at three existing named offsets, count12 for key names; no disassembly or execution",
+    "file": "tmp/stonekeep-chave-fontes/strings-originais.json",
+    "sha256": "0607c8443fe40d1809d6dfe3f58cbd29e24ecd430dab07ca08a8ed420d40a240",
+    "offsets": {
+      "KeyNames": "0x3ee2b",
+      "KeyPickedUp": "0x406a5",
+      "DoorUnlockedWithKey": "0x406bc"
+    },
+    "rawDerivativesIgnored": true,
+    "limitation": "Strings do not establish eligibility, target selection, consumption, persistence or active handler behavior"
+  },
+  "locks": [
+    {
+      "original": [
+        51,
+        15
+      ],
+      "map015Center": [
+        117,
+        48
+      ],
+      "map1": "0xb00e",
+      "lockByte": 1,
+      "logicalId": "stonekeep.access.door.mif51.15",
+      "runtimeRule": "forceableOrdinary",
+      "specificIronKeyLink": "not established"
+    },
+    {
+      "original": [
+        51,
+        19
+      ],
+      "map015Center": [
+        117,
+        60
+      ],
+      "map1": "0xb00e",
+      "lockByte": 1,
+      "logicalId": "stonekeep.access.door.mif51.19",
+      "runtimeRule": "forceableOrdinary",
+      "specificIronKeyLink": "not established"
+    },
+    {
+      "original": [
+        54,
+        19
+      ],
+      "map015Center": [
+        108,
+        60
+      ],
+      "map1": "0xb00e",
+      "lockByte": 1,
+      "logicalId": "stonekeep.access.door.mif54.19",
+      "runtimeRule": "forceableOrdinary",
+      "specificIronKeyLink": "not established"
+    },
+    {
+      "original": [
+        10,
+        33
+      ],
+      "map015Center": [
+        240,
+        102
+      ],
+      "map1": "0xb094",
+      "lockByte": 2,
+      "logicalId": "stonekeep.b3.door.mif10.33",
+      "runtimeRule": "forceableOrdinary",
+      "specificIronKeyLink": "not established"
+    },
+    {
+      "original": [
+        21,
+        42
+      ],
+      "map015Center": [
+        207,
+        129
+      ],
+      "map1": "0xb00f",
+      "lockByte": 2,
+      "logicalId": "stonekeep.b3.door.mif21.42",
+      "runtimeRule": "forceableOrdinary",
+      "specificIronKeyLink": "not established"
+    },
+    {
+      "original": [
+        29,
+        42
+      ],
+      "map015Center": [
+        183,
+        129
+      ],
+      "map1": "0xb00f",
+      "lockByte": 2,
+      "logicalId": "stonekeep.b3.door.mif29.42",
+      "runtimeRule": "forceableOrdinary",
+      "specificIronKeyLink": "not established"
+    },
+    {
+      "original": [
+        39,
+        44
+      ],
+      "map015Center": [
+        153,
+        135
+      ],
+      "map1": "0xb011",
+      "lockByte": 2,
+      "logicalId": "stonekeep.access.door.mif39.44",
+      "runtimeRule": "forceableOrdinary",
+      "specificIronKeyLink": "not established"
+    },
+    {
+      "original": [
+        12,
+        46
+      ],
+      "map015Center": [
+        234,
+        141
+      ],
+      "map1": "0xb094",
+      "lockByte": 2,
+      "logicalId": "stonekeep.b3.door.mif12.46",
+      "runtimeRule": "forceableOrdinary",
+      "specificIronKeyLink": "not established"
+    },
+    {
+      "original": [
+        25,
+        46
+      ],
+      "map015Center": [
+        195,
+        141
+      ],
+      "map1": "0xb00e",
+      "lockByte": 1,
+      "logicalId": "stonekeep.b3.door.mif25.46",
+      "runtimeRule": "forceableOrdinary",
+      "specificIronKeyLink": "not established"
+    },
+    {
+      "original": [
+        39,
+        49
+      ],
+      "map015Center": [
+        153,
+        150
+      ],
+      "map1": "0xb011",
+      "lockByte": 3,
+      "logicalId": "stonekeep.access.door.mif39.49",
+      "runtimeRule": "forceableOrdinary",
+      "specificIronKeyLink": "not established"
+    },
+    {
+      "original": [
+        39,
+        61
+      ],
+      "map015Center": [
+        153,
+        186
+      ],
+      "map1": "0xb011",
+      "lockByte": 3,
+      "logicalId": "stonekeep.c2n.door.mif39.61",
+      "runtimeRule": "forceableOrdinary",
+      "specificIronKeyLink": "not established"
+    },
+    {
+      "original": [
+        65,
+        68
+      ],
+      "map015Center": [
+        75,
+        207
+      ],
+      "map1": "0xb00e",
+      "lockByte": 1,
+      "logicalId": "stonekeep.c1n.door.mif65.68",
+      "runtimeRule": "forceableOrdinary",
+      "specificIronKeyLink": "not established"
+    }
+  ],
+  "relationships": {
+    "confirmed": [
+      "One key flat and associated key-type trigger at40,30",
+      "Iron identification from attributed sources",
+      "Generic purpose: opening a residential locked door, as stated by wiki; source executable includes key-found/key-door messages"
+    ],
+    "notConfirmed": [
+      "Which door or eligible lock group accepts selector+2",
+      "Whether LOCK level is converted into a key type or another criterion",
+      "One-use versus reusable key, consumption timing, automatic pickup and original persistence"
+    ],
+    "rejectedInferenceCriteria": [
+      "Nearest door determines target",
+      "Color/image alone determines identity or target",
+      "ITEM1 or TEXT8 are project item IDs",
+      "+2 automatically means all raw LOCK2 doors"
+    ],
+    "important": "Lack of an explicit target coordinate in these records does not rule out a computed key/lock rule."
+  },
+  "adaptation": {
+    "keyCollectibleItemPresent": false,
+    "keyEventOrNearbyInteractionPresent": false,
+    "keyVisualInM02ObjectsRegistry": false,
+    "keyInTreasureGenerator": false,
+    "reason": "stonekeep-provisions includes container flats7,8,9,10,11,17,18; excludes flat5",
+    "sourceClassification": "Missing optional functional key source, not merely incomplete labeling; exact use rule remains incompletely identified",
+    "currentLocks": {
+      "count": 12,
+      "lockValues": {
+        "1": 5,
+        "2": 5,
+        "3": 2
+      },
+      "policy": "all12 forceableOrdinary, deterministic45frames per raw level; no key/item/resource requirement",
+      "originalFidelity": "project adaptation, not original key use behavior"
+    },
+    "parchmentSource": "stonekeep.parchment / item7 / MQ02 stages40,50; key not required by this source"
+  },
+  "staticKeyAccess": {
+    "results": {
+      "locks_blocked": {
+        "reached": true,
+        "tileSteps": 91,
+        "usedLockedDoorIds": [],
+        "lastSourceCells": [
+          [
+            41,
+            27
+          ],
+          [
+            41,
+            28
+          ],
+          [
+            41,
+            29
+          ],
+          [
+            41,
+            30
+          ],
+          [
+            40,
+            30
+          ]
+        ]
+      },
+      "all_existing_doors_open": {
+        "reached": true,
+        "tileSteps": 91,
+        "usedLockedDoorIds": [],
+        "lastSourceCells": [
+          [
+            41,
+            27
+          ],
+          [
+            41,
+            28
+          ],
+          [
+            41,
+            29
+          ],
+          [
+            41,
+            30
+          ],
+          [
+            40,
+            30
+          ]
+        ]
+      }
+    },
+    "method": "Goal-only two-sided native tile flags/regions; ordinary doors assumed opened, compared12LOCK footprints blocked versus open. Avoid wet nonempty volumes and unmodelled flats except goal. No state or gameplay execution.",
+    "approach": "Final source cells41,27 ->41,28 ->41,29 ->41,30 ->40,30, via existing water bank",
+    "limit": "Not a new native walk, physical original observation or resource/patrol test",
+    "initialProbeLimit": "An exploratory parchment probe used this deliberately over-conservative filter and was not useful; it is not a reproduced campaign failure. Existing campaign evidence reused."
+  },
+  "impact": {
+    "primaryCampaign": "No newly demonstrated blocker. Current universal force adaptation preserves access/return without this key; wiki explicitly says optional for parchment. No quest requirement added.",
+    "countsPreserved": {
+      "encounters": 180,
+      "doors": 70,
+      "treasures": 22,
+      "restPoints": 6
+    },
+    "A1": "Evidence blocker642baad: allfour cells remain indeterminate and solid; no emulator retry or passage change"
+  },
+  "nextBoundedWork": {
+    "functionalAdjustmentNow": "None: do not add an inert item, invent a target or change force rules without proving use semantics or an explicit adaptation decision.",
+    "nextExecutableResearch": "Read only the original key-grant/use paths tied to the known key/door message offsets to determine eligibility and consumption; separate bounded task, not started here.",
+    "futureImplementationDependencies": [
+      "Confirmed eligible door or group criterion",
+      "Original use/consumption behavior or explicit documented adaptation",
+      "Stable collectible source and save-compatible receipt using existing contracts"
+    ]
+  },
+  "preserved": {
+    "runtimeChanged": false,
+    "savesAccessed": false,
+    "originalWrites": false,
+    "newImages": false,
+    "pendingVisualBranches": "separate",
+    "Pages": "mq02-test-42bd59e unchanged",
+    "manualTestsAndM02BAL": "pending",
+    "planning": "resume asset generation after necessary Stonekeep pendencies; no art initiated"
+  }
+}
