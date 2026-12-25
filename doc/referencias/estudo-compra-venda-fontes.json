@@ -1,0 +1,301 @@
+{
+ "documento": "doc/ESTUDO_COMPRA_VENDA.md",
+ "data": "2026-12-25",
+ "base": "0552c8deadfb48cc14988c148c70e9668b0dd19b",
+ "metodo": "Leitura estática. Jogo original e projeto não executados; nenhum comportamento observado.",
+ "ferramenta": "tools/check-shop-original.py",
+ "saida_local": "tmp/comercio (fora do Git)",
+ "original": {
+  "arquivos": {
+   "ACD.EXE": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+   "GLOBAL.BSA": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+   "PAL.COL": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a",
+   "EQUIP.DAT": "26ab5ca3323be763f76713476818229d4106ae4da6b33ce166edeb21dc17bb99",
+   "SELLING.DAT": "ddacea79a86c48e43b8ff158859ffb7322767e7698fc693a112f651dd5eed2f3"
+  },
+  "executavel_descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "codigo": [
+   {
+    "endereco": "0x20e25",
+    "bytes": "be748abb858abf8b",
+    "leitura": "menu da loja, com as letras B, S, R, T, E"
+   },
+   {
+    "endereco": "0x20e33",
+    "bytes": "23c0780f3d040074",
+    "leitura": "cancelar ou escolher Exit deixa a loja; as outras opções voltam ao menu"
+   },
+   {
+    "endereco": "0x210e1",
+    "bytes": "bea401e80e670f82",
+    "leitura": "compra: confere antes se há espaço na mochila"
+   },
+   {
+    "endereco": "0x21101",
+    "bytes": "e8c5030f888c0175",
+    "leitura": "compra: escolha entre Weapon e Armor"
+   },
+   {
+    "endereco": "0x20af6",
+    "bytes": "1ebef313668b4407",
+    "leitura": "linha da lista de armas: nome, mãos ocupadas, peso e preço"
+   },
+   {
+    "endereco": "0x20bc1",
+    "bytes": "1ebef313668b4407",
+    "leitura": "linha da lista de armaduras: nome, parte do corpo, peso e preço"
+   },
+   {
+    "endereco": "0x21243",
+    "bytes": "66a19113bfd411b6",
+    "leitura": "compra: abre a negociação com o preço do item"
+   },
+   {
+    "endereco": "0x21251",
+    "bytes": "663906c205723466",
+    "leitura": "compra: só depois do acordo compara com o ouro"
+   },
+   {
+    "endereco": "0x21260",
+    "bytes": "e876546658723866",
+    "leitura": "compra: depois do ouro, confere o peso"
+   },
+   {
+    "endereco": "0x21267",
+    "bytes": "662906c20566a3fa",
+    "leitura": "compra: só então desconta o ouro"
+   },
+   {
+    "endereco": "0x20f39",
+    "bytes": "803c800f83b100e8",
+    "leitura": "venda: recusa item especial"
+   },
+   {
+    "endereco": "0x20f48",
+    "bytes": "f74406ffff0f84a0",
+    "leitura": "venda: recusa item sem condição, salvo poção"
+   },
+   {
+    "endereco": "0x20f51",
+    "bytes": "f6440e80740950e8",
+    "leitura": "venda: item equipado pede confirmação"
+   },
+   {
+    "endereco": "0x20f6a",
+    "bytes": "3d0200751aeb0b66",
+    "leitura": "venda: poção e acessório mágico partem de um quarto do valor"
+   },
+   {
+    "endereco": "0x20f89",
+    "bytes": "660fb7440666f7e3",
+    "leitura": "venda: os demais usam valor vezes condição atual sobre máxima"
+   },
+   {
+    "endereco": "0x20fc4",
+    "bytes": "660106c205e8027e",
+    "leitura": "venda: soma o ouro"
+   },
+   {
+    "endereco": "0x20fe0",
+    "bytes": "e883fde846005e0f",
+    "leitura": "venda: item comum entra no estoque da loja com preço recalculado, não o valor acordado"
+   },
+   {
+    "endereco": "0x21529",
+    "bytes": "8b3ed5129aa09c00",
+    "leitura": "lista de venda recebe só o nome do item"
+   },
+   {
+    "endereco": "0x213fd",
+    "bytes": "6681fba005000072",
+    "leitura": "estoque com menos de 1.440 minutos é reaproveitado"
+   },
+   {
+    "endereco": "0x19a1b",
+    "bytes": "e8a3040f8467023d",
+    "leitura": "fala da oferta e botões: aceitar, contrapropor, recusar"
+   },
+   {
+    "endereco": "0x19a37",
+    "bytes": "beca65c6067e1303",
+    "leitura": "contraproposta: pede o valor"
+   },
+   {
+    "endereco": "0x19bc6",
+    "bytes": "fe0eb165742c803e",
+    "leitura": "cada rodada reduz as tentativas restantes"
+   },
+   {
+    "endereco": "0x163ab",
+    "bytes": "66505366a1cc059a",
+    "leitura": "feriado: preço vezes fração em quartos, mínimo 1"
+   },
+   {
+    "endereco": "0x19f34",
+    "bytes": "be2f13e894c5c606",
+    "leitura": "acordo pede confirmação final com Yes/No/Cancel"
+   },
+   {
+    "endereco": "0x17951",
+    "bytes": "9ac48f00009aa102",
+    "leitura": "botões da negociação: laço de clique"
+   },
+   {
+    "endereco": "0x1797a",
+    "bytes": "3d590072d23de100",
+    "leitura": "faixa clicável dos três botões"
+   }
+  ],
+  "textos": {
+   "0x444d5": "\t`BUY  OPTIONS",
+   "0x44546": "\t`Your %s is equipped.\r\t`Do you still want to sell it?",
+   "0x41fca": "Enter counter offer :",
+   "0x3d38c": "You don't have enough money.",
+   "0x3d3de": "Your inventory is full.",
+   "0x3d3c5": "Your inventory is empty.",
+   "0x3d40d": "Sorry pal! I am not interested in that...",
+   "0x40533": "This item will encumber you.",
+   "0x440bd": "\t031%s\n\t201%u\n\t228%s\n\t235%lu gp"
+  },
+  "opcoes_da_loja": [
+   "Buy",
+   "Sell",
+   "Repair",
+   "Steal",
+   "Exit"
+  ],
+  "falas_por_bloco": {
+   "EQUIP.DAT": {
+    "oferta inicial": 15,
+    "acordo": 15,
+    "proposta absurda": 15,
+    "encerramento sem acordo": 15,
+    "nova oferta": 15
+   },
+   "SELLING.DAT": {
+    "oferta inicial": 15,
+    "acordo": 15,
+    "proposta absurda": 15,
+    "encerramento sem acordo": 15,
+    "nova oferta": 15
+   }
+  },
+  "feriados": [
+   "4 1 0 4 1 1",
+   "5 1 0 4 1 4",
+   "4 1 4 0 1 1",
+   "5 1 4 0 1 4",
+   "6 1 4 4 4 1",
+   "5 1 4 0 1 4",
+   "5 1 4 4 1 2",
+   "6 1 2 2 2 1",
+   "6 0 4 4 4 1",
+   "4 1 0 4 1 1",
+   "7 1 4 4 2 2",
+   "7 1 2 0 4 4",
+   "6 1 4 4 4 1",
+   "6 1 2 4 4 4",
+   "5 1 2 4 1 4"
+  ],
+  "maos_por_arma": [
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1,
+   2,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "recursos_GLOBAL.BSA": [
+   {
+    "nome": "NEGOTBUT.IMG",
+    "offset": 9602304,
+    "bytes": 1102,
+    "sha256": "cc6ee287eec78af7e7e1f5fff901809e5757a55960d687d38eaa186070a27a58",
+    "dimensoes": [
+     137,
+     13
+    ]
+   },
+   {
+    "nome": "YESNO.IMG",
+    "offset": 16663195,
+    "bytes": 1164,
+    "sha256": "92be46e97cda6389f8a4936e3929cefa102c31bc612be7ece73a533a1c7825b5",
+    "dimensoes": [
+     137,
+     13
+    ]
+   }
+  ]
+ },
+ "manuais": [
+  {
+   "arquivo": "Player Guide.pdf",
+   "sha256": "084d850d63fa3d43faff96a324b3602ade8a36505460c475f4246f87954a66b2",
+   "uso": "p. 39–40 feriados; p. 44–45 loja e condição; p. 53 negociação"
+  },
+  {
+   "arquivo": "Arena Codex Scientia.pdf",
+   "sha256": "039b39e2b261dab355ba0b6bbb95aa464d4b6556125d7d745c188dbf5893de27",
+   "uso": "lojas não compram artefatos; Merchants Festival"
+  }
+ ],
+ "secundarias": [
+  {
+   "arquivo": "doc/wiki/Arena_Buying and Selling Guide - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+   "sha256": "a2265d8844b5fe5becddf8b9ca0176c328df4f9c60d85eef293af382477caa2b",
+   "uso": "limite de ofertas, poção a 25, oferta inicial de 75% não confirmada"
+  },
+  {
+   "arquivo": "doc/wiki/Arena_Services - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+   "sha256": "c5a7b523fdddadf3d52c311b2ac11a33b253f1ae6f16578488bcac662c42fd85",
+   "uso": "venda somente em loja de equipamentos"
+  },
+  {
+   "arquivo": "doc/wiki/Arena_Unofficial FAQ - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+   "sha256": "c54ecc972c757e8cbb97562ae010b748dcabbd839d9c075b1836f3082f90473e",
+   "uso": "item 43: recompra por menos"
+  }
+ ],
+ "projeto": [
+  "js/plugins/Arena_Inventory.js",
+  "js/rpg_scenes.js",
+  "js/rpg_windows.js",
+  "data/Items.json",
+  "data/Weapons.json",
+  "data/Armors.json",
+  "doc/BACKLOG_M02.md",
+  "doc/QUALIDADE_01.md",
+  "doc/DIRETIVA_DE_NAVEGACAO.md",
+  "doc/mapas/RIHAD_SINALIZACAO_M02.json"
+ ],
+ "dependencias_nao_investigadas": [
+  "estalagens",
+  "reparo",
+  "identificação",
+  "roubo",
+  "negociação completa",
+  "guildas",
+  "criação de magias",
+  "geração de estoque",
+  "economia por cidade"
+ ],
+ "nao_confirmado": [
+  "tecla equivalente aos botões da negociação",
+  "oferta inicial de 75%",
+  "ligação entre preço recalculado e recompra mais barata",
+  "aparência das telas montadas"
+ ]
+}
