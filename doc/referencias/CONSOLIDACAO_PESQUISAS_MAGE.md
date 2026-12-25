@@ -23,6 +23,7 @@ O núcleo de pesquisa descreve o jogo original e **não define regras, valores n
 | [Defesas](../MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md) | [mage-magias-defensivas.json](../evidencias/mage-magias-defensivas.json) | `feature/opcional-hammerfell39-mage-magias-defensivas` | `adb86c5` |
 | [Dano mágico](../MAGE_DANO_MAGICO_ORIGINAL.md) | [mage-dano-magico.json](../evidencias/mage-dano-magico.json) | `feature/opcional-hammerfell39-mage-dano-magico` | `e057d53` |
 | [Defesas no save](../MAGE_DEFESAS_SAVE_ORIGINAL.md) | [mage-defesas-save.json](../evidencias/mage-defesas-save.json) | `feature/opcional-hammerfell39-mage-defesas-save` | `3249656` |
+| [Alinhamento SWORD/CHN/LTR](../SPELLSWORD_ALINHAMENTO_SWORD.md) | [spellsword-sword-alinhamento.json](../evidencias/spellsword-sword-alinhamento.json) | `feature/opcional-hammerfell39-spellsword-alinhamento` | `248cf16` |
 
 **Proveniência:** origem desta consolidação `feature/opcional-referencia-mage-consolidacao`, `d6e87ad60e44b480bf4a0c320e7930b69464f8b2`; revisão em `feature/integracao-documental-mage-consolidacao`, baseada em `origin/develop 000bb247e20ce8992fc95049620b5b569148ab13`. Os sete documentos autorais e seus sete manifestos detalhados permanecem intactos. Leitura estática registrada pelo autor sobre ARENA CD-ROM V1.07: ACD.EXE SHA-256 `40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d`, derivado descompactado `8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca`. Esta integração confere consistência documental; não reproduz a leitura do executável nem observa o DOS.
 
@@ -30,7 +31,7 @@ As pesquisas [Mage](../MAGE_HAMMERFELL39_PESQUISA.md), [Estados](../MAGE_ESTADOS
 
 ## Conclusões por nível de evidência
 
-**Referências das camadas atualizadas:** [extração SWORD/AXE/MACE/SHIELD](../HUMANOS_EXTRACAO_CAMADAS.md), origem `f5bb37f`, completa/reproduzível:8 arquivos e36 quadros, prefixos01/11. Isso só demonstra recursos existentes. Equipamento individual, camada selecionada e camada efetivamente desenhada dependem de outras evidências; as conclusões estáticas abaixo não mudaram. Em particular, SWORD é genérica e SHIELD existir/ser selecionada não prova que apareça em jogo. Função e sincronização dos quadros continuam fora do alcance da extração.
+**Referências das camadas atualizadas:** [extração SWORD/AXE/MACE/SHIELD](../HUMANOS_EXTRACAO_CAMADAS.md), origem `f5bb37f`, completa/reproduzível:8 arquivos e36 quadros, prefixos01/11. Isso só demonstra recursos existentes. Equipamento individual, camada selecionada e camada efetivamente desenhada dependem de outras evidências; as conclusões estáticas abaixo não mudaram. Em particular, SWORD é genérica e SHIELD existir/ser selecionada não prova que apareça em jogo. Função e sincronização dos quadros continuam fora do alcance da extração. A pesquisa de alinhamento acrescentada abaixo usa leitura do executável para responder à ordem dos índices e à composição, sem medir tempo ou impacto.
 
 Somente frontal; origens, recortes e irregularidades preservados, sem combinar com corpos ou produzir arte/animação. Esta entrega não resolve as pendências de observação no original nem autoriza implementar propostas.
 
@@ -150,3 +151,11 @@ Estes pontos são escolhas futuras condicionais. Não alteram o exemplar técnic
 ## Verificação desta integração documental
 
 Foram conferidos escopo do diff, estrutura JSON, links internos, referências fixadas no Git, coerência entre os três índices e a configuração técnica existente. Não houve nova leitura da instalação, extração, teste funcional ou acesso a saves. As contagens locais e os455 hashes do inventário são resultados registrados pelo autor, sem nova medição. Evidência focal em [revisao-consolidacao-mage.json](../evidencias/revisao-consolidacao-mage.json). As limitações de observação, extração e interpretação permanecem; M02 e balanceamento não foram encerrados.
+
+## Atualização documental — alinhamento SWORD/CHN/LTR
+
+Origem `248cf16c623e165d14689d842e6df37dd8429ea8`; revisão em `feature/integracao-spellsword-alinhamento-docs`, base `origin/develop 6402a26f39ff3b7881f2f2db6e516eda17445425`. O índice passa de sete para **oito pesquisas reunidas**; relatórios e manifestos anteriores preservados. [Relatório](../SPELLSWORD_ALINHAMENTO_SWORD.md) e [verificação](../evidencias/revisao-alinhamento-spellsword.json).
+
+Pela interpretação estática registrada, corpo e espada usam o mesmo índice, e SWORD é desenhada depois do corpo. `dx=Xs-Xc+4` e `dy=(Ys+Hs)-(Yc+Hc)+14` separam centros/bases antes da projeção; o caminho é igual em CHN/LTR. No masculino os deslocamentos coincidem; no feminino a diferença vem dos cabeçalhos. Foram conferidos hashes das fontes,16 trechos registrados,6 recursos e4 linhas aritméticas, sem nova desmontagem, composição ou execução. Essa conferência não converte os significados atribuídos ao código em observação de gameplay. A afirmação sobre o OpenTESArena em `db340fcd…` continua registrada pelo autor, sem reprodução independente nesta revisão.
+
+Aparência no DOS, motivo dos ajustes, efeito do deslocamento feminino, duração/impacto, escala efetiva e uso de espelhamento permanecem sem confirmação visual. Não estender a AXE/MACE/SHIELD ou à câmera lateral do projeto. Nenhuma nova tarefa ou adaptação é criada por essa limitação. Mage continua apenas no debug/RAM; corpos/loot futuros, Spellsword v02 e demais propostas visuais permanecem separados. Testes manuais e M02-BAL adiados; Pages permanece congelado em `mq02-test-42bd59e`.

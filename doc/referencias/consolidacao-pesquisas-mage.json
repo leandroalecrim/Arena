@@ -54,6 +54,13 @@
    "manifesto": "doc/evidencias/mage-defesas-save.json",
    "branch": "feature/opcional-hammerfell39-mage-defesas-save",
    "commit": "32496562cfa0b7a2d44962f19f0b2f57d05e9fa1"
+  },
+  {
+   "chave": "alinhamento",
+   "documento": "doc/SPELLSWORD_ALINHAMENTO_SWORD.md",
+   "manifesto": "doc/evidencias/spellsword-sword-alinhamento.json",
+   "branch": "feature/opcional-hammerfell39-spellsword-alinhamento",
+   "commit": "248cf16c623e165d14689d842e6df37dd8429ea8"
   }
  ],
  "documentos": {
@@ -67,7 +74,8 @@
   "rec": "doc/MAGE_RECUPERACAO_MAGIA_ORIGINAL.md",
   "def": "doc/MAGE_MAGIAS_DEFENSIVAS_ORIGINAL.md",
   "danomag": "doc/MAGE_DANO_MAGICO_ORIGINAL.md",
-  "save": "doc/MAGE_DEFESAS_SAVE_ORIGINAL.md"
+  "save": "doc/MAGE_DEFESAS_SAVE_ORIGINAL.md",
+  "alinhamento": "doc/SPELLSWORD_ALINHAMENTO_SWORD.md"
  },
  "conclusoes": [
   {
@@ -125,6 +133,15 @@
    "leituraEstatica": "A tabela de tempos tem 576 bytes e só metade é gravada. Shield volta inteiro. Spell Shield só volta completo da 1ª à 3ª vaga; nas demais, volta o sinal sem chance nem contador",
    "fontes": [
     "save"
+   ]
+  },
+  {
+   "tema": "Alinhamento SWORD/CHN/LTR",
+   "arquivo": "Origens/dimensões e3 quadros por recurso,6 CFA nesta pesquisa",
+   "leituraEstatica": "Corpo e espada usam o mesmo índice; espada depois do corpo. dx=Xs-Xc+4; dy=(Ys+Hs)-(Yc+Hc)+14, entre centros/bases e antes da projeção. Mesmo caminho para CHN/LTR.",
+   "observadoNoOriginal": false,
+   "fontes": [
+    "alinhamento"
    ]
   }
  ],
@@ -565,5 +582,16 @@
    "recortes, vãos e irregularidades originais preservados; origem de cabeçalho não aplicada ao PNG",
    "sem composição de personagens, arte/animação ou aprovação de propostas"
   ]
+ },
+ "atualizacaoAlinhamentoSWORD": {
+  "origem": "248cf16c623e165d14689d842e6df37dd8429ea8",
+  "branch": "feature/opcional-hammerfell39-spellsword-alinhamento",
+  "baseIntegracao": "6402a26f39ff3b7881f2f2db6e516eda17445425",
+  "documento": "doc/SPELLSWORD_ALINHAMENTO_SWORD.md",
+  "manifesto": "doc/evidencias/spellsword-sword-alinhamento.json",
+  "verificacao": "doc/evidencias/revisao-alinhamento-spellsword.json",
+  "estado": "pesquisa documental integrada; interpretação estática, sem resultado visual observado no original",
+  "verificado": "hashes das duas fontes,16 trechos registrados,6 recursos com cabeçalhos e4 linhas aritméticas; sem executar/decodificar/compor o jogo",
+  "limites": "duração, impacto, escala efetiva, espelhamento e aparência no DOS não confirmados; não autoriza produção nem alteração da v02"
  }
 }

@@ -89,7 +89,7 @@ Três quadros por arquivo, somente de frente.
 | Camada selecionada | Depende das rotinas descritas nas pesquisas de arma/escudo; não implica desenho |
 | Camada efetivamente desenhada | Etapa distinta:na leitura estática examinada, o desenho de SHIELD é pulado; sem observação no original |
 
-Somente vista frontal. SWORD é genérica para várias lâminas e não identifica arma individual. A existência de SHIELD não comprova exibição. A ordem dos quadros não determina função, duração ou sincronização com corpos. Origens do cabeçalho, recortes, vãos e irregularidades originais foram preservados sem compor personagens ou produzir animações.
+Somente vista frontal. SWORD é genérica para várias lâminas e não identifica arma individual. A existência de SHIELD não comprova exibição. A ordem dos quadros não determina função, duração ou sincronização com corpos. Origens do cabeçalho, recortes, vãos e irregularidades originais foram preservados sem compor personagens ou produzir animações. A [pesquisa de alinhamento](../SPELLSWORD_ALINHAMENTO_SWORD.md), `248cf16`, responde separadamente à ordem dos índices e à composição por leitura estática; não mede duração, impacto ou aparência no DOS. Contagens e extrações permanecem iguais.
 
 | Arquivo | Quadros | Masculina | Feminina |
 | --- | ---: | --- | --- |
@@ -122,6 +122,7 @@ São conclusões sobre o código do `ACD.EXE`, sem execução do jogo.
 | Dano mágico | Mostra o efeito da magia, sem `BLOODEXP`. Nenhuma interrupção da ação foi encontrada nos caminhos examinados | [Dano mágico](../MAGE_DANO_MAGICO_ORIGINAL.md) |
 | Camada de arma em LTR e CHN | Ids 2–10 usam `SWORD`, 11–12 `MACE`, 13–15 `AXE`. Short Bow usa `LTRBOW` ou `CHNBOW`, sem camada | [Arma](../SPELLSWORD_ARMA_ORIGINAL.md) |
 | Momento da arma | A camada só é desenhada no ataque frontal, quadros 6 a 8. Espera e caminhada ficam de mãos vazias | [Arma](../SPELLSWORD_ARMA_ORIGINAL.md) |
+| Alinhamento SWORD/CHN/LTR | Mesmo índice do corpo, espada depois dele; deslocamentos entre centros/bases com ajustes+4/+14, antes da projeção. Interpretação estática, não aparência observada | [Alinhamento](../SPELLSWORD_ALINHAMENTO_SWORD.md) |
 | Escudo do Spellsword | `SHIELD` é preparada, mas um salto incondicional pula o desenho. A ausência visual não comprova ausência de equipamento | [Escudo](../HUMANOS_ESCUDO_ORIGINAL.md) |
 | Escudo do Mage | O broquel pode ser equipado, mas MAG não recebe camada | [Escudo](../HUMANOS_ESCUDO_ORIGINAL.md) |
 | Dano e derrota | Sem quadros próprios: efeito `BLOODEXP` no golpe de arma e `DEADBODY` após a derrota | [Dano e derrota](../HUMANOS_DANO_DERROTA_ORIGINAL.md) |

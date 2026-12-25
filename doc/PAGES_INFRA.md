@@ -4,7 +4,7 @@
 
 Fonte congelada **`42bd59eeae94b13a634d9976557a75d0b357252f`**, versão **`mq02-test-42bd59e`**. Publicada e conferida na execução51774066326, sem tag/release ou fechamento do M02. [Registro completo e roteiro](#pacote-congelado-42bd59e). Registros anteriores abaixo são históricos; seus SHAs e URLs não identificam esta avaliação.
 
-A origem **já configurada no GitHub Pages e respondendo antes desta entrega** é **https://leandroalecrim.github.io/Arena/** (repositório canônico `leandroalecrim/Arena`, remoto legado redireciona). A consulta inicial retornou `d976d655…`; `https://tjsp-lalecrim.github.io/Arena/package-manifest.json` retornou404. Esta tarefa não mudou domínio, configuração Pages ou origem, nem migrou armazenamento. Namespace **`arena:m01:save-v1`** mantido; não limpar dados do site. Saves de outras origens não são transferidos automaticamente.
+A origem **já configurada no GitHub Pages e respondendo antes desta entrega** é **https://leandroalecrim.github.io/Arena/** (repositório canônico `leandroalecrim/Arena`, remoto legado redireciona). A consulta inicial retornou `d976d655…`; `https://tjsp-lalecrim.github.io/Arena/package-manifest.json` retornou404. Esta tarefa não mudou domínio, configuração Pages ou origem, nem migrou armazenamento. Namespace **`arena:m01:save-v1`** mantido; não limpar dados do site. Saves de outras origens não são transferidos automaticamente. **Namespace preservado não implica migração entre domínios. Nenhum save pessoal foi acessado ou migrado.** Não foi presumida compatibilidade histórica: o smoke usou fixture controlada criada na versão selecionada. Não há autorização para implementar migração, alterar armazenamento ou limpar dados.
 
 ## Histórico da preparação inicial
 

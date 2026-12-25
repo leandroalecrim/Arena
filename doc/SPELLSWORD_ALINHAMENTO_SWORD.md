@@ -82,3 +82,11 @@ No commit `db340fcd27dd`, `ArenaAnimUtils.cpp` não seleciona camada de arma. N�
 | Resultado visual | Não confirmado |
 
 Esta pesquisa não autoriza produção nem implementação, e não recomenda alterar a v02, que segue pendente. A instalação e as extrações foram apenas lidas. Os testes manuais continuam adiados.
+
+## Revisão e integração documental
+
+Origem confirmada no remoto em `248cf16c623e165d14689d842e6df37dd8429ea8`. Revisão na feature `feature/integracao-spellsword-alinhamento-docs`, base develop `6402a26f39ff3b7881f2f2db6e516eda17445425`. [Evidência focal](evidencias/revisao-alinhamento-spellsword.json).
+
+As duas fontes conferem por SHA-256; os16 trechos registrados coincidem byte a byte com o derivado local já existente; índice, hashes, dimensões, origens e quadros dos6 CFA coincidem com o GLOBAL.BSA e o catálogo integrado. Os4 cálculos conferem com os cabeçalhos. A verificação reaproveitou o leitor do índice BSA, sem extrair/decodificar pixels, compor personagens, desmontar novamente ou executar o original. Os significados atribuídos às rotinas permanecem **interpretação estática do autor**; conferir bytes não comprova o resultado visual em jogo. A leitura do OpenTESArena foi preservada como resultado registrado pelo autor, sem reprodução independente aqui.
+
+Catálogo, inventário e consolidação atualizados, mantendo contagens e histórico. Nenhuma regra de runtime ou arte alterada. O Spellsword v02 continua candidato separado, sem autorização de produção, animação ou cadastro. Os testes manuais continuam adiados.
