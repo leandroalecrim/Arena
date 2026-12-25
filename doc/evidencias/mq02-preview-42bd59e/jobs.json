@@ -1,0 +1,181 @@
+{
+  "total_count": 2,
+  "jobs": [
+    {
+      "id": 160058081541,
+      "run_id": 51774066326,
+      "workflow_name": "Pages preview 42bd59eeae94b13a634d9976557a75d0b357252f (publicar=true)",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/leandroalecrim/Arena/actions/runs/51774066326",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOVXN5zc8AAAAlRDSBBQ",
+      "head_sha": "026172fabd1492c5b384834a0fb6de5532564370",
+      "url": "https://api.github.com/repos/leandroalecrim/Arena/actions/jobs/160058081541",
+      "html_url": "https://github.com/leandroalecrim/Arena/actions/runs/51774066326/job/160058081541",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-25T10:57:35Z",
+      "started_at": "2026-12-25T10:57:37Z",
+      "completed_at": "2026-12-25T10:58:34Z",
+      "name": "build",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-25T10:57:38Z",
+          "completed_at": "2026-12-25T10:57:39Z"
+        },
+        {
+          "name": "Exigir SHA imutavel",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-25T10:57:39Z",
+          "completed_at": "2026-12-25T10:57:39Z"
+        },
+        {
+          "name": "Infraestrutura da versao deste workflow",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-25T10:57:39Z",
+          "completed_at": "2026-12-25T10:58:03Z"
+        },
+        {
+          "name": "Codigo exato selecionado",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-25T10:58:03Z",
+          "completed_at": "2026-12-25T10:58:25Z"
+        },
+        {
+          "name": "Node",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-25T10:58:25Z",
+          "completed_at": "2026-12-25T10:58:26Z"
+        },
+        {
+          "name": "Conferir checkout, empacotar duas vezes e validar no Linux",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-25T10:58:26Z",
+          "completed_at": "2026-12-25T10:58:28Z"
+        },
+        {
+          "name": "Enviar somente a raiz do pacote de execucao",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-25T10:58:28Z",
+          "completed_at": "2026-12-25T10:58:31Z"
+        },
+        {
+          "name": "Post Node",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-25T10:58:31Z",
+          "completed_at": "2026-12-25T10:58:31Z"
+        },
+        {
+          "name": "Post Codigo exato selecionado",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-25T10:58:31Z",
+          "completed_at": "2026-12-25T10:58:31Z"
+        },
+        {
+          "name": "Post Infraestrutura da versao deste workflow",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-25T10:58:31Z",
+          "completed_at": "2026-12-25T10:58:31Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-25T10:58:31Z",
+          "completed_at": "2026-12-25T10:58:31Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/leandroalecrim/Arena/check-runs/160058081541",
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": 1000001683,
+      "runner_name": "GitHub Actions 1000001683",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 160058443045,
+      "run_id": 51774066326,
+      "workflow_name": "Pages preview 42bd59eeae94b13a634d9976557a75d0b357252f (publicar=true)",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/leandroalecrim/Arena/actions/runs/51774066326",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOVXN5zc8AAAAlRDoFJQ",
+      "head_sha": "026172fabd1492c5b384834a0fb6de5532564370",
+      "url": "https://api.github.com/repos/leandroalecrim/Arena/actions/jobs/160058443045",
+      "html_url": "https://github.com/leandroalecrim/Arena/actions/runs/51774066326/job/160058443045",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-25T10:58:34Z",
+      "started_at": "2026-12-25T10:58:38Z",
+      "completed_at": "2026-12-25T10:58:51Z",
+      "name": "deploy",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-25T10:58:39Z",
+          "completed_at": "2026-12-25T10:58:41Z"
+        },
+        {
+          "name": "Ler configuracao Pages previamente habilitada pelo responsavel",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-25T10:58:41Z",
+          "completed_at": "2026-12-25T10:58:42Z"
+        },
+        {
+          "name": "Publicar o artefato validado nesta execucao",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-25T10:58:42Z",
+          "completed_at": "2026-12-25T10:58:49Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-25T10:58:49Z",
+          "completed_at": "2026-12-25T10:58:49Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/leandroalecrim/Arena/check-runs/160058443045",
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": 1000001684,
+      "runner_name": "GitHub Actions 1000001684",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}
