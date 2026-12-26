@@ -1,3 +1,7 @@
+## Ajuda paginada do inventário — integração técnica
+
+Nome e descrição separados, quebras explícitas/linhas vazias preservadas e textos longos consultáveis com Shift ou clique na ajuda. Troca de texto/seleção reinicia a página; confirmação aberta bloqueia a paginação. Somente Help da cena mudou: Note e Comparison preservados. [Entrega, ajuste focal, evidências e limitações](../AJUDA_INVENTARIO_QUALIDADE.md#integração-técnica-e-verificações). Verificações automatizadas passaram; avaliação manual continua adiada. Pages não atualizado.
+
 ## Comparação e confirmação de equipamentos — 0.3.2
 
 Recorte de qualidade atribuído pelo Análise/PO, branch `feature/qualidade-comparacao-equipamentos`, origem develop 776fd71. **Verificado tecnicamente; aprovação visual do responsável pendente.** Integração pelo Codex principal.
