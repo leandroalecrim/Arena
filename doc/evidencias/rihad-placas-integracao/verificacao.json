@@ -1,0 +1,69 @@
+{
+  "sourceBranch": "feature/qualidade-rihad-placas",
+  "sourceTip": "9602f91f26d247da50f1c900bc749d84adafa381",
+  "authorBase": "f21bbc86e0b3a495b9c9bd606a9ce0c3521c8ca1",
+  "integrationBranch": "feature/integracao-rihad-placas",
+  "integrationBase": "639bc90192524e64939b2650e17261053d27772a",
+  "testedMerge": "19c1d577c6b9d9a0a7f27867ea1cf87bc6883683",
+  "browser": "Chrome159.0.8154.113 headless",
+  "fixture": "ArenaRihad.preview RAM; fresh disposable contexts and private servers; authored NPCs paused, controlled placement near each entrance; normal saves blocked",
+  "results": {
+    "test-rihad-placas.cjs": "passed: six coordinates, opacity/mount geometry, keyboard, click and emulated touch",
+    "test-rihad-portao-palmeiras.cjs portao": "passed on combined tree",
+    "test-rihad-portao-palmeiras.cjs palmeiras": "passed on combined tree",
+    "reconstruction": "Two build-rihad-arrival runs stable: 92data JSONs, source compared with LF-normalized checkout, output1/output2 byte-identical; no Git delta. Checkout EOL restored only after proving content equality.",
+    "runtimeDependencies": "Architecture geometry API loaded before RihadDecor, six matching rect/side/door entries, no scene page errors"
+  },
+  "isolation": {
+    "preservedHashes": {
+      "data/ArenaQuestJournal.json": "b35a37f7d42ee1439059fc33208baa713f9b38a4e220f8eac4d1092c153a190a",
+      "js/plugins/MV_JournalModel.js": "eb6a3689935b6d227e1cc77b0e00416f63e79269fb28279382780804159b2784",
+      "js/plugins/Arena_QuestJournal.js": "1cf530ce244016ad668da4a9dd47d2b01ad31ca9c1bfe4cab7457fcdfeb9f5b9",
+      "data/Tilesets.json": "09c534ab06b0c5a09936eae49f083c321f2ac127099bcc71472f1164a8b711ec",
+      "tools/rihad-city-route.cjs": "9fda0eba799d477ebe69b19722c23e2dc6dd6ad2053f99def5e917f24e6fc04a",
+      "js/plugins/Arena_Persistence.js": "a6029eb94aa9d48374f8535a0687786685a27ed4f8dcba13f666dc3fa85bcc60",
+      "js/plugins.js": "a12c001a2e15aa870b82095bb6daec3f59fbecf94fa0ae91595d3ac2beb333e7"
+    },
+    "spriteAndRepairHooksUnchanged": true,
+    "newFaceSidesOnly": [
+      2,
+      6
+    ],
+    "oldWestHeightAndInsetPreserved": true,
+    "northPhysicalSigns": 0,
+    "otherOrientationsVisuallyValidated": false
+  },
+  "reusedCapturesByteIdentical": {
+    "depois-1x.png": true,
+    "depois-leste-3x.png": true,
+    "depois-sul-3x.png": true
+  },
+  "visualStatus": "R3 visual finish remains open; no owner acceptance inferred",
+  "visualCaveats": [
+    "Current44px sign does not fit wholly in the at-most40px triangular face",
+    "East:81% of opaque sign pixels on face; south:58%; technical clearance does not imply finish approval",
+    "South sign30px lower; part extends beyond face/onto adjoining wall/cover",
+    "Future task may require composition or asset work; no scale/art/architecture adjustment here"
+  ],
+  "historicalTests": {
+    "test-rihad-decor.cjs": "Pre-existing failure reported byClaude on author base; compares older snapshots and fixed36/72px heights. Test file unchanged; not rerun, not included in passing focal results.",
+    "fullSuiteApproved": false
+  },
+  "preservation": {
+    "mapsExceptSignMetadata": true,
+    "tilesEventsCollisionPortaoPalm2": true,
+    "diaryMq02AndSaveFormat": true,
+    "imagesScaleLogicalPointsAndDoorAssociations": true,
+    "otherDirectionsExpanded": false,
+    "personalSavesAccessed": false,
+    "pendingVisualProposalsMerged": false,
+    "manualTests": "deferred; automated checks are not manual approval",
+    "pages": "unchanged, mq02-test-42bd59e",
+    "pagesSource": "42bd59eeae94b13a634d9976557a75d0b357252f"
+  },
+  "evidenceHashes": {
+    "palmeiras.json": "bc49abbe524c8969b2c5fc6268a286e1b507358489a90cbc45a9ecd85fc9aacf",
+    "placas.json": "41df15a04f00819fcbdfb694639b96c0557d9d98853061a59403163a073834f4",
+    "portao.json": "662e5c6d168fb3da73c076a0333fd599cefb0edc5c7be31e30363b8580e1750b"
+  }
+}
