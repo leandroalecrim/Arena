@@ -85,6 +85,10 @@
         {
           "revealAt": 100,
           "text": "Recolhi o primeiro fragmento do Cajado do Caos em Fang Lair. Ainda preciso sair da mina com ele."
+        },
+        {
+          "revealAt": 110,
+          "text": "Venci o servo que Jagar Tharn enviou para tomar o fragmento. A retaliação foi superada, e o primeiro fragmento continua comigo. O caminho de volta a Rihad está livre pela saída da mina."
         }
       ],
       "steps": [
@@ -171,9 +175,10 @@
         {
           "id": "fang-retaliation",
           "revealAt": 100,
+          "revealObjectiveId": "fangTharnVisionRead",
           "doneAt": 110,
           "text": "Superar a retaliação de Tharn e sair com o primeiro fragmento.",
-          "completedText": "Saí de Fang Lair com o primeiro fragmento e superei a retaliação.",
+          "completedText": "Superei a retaliação de Tharn e conservei o primeiro fragmento.",
           "objectiveId": "fangRetaliationWon"
         }
       ],
