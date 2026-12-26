@@ -1,0 +1,15 @@
+{
+  "fixture": "Pure rows() from reviewed Help implementation, generous controlled width; not game or personal save",
+  "actual": [
+    "Nome",
+    "Primeira linha.",
+    "Terceira linha."
+  ],
+  "expected": [
+    "Nome",
+    "Primeira linha.",
+    "",
+    "Terceira linha."
+  ],
+  "blankLinePreserved": false
+}

@@ -1,0 +1,60 @@
+{
+  "sourceBranch": "feature/qualidade-ajuda-inventario",
+  "sourceTip": "423f55033fc1c9c17d9f897d15a3b79ee95289e0",
+  "baseDevelop": "759e6abe554790177b2353f908f51547bbbe0567",
+  "integrationBranch": "feature/integracao-ajuda-inventario",
+  "testedMerge": "801bd2310871cef6eb8a9e8bfbaee486a93beb0d",
+  "browser": "Chrome159.0.8154.113 headless",
+  "node": "24.24.0",
+  "results": {
+    "authorTestOnCombinedTree": "8 checks passed before review delta",
+    "finalHelpTest": "8 checks passed on816x624 and640x520, including7text fixtures, blank line, selection reset, Shift/click and modal blocking",
+    "inventoryRegression": "test-inventory.cjs:18scenarios passed; equipment, real mouse drag, confirmation, stock checks, potions/books, one consumption, controlled native save20/load and equipment battle",
+    "modalPixelComparison": "Equipment comparison and book confirmation identical to759e6ab pixel by pixel at both help test resolutions",
+    "syntax": "Arena_Inventory.js and test-inventory-help.cjs passed"
+  },
+  "localizedReviewDelta": {
+    "finding": "Help.rows discarded empty paragraphs because shared wrap returns[] for blank input; controlled reproduction recorded",
+    "fix": "Only Help.rows retains one empty row per empty paragraph; shared wrap/Note/Comparison remain unchanged",
+    "testExtensions": [
+      "blank paragraph preserved across pages",
+      "click on help does not paginate while confirmation modal visible"
+    ],
+    "otherInventoryCodeByteEquivalent": true
+  },
+  "isolation": "Private temporary local servers, fresh disposable Chrome contexts; text patches in memory only; no personal saves. Help reading keeps serialized save contents identical; regression save/load uses controlled new fixture, not historical save.",
+  "preservedHashes": {
+    "js/plugins/Arena_Persistence.js": "a6029eb94aa9d48374f8535a0687786685a27ed4f8dcba13f666dc3fa85bcc60",
+    "js/plugins/MV_StateStore.js": "0a5b7872cb39289e12b3827925e79bf5b6faf91c9c122c2270095b5abc714517",
+    "js/plugins/MV_EquipmentTransaction.js": "fce8e9098afe6cac23e2843f8fdcf81fc23a11d54a4b97868792c5f3b1f695b0",
+    "js/plugins/Arena_Recovery.js": "bcefcebad87991a861c8098e6757c8e0d91f1e263d479bf2350b1e50487315ed",
+    "js/plugins/Arena_Abilities.js": "87ec4455ff79a425ce613e8c3875a93603460ab3a7fe6f13960f9cc4d6d521f0",
+    "js/plugins.js": "a12c001a2e15aa870b82095bb6daec3f59fbecf94fa0ae91595d3ac2beb333e7",
+    "data/ArenaInventory.json": "eddea5c4578069d630d22ff0fb495bd6f0ab3d621565821bfdb189108a89a0f0",
+    "data/Items.json": "f7434a7b822d55f449e6cef5b41bdfdbd73323f86db07e91428de1042e355426",
+    "data/Weapons.json": "8589c320e9e5c85c54a322dae73052096f44bcb9e9ba747c807dc3da8434ffe4",
+    "data/Armors.json": "15df9abe39f9a2c704c6b075b15d1046049f479e5a54016116b98b65c6c2bc3c"
+  },
+  "limits": [
+    "No owner manual/visual approval",
+    "No physical device test",
+    "No full campaign or complete suite run",
+    "Historical validate-inventory/touch scripts not rerun; no broader repair attempted"
+  ],
+  "pages": "not updated: mq02-test-42bd59e",
+  "pagesSource": "42bd59eeae94b13a634d9976557a75d0b357252f",
+  "worldMapSelectionBranchIntegrated": false,
+  "pendingVisualBranchesIntegrated": false,
+  "evidenceHashes": {
+    "ajuda-final.json": "e5f216ef951e4d5b98da30a4a6ea868e9d9b30ec49cef0d09df784ad2c3bfdea",
+    "ajuda-original.json": "be9608ec36eb872ced6ef31a7a5f40ff053b95a991e6335992e4c7ac39e1ffa9",
+    "depois-quebras-vazias-640x520.png": "3dfbbc197a854b2b5492032e3fcf3a6617f10cb0f405dc357a8213ff527e3829",
+    "depois-quebras-vazias-p2-640x520.png": "c0d2f110a565ab6222c09f2c48cc2b4fae266178c67b61e87c59427b3913b5e8",
+    "inventario.json": "4d1d387d9bc169f329c0a04ab6a3b4ea9e62b9f32d766ddfccf4e1466bfa48eb",
+    "quebra-vazia-antes.json": "c98318e607bbaa6fddcd19569cb7618a13344277378ded33ba1ac54dac056b03",
+    "quebra-vazia-depois.json": "1402a8d5d8e15b7047b0b220776a634503e530316f4b6be0b6a5870d7042f6cb"
+  },
+  "reviewFixCommit": "9f4bc2025765c338a9224508a5574fb1c74d52b3",
+  "finalRuntimeLfSha256": "feb19c776723cf5727c0072cccfae1bd3cb0065c51c22a7cc91d159b445c68ce",
+  "finalTestLfSha256": "8643cf5e92a7fdfa673a0d67c614e829df372a4898d9a473c90d259a4da08b71"
+}

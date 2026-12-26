@@ -1,0 +1,342 @@
+{
+  "browser": "159.0.8154.113",
+  "base": "759e6ab",
+  "results": [
+    {
+      "label": "816x624",
+      "checks": [
+        "816x624: casos de texto íntegros, inclusive linha vazia, nome separado, dentro do quadro e sem sobreposição; Shift/clique paginam, seleção reinicia e modal bloqueia ambos",
+        "816x624: ler e paginar não alteram o save",
+        "816x624: ajuda acompanha setas, Tab, slots e equipamentos",
+        "816x624: comparação e confirmação de livro idênticas à base, pixel a pixel"
+      ],
+      "report": {
+        "pocao-curta": {
+          "antes": [
+            "Poção de cura Restaura 50 de vida."
+          ],
+          "depois": [
+            [
+              "Poção de cura",
+              "Restaura 50 de vida."
+            ]
+          ]
+        },
+        "nome-longo": {
+          "antes": [
+            "Poção de cura destilada pelos alquimistas da guarda de honra da Prisão Imperial",
+            "para as expedições mais longas às masmorras de Hammerfell Restaura 50 de vida."
+          ],
+          "depois": [
+            [
+              "Poção de cura destilada pelos alquimistas da guarda de honra da Prisão Imperial",
+              "para as expedições mais longas às masmorras de Hammerfell",
+              "Restaura 50 de vida."
+            ]
+          ]
+        },
+        "quebra-explicita": {
+          "antes": [
+            "Livro de Cura Ensina Cura. Sem nível mínimo. Consome 1 se aprender; se já",
+            "conhece, preserva."
+          ],
+          "depois": [
+            [
+              "Livro de Cura",
+              "Ensina Cura. Sem nível mínimo.",
+              "Consome 1 se aprender; se já conhece, preserva."
+            ]
+          ]
+        },
+        "quebras-vazias": {
+          "antes": [
+            "Poção de cura Primeira linha. Terceira linha."
+          ],
+          "depois": [
+            [
+              "Poção de cura",
+              "Primeira linha.",
+              "",
+              "Continua ▸",
+              "1/2",
+              "Shift ou clique"
+            ],
+            [
+              "Terceira linha.",
+              "◂ Início",
+              "2/2",
+              "Shift ou clique"
+            ]
+          ]
+        },
+        "texto-real-mais-longo": {
+          "antes": [
+            "Poção de resistência ao fogo Líquido iridescente. Use no piso seco do nível 2",
+            "de Fang Lair. Protege a passagem da ilha, ida, volta e revisitas; não expira no",
+            "combate. Sem efeito de combate."
+          ],
+          "depois": [
+            [
+              "Poção de resistência ao fogo",
+              "Líquido iridescente. Use no piso seco do nível 2 de Fang Lair.",
+              "Protege a passagem da ilha, ida, volta e revisitas; não expira no",
+              "Continua ▸",
+              "1/2",
+              "Shift ou clique"
+            ],
+            [
+              "combate. Sem efeito de combate.",
+              "◂ Início",
+              "2/2",
+              "Shift ou clique"
+            ]
+          ]
+        },
+        "texto-excedente": {
+          "antes": [
+            "Poção de cura Texto controlado de teste: palavra1 palavra2 palavra3 palavra4",
+            "palavra5 palavra6 palavra7 palavra8 palavra9 palavra10 palavra11 palavra12",
+            "palavra13 palavra14 palavra15 palavra16 palavra17 palavra18 palavra19 palavra20"
+          ],
+          "depois": [
+            [
+              "Poção de cura",
+              "Texto controlado de teste: palavra1 palavra2 palavra3 palavra4",
+              "palavra5 palavra6 palavra7 palavra8 palavra9 palavra10 palavra11",
+              "Continua ▸",
+              "1/4",
+              "Shift ou clique"
+            ],
+            [
+              "palavra12 palavra13 palavra14 palavra15 palavra16 palavra17",
+              "palavra18 palavra19 palavra20 palavra21 palavra22 palavra23",
+              "palavra24 palavra25 palavra26 palavra27 palavra28 palavra29",
+              "Continua ▸",
+              "2/4",
+              "Shift ou clique"
+            ],
+            [
+              "palavra30 palavra31 palavra32 palavra33 palavra34 palavra35",
+              "palavra36 palavra37 palavra38 palavra39 palavra40 palavra41",
+              "palavra42 palavra43 palavra44 palavra45 palavra46 palavra47",
+              "Continua ▸",
+              "3/4",
+              "Shift ou clique"
+            ],
+            [
+              "palavra48 palavra49 palavra50 palavra51 palavra52 palavra53",
+              "palavra54 palavra55 palavra56 palavra57 palavra58 palavra59",
+              "palavra60 fim.",
+              "◂ Início",
+              "4/4",
+              "Shift ou clique"
+            ]
+          ]
+        },
+        "palavra-sem-espacos": {
+          "antes": [
+            "Poção de cura",
+            "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+          ],
+          "depois": [
+            [
+              "Poção de cura",
+              "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+              "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+              "Continua ▸",
+              "1/2",
+              "Shift ou clique"
+            ],
+            [
+              "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+              "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+              "◂ Início",
+              "2/2",
+              "Shift ou clique"
+            ]
+          ]
+        },
+        "escala": {
+          "interno": [
+            816,
+            624
+          ],
+          "exibido": [
+            816,
+            624
+          ],
+          "escala": 1
+        }
+      }
+    },
+    {
+      "label": "640x520",
+      "checks": [
+        "640x520: casos de texto íntegros, inclusive linha vazia, nome separado, dentro do quadro e sem sobreposição; Shift/clique paginam, seleção reinicia e modal bloqueia ambos",
+        "640x520: ler e paginar não alteram o save",
+        "640x520: ajuda acompanha setas, Tab, slots e equipamentos",
+        "640x520: comparação e confirmação de livro idênticas à base, pixel a pixel"
+      ],
+      "report": {
+        "pocao-curta": {
+          "antes": [
+            "Poção de cura Restaura 50 de vida."
+          ],
+          "depois": [
+            [
+              "Poção de cura",
+              "Restaura 50 de vida."
+            ]
+          ]
+        },
+        "nome-longo": {
+          "antes": [
+            "Poção de cura destilada pelos alquimistas da guarda de honra da Prisão Imperial",
+            "para as expedições mais longas às masmorras de Hammerfell Restaura 50 de vida."
+          ],
+          "depois": [
+            [
+              "Poção de cura destilada pelos alquimistas da guarda de honra da Prisão Imperial",
+              "para as expedições mais longas às masmorras de Hammerfell",
+              "Restaura 50 de vida."
+            ]
+          ]
+        },
+        "quebra-explicita": {
+          "antes": [
+            "Livro de Cura Ensina Cura. Sem nível mínimo. Consome 1 se aprender; se já",
+            "conhece, preserva."
+          ],
+          "depois": [
+            [
+              "Livro de Cura",
+              "Ensina Cura. Sem nível mínimo.",
+              "Consome 1 se aprender; se já conhece, preserva."
+            ]
+          ]
+        },
+        "quebras-vazias": {
+          "antes": [
+            "Poção de cura Primeira linha. Terceira linha."
+          ],
+          "depois": [
+            [
+              "Poção de cura",
+              "Primeira linha.",
+              "",
+              "Continua ▸",
+              "1/2",
+              "Shift ou clique"
+            ],
+            [
+              "Terceira linha.",
+              "◂ Início",
+              "2/2",
+              "Shift ou clique"
+            ]
+          ]
+        },
+        "texto-real-mais-longo": {
+          "antes": [
+            "Poção de resistência ao fogo Líquido iridescente. Use no piso seco do nível 2",
+            "de Fang Lair. Protege a passagem da ilha, ida, volta e revisitas; não expira no",
+            "combate. Sem efeito de combate."
+          ],
+          "depois": [
+            [
+              "Poção de resistência ao fogo",
+              "Líquido iridescente. Use no piso seco do nível 2 de Fang Lair.",
+              "Protege a passagem da ilha, ida, volta e revisitas; não expira no",
+              "Continua ▸",
+              "1/2",
+              "Shift ou clique"
+            ],
+            [
+              "combate. Sem efeito de combate.",
+              "◂ Início",
+              "2/2",
+              "Shift ou clique"
+            ]
+          ]
+        },
+        "texto-excedente": {
+          "antes": [
+            "Poção de cura Texto controlado de teste: palavra1 palavra2 palavra3 palavra4",
+            "palavra5 palavra6 palavra7 palavra8 palavra9 palavra10 palavra11 palavra12",
+            "palavra13 palavra14 palavra15 palavra16 palavra17 palavra18 palavra19 palavra20"
+          ],
+          "depois": [
+            [
+              "Poção de cura",
+              "Texto controlado de teste: palavra1 palavra2 palavra3 palavra4",
+              "palavra5 palavra6 palavra7 palavra8 palavra9 palavra10 palavra11",
+              "Continua ▸",
+              "1/4",
+              "Shift ou clique"
+            ],
+            [
+              "palavra12 palavra13 palavra14 palavra15 palavra16 palavra17",
+              "palavra18 palavra19 palavra20 palavra21 palavra22 palavra23",
+              "palavra24 palavra25 palavra26 palavra27 palavra28 palavra29",
+              "Continua ▸",
+              "2/4",
+              "Shift ou clique"
+            ],
+            [
+              "palavra30 palavra31 palavra32 palavra33 palavra34 palavra35",
+              "palavra36 palavra37 palavra38 palavra39 palavra40 palavra41",
+              "palavra42 palavra43 palavra44 palavra45 palavra46 palavra47",
+              "Continua ▸",
+              "3/4",
+              "Shift ou clique"
+            ],
+            [
+              "palavra48 palavra49 palavra50 palavra51 palavra52 palavra53",
+              "palavra54 palavra55 palavra56 palavra57 palavra58 palavra59",
+              "palavra60 fim.",
+              "◂ Início",
+              "4/4",
+              "Shift ou clique"
+            ]
+          ]
+        },
+        "palavra-sem-espacos": {
+          "antes": [
+            "Poção de cura",
+            "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+          ],
+          "depois": [
+            [
+              "Poção de cura",
+              "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+              "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+              "Continua ▸",
+              "1/2",
+              "Shift ou clique"
+            ],
+            [
+              "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+              "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+              "◂ Início",
+              "2/2",
+              "Shift ou clique"
+            ]
+          ]
+        },
+        "escala": {
+          "interno": [
+            816,
+            624
+          ],
+          "exibido": [
+            640,
+            489.40625
+          ],
+          "escala": 0.7843137254901961
+        }
+      }
+    }
+  ],
+  "isolation": "Contextos descartáveis do Chrome; textos longos só em memória; nenhum save pessoal.",
+  "limits": "Não substitui aprovação visual do responsável."
+}
