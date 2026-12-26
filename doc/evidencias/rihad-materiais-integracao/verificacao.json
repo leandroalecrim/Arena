@@ -1,0 +1,260 @@
+{
+  "sourceBranch": "feature/qualidade-materiais-rihad",
+  "sourceCommit": "c9714124df9c0822a7aca7a4df26fef8831987b0",
+  "integrationBranch": "feature/integracao-materiais-rihad",
+  "baseDevelop": "b572191e71e57e0df74bba76c82aad172699e1ad",
+  "testedMerge": "acc9548fdb5046aba2afebfdf72bc748449b5c51",
+  "researchReproduction": "Full pre-correction checker JSON deep-equal to author evidence, including original source hashes; files read only, no original executable run",
+  "originalSourcesUnchanged": true,
+  "originalHashes": {
+    "GLOBAL.BSA": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+    "CITYDATA.65": "db2dd184d96e7fb8df052d8e157b2bf2f15ccf6e37e53d8a943f0dd9a7ed5ab2",
+    "DCN.INF": "fed1752e7e417ff7ec89937c9252ebc8bcd3101d7ac80d49bc5cfe2de6e73d36",
+    "ACD.EXE descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+    "DEQD.IMG": "3061dfe1b922bc02ad26137fbcdaa2d800980017a5b32cf04b4bcc5ac5b5a687",
+    "DTAVD.IMG": "5e1db1da95d2d828a8cb690d8d42d0c7260530de6c60c3e3d0ad5b589ccedb9a",
+    "DMUD.IMG": "cf106982e06e49951c7e6f05aa6c18c13622099dfca58a913347b8e912fa81f6",
+    "DTEPD.IMG": "ed25da8ce38df5b8341c16bb5be08c575a3109a4ecda6f39ae1d13675e42176f",
+    "DBS1D.IMG": "1242aa5b6805e47affc02307e86064eca2ba26fd341c46983ba34422ce48fcc2",
+    "DBS2D.IMG": "0fda81bf4a4e3849eeeb6cc2ffb4374d353152748a88cd02fed2598b45f20cf1",
+    "DBS3D.IMG": "11afaaedfb0e085e6cf6de1d87f2c3bbd79242f567a6754bb5f62e707f9f509b",
+    "DNB1D.IMG": "7b97aa7d9226925883a9083b2569df1bb058ac0a463beb4ed172507103966594",
+    "DMEQUIP.SET": "1c0b5540e8c9f0601f798b9fc0314c1f4c706914c32a5b8911599e2d2e9e98a0",
+    "DMTAVERN.SET": "e0983ade2ec4b6502295b2ff6fda3fe32aaf7a4fa1de0454cf17ba9224497f24",
+    "DMMUGUIL.SET": "72df17700388ac31d5f5550616214a6553e09d05b70b7129e959c7eeed0be3f5",
+    "DMTEMPLE.SET": "4aaa2cc56be1c3e7bac744841aa5c7687b11ce4300e035f550ab3b94e34eaff4",
+    "DMBS1.SET": "f21f8d0af3c34c866d61ef5ab394d3370703346db43aeb7981a18db89ae9a0a2",
+    "DMBS2.SET": "6e7a6c952232e2f74584d933d53cd39c349c316cdc3c0080c5f78469cc150f8b",
+    "DMBS3.SET": "fee42628e98703703767ac44c99bb681f9f24b528fba676edee431677abacd3c",
+    "DMNOBLE.SET": "127fb75c690a1860057591ffe948fd6565e9e58ed41f07eb219f88402a120b5c"
+  },
+  "application": {
+    "preflight": {
+      "dataJsonFiles": 92,
+      "unchanged": true
+    },
+    "rebuilds": 2,
+    "stable": true,
+    "delta": {
+      "base": "b572191e71e57e0df74bba76c82aad172699e1ad",
+      "contractCells": 218,
+      "layer0Tiles": 1962,
+      "layers1to5Unchanged": true,
+      "doorMaterialReferences": 211,
+      "dimensionsEventsRegionsAndOtherMetadataUnchanged": true,
+      "tilesetsAndPassageFlagsUnchanged": true,
+      "combinationsBefore": 16,
+      "combinationsAfter": 66,
+      "counts": {
+        "DBS1D.IMG": 122,
+        "TTEPD.IMG": 6,
+        "DTEPD.IMG": 6,
+        "DBS2D.IMG": 59,
+        "DNB1D.IMG": 25
+      }
+    }
+  },
+  "after": {
+    "celulas": 0,
+    "trocas": {},
+    "portasQueMudam": 0,
+    "flagsDasFamiliasEnvolvidas": [
+      15
+    ],
+    "vizinhancaHoje": {
+      "igual": 368,
+      "misto": 12,
+      "diferente": 0
+    },
+    "vizinhancaSimulada": {
+      "igual": 368,
+      "misto": 12,
+      "diferente": 0,
+      "restantes": [
+        {
+          "porta": [
+            279,
+            91
+          ],
+          "familia": "p",
+          "outras": [
+            "a = DMBS3.SET"
+          ]
+        },
+        {
+          "porta": [
+            345,
+            94
+          ],
+          "familia": "t",
+          "outras": [
+            "h = NHEDGED.IMG"
+          ]
+        },
+        {
+          "porta": [
+            186,
+            103
+          ],
+          "familia": "a",
+          "outras": [
+            "p = DMBS2.SET"
+          ]
+        },
+        {
+          "porta": [
+            282,
+            142
+          ],
+          "familia": "p",
+          "outras": [
+            "a = LAUNDRYD.IMG"
+          ]
+        },
+        {
+          "porta": [
+            282,
+            146
+          ],
+          "familia": "p",
+          "outras": [
+            "a = LAUNDRYD.IMG"
+          ]
+        },
+        {
+          "porta": [
+            65,
+            168
+          ],
+          "familia": "a",
+          "outras": [
+            "j = GARDENGD.IMG",
+            "h = NHEDGED.IMG",
+            "l = NHEDGED.IMG"
+          ]
+        },
+        {
+          "porta": [
+            216,
+            203
+          ],
+          "familia": "n",
+          "outras": [
+            "h = NHEDGED.IMG"
+          ]
+        },
+        {
+          "porta": [
+            355,
+            231
+          ],
+          "familia": "a",
+          "outras": [
+            "p = DMBS2.SET"
+          ]
+        },
+        {
+          "porta": [
+            171,
+            235
+          ],
+          "familia": "b",
+          "outras": [
+            "a = LAUNDRYD.IMG"
+          ]
+        },
+        {
+          "porta": [
+            171,
+            239
+          ],
+          "familia": "b",
+          "outras": [
+            "a = LAUNDRYD.IMG"
+          ]
+        },
+        {
+          "porta": [
+            231,
+            262
+          ],
+          "familia": "b",
+          "outras": [
+            "a = LAUNDRYD.IMG"
+          ]
+        },
+        {
+          "porta": [
+            231,
+            266
+          ],
+          "familia": "b",
+          "outras": [
+            "a = LAUNDRYD.IMG"
+          ]
+        }
+      ]
+    }
+  },
+  "preservedHashes": {
+    "data/Tilesets.json": "09c534ab06b0c5a09936eae49f083c321f2ac127099bcc71472f1164a8b711ec",
+    "data/ArenaQuestJournal.json": "b35a37f7d42ee1439059fc33208baa713f9b38a4e220f8eac4d1092c153a190a",
+    "js/plugins/MV_JournalModel.js": "eb6a3689935b6d227e1cc77b0e00416f63e79269fb28279382780804159b2784",
+    "js/plugins/Arena_Inventory.js": "feb19c776723cf5727c0072cccfae1bd3cb0065c51c22a7cc91d159b445c68ce",
+    "js/plugins/Arena_RihadDecor.js": "d5513c2e039edcf34559e9d21b3831214599a4a3d8660f2b43523d971f6541f5",
+    "js/plugins/Arena_RihadArchitecture.js": "ff94ba1131a4922d96b72eb734b1084d44ffc5d58fc0756cac3f3de72bacdf8c",
+    "js/plugins.js": "a12c001a2e15aa870b82095bb6daec3f59fbecf94fa0ae91595d3ac2beb333e7",
+    "tools/build-rihad-arrival.cjs": "5263e75c6faa6fa1367f4566f1062a55b655078b637fc22ed79e8cfb193ea130",
+    "tools/rihad-city-route.cjs": "9fda0eba799d477ebe69b19722c23e2dc6dd6ad2053f99def5e917f24e6fc04a",
+    "doc/mapas/RIHAD_DECOR_CONTRATOS.json": "2733c6017d6a14e972bd0133f5310b1a6c4eb7cde8cca5148f55e4f8f1de1de1"
+  },
+  "results": {
+    "materialScene": "66shared entries ready,760parts,380doors,8captures; no page errors/missing resources",
+    "portao": "passed combined tree, keyboard/click/emulated touch and RAM resumes",
+    "palmeiras": "passed combined tree,12PALM2 and other variants preserved",
+    "placas": "passed combined tree,6positions/input/clearance preserved",
+    "negativeControls": "6unauthorized mutations rejected; arbitrary base rejected",
+    "syntax": "new and changed tools passed",
+    "initialCaptureFixture": "334,45 was incorrectly assumed to be family p. Original DBS3D confirmed, left a. Capture target changed to373,96 (DBS2D). No map change made for this fixture error."
+  },
+  "historicalComparison": "Optional --material-base b572191 strictly validates entire authorized1962tile/211door delta, then normalizes only those fields for old snapshots. Browser still serves actual new map. No old assertion removed. Broader stale snapshot tests not run/repaired.",
+  "limits": [
+    "No owner visual/manual approval; original not observed in DOS",
+    "DMBS3,DMTAVERN,DMMUGUIL remain absent/unresolved",
+    "11laundry volumes untouched",
+    "Existing p/t fidelity questions, gate architecture and R3sign overhang/lower south mounting remain",
+    "60frame headless timing observation is not a device benchmark or approval",
+    "No full campaign suite or personal saves"
+  ],
+  "pages": "frozen mq02-test-42bd59e",
+  "pagesSource": "42bd59eeae94b13a634d9976557a75d0b357252f",
+  "pendingVisualProposalsMerged": false,
+  "worldMapSelectionMerged": false,
+  "evidenceHashes": {
+    "aplicacao.json": "35fddd3c61ebca79245e4c1e96622c91fad4a6ab97d949891e31676245143063",
+    "apos.json": "0d47e9bc60df788000d180e588754544456ac3c832ae9c0927596ac820fe475d",
+    "b-norte.png": "2c27f7c2fef73c992786303dbbfa3f7bab43bd469bf288993a110028f50bdd94",
+    "b-oeste.png": "0c946f0e1049c0d87c693b51f0a92c44948f685366170c0fb21d16f5488b3511",
+    "b-sul-placa.png": "33e041189c675e383191a3cddf8baec8b74bed0d321e7a2acd7f74e1ab3fe2c8",
+    "cena.json": "bdc6c619a271aff0af626c3fd1c73093e47c70e6688c2ac2beaaeb056e759dcc",
+    "idempotencia.json": "82032b3067ab5216f1aa4b7f6459e58ed294591a6a9458cfd3b51c70619730c9",
+    "n-norte.png": "5ff4af8aab32c33232a321f5354a1e79eaa964f66fca03ecc72ba76126734fa5",
+    "negativos.json": "fb52370a2ff2b1a171f1eddbfd40057565f332720921fbd85865945c0f19b343",
+    "p-leste-placa.png": "b89e8530ab57584b905f710f99b2e76aee0b8a949c5b1daf11d4101eeef7fc60",
+    "p-leste.png": "3bb9dff01087c0846cd5861c4d82fc1720320ba8b6b443a8675e1fba7bfb6377",
+    "palmeiras.json": "8599996cb5cf556c9ca2406e363606ce6661287f2b8e59c144ea1371ac5ce3bc",
+    "placas.json": "24236e7bea497c28b7fcaf7260ec2ba9c16f3c3288df75169567f39b089148af",
+    "portao.json": "b85607d0e3eee1476e6dc8ddb716f08b8ab62c2e320523f654abfd67ebd8636f",
+    "pousada-pendente.png": "6ae78fb1af1bf21183966fe806d4c05b90d1b1ff22c331f13e3159f2c418cef8",
+    "preflight.json": "64c3b1ba8991f40e9caae62bcffd17383c8bc58904ea7963a40ca407891b8338",
+    "t-sul.png": "61d0122845dd19ee38dddd25c4abbd84069a445e50ae7b6b81349d01b6c3eb92"
+  },
+  "finalLfHashes": {
+    "data/Map009.json": "69316e99dfbc9195471babfd5e87d76a12e54117dd8b081557f90f2f4893d02f",
+    "doc/mapas/RIHAD_MATERIAIS_M02.json": "604dcc8271c0f848f51462632570dbf3a779b4d97b7ee95e993982db7e730468",
+    "doc/mapas/RIHAD_MATERIAIS_CORRECAO_V01.json": "264be37b304551f19b55737bedf0ab54325790874a7cf5fc0f1f678e1cd48edb",
+    "tools/rihad-material-correction.cjs": "290a2799cacabe2f33989034e6a4d3bc8a9a818273a5fc193fe32654ac0315a1",
+    "tools/test-rihad-materials.cjs": "3bea612e5ba94c019bb4689e6203207ccea0b69327abae3823a360d00a2f2ab7"
+  },
+  "functionalCorrectionCommit": "ac2a8e7201cdd2065ccb4166e4388b50e29f7f05"
+}
