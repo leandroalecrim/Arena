@@ -1,19 +1,23 @@
 // Focal: portão da corte (R1) e palmeiras PALM2 (R2) de Rihad. Chrome isolado, sessão em RAM, sem saves.
 // Uso: node tools/test-rihad-portao-palmeiras.cjs portao|palmeiras <pasta de saída> [--medir]
 // --medir apenas registra o estado (usado no "antes"); sem ele, as expectativas são conferidas.
+// --material-base b572191 verifies the exact authorized material delta before historical comparison.
 // Requer Playwright e sharp em NODE_PATH.
 const fs=require('fs'),path=require('path'),http=require('http'),cp=require('child_process'),assert=require('assert/strict');
 const R=path.resolve(__dirname,'..'),BASE='0552c8deadfb48cc14988c148c70e9668b0dd19b';
 const modo=process.argv[2],out=path.resolve(process.argv[3]||path.join(R,'tmp/rihad-'+modo)),medir=process.argv.includes('--medir');
 const read=f=>JSON.parse(fs.readFileSync(path.join(R,f),'utf8')),base=f=>JSON.parse(cp.execFileSync('git',['show',BASE+':'+f],{cwd:R,maxBuffer:60e6}));
 const map=read('data/Map009.json'),old=base('data/Map009.json'),W=map.width,H=map.height,N=W*H;
+// Opt-in: accept only the independently verified218-cell material correction.
+const materialArg=process.argv.indexOf('--material-base'),materialBase=materialArg>=0?process.argv[materialArg+1]:null;
+const comparison=materialBase?require('./rihad-material-correction.cjs').historicalMap(map,materialBase):map;
 const bits=(m,flags,x,y)=>{let b=0;for(const bit of[1,2,4,8]){let livre=false;for(const z of[3,2,1,0]){const f=flags[m.data[z*N+y*W+x]];if(!(f&16)){livre=!(f&bit);break;}}if(!livre)b|=bit;}return b;};
 
 function estatico(){
  const f=read('data/Tilesets.json')[map.tilesetId].flags,g=base('data/Tilesets.json')[old.tilesetId].flags,mudou=[];
  for(let y=0;y<H;y++)for(let x=0;x<W;x++){const a=bits(old,g,x,y),d=bits(map,f,x,y);if(a!==d)mudou.push({celula:[x,y],antes:a,depois:d});}
  return{passagemAlterada:mudou,eventosIguais:JSON.stringify(map.events)===JSON.stringify(old.events),regioesIguais:JSON.stringify(map.data.slice(5*N))===JSON.stringify(old.data.slice(5*N)),
-  desenhoIgual:JSON.stringify(map.data.slice(0,2*N))===JSON.stringify(old.data.slice(0,2*N))};
+  desenhoIgual:JSON.stringify(comparison.data.slice(0,2*N))===JSON.stringify(old.data.slice(0,2*N))};
 }
 
 const mime={'.html':'text/html','.js':'text/javascript','.json':'application/json','.css':'text/css'};
@@ -22,7 +26,7 @@ const servidor=http.createServer((q,r)=>{const f=path.join(R,decodeURIComponent(
 const tecla={2:'ArrowDown',4:'ArrowLeft',6:'ArrowRight',8:'ArrowUp'};
 
 (async()=>{
- fs.mkdirSync(out,{recursive:true});const res={modo,base:BASE,estatico:estatico()};
+ fs.mkdirSync(out,{recursive:true});const res={modo,base:BASE,materialBase,estatico:estatico()};
  await new Promise(k=>servidor.listen(0,'127.0.0.1',k));
  const{chromium}=require('playwright'),sharp=require('sharp'),b=await chromium.launch({channel:'chrome',headless:true});
  try{

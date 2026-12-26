@@ -1,10 +1,12 @@
 // Focal: posição das seis placas de Rihad (R3). Chrome isolado, sessão em RAM, sem saves.
 // Uso: node tools/test-rihad-placas.cjs <pasta de saída> [--antes]
 // --antes serve mapa e plugin do commit de origem e só registra; sem ele, as expectativas são conferidas.
+// --material-base b572191 verifies only the authorized material changes before historical comparison.
 // Requer Playwright e sharp em NODE_PATH.
 const fs=require('fs'),path=require('path'),http=require('http'),cp=require('child_process'),assert=require('assert/strict'),{isDeepStrictEqual:igual}=require('util');
 const R=path.resolve(__dirname,'..'),BASE='f21bbc86e0b3a495b9c9bd606a9ce0c3521c8ca1',antes=process.argv.includes('--antes');
 const out=path.resolve(process.argv[2]||path.join(R,'tmp/rihad-placas')),base=f=>cp.execFileSync('git',['show',BASE+':'+f],{cwd:R,maxBuffer:60e6});
+const materialArg=process.argv.indexOf('--material-base'),materialBase=materialArg>=0?process.argv[materialArg+1]:null;
 const troca=antes?Object.fromEntries(['data/Map009.json','js/plugins/Arena_RihadDecor.js'].map(f=>[f,base(f)])):{};
 const mime={'.html':'text/html','.js':'text/javascript','.json':'application/json','.css':'text/css'},tecla={2:'ArrowDown',4:'ArrowLeft',6:'ArrowRight',8:'ArrowUp'};
 const servidor=http.createServer((q,r)=>{const n=decodeURIComponent(q.url.split('?')[0]).replace(/\/$/,'/index.html').slice(1),fim=(e,b)=>{r.writeHead(e?404:200,{'Content-Type':mime[path.extname(n)]||'application/octet-stream'});r.end(b);};
@@ -12,13 +14,14 @@ const servidor=http.createServer((q,r)=>{const n=decodeURIComponent(q.url.split(
 
 function estatico(){
  const novo=JSON.parse(fs.readFileSync(path.join(R,'data/Map009.json'))),velho=JSON.parse(base('data/Map009.json')),sem=m=>({...m,arenaDecorSigns:0});
+ const comparison=materialBase?require('./rihad-material-correction.cjs').historicalMap(novo,materialBase):novo;
  const id=s=>[s.id,s.x,s.y,s.side,s.door,s.approach,s.atlas,s.module];
- return{restoDoMapaIgual:igual(sem(novo),sem(velho)),identidadeDasPlacasIgual:igual(novo.arenaDecorSigns.map(id),velho.arenaDecorSigns.map(id)),
+ return{restoDoMapaIgual:igual(sem(comparison),sem(velho)),identidadeDasPlacasIgual:igual(novo.arenaDecorSigns.map(id),velho.arenaDecorSigns.map(id)),
   tilesetsIguais:igual(JSON.parse(fs.readFileSync(path.join(R,'data/Tilesets.json'))),JSON.parse(base('data/Tilesets.json')))};
 }
 
 (async()=>{
- fs.mkdirSync(out,{recursive:true});const res={estado:antes?'antes':'depois',base:BASE,estatico:estatico()};
+ fs.mkdirSync(out,{recursive:true});const res={estado:antes?'antes':'depois',base:BASE,materialBase,estatico:estatico()};
  await new Promise(k=>servidor.listen(0,'127.0.0.1',k));
  const{chromium}=require('playwright'),sharp=require('sharp'),b=await chromium.launch({channel:'chrome',headless:true});
  try{
