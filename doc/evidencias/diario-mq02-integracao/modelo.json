@@ -1,0 +1,6 @@
+{
+  "cases": 240,
+  "scope": "Pure model comparison against7933c59 for unconditional steps/status/description, missing objectives property, input immutability",
+  "legacyCompletedWithoutObjectivesProperty": true,
+  "fangTestAdjustment": "Before vision fang-retaliation is absent, not revealed-pending; reviewed and syntax checked, full Fang test not executed"
+}

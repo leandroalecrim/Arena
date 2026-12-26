@@ -1,0 +1,59 @@
+{
+  "originBranch": "feature/qualidade-diario-mq02-textos",
+  "originTip": "cb6c1331dd33c1c336608d3f93107ec4f3d5fb4c",
+  "originCommits": [
+    "2b31609",
+    "cb6c133"
+  ],
+  "originBase": "7933c5939a2bca87cdf7d164bf0ea4336e3dea78",
+  "integrationBranch": "feature/integracao-diario-mq02-textos",
+  "integrationBase": "f21bbc86e0b3a495b9c9bd606a9ce0c3521c8ca1",
+  "testedMerge": "51c875818301b6e03e4001f5453aacc87f615208",
+  "results": {
+    "test-journal-mq02.cjs": "passed",
+    "test-journal-mq02-scene.cjs": "6 checks passed on disposable Chrome159.0.8154.113 context/private server/RAM fixture",
+    "unconditionalModelComparison": "240 controlled cases passed",
+    "test-fang-cells.cjs": "Single changed assertion reviewed and syntax checked; full script not run. Missing retaliation before vision is directly covered by model and scene fixtures.",
+    "syntaxChecks": [
+      "MV_JournalModel.js",
+      "test-fang-cells.cjs",
+      "test-journal-mq02-scene.cjs"
+    ],
+    "initialSceneTestFailure": "Fixture incorrectly assumed completed filter selected MQ02; it correctly defaults to MQ01 until explicit selection. Test fixed without runtime change; initial literal escaping in test corrected before successful rerun."
+  },
+  "preservedFileHashes": {
+    "data/Map009.json": "0f9376d76692c5b218a44e7ee236531a0e9719534346d16ef28be78ad19550fa",
+    "data/Tilesets.json": "09c534ab06b0c5a09936eae49f083c321f2ac127099bcc71472f1164a8b711ec",
+    "doc/mapas/RIHAD_DECOR_CONTRATOS.json": "8df70ae811033ddf0fd81530f510ce008d18ebc989905807b03df3eb84559d74",
+    "tools/rihad-city-route.cjs": "9fda0eba799d477ebe69b19722c23e2dc6dd6ad2053f99def5e917f24e6fc04a",
+    "tools/rihad-decor-contracts.cjs": "23dc1bae48387306665188122e42bbb656def11c8ef55b9ec96e181184962323",
+    "js/plugins/Arena_Persistence.js": "a6029eb94aa9d48374f8535a0687786685a27ed4f8dcba13f666dc3fa85bcc60",
+    "js/plugins/MV_StateStore.js": "0a5b7872cb39289e12b3827925e79bf5b6faf91c9c122c2270095b5abc714517",
+    "js/plugins/Arena_Quests.js": "ac70847b5b203b0c923f64856395d03d179035dd50561a9831f3b2aade62ebcd",
+    "js/plugins/Arena_QuestJournal.js": "1cf530ce244016ad668da4a9dd47d2b01ad31ca9c1bfe4cab7457fcdfeb9f5b9",
+    "js/plugins/Arena_FangCells.js": "ac7265b737dfabe5f48ddceaa9d2abcde145e519d523576ad35586587f495bdf",
+    "js/plugins.js": "a12c001a2e15aa870b82095bb6daec3f59fbecf94fa0ae91595d3ac2beb333e7"
+  },
+  "facts": {
+    "revealObjectiveId": "fangTharnVisionRead",
+    "minimumRevealStage": 100,
+    "completedStepBypassesRevealObjective": true,
+    "missingFinalObjectivesHandled": true,
+    "sceneStateSource": "ArenaPersistence.snapshot().quests includes objectives",
+    "sceneRefresh": "Signature contains complete quests and definitions; same-stage objective change redraws",
+    "newPersistentFlagsOrMigration": false,
+    "personalSavesAccessed": false,
+    "historicalSavesTested": false,
+    "manualTests": "deferred, no approval assumed",
+    "pages": "not updated; frozen mq02-test-42bd59e",
+    "pagesSource": "42bd59eeae94b13a634d9976557a75d0b357252f",
+    "pendingVisualBranchesIntegrated": false
+  },
+  "evidenceHashes": {
+    "cena.json": "dfcd16fdb3a64ec616f8f10f856f2a525a8a5314a627f19046d328c2027092eb",
+    "etapa100-antes.png": "e2f9ed149ec6abc5ef190f29d74a6cc27e1c1e06f81c791cdd7a8b72a2063be7",
+    "etapa100-depois.png": "cb08738201e1466b4fd44c057b8aaadec4efe87a438cc876165fcc43c3027fdd",
+    "etapa110.png": "f8a05761f7827e75290922344c55675cab8eedd77ebfdc4840f65913a30a51ae",
+    "modelo.json": "2aca9aff44e56e009c6832b04790e0dcf9accbd7114b639e3667aa13315e29b1"
+  }
+}

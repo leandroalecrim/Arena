@@ -436,7 +436,7 @@ const types={'.html':'text/html','.js':'application/javascript','.json':'applica
  assert.deepEqual(await houndState(),present);
  checks.push('Both optional Hell Hounds are live in their source cells; the normal corridor and collection work without either victory');
  assert.equal(collected.journal.steps.find(s=>s.id==='fang-staff-piece').done,true);
- assert.equal(collected.journal.steps.find(s=>s.id==='fang-retaliation').done,false);
+ assert.equal(collected.journal.steps.find(s=>s.id==='fang-retaliation'),undefined);
  await press('Enter');await ready();assert.deepEqual(await staffState(),collected);
  await save(22);await load(22);assert.deepEqual(await position(),staff.position);
  await press('Enter');await ready();assert.deepEqual(await staffState(),collected);

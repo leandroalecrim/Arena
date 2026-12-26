@@ -1,7 +1,8 @@
 /*:
- * @plugindesc v0.1.0 Modelo de leitura e quebra de texto do diário, sem efeitos de jogo.
+ * @plugindesc v0.1.1 Modelo de leitura e quebra de texto do diário, sem efeitos de jogo.
  * @author Codex
  * @help MVJournalModel.list/entry/wrap. Sem IDs, escrita, MV ou dependências.
+ * Passo com revealObjectiveId só aparece após esse objetivo ou sua conclusão.
  */
 var MVJournalModel = (function() {
     'use strict';
@@ -19,13 +20,15 @@ var MVJournalModel = (function() {
         });
         return result;
     }
+    function stepDone(s,q){return q.completed===true||q.stage>=s.doneAt||!!(q.objectives&&q.objectives[s.objectiveId]);}
+    function stepRevealed(s,q){return s.revealAt<=q.stage&&(!s.revealObjectiveId||stepDone(s,q)||!!(q.objectives&&q.objectives[s.revealObjectiveId]));}
     return {
         wrap:wrap,
         list:function(definitions,states,filter){return definitions.filter(function(d){var q=states[d.id];return q&&(q.stage>0||q.completed)&&(!filter||filter==='all'||filter==='complete'&&q.completed||filter==='pending'&&!q.completed);});},
         entry:function(definition,q){
             return {id:definition.id,title:definition.title,completed:q.completed===true,status:q.completed===true?'Concluída':'Pendente',
                 description:(definition.narrative||[]).filter(function(p){return p.revealAt<=q.stage;}).map(function(p){return p.text;}).join('\n\n'),
-                steps:(definition.steps||[]).filter(function(s){return s.revealAt<=q.stage;}).map(function(s){var done=q.completed===true||q.stage>=s.doneAt||!!(q.objectives&&q.objectives[s.objectiveId]);return {id:s.id,done:done,text:done&&s.completedText?s.completedText:s.text};})};
+                steps:(definition.steps||[]).filter(function(s){return stepRevealed(s,q);}).map(function(s){var done=stepDone(s,q);return {id:s.id,done:done,text:done&&s.completedText?s.completedText:s.text};})};
         }
     };
 })();
