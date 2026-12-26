@@ -20,6 +20,8 @@ Cada módulo/ocorrência recebe perfil e células explícitas em `arenaDecor`. `
 
 ## Placas
 
+**Desde 25/12/2026** as placas sul e leste derivam da face do módulo; as alturas de 36 e 72px abaixo são históricas para esses lados. [Regra vigente e evidências](../PLACAS_RIHAD_QUALIDADE.md).
+
 As seis placas físicas de símbolos mantêm ID e ponto lógico: três frontais e três laterais leste. O vínculo com a porta/approach existente é validado pelo compilador. A identificação textual dos380acessos permanece nos mesmos pontos e lados acessíveis; não criou serviços/interiores novos.
 
 Projeção comum por orientação: frontais sobem36px, dentro da face vertical alta adjacente à porta; laterais sobem72px e prendem o suporte à borda acessível, com4px de encaixe. A regra oeste inverte o suporte do mesmo módulo simétrico; não há ocorrência física oeste nesse conjunto atual para alegar avaliação de campo. As laterais projetam a placa para fora da face e ficam atrás do personagem quando ele passa à frente; as frontais usam a camada necessária para aparecer sobre a parede. Não alteram o vão, a folha, dobradiças, animação ou colisão das portas. É montagem dos pixels existentes, sem recortar/recentralizar quadros de animação.

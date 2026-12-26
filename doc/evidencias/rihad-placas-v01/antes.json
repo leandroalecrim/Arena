@@ -1,0 +1,560 @@
+{
+ "estado": "antes",
+ "base": "f21bbc86e0b3a495b9c9bd606a9ce0c3521c8ca1",
+ "estatico": {
+  "restoDoMapaIgual": true,
+  "identidadeDasPlacasIgual": true,
+  "tilesetsIguais": true
+ },
+ "placas": [
+  {
+   "id": "inn.sign",
+   "ponto": [
+    313,
+    43
+   ],
+   "face": "leste",
+   "porta": [
+    313,
+    42
+   ],
+   "aproximacao": [
+    314,
+    42
+   ],
+   "medidas": {
+    "caixa": [
+     142,
+     29,
+     185,
+     66
+    ],
+    "pixels": 1109,
+    "vao": [
+     48,
+     40,
+     144,
+     104
+    ],
+    "face": [
+     [
+      48,
+      48
+     ],
+     [
+      48,
+      96
+     ],
+     [
+      144,
+      144
+     ],
+     [
+      144,
+      0
+     ]
+    ],
+    "z": 1,
+    "naFace": 2,
+    "suporteNaFace": 16,
+    "noVao": 2,
+    "naAproximacao": 51,
+    "naRua": 96,
+    "sobPersonagem": 32,
+    "vizinha": {
+     "celula": [
+      314,
+      43
+     ],
+     "livre": true
+    }
+   },
+   "teclado": {
+    "aproximou": [
+     314,
+     42
+    ],
+    "mapa": 18,
+    "celula": [
+     42,
+     69
+    ],
+    "mensagem": ""
+   },
+   "clique": {
+    "mapa": 18,
+    "celula": [
+     42,
+     69
+    ],
+    "mensagem": ""
+   },
+   "toque": {
+    "mapa": 18,
+    "celula": [
+     42,
+     69
+    ],
+    "mensagem": ""
+   }
+  },
+  {
+   "id": "house334.sign",
+   "ponto": [
+    334,
+    46
+   ],
+   "face": "leste",
+   "porta": [
+    334,
+    45
+   ],
+   "aproximacao": [
+    335,
+    45
+   ],
+   "medidas": {
+    "caixa": [
+     142,
+     29,
+     186,
+     66
+    ],
+    "pixels": 1093,
+    "vao": [
+     48,
+     40,
+     144,
+     104
+    ],
+    "face": [
+     [
+      48,
+      48
+     ],
+     [
+      48,
+      96
+     ],
+     [
+      144,
+      144
+     ],
+     [
+      144,
+      0
+     ]
+    ],
+    "z": 1,
+    "naFace": 1,
+    "suporteNaFace": 8,
+    "noVao": 1,
+    "naAproximacao": 54,
+    "naRua": 98,
+    "sobPersonagem": 33,
+    "vizinha": {
+     "celula": [
+      335,
+      46
+     ],
+     "livre": true
+    }
+   },
+   "teclado": {
+    "aproximou": [
+     335,
+     45
+    ],
+    "mapa": 9,
+    "celula": [
+     335,
+     45
+    ],
+    "mensagem": ""
+   },
+   "clique": {
+    "mapa": 9,
+    "celula": [
+     335,
+     45
+    ],
+    "mensagem": ""
+   },
+   "toque": {
+    "mapa": 9,
+    "celula": [
+     335,
+     45
+    ],
+    "mensagem": ""
+   }
+  },
+  {
+   "id": "house336.sign",
+   "ponto": [
+    337,
+    64
+   ],
+   "face": "sul",
+   "porta": [
+    336,
+    64
+   ],
+   "aproximacao": [
+    336,
+    65
+   ],
+   "medidas": {
+    "caixa": [
+     98,
+     65,
+     142,
+     102
+    ],
+    "pixels": 1093,
+    "vao": [
+     40,
+     48,
+     104,
+     144
+    ],
+    "face": [
+     [
+      96,
+      48
+     ],
+     [
+      48,
+      48
+     ],
+     [
+      0,
+      144
+     ],
+     [
+      144,
+      144
+     ]
+    ],
+    "z": 5,
+    "naFace": 22,
+    "suporteNaFace": 0,
+    "noVao": 11,
+    "naAproximacao": 0,
+    "naRua": 0,
+    "sobPersonagem": 0,
+    "vizinha": {
+     "celula": [
+      337,
+      65
+     ],
+     "livre": true
+    }
+   },
+   "teclado": {
+    "aproximou": [
+     336,
+     65
+    ],
+    "mapa": 9,
+    "celula": [
+     336,
+     65
+    ],
+    "mensagem": ""
+   },
+   "clique": {
+    "mapa": 9,
+    "celula": [
+     336,
+     65
+    ],
+    "mensagem": ""
+   },
+   "toque": {
+    "mapa": 9,
+    "celula": [
+     336,
+     65
+    ],
+    "mensagem": ""
+   }
+  },
+  {
+   "id": "house366.sign",
+   "ponto": [
+    367,
+    67
+   ],
+   "face": "sul",
+   "porta": [
+    366,
+    67
+   ],
+   "aproximacao": [
+    366,
+    68
+   ],
+   "medidas": {
+    "caixa": [
+     98,
+     65,
+     142,
+     102
+    ],
+    "pixels": 1093,
+    "vao": [
+     40,
+     48,
+     104,
+     144
+    ],
+    "face": [
+     [
+      96,
+      48
+     ],
+     [
+      48,
+      48
+     ],
+     [
+      0,
+      144
+     ],
+     [
+      144,
+      144
+     ]
+    ],
+    "z": 5,
+    "naFace": 22,
+    "suporteNaFace": 0,
+    "noVao": 11,
+    "naAproximacao": 0,
+    "naRua": 0,
+    "sobPersonagem": 0,
+    "vizinha": {
+     "celula": [
+      367,
+      68
+     ],
+     "livre": true
+    }
+   },
+   "teclado": {
+    "aproximou": [
+     366,
+     68
+    ],
+    "mapa": 9,
+    "celula": [
+     366,
+     68
+    ],
+    "mensagem": ""
+   },
+   "clique": {
+    "mapa": 9,
+    "celula": [
+     366,
+     68
+    ],
+    "mensagem": ""
+   },
+   "toque": {
+    "mapa": 9,
+    "celula": [
+     366,
+     68
+    ],
+    "mensagem": ""
+   }
+  },
+  {
+   "id": "house369.sign",
+   "ponto": [
+    370,
+    88
+   ],
+   "face": "sul",
+   "porta": [
+    369,
+    88
+   ],
+   "aproximacao": [
+    369,
+    89
+   ],
+   "medidas": {
+    "caixa": [
+     98,
+     65,
+     142,
+     102
+    ],
+    "pixels": 1093,
+    "vao": [
+     40,
+     48,
+     104,
+     144
+    ],
+    "face": [
+     [
+      96,
+      48
+     ],
+     [
+      48,
+      48
+     ],
+     [
+      0,
+      144
+     ],
+     [
+      144,
+      144
+     ]
+    ],
+    "z": 5,
+    "naFace": 22,
+    "suporteNaFace": 0,
+    "noVao": 11,
+    "naAproximacao": 0,
+    "naRua": 0,
+    "sobPersonagem": 0,
+    "vizinha": {
+     "celula": [
+      370,
+      89
+     ],
+     "livre": true
+    }
+   },
+   "teclado": {
+    "aproximou": [
+     369,
+     89
+    ],
+    "mapa": 9,
+    "celula": [
+     369,
+     89
+    ],
+    "mensagem": ""
+   },
+   "clique": {
+    "mapa": 9,
+    "celula": [
+     369,
+     89
+    ],
+    "mensagem": ""
+   },
+   "toque": {
+    "mapa": 9,
+    "celula": [
+     369,
+     89
+    ],
+    "mensagem": ""
+   }
+  },
+  {
+   "id": "house373.sign",
+   "ponto": [
+    373,
+    97
+   ],
+   "face": "leste",
+   "porta": [
+    373,
+    96
+   ],
+   "aproximacao": [
+    374,
+    96
+   ],
+   "medidas": {
+    "caixa": [
+     142,
+     29,
+     186,
+     66
+    ],
+    "pixels": 1093,
+    "vao": [
+     48,
+     40,
+     144,
+     104
+    ],
+    "face": [
+     [
+      48,
+      48
+     ],
+     [
+      48,
+      96
+     ],
+     [
+      144,
+      144
+     ],
+     [
+      144,
+      0
+     ]
+    ],
+    "z": 1,
+    "naFace": 1,
+    "suporteNaFace": 8,
+    "noVao": 1,
+    "naAproximacao": 54,
+    "naRua": 98,
+    "sobPersonagem": 33,
+    "vizinha": {
+     "celula": [
+      374,
+      97
+     ],
+     "livre": true
+    }
+   },
+   "teclado": {
+    "aproximou": [
+     374,
+     96
+    ],
+    "mapa": 9,
+    "celula": [
+     374,
+     96
+    ],
+    "mensagem": ""
+   },
+   "clique": {
+    "mapa": 9,
+    "celula": [
+     374,
+     96
+    ],
+    "mensagem": ""
+   },
+   "toque": {
+    "mapa": 9,
+    "celula": [
+     374,
+     96
+    ],
+    "mensagem": ""
+   }
+  }
+ ],
+ "navegador": "159.0.8154.113",
+ "erros": [],
+ "conferido": false
+}
