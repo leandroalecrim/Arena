@@ -97,7 +97,8 @@ var ArenaWorldMap,Scene_ArenaWorldMap;
  List.prototype.standardFontSize=function(){return 20;};List.prototype.itemHeight=function(){return this.rows[0]&&this.rows[0].point?52:34;};
  List.prototype.drawItem=function(index){var row=this.rows[index],r=this.itemRectForText(index);if(!row)return;this.resetTextColor();this.changePaintOpacity(row.enabled!==false||row.id===location());if(row.id===location())this.changeTextColor('#ffe19b');this.contents.fontSize=18;this.contents.drawText(row.name,r.x,r.y,r.width,26);if(row.point){this.contents.fontSize=14;this.contents.drawText(row.status,r.x,r.y+26,r.width,22);}this.resetFontSettings();this.changePaintOpacity(true);};
  List.prototype.makeCommandList=function(){this.rows.forEach(function(r){this.addCommand(r.name,'pick',r.enabled!==false,r.id);},this);};
- List.prototype.setRows=function(rows){this.rows=rows;this.refresh();this.select(0);};
+ // Seleciona o primeiro id preferido que exista na lista; sem nenhum, a primeira linha.
+ List.prototype.setRows=function(rows,preferred){this.rows=rows;this.resetScroll();this.refresh();var ids=rows.map(function(r){return r.id;}),id=(preferred||[]).find(function(p){return p&&ids.indexOf(p)>=0;});this.select(id?ids.indexOf(id):0);};
  List.prototype.processOk=function(){if(!this._ready)return;Window_Command.prototype.processOk.call(this);};
  List.prototype.processCancel=function(){if(this._ready)Window_Command.prototype.processCancel.call(this);};
  function MapWindow(){this.initialize.apply(this,arguments);}
@@ -140,7 +141,7 @@ var ArenaWorldMap,Scene_ArenaWorldMap;
  };
  function Scene(){this.initialize.apply(this,arguments);}
  Scene.prototype=Object.create(Scene_MenuBase.prototype);Scene.prototype.constructor=Scene;
- Scene.prototype.initialize=function(){Scene_MenuBase.prototype.initialize.call(this);this._province=null;this._selected=null;};
+ Scene.prototype.initialize=function(){Scene_MenuBase.prototype.initialize.call(this);this._province=null;this._selected=null;this._lastPlaces={};};
  Scene.prototype.create=function(){Scene_MenuBase.prototype.create.call(this);
   var w=Graphics.boxWidth,h=Graphics.boxHeight,side=Math.min(300,Math.round(w*.36)),footer=w<720?144:112;
   this._heading=new Window_Base(0,0,w,104);this.addWindow(this._heading);
@@ -156,10 +157,11 @@ var ArenaWorldMap,Scene_ArenaWorldMap;
   this.showLevel();
  };
  Scene.prototype.arm=function(window){window._ready=false;this._armAt=Date.now()+180;this._armedWindow=window;};
- Scene.prototype.showLevel=function(){
+ // _lastPlaces guarda o destino por província só enquanto esta cena existir.
+ Scene.prototype.showLevel=function(from){
   var rows=this._province?ArenaWorldMap.entries(this._province):cfg().provinces.slice().sort(alphabetical);
   if(!rows.length)rows=[{id:null,name:'Sem locais disponíveis'}];
-  this._list.setRows(rows);this._list.activate();this.arm(this._list);this._selected=undefined;this.refreshInfo();
+  this._list.setRows(rows,this._province?[this._lastPlaces[this._province],location()]:[from]);this._list.activate();this.arm(this._list);this._selected=undefined;this.refreshInfo();
  };
  Scene.prototype.refreshInfo=function(){
   var selected=this._list.currentExt(),b=this._heading.contents;b.clear();b.fontSize=25;b.drawText('Mapa mundial'+(this._province?' · '+cfg().provinces.find(function(p){return p.id===this._province;},this).name:' · Tamriel'),0,0,b.width,30);
@@ -171,14 +173,14 @@ var ArenaWorldMap,Scene_ArenaWorldMap;
  Scene.prototype.pick=function(){var id=this._list.currentExt();if(!id){SoundManager.playBuzzer();this._list.activate();return;}
   if(!this._province){this._province=id;this.showLevel();return;}
   var why=reason(id,false);if(why){SoundManager.playBuzzer();this._list.activate();this.refreshInfo();this.arm(this._list);return;}
-  this._target=id;var hb=this._help.contents;hb.clear();hb.fontSize=20;hb.drawText('Viajar para '+this._list.currentData().name+'?',0,0,hb.width,28);hb.fontSize=18;hb.drawText('Sem custo, cura ou passagem adicional de tempo.',0,32,hb.width,28);this._list.deactivate();this._confirm.show();this._confirm.select(1);this._confirm.activate();this.arm(this._confirm);
+  this._target=id;this._selected=id;this.refreshInfo();var hb=this._help.contents;hb.clear();hb.fontSize=20;hb.drawText('Viajar para '+this._list.currentData().name+'?',0,0,hb.width,28);hb.fontSize=18;hb.drawText('Sem custo, cura ou passagem adicional de tempo.',0,32,hb.width,28);this._list.deactivate();this._confirm.show();this._confirm.select(1);this._confirm.activate();this.arm(this._confirm);
  };
  Scene.prototype.cancelTravel=function(){this._confirm.hide();this._confirm.deactivate();this._target=null;this._list.activate();this.arm(this._list);this.refreshInfo();};
  Scene.prototype.go=function(){
   var result=ArenaWorldMap.travel(this._target);if(!result.ok){this.cancelTravel();this.refreshInfo();SoundManager.playBuzzer();return;}
   this._confirm.deactivate();SceneManager.goto(Scene_Map);
  };
- Scene.prototype.back=function(){if(this._province){this._province=null;this.showLevel();}else{fence();this.popScene();}};
+ Scene.prototype.back=function(){if(this._province){var from=this._province;this._lastPlaces[from]=this._list.currentExt();this._province=null;this.showLevel(from);}else{fence();this.popScene();}};
  Scene.prototype.update=function(){Scene_MenuBase.prototype.update.call(this);
   if(this._armedWindow&&Date.now()>=this._armAt&&!TouchInput.isPressed()&&!['ok','cancel','arenaWorldMap'].some(function(k){return Input.isPressed(k);})){this._armedWindow._ready=true;this._armedWindow=null;}
   if(!this._confirm.active&&this._selected!==this._list.currentExt()){this._selected=this._list.currentExt();this.refreshInfo();}

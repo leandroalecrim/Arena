@@ -11,6 +11,15 @@ Entrega de campanha M02, runtime MV 1.6.1, navegador desktop/Chrome. Sem plugin 
 - Portão, ofertas antigas de Stonekeep/Fang e mapa usam o mesmo serviço de disponibilidade/transferência. O portão mantém também o acesso aos Arredores. Saídas de dungeons continuam nos eventos existentes: sobretudo em Fang Lair, visão, combate e vitória de Tharn não podem ser contornados pelo mapa. Etapa100 impede viagem rápida mesmo com a visão lida.
 - Sem alteração de Vida/Mana/Vigor, EXP, ouro, itens, atributos, quest, loot, recibos ou respawn. Sem cobrança, recuperação ou passagem adicional de tempo. Balanceamento provisório inalterado.
 
+### Seleção e retorno — 25/12/2026
+
+- Voltar da província mantém em destaque, em Tamriel, a província que estava aberta.
+- A província abre no destino selecionado antes, se ainda estiver na lista; senão, no local atual, quando pertencer a ela; senão, na primeira linha.
+- Mapa, lista e confirmação mostram o mesmo destino, também quando a escolha é feita por um ponto do mapa. Cancelar mantém seleção e foco, como antes.
+- A memória pertence à cena aberta: fechar o mapa a descarta. Nada vai para o save. A seleção usa só as linhas já visíveis e não muda disponibilidade nem sigilo.
+
+Verificação: `node tools/test-world-map-selection.cjs` (teclado, mouse e toque emulado, servidor próprio). Com `--base 639bc90`, o mesmo roteiro serve o plugin anterior e reproduz as falhas. [Resultados e capturas](../evidencias/mapa-mundial-selecao/resultado-depois.json). Na captura da confirmação, a janela Viajar/Cancelar, no centro da tela, ainda cobre parte do marcador de Stonekeep; a posição não mudou. Avaliação manual pendente.
+
 ## Fontes e adaptação cartográfica
 
 Fontes primárias consultadas na instalação: `Docs/Manual.pdf`, p.3, automapa/mapa continental (viajar de áreas externas; sair de interiores); `Docs/Player Guide.pdf`, p.63 do PDF/p.55 impressa (província → local → confirmação; identificação da localização atual e previsão de chegada); `Docs/Quick Reference Card.pdf`, p.3 (original M=automapa, Shift+M=continental). **Adaptação:** M abre diretamente este mapa mundial; não há automapa local novo. O calendário e a duração de viagem do original não são introduzidos: mantém-se a elipse instantânea já adotada pelo projeto.

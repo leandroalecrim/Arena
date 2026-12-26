@@ -1,0 +1,1071 @@
+{
+ "plugin": "árvore atual",
+ "browser": "159.0.8154.113",
+ "results": [
+  {
+   "mode": "mouse",
+   "name": "3b primeira abertura sem local atual: seleção válida",
+   "ok": true,
+   "actual": {
+    "level": "skyrim",
+    "list": "original.2.16",
+    "map": "original.2.16",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "skyrim",
+    "list": "original.2.16",
+    "map": "original.2.16",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "mouse",
+   "name": "1 volta a Tamriel na província aberta",
+   "ok": true,
+   "actual": {
+    "level": "tamriel",
+    "list": "skyrim",
+    "map": "skyrim",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "tamriel",
+    "list": "skyrim",
+    "map": "skyrim",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "mouse",
+   "name": "3a primeira abertura: local atual",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "rihad",
+    "map": "rihad",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "rihad",
+    "map": "rihad",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "mouse",
+   "name": "sigilo: Fang Lair ausente",
+   "ok": true,
+   "actual": [
+    false,
+    false
+   ],
+   "expected": [
+    false,
+    false
+   ]
+  },
+  {
+   "mode": "mouse",
+   "name": "bloqueado não confirma: atual",
+   "ok": true,
+   "actual": [
+    {
+     "level": "hammerfell",
+     "list": "rihad",
+     "map": "rihad",
+     "visible": true,
+     "active": true
+    },
+    false
+   ],
+   "expected": [
+    {
+     "level": "hammerfell",
+     "list": "rihad",
+     "map": "rihad",
+     "visible": true,
+     "active": true
+    },
+    false
+   ]
+  },
+  {
+   "mode": "mouse",
+   "name": "bloqueado não confirma: indisponível",
+   "ok": true,
+   "actual": [
+    {
+     "level": "hammerfell",
+     "list": "original.1.15",
+     "map": "original.1.15",
+     "visible": true,
+     "active": true
+    },
+    false
+   ],
+   "expected": [
+    {
+     "level": "hammerfell",
+     "list": "original.1.15",
+     "map": "original.1.15",
+     "visible": true,
+     "active": true
+    },
+    false
+   ]
+  },
+  {
+   "mode": "mouse",
+   "name": "4 confirmação por ponto do mapa",
+   "ok": true,
+   "actual": {
+    "target": "stonekeep",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "option": "cancel"
+   },
+   "expected": {
+    "target": "stonekeep",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "option": "cancel"
+   }
+  },
+  {
+   "mode": "mouse",
+   "name": "5 opção Cancelar preserva seleção e foco",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "mouse",
+   "name": "4 confirmação pela linha selecionada",
+   "ok": true,
+   "actual": {
+    "target": "stonekeep",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "option": "cancel"
+   },
+   "expected": {
+    "target": "stonekeep",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "option": "cancel"
+   }
+  },
+  {
+   "mode": "mouse",
+   "name": "5 comando de cancelar preserva seleção e foco",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "mouse",
+   "name": "1 volta a Tamriel em Hammerfell",
+   "ok": true,
+   "actual": {
+    "level": "tamriel",
+    "list": "hammerfell",
+    "map": "hammerfell",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "tamriel",
+    "list": "hammerfell",
+    "map": "hammerfell",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "mouse",
+   "name": "2 reabre Hammerfell em Stonekeep",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "mouse",
+   "name": "2 reabre Skyrim no destino distante",
+   "ok": true,
+   "actual": {
+    "level": "skyrim",
+    "list": "original.2.29",
+    "map": "original.2.29",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "skyrim",
+    "list": "original.2.29",
+    "map": "original.2.29",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "mouse",
+   "name": "2 destino inexistente recai no local atual",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "rihad",
+    "map": "rihad",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "rihad",
+    "map": "rihad",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "mouse",
+   "name": "nenhuma viagem iniciada",
+   "ok": true,
+   "actual": 0,
+   "expected": 0
+  },
+  {
+   "mode": "mouse",
+   "name": "campanha, posição e estado persistente intactos",
+   "ok": true,
+   "actual": true,
+   "expected": true
+  },
+  {
+   "mode": "mouse",
+   "name": "nova sessão do mapa não herda seleção",
+   "ok": true,
+   "actual": {
+    "level": "skyrim",
+    "list": "original.2.16",
+    "map": "original.2.16",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "skyrim",
+    "list": "original.2.16",
+    "map": "original.2.16",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "mouse",
+   "name": "viagem confirmada chega ao destino",
+   "ok": true,
+   "actual": [
+    "stonekeep",
+    "arrived",
+    "stonekeep"
+   ],
+   "expected": [
+    "stonekeep",
+    "arrived",
+    "stonekeep"
+   ]
+  },
+  {
+   "mode": "mouse",
+   "name": "3a dentro de Stonekeep: local atual",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "mouse",
+   "name": "dungeon continua só consulta",
+   "ok": true,
+   "actual": [
+    1,
+    false
+   ],
+   "expected": [
+    1,
+    false
+   ]
+  },
+  {
+   "mode": "mouse",
+   "name": "sem erros de página",
+   "ok": true,
+   "actual": [],
+   "expected": []
+  },
+  {
+   "mode": "teclado",
+   "name": "3b primeira abertura sem local atual: seleção válida",
+   "ok": true,
+   "actual": {
+    "level": "skyrim",
+    "list": "original.2.16",
+    "map": "original.2.16",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "skyrim",
+    "list": "original.2.16",
+    "map": "original.2.16",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "teclado",
+   "name": "1 volta a Tamriel na província aberta",
+   "ok": true,
+   "actual": {
+    "level": "tamriel",
+    "list": "skyrim",
+    "map": "skyrim",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "tamriel",
+    "list": "skyrim",
+    "map": "skyrim",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "teclado",
+   "name": "3a primeira abertura: local atual",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "rihad",
+    "map": "rihad",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "rihad",
+    "map": "rihad",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "teclado",
+   "name": "sigilo: Fang Lair ausente",
+   "ok": true,
+   "actual": [
+    false,
+    false
+   ],
+   "expected": [
+    false,
+    false
+   ]
+  },
+  {
+   "mode": "teclado",
+   "name": "bloqueado não confirma: atual",
+   "ok": true,
+   "actual": [
+    {
+     "level": "hammerfell",
+     "list": "rihad",
+     "map": "rihad",
+     "visible": true,
+     "active": true
+    },
+    false
+   ],
+   "expected": [
+    {
+     "level": "hammerfell",
+     "list": "rihad",
+     "map": "rihad",
+     "visible": true,
+     "active": true
+    },
+    false
+   ]
+  },
+  {
+   "mode": "teclado",
+   "name": "bloqueado não confirma: indisponível",
+   "ok": true,
+   "actual": [
+    {
+     "level": "hammerfell",
+     "list": "original.1.15",
+     "map": "original.1.15",
+     "visible": true,
+     "active": true
+    },
+    false
+   ],
+   "expected": [
+    {
+     "level": "hammerfell",
+     "list": "original.1.15",
+     "map": "original.1.15",
+     "visible": true,
+     "active": true
+    },
+    false
+   ]
+  },
+  {
+   "mode": "teclado",
+   "name": "4 confirmação pela lista (teclado)",
+   "ok": true,
+   "actual": {
+    "target": "stonekeep",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "option": "cancel"
+   },
+   "expected": {
+    "target": "stonekeep",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "option": "cancel"
+   }
+  },
+  {
+   "mode": "teclado",
+   "name": "5 opção Cancelar preserva seleção e foco",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "teclado",
+   "name": "4 confirmação pela linha selecionada",
+   "ok": true,
+   "actual": {
+    "target": "stonekeep",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "option": "cancel"
+   },
+   "expected": {
+    "target": "stonekeep",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "option": "cancel"
+   }
+  },
+  {
+   "mode": "teclado",
+   "name": "5 comando de cancelar preserva seleção e foco",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "teclado",
+   "name": "1 volta a Tamriel em Hammerfell",
+   "ok": true,
+   "actual": {
+    "level": "tamriel",
+    "list": "hammerfell",
+    "map": "hammerfell",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "tamriel",
+    "list": "hammerfell",
+    "map": "hammerfell",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "teclado",
+   "name": "2 reabre Hammerfell em Stonekeep",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "teclado",
+   "name": "2 reabre Skyrim no destino distante",
+   "ok": true,
+   "actual": {
+    "level": "skyrim",
+    "list": "original.2.29",
+    "map": "original.2.29",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "skyrim",
+    "list": "original.2.29",
+    "map": "original.2.29",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "teclado",
+   "name": "2 destino inexistente recai no local atual",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "rihad",
+    "map": "rihad",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "rihad",
+    "map": "rihad",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "teclado",
+   "name": "nenhuma viagem iniciada",
+   "ok": true,
+   "actual": 0,
+   "expected": 0
+  },
+  {
+   "mode": "teclado",
+   "name": "campanha, posição e estado persistente intactos",
+   "ok": true,
+   "actual": true,
+   "expected": true
+  },
+  {
+   "mode": "teclado",
+   "name": "nova sessão do mapa não herda seleção",
+   "ok": true,
+   "actual": {
+    "level": "skyrim",
+    "list": "original.2.16",
+    "map": "original.2.16",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "skyrim",
+    "list": "original.2.16",
+    "map": "original.2.16",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "teclado",
+   "name": "viagem confirmada chega ao destino",
+   "ok": true,
+   "actual": [
+    "stonekeep",
+    "arrived",
+    "stonekeep"
+   ],
+   "expected": [
+    "stonekeep",
+    "arrived",
+    "stonekeep"
+   ]
+  },
+  {
+   "mode": "teclado",
+   "name": "3a dentro de Stonekeep: local atual",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "teclado",
+   "name": "dungeon continua só consulta",
+   "ok": true,
+   "actual": [
+    1,
+    false
+   ],
+   "expected": [
+    1,
+    false
+   ]
+  },
+  {
+   "mode": "teclado",
+   "name": "sem erros de página",
+   "ok": true,
+   "actual": [],
+   "expected": []
+  },
+  {
+   "mode": "toque",
+   "name": "3b primeira abertura sem local atual: seleção válida",
+   "ok": true,
+   "actual": {
+    "level": "skyrim",
+    "list": "original.2.16",
+    "map": "original.2.16",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "skyrim",
+    "list": "original.2.16",
+    "map": "original.2.16",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "toque",
+   "name": "1 volta a Tamriel na província aberta",
+   "ok": true,
+   "actual": {
+    "level": "tamriel",
+    "list": "skyrim",
+    "map": "skyrim",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "tamriel",
+    "list": "skyrim",
+    "map": "skyrim",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "toque",
+   "name": "3a primeira abertura: local atual",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "rihad",
+    "map": "rihad",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "rihad",
+    "map": "rihad",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "toque",
+   "name": "sigilo: Fang Lair ausente",
+   "ok": true,
+   "actual": [
+    false,
+    false
+   ],
+   "expected": [
+    false,
+    false
+   ]
+  },
+  {
+   "mode": "toque",
+   "name": "bloqueado não confirma: atual",
+   "ok": true,
+   "actual": [
+    {
+     "level": "hammerfell",
+     "list": "rihad",
+     "map": "rihad",
+     "visible": true,
+     "active": true
+    },
+    false
+   ],
+   "expected": [
+    {
+     "level": "hammerfell",
+     "list": "rihad",
+     "map": "rihad",
+     "visible": true,
+     "active": true
+    },
+    false
+   ]
+  },
+  {
+   "mode": "toque",
+   "name": "bloqueado não confirma: indisponível",
+   "ok": true,
+   "actual": [
+    {
+     "level": "hammerfell",
+     "list": "original.1.15",
+     "map": "original.1.15",
+     "visible": true,
+     "active": true
+    },
+    false
+   ],
+   "expected": [
+    {
+     "level": "hammerfell",
+     "list": "original.1.15",
+     "map": "original.1.15",
+     "visible": true,
+     "active": true
+    },
+    false
+   ]
+  },
+  {
+   "mode": "toque",
+   "name": "4 confirmação por ponto do mapa",
+   "ok": true,
+   "actual": {
+    "target": "stonekeep",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "option": "cancel"
+   },
+   "expected": {
+    "target": "stonekeep",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "option": "cancel"
+   }
+  },
+  {
+   "mode": "toque",
+   "name": "5 opção Cancelar preserva seleção e foco",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "toque",
+   "name": "4 confirmação pela linha selecionada",
+   "ok": true,
+   "actual": {
+    "target": "stonekeep",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "option": "cancel"
+   },
+   "expected": {
+    "target": "stonekeep",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "option": "cancel"
+   }
+  },
+  {
+   "mode": "toque",
+   "name": "5 comando de cancelar preserva seleção e foco",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "toque",
+   "name": "1 volta a Tamriel em Hammerfell",
+   "ok": true,
+   "actual": {
+    "level": "tamriel",
+    "list": "hammerfell",
+    "map": "hammerfell",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "tamriel",
+    "list": "hammerfell",
+    "map": "hammerfell",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "toque",
+   "name": "2 reabre Hammerfell em Stonekeep",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "toque",
+   "name": "2 reabre Skyrim no destino distante",
+   "ok": true,
+   "actual": {
+    "level": "skyrim",
+    "list": "original.2.29",
+    "map": "original.2.29",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "skyrim",
+    "list": "original.2.29",
+    "map": "original.2.29",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "toque",
+   "name": "2 destino inexistente recai no local atual",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "rihad",
+    "map": "rihad",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "rihad",
+    "map": "rihad",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "toque",
+   "name": "nenhuma viagem iniciada",
+   "ok": true,
+   "actual": 0,
+   "expected": 0
+  },
+  {
+   "mode": "toque",
+   "name": "campanha, posição e estado persistente intactos",
+   "ok": true,
+   "actual": true,
+   "expected": true
+  },
+  {
+   "mode": "toque",
+   "name": "nova sessão do mapa não herda seleção",
+   "ok": true,
+   "actual": {
+    "level": "skyrim",
+    "list": "original.2.16",
+    "map": "original.2.16",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "skyrim",
+    "list": "original.2.16",
+    "map": "original.2.16",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "toque",
+   "name": "viagem confirmada chega ao destino",
+   "ok": true,
+   "actual": [
+    "stonekeep",
+    "arrived",
+    "stonekeep"
+   ],
+   "expected": [
+    "stonekeep",
+    "arrived",
+    "stonekeep"
+   ]
+  },
+  {
+   "mode": "toque",
+   "name": "3a dentro de Stonekeep: local atual",
+   "ok": true,
+   "actual": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   },
+   "expected": {
+    "level": "hammerfell",
+    "list": "stonekeep",
+    "map": "stonekeep",
+    "visible": true,
+    "active": true
+   }
+  },
+  {
+   "mode": "toque",
+   "name": "dungeon continua só consulta",
+   "ok": true,
+   "actual": [
+    1,
+    false
+   ],
+   "expected": [
+    1,
+    false
+   ]
+  },
+  {
+   "mode": "toque",
+   "name": "sem erros de página",
+   "ok": true,
+   "actual": [],
+   "expected": []
+  }
+ ]
+}
