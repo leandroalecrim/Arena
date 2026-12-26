@@ -148,6 +148,36 @@ var ArenaInventory,Scene_ArenaInventory;
         });
         if(row)rows.push(row);return rows;
     }
+    // Ajuda da cena: nome destacado, quebras preservadas e páginas quando o texto excede o quadro.
+    // Separada de Note, que continua servindo ao texto simples do modal.
+    var HELP={line:22,rows:3,mark:124,name:'#e2cf9c',muted:'#aeb9b4'};
+    function Help(){this.initialize.apply(this,arguments);}
+    Help.prototype=Object.create(Note.prototype);Help.prototype.constructor=Help;
+    Help.prototype.setText=function(t){if(t!==this._text)this._page=0;Note.prototype.setText.call(this,t);};
+    // "Nome\nDescrição" destaca a primeira linha; mensagens sem quebra ficam na cor normal.
+    Help.prototype.rows=function(width){
+        var parts=String(this._text||'').split(/\r?\n/),rows=[];this.contents.fontSize=20;
+        parts.forEach(function(part,n){wrap(this,part,width).forEach(function(row){rows.push({text:row,name:n===0&&parts.length>1});});},this);
+        return rows;
+    };
+    Help.prototype.refresh=function(){
+        var c=this.contents,width=this.contentsWidth(),rows=this.rows(width);c.clear();
+        if(rows.length>HELP.rows){width-=HELP.mark+12;rows=this.rows(width);}
+        this._pages=Math.max(1,Math.ceil(rows.length/HELP.rows));this._page=Math.min(this._page||0,this._pages-1);
+        rows.slice(this._page*HELP.rows,(this._page+1)*HELP.rows).forEach(function(row,n){this.changeTextColor(row.name?HELP.name:this.normalColor());c.drawText(row.text,0,n*HELP.line,width,HELP.line);},this);
+        if(this._pages>1){
+            // Coluna reservada: a indicação nunca cobre o texto.
+            var x=this.contentsWidth()-HELP.mark;c.fillRect(x-6,2,1,HELP.rows*HELP.line-4,'#4d5a55');c.fontSize=16;
+            [[this._page<this._pages-1?'Continua ▸':'◂ Início',HELP.name],[(this._page+1)+'/'+this._pages,this.normalColor()],['Shift ou clique',HELP.muted]].forEach(function(m,n){this.changeTextColor(m[1]);c.drawText(m[0],x,n*HELP.line,HELP.mark,HELP.line,'right');},this);
+        }
+        this.resetTextColor();
+    };
+    Help.prototype.update=function(){
+        Note.prototype.update.call(this);var confirm=SceneManager._scene._confirm;
+        if(!(this._pages>1)||confirm&&confirm.visible)return;
+        var x=TouchInput.x-this.x,y=TouchInput.y-this.y,touched=TouchInput.isTriggered()&&x>=0&&y>=0&&x<this.width&&y<this.height;
+        if(Input.isTriggered('shift')||touched){this._page=(this._page+1)%this._pages;SoundManager.playCursor();this.refresh();}
+    };
     Comparison.prototype.rule=function(y){this.contents.fillRect(0,y,this.contentsWidth(),1,'#4d5a55');};
     Comparison.prototype.text=function(text,x,y,width,size,color,align){this.contents.fontSize=size;this.changeTextColor(color||this.normalColor());this.contents.drawText(text,x,y,width,size+8,align);};
     Comparison.prototype.drawCard=function(item,x,y,width,label,emptyNote,selected){
@@ -309,7 +339,7 @@ var ArenaInventory,Scene_ArenaInventory;
     Scene_ArenaInventory.prototype.createBackground=function(){this._backgroundSprite=new Sprite(new Bitmap(Graphics.width,Graphics.height));this._backgroundSprite.bitmap.gradientFillRect(0,0,Graphics.width,Graphics.height,'#142027','#080f13',true);this.addChild(this._backgroundSprite);};
     Scene_ArenaInventory.prototype.create=function(){
         Scene_ItemBase.prototype.create.call(this);this._mode=ArenaInventory._openMode||'inventory';this._page=0;this._filter=null;
-        this._helpWindow=theme(new Note(0,0,Graphics.boxWidth,88));this.addWindow(this._helpWindow);
+        this._helpWindow=theme(new Help(0,0,Graphics.boxWidth,88));this.addWindow(this._helpWindow);
         this._nav=theme(new Nav(0,88));this._nav.setHandler('inventory',this.setMode.bind(this,'inventory'));this._nav.setHandler('equipment',this.setMode.bind(this,'equipment'));this._nav.setHandler('attributes',function(){ArenaAttributes.open();});this._nav.setHandler('back',this.popScene.bind(this));this._nav.setHandler('cancel',this.popScene.bind(this));this.addWindow(this._nav);
         this._itemWindow=theme(new Grid(0,140,config().leftWidth,420));this._itemWindow.setHelpWindow(this._helpWindow);this._itemWindow.setHandler('ok',this.onContentOk.bind(this));this._itemWindow.setHandler('cancel',this.cancelGrid.bind(this));this.addWindow(this._itemWindow);
         this._slots=theme(new Slots(config().leftWidth,140,Graphics.boxWidth-config().leftWidth,284));this._slots.setHelpWindow(this._helpWindow);this._slots.setHandler('ok',this.filterSlot.bind(this));this._slots.setHandler('cancel',this.cancelGrid.bind(this));this._slots.deactivate();this._slots.refresh();this.addWindow(this._slots);
