@@ -1,0 +1,16 @@
+{
+  "fixture": "Pure final Help.rows with controlled width and CRLF, not a historical save",
+  "actual": [
+    "Nome",
+    "Primeira linha.",
+    "",
+    "Terceira linha."
+  ],
+  "expected": [
+    "Nome",
+    "Primeira linha.",
+    "",
+    "Terceira linha."
+  ],
+  "blankLinePreserved": true
+}
