@@ -1,0 +1,273 @@
+{
+  "browser": "159.0.8154.113",
+  "checks": [
+    "Stage100 before vision: only exit objective, no threat spoiler, rendered blocks and read-only UI",
+    "Objective-only change refreshes open scene at the same stage100, without quest effects",
+    "Close/reopen preserves selection/filter and reflects vision at stage100",
+    "Completed110 text keeps the player inside the mine; completed filter and all steps readable",
+    "Controlled completed110 record without final objectives keeps complete history; not a historical save",
+    "Filters, keyboard cancellation and read-only navigation remain intact"
+  ],
+  "states": {
+    "before": {
+      "id": "MQ02",
+      "title": "Fang Lair",
+      "completed": false,
+      "status": "Pendente",
+      "description": "Cheguei a Rihad após minha fuga. Posso recuperar as forças antes de prosseguir.\n\nRia explicou que o Cajado do Caos foi dividido em oito fragmentos. O primeiro está em Fang Lair, mas ela não sabe a localização exata.\n\nUm morador indicou a corte de Rihad, junto à muralha, para buscar notícias de Fang Lair.\n\nA rainha Blubamka pediu que eu recupere o pergaminho roubado pelos goblins em Stonekeep. Ele permitirá decifrar a localização de Fang Lair. Posso viajar pela estrada de Rihad.\n\nEncontrei o pergaminho na ilha de Stonekeep. Devo voltar à corte de Rihad para entregá-lo a Blubamka.\n\nEntreguei o pergaminho a Blubamka. Ela cumpriu o acordo e indicou a localização de Fang Lair, em Hammerfell. Posso viajar pelo portão de Rihad.\n\nResolvi o enigma do portal. A chave dourada está na Cela 2; ela abre a passagem junto às celas.\n\nUsei a chave dourada e abri o portal. A escada leva ao segundo nível de Fang Lair.\n\nResolvi o segundo enigma e abri a porta. O primeiro fragmento do Cajado do Caos está adiante.\n\nRecolhi o primeiro fragmento do Cajado do Caos em Fang Lair. Ainda preciso sair da mina com ele.",
+      "steps": [
+        {
+          "id": "ria-vision",
+          "done": true,
+          "text": "Ouvi a visão de Ria sobre os oito fragmentos."
+        },
+        {
+          "id": "ask-rihad",
+          "done": true,
+          "text": "Recebi orientação para procurar a corte."
+        },
+        {
+          "id": "reach-court",
+          "done": true,
+          "text": "Pedido de Blubamka aceito; Stonekeep conhecida."
+        },
+        {
+          "id": "recover-parchment",
+          "done": true,
+          "text": "Pergaminho recuperado."
+        },
+        {
+          "id": "return-parchment",
+          "done": true,
+          "text": "Pergaminho entregue à corte."
+        },
+        {
+          "id": "reach-fang-lair",
+          "done": true,
+          "text": "Enigma resolvido; Cela 2 aberta."
+        },
+        {
+          "id": "fang-gold-key",
+          "done": true,
+          "text": "Portal aberto com a chave dourada."
+        },
+        {
+          "id": "fang-lower-route",
+          "done": true,
+          "text": "Resolvi o segundo enigma e abri a porta."
+        },
+        {
+          "id": "fang-staff-piece",
+          "done": true,
+          "text": "Recuperei o primeiro fragmento do Cajado do Caos."
+        },
+        {
+          "id": "fang-tharn-vision",
+          "done": false,
+          "text": "Levar o fragmento à saída de Fang Lair."
+        }
+      ]
+    },
+    "after": {
+      "id": "MQ02",
+      "title": "Fang Lair",
+      "completed": false,
+      "status": "Pendente",
+      "description": "Cheguei a Rihad após minha fuga. Posso recuperar as forças antes de prosseguir.\n\nRia explicou que o Cajado do Caos foi dividido em oito fragmentos. O primeiro está em Fang Lair, mas ela não sabe a localização exata.\n\nUm morador indicou a corte de Rihad, junto à muralha, para buscar notícias de Fang Lair.\n\nA rainha Blubamka pediu que eu recupere o pergaminho roubado pelos goblins em Stonekeep. Ele permitirá decifrar a localização de Fang Lair. Posso viajar pela estrada de Rihad.\n\nEncontrei o pergaminho na ilha de Stonekeep. Devo voltar à corte de Rihad para entregá-lo a Blubamka.\n\nEntreguei o pergaminho a Blubamka. Ela cumpriu o acordo e indicou a localização de Fang Lair, em Hammerfell. Posso viajar pelo portão de Rihad.\n\nResolvi o enigma do portal. A chave dourada está na Cela 2; ela abre a passagem junto às celas.\n\nUsei a chave dourada e abri o portal. A escada leva ao segundo nível de Fang Lair.\n\nResolvi o segundo enigma e abri a porta. O primeiro fragmento do Cajado do Caos está adiante.\n\nRecolhi o primeiro fragmento do Cajado do Caos em Fang Lair. Ainda preciso sair da mina com ele.",
+      "steps": [
+        {
+          "id": "ria-vision",
+          "done": true,
+          "text": "Ouvi a visão de Ria sobre os oito fragmentos."
+        },
+        {
+          "id": "ask-rihad",
+          "done": true,
+          "text": "Recebi orientação para procurar a corte."
+        },
+        {
+          "id": "reach-court",
+          "done": true,
+          "text": "Pedido de Blubamka aceito; Stonekeep conhecida."
+        },
+        {
+          "id": "recover-parchment",
+          "done": true,
+          "text": "Pergaminho recuperado."
+        },
+        {
+          "id": "return-parchment",
+          "done": true,
+          "text": "Pergaminho entregue à corte."
+        },
+        {
+          "id": "reach-fang-lair",
+          "done": true,
+          "text": "Enigma resolvido; Cela 2 aberta."
+        },
+        {
+          "id": "fang-gold-key",
+          "done": true,
+          "text": "Portal aberto com a chave dourada."
+        },
+        {
+          "id": "fang-lower-route",
+          "done": true,
+          "text": "Resolvi o segundo enigma e abri a porta."
+        },
+        {
+          "id": "fang-staff-piece",
+          "done": true,
+          "text": "Recuperei o primeiro fragmento do Cajado do Caos."
+        },
+        {
+          "id": "fang-tharn-vision",
+          "done": true,
+          "text": "Jagar Tharn apareceu em uma visão e ameaçou tomar o fragmento."
+        },
+        {
+          "id": "fang-retaliation",
+          "done": false,
+          "text": "Superar a retaliação de Tharn e sair com o primeiro fragmento."
+        }
+      ]
+    },
+    "completed": {
+      "id": "MQ02",
+      "title": "Fang Lair",
+      "completed": true,
+      "status": "Concluída",
+      "description": "Cheguei a Rihad após minha fuga. Posso recuperar as forças antes de prosseguir.\n\nRia explicou que o Cajado do Caos foi dividido em oito fragmentos. O primeiro está em Fang Lair, mas ela não sabe a localização exata.\n\nUm morador indicou a corte de Rihad, junto à muralha, para buscar notícias de Fang Lair.\n\nA rainha Blubamka pediu que eu recupere o pergaminho roubado pelos goblins em Stonekeep. Ele permitirá decifrar a localização de Fang Lair. Posso viajar pela estrada de Rihad.\n\nEncontrei o pergaminho na ilha de Stonekeep. Devo voltar à corte de Rihad para entregá-lo a Blubamka.\n\nEntreguei o pergaminho a Blubamka. Ela cumpriu o acordo e indicou a localização de Fang Lair, em Hammerfell. Posso viajar pelo portão de Rihad.\n\nResolvi o enigma do portal. A chave dourada está na Cela 2; ela abre a passagem junto às celas.\n\nUsei a chave dourada e abri o portal. A escada leva ao segundo nível de Fang Lair.\n\nResolvi o segundo enigma e abri a porta. O primeiro fragmento do Cajado do Caos está adiante.\n\nRecolhi o primeiro fragmento do Cajado do Caos em Fang Lair. Ainda preciso sair da mina com ele.\n\nVenci o servo que Jagar Tharn enviou para tomar o fragmento. A retaliação foi superada, e o primeiro fragmento continua comigo. O caminho de volta a Rihad está livre pela saída da mina.",
+      "steps": [
+        {
+          "id": "ria-vision",
+          "done": true,
+          "text": "Ouvi a visão de Ria sobre os oito fragmentos."
+        },
+        {
+          "id": "ask-rihad",
+          "done": true,
+          "text": "Recebi orientação para procurar a corte."
+        },
+        {
+          "id": "reach-court",
+          "done": true,
+          "text": "Pedido de Blubamka aceito; Stonekeep conhecida."
+        },
+        {
+          "id": "recover-parchment",
+          "done": true,
+          "text": "Pergaminho recuperado."
+        },
+        {
+          "id": "return-parchment",
+          "done": true,
+          "text": "Pergaminho entregue à corte."
+        },
+        {
+          "id": "reach-fang-lair",
+          "done": true,
+          "text": "Enigma resolvido; Cela 2 aberta."
+        },
+        {
+          "id": "fang-gold-key",
+          "done": true,
+          "text": "Portal aberto com a chave dourada."
+        },
+        {
+          "id": "fang-lower-route",
+          "done": true,
+          "text": "Resolvi o segundo enigma e abri a porta."
+        },
+        {
+          "id": "fang-staff-piece",
+          "done": true,
+          "text": "Recuperei o primeiro fragmento do Cajado do Caos."
+        },
+        {
+          "id": "fang-tharn-vision",
+          "done": true,
+          "text": "Jagar Tharn apareceu em uma visão e ameaçou tomar o fragmento."
+        },
+        {
+          "id": "fang-retaliation",
+          "done": true,
+          "text": "Superei a retaliação de Tharn e conservei o primeiro fragmento."
+        }
+      ]
+    },
+    "legacyWithoutFinalObjectives": {
+      "id": "MQ02",
+      "title": "Fang Lair",
+      "completed": true,
+      "status": "Concluída",
+      "description": "Cheguei a Rihad após minha fuga. Posso recuperar as forças antes de prosseguir.\n\nRia explicou que o Cajado do Caos foi dividido em oito fragmentos. O primeiro está em Fang Lair, mas ela não sabe a localização exata.\n\nUm morador indicou a corte de Rihad, junto à muralha, para buscar notícias de Fang Lair.\n\nA rainha Blubamka pediu que eu recupere o pergaminho roubado pelos goblins em Stonekeep. Ele permitirá decifrar a localização de Fang Lair. Posso viajar pela estrada de Rihad.\n\nEncontrei o pergaminho na ilha de Stonekeep. Devo voltar à corte de Rihad para entregá-lo a Blubamka.\n\nEntreguei o pergaminho a Blubamka. Ela cumpriu o acordo e indicou a localização de Fang Lair, em Hammerfell. Posso viajar pelo portão de Rihad.\n\nResolvi o enigma do portal. A chave dourada está na Cela 2; ela abre a passagem junto às celas.\n\nUsei a chave dourada e abri o portal. A escada leva ao segundo nível de Fang Lair.\n\nResolvi o segundo enigma e abri a porta. O primeiro fragmento do Cajado do Caos está adiante.\n\nRecolhi o primeiro fragmento do Cajado do Caos em Fang Lair. Ainda preciso sair da mina com ele.\n\nVenci o servo que Jagar Tharn enviou para tomar o fragmento. A retaliação foi superada, e o primeiro fragmento continua comigo. O caminho de volta a Rihad está livre pela saída da mina.",
+      "steps": [
+        {
+          "id": "ria-vision",
+          "done": true,
+          "text": "Ouvi a visão de Ria sobre os oito fragmentos."
+        },
+        {
+          "id": "ask-rihad",
+          "done": true,
+          "text": "Recebi orientação para procurar a corte."
+        },
+        {
+          "id": "reach-court",
+          "done": true,
+          "text": "Pedido de Blubamka aceito; Stonekeep conhecida."
+        },
+        {
+          "id": "recover-parchment",
+          "done": true,
+          "text": "Pergaminho recuperado."
+        },
+        {
+          "id": "return-parchment",
+          "done": true,
+          "text": "Pergaminho entregue à corte."
+        },
+        {
+          "id": "reach-fang-lair",
+          "done": true,
+          "text": "Enigma resolvido; Cela 2 aberta."
+        },
+        {
+          "id": "fang-gold-key",
+          "done": true,
+          "text": "Portal aberto com a chave dourada."
+        },
+        {
+          "id": "fang-lower-route",
+          "done": true,
+          "text": "Resolvi o segundo enigma e abri a porta."
+        },
+        {
+          "id": "fang-staff-piece",
+          "done": true,
+          "text": "Recuperei o primeiro fragmento do Cajado do Caos."
+        },
+        {
+          "id": "fang-tharn-vision",
+          "done": true,
+          "text": "Jagar Tharn apareceu em uma visão e ameaçou tomar o fragmento."
+        },
+        {
+          "id": "fang-retaliation",
+          "done": true,
+          "text": "Superei a retaliação de Tharn e conservei o primeiro fragmento."
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "missing": [],
+  "isolation": "Disposable context/private origin; synthetic ArenaRihad.preview RAM state only; no personal or historical save; normal save blocked",
+  "limits": [
+    "No full Fang Lair/campaign test",
+    "No owner manual approval",
+    "No physical touch/device test",
+    "Scene reads existing objectives; no progression effect exercised"
+  ]
+}
