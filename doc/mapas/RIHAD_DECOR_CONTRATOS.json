@@ -242,9 +242,15 @@
     "jar": "floorSingle"
   },
   "signs": {
-    "heightPixels": 36,
     "bracketInsetPixels": 4,
-    "rule": "Frontal na face alta adjacente à porta. E/W: suporte na borda acessível e placa projetada, espelhando apenas o suporte/símbolo simétrico para oeste. Pontos lógicos não mudam.",
-    "sideHeightPixels": 72
+    "sideHeightPixels": 72,
+    "face": {
+      "visiblePixels": [2, 5, 46, 42],
+      "baseClearancePixels": {
+        "2": 12,
+        "6": 0
+      }
+    },
+    "rule": "S/E: a parte visível encosta no batente, do lado do ponto lógico, e termina na base da face do módulo menos a folga; posição derivada de rect/side em Arena_RihadDecor. W: projeção anterior (sideHeightPixels/bracketInsetPixels), sem ocorrência avaliada. Pontos lógicos não mudam."
   }
 }

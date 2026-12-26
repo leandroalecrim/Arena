@@ -44,8 +44,19 @@ var ArenaRihadDecor;
   var atlas=ImageManager.loadTileset(s.atlas),self=this,m=s.module;
   atlas.addLoadListener(function(){self.bitmap.blt(atlas,m.tx*48,m.ty*48,48,48,0,0);});
   if(s.side===4)this.scale.x=-1;
+  this._face=s.face?facePoint(s):null;
  };
- Sign.prototype.update=function(){Sprite.prototype.update.call(this);var s=this._mount,x=$gameMap.adjustX(s.x)*48;
+ // Placa ao lado do vão: a parte visível encosta no batente e termina na base
+ // da face (menos a folga). Tudo vem do módulo que desenha a parede.
+ function facePoint(s){
+  var e=$dataMap.arenaArchitectureEntries.filter(function(e){return e.x===s.door[0]&&e.y===s.door[1]&&e.side===s.side;})[0];
+  var g=ArenaRihadArchitecture.geometry(e),v=s.face.visible;
+  function end(q,axis){return Math.max.apply(null,q.map(function(p){return p[axis];}));}
+  return{rect:e.rect,x:s.side===2?end(g.frame,0)-v[0]:end(g.face,0)-s.face.clearance-v[2],
+   y:s.side===2?end(g.face,1)-s.face.clearance-v[3]:end(g.frame,1)-v[1]};
+ }
+ Sign.prototype.update=function(){Sprite.prototype.update.call(this);var s=this._mount,f=this._face,x=$gameMap.adjustX(s.x)*48;
+  if(f){this.x=$gameMap.adjustX(f.rect[0])*48+f.x;this.y=$gameMap.adjustY(f.rect[1])*48+f.y;return;}
   this.x=s.side===6?x+48-s.inset:s.side===4?x+s.inset:x;
   this.y=$gameMap.adjustY(s.y)*48-s.height;
  };
