@@ -13,6 +13,7 @@ const CASES=[
     ['pocao-curta',2],
     ['nome-longo',2,{name:'Poção de cura destilada pelos alquimistas da guarda de honra da Prisão Imperial para as expedições mais longas às masmorras de Hammerfell'}],
     ['quebra-explicita',5],
+    ['quebras-vazias',2,{description:'Primeira linha.\n\nTerceira linha.'}],
     ['texto-real-mais-longo',11],
     ['texto-excedente',2,{description:LONG}],
     ['palavra-sem-espacos',2,{description:'x'.repeat(230)}]
@@ -53,24 +54,26 @@ async function run(browser,url,[label,viewport],baseSource){
     const before=await t.save();
     for(const [name,id,patch] of CASES){
         await t.pick(id,patch);const item=await p.evaluate(id=>({name:$dataItems[id].name,description:$dataItems[id].description,index:SceneManager._scene._itemWindow.index()}),id);
-        const pages=[];let seen='';for(;;){
+        const pages=[],seenLines=[];let seen='';for(;;){
             const rows=await t.rows();clean(rows);await t.shot('depois-'+name+(pages.length?'-p'+(pages.length+1):'')+'-'+label);
-            const mark=rows.find(r=>/^\d+\/\d+$/.test(r.text)),body=rows.filter(r=>r.left<1);pages.push(rows.map(r=>r.text));seen+=body.map(r=>r.text).join(' ')+' ';
+            const mark=rows.find(r=>/^\d+\/\d+$/.test(r.text)),body=rows.filter(r=>r.left<1);pages.push(rows.map(r=>r.text));seen+=body.map(r=>r.text).join(' ')+' ';seenLines.push(...body.map(r=>r.text));
             if(pages.length===1){assert.notEqual(body[0].color,body[body.length-1].color,'nome e descrição com a mesma cor');assert(!body.some(r=>r.text.includes(item.name.split(' ').pop()+' '+item.description.split(/\s/)[0])),'nome e descrição na mesma linha');}
             if(!mark)break;const [n,total]=mark.text.split('/').map(Number);assert.equal(n,pages.length);if(n===total)break;await t.key('Shift');
         }
         assert.equal(squash(seen),squash(item.name+item.description),'conteúdo incompleto em '+name);
         assert.equal(await p.evaluate(()=>SceneManager._scene._itemWindow.index()),item.index);
         if(name==='pocao-curta'){assert.deepEqual(pages,[[item.name,item.description]]);}
+        if(name==='quebras-vazias')assert.deepEqual(seenLines,[item.name,'Primeira linha.','','Terceira linha.']);
         if(name==='quebra-explicita')assert.deepEqual(pages[0],[item.name].concat(item.description.split('\n')));
         if(name==='texto-excedente'){assert(pages.length>1);await t.key('Shift');assert((await t.rows()).some(r=>r.text==='1/'+pages.length));
             const c=await p.evaluate(()=>{const c=Graphics._canvas.getBoundingClientRect();return{x:c.x+c.width/2,y:c.y+40*c.height/Graphics.height};});await p.mouse.click(c.x,c.y,{delay:80});await p.waitForTimeout(150);assert((await t.rows()).some(r=>r.text==='2/'+pages.length));
             // Trocar a seleção volta ao início; o modal não deixa a ajuda reagir atrás dele.
             await t.pick(5);await t.pick(2,patch);assert((await t.rows()).some(r=>r.text==='1/'+pages.length));
-            await p.evaluate(()=>SceneManager._scene.offer(3,{kind:'armor',id:1}));await t.key('Shift');assert((await t.rows()).some(r=>r.text==='1/'+pages.length));await t.key('Escape');}
+            await p.evaluate(()=>SceneManager._scene.offer(3,{kind:'armor',id:1}));await t.key('Shift');assert((await t.rows()).some(r=>r.text==='1/'+pages.length));
+            await p.mouse.click(c.x,c.y,{delay:80});await p.waitForTimeout(150);assert((await t.rows()).some(r=>r.text==='1/'+pages.length));assert.equal(await p.evaluate(()=>SceneManager._scene._confirm.visible),true);await t.key('Escape');}
         report[name]={...report[name],depois:pages};
     }
-    ok('casos de texto íntegros, nome separado, dentro do quadro e sem sobreposição; excedente paginado por Shift e clique');
+    ok('casos de texto íntegros, inclusive linha vazia, nome separado, dentro do quadro e sem sobreposição; Shift/clique paginam, seleção reinicia e modal bloqueia ambos');
     await t.restore();assert.equal(await t.save(),before);ok('ler e paginar não alteram o save');
     // Foco por teclado entre item, slot e equipamento.
     await t.pick(2);const first=await t.text();await t.key('ArrowRight');const second=await t.text();assert.notEqual(second,first);await t.key('ArrowLeft');assert.equal(await t.text(),first);

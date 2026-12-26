@@ -157,7 +157,7 @@ var ArenaInventory,Scene_ArenaInventory;
     // "Nome\nDescrição" destaca a primeira linha; mensagens sem quebra ficam na cor normal.
     Help.prototype.rows=function(width){
         var parts=String(this._text||'').split(/\r?\n/),rows=[];this.contents.fontSize=20;
-        parts.forEach(function(part,n){wrap(this,part,width).forEach(function(row){rows.push({text:row,name:n===0&&parts.length>1});});},this);
+        parts.forEach(function(part,n){var wrapped=wrap(this,part,width);if(!wrapped.length)wrapped=[''];wrapped.forEach(function(row){rows.push({text:row,name:n===0&&parts.length>1});});},this);
         return rows;
     };
     Help.prototype.refresh=function(){
