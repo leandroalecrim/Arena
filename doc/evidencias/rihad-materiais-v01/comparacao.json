@@ -1,0 +1,7439 @@
+{
+ "titulo": "R5: material original x contrato atual de Rihad",
+ "cidade": {
+  "semente": "0x00CF00B4",
+  "modelo": "CITYW1.MIF",
+  "map1Sha256": "5d224c5e3cd48b1f7f382a2195d9548ed592efa2d38fc8634f4938a6f03b1bac",
+  "confereComPlanta": true
+ },
+ "fontes": {
+  "GLOBAL.BSA": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+  "CITYDATA.65": "db2dd184d96e7fb8df052d8e157b2bf2f15ccf6e37e53d8a943f0dd9a7ed5ab2",
+  "DCN.INF": "fed1752e7e417ff7ec89937c9252ebc8bcd3101d7ac80d49bc5cfe2de6e73d36",
+  "ACD.EXE descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "DEQD.IMG": "3061dfe1b922bc02ad26137fbcdaa2d800980017a5b32cf04b4bcc5ac5b5a687",
+  "DTAVD.IMG": "5e1db1da95d2d828a8cb690d8d42d0c7260530de6c60c3e3d0ad5b589ccedb9a",
+  "DMUD.IMG": "cf106982e06e49951c7e6f05aa6c18c13622099dfca58a913347b8e912fa81f6",
+  "DTEPD.IMG": "ed25da8ce38df5b8341c16bb5be08c575a3109a4ecda6f39ae1d13675e42176f",
+  "DBS1D.IMG": "1242aa5b6805e47affc02307e86064eca2ba26fd341c46983ba34422ce48fcc2",
+  "DBS2D.IMG": "0fda81bf4a4e3849eeeb6cc2ffb4374d353152748a88cd02fed2598b45f20cf1",
+  "DBS3D.IMG": "11afaaedfb0e085e6cf6de1d87f2c3bbd79242f567a6754bb5f62e707f9f509b",
+  "DNB1D.IMG": "7b97aa7d9226925883a9083b2569df1bb058ac0a463beb4ed172507103966594",
+  "DMEQUIP.SET": "1c0b5540e8c9f0601f798b9fc0314c1f4c706914c32a5b8911599e2d2e9e98a0",
+  "DMTAVERN.SET": "e0983ade2ec4b6502295b2ff6fda3fe32aaf7a4fa1de0454cf17ba9224497f24",
+  "DMMUGUIL.SET": "72df17700388ac31d5f5550616214a6553e09d05b70b7129e959c7eeed0be3f5",
+  "DMTEMPLE.SET": "4aaa2cc56be1c3e7bac744841aa5c7687b11ce4300e035f550ab3b94e34eaff4",
+  "DMBS1.SET": "f21f8d0af3c34c866d61ef5ab394d3370703346db43aeb7981a18db89ae9a0a2",
+  "DMBS2.SET": "6e7a6c952232e2f74584d933d53cd39c349c316cdc3c0080c5f78469cc150f8b",
+  "DMBS3.SET": "fee42628e98703703767ac44c99bb681f9f24b528fba676edee431677abacd3c",
+  "DMNOBLE.SET": "127fb75c690a1860057591ffe948fd6565e9e58ed41f07eb219f88402a120b5c"
+ },
+ "indiceDCN": [
+  "0 NROADD.IMG",
+  "1 NSIDWALD.IMG",
+  "2 NGRASSD.IMG",
+  "3 NGRATED.IMG",
+  "4 NBRIDGED.IMG",
+  "5 DEQD.IMG *MENU 0",
+  "6 TEQD.IMG",
+  "7 DMEQUIP.SET",
+  "8 DMEQUIP.SET",
+  "9 DMEQUIP.SET",
+  "10 DTAVD.IMG *MENU 1",
+  "11 TTAVD.IMG",
+  "12 SEAWALLD.IMG",
+  "13 DMTAVERN.SET",
+  "14 DMTAVERN.SET",
+  "15 DMTAVERN.SET",
+  "16 DMUD.IMG *MENU 2",
+  "17 TMUD.IMG",
+  "18 DMMUGUIL.SET",
+  "19 DMMUGUIL.SET",
+  "20 DMMUGUIL.SET",
+  "21 DMMUGUIL.SET",
+  "22 DMMUGUIL.SET",
+  "23 DTEPD.IMG *MENU 3",
+  "24 TTEPD.IMG",
+  "25 DMTEMPLE.SET",
+  "26 DMTEMPLE.SET",
+  "27 DMTEMPLE.SET",
+  "28 DMTEMPLE.SET",
+  "29 DMTEMPLE.SET",
+  "30 DBS1D.IMG *MENU 4",
+  "31 DMBS1.SET",
+  "32 DMBS1.SET",
+  "33 DMBS1.SET",
+  "34 DMBS1.SET",
+  "35 DBS2D.IMG *MENU 5",
+  "36 DMBS2.SET",
+  "37 DMBS2.SET",
+  "38 DMBS2.SET",
+  "39 DMBS2.SET",
+  "40 DBS3D.IMG *MENU 6",
+  "41 DMBS3.SET",
+  "42 DMBS3.SET",
+  "43 DMBS3.SET",
+  "44 DLGTD.IMG *MENU 7",
+  "45 DRGTD.IMG *MENU 8",
+  "46 CITYWALD.IMG",
+  "47 LAUNDRYD.IMG",
+  "48 LAUND1D.IMG",
+  "49 LAUND2D.IMG",
+  "50 DGATE.IMG *MENU 13",
+  "51 BK01PALD.IMG *MENU 11",
+  "52 BK02PALD.IMG *MENU 12",
+  "53 DNB1D.IMG *MENU 9",
+  "54 DMNOBLE.SET",
+  "55 DMNOBLE.SET",
+  "56 DMNOBLE.SET",
+  "57 NHEDGED.IMG",
+  "58 GARDENGD.IMG"
+ ],
+ "letras": {
+  "m": {
+   "sólido CITYWALD.IMG": 716
+  },
+  "g": {
+   "sólido DRGTD.IMG": 1,
+   "sólido DLGTD.IMG": 1,
+   "borda DGATE.IMG": 2,
+   "transparente BK02PALD.IMG": 1,
+   "transparente BK01PALD.IMG": 1
+  },
+  ".": {
+   "vazio": 9482,
+   "objeto": 367
+  },
+  "b": {
+   "sólido DMBS1.SET": 1507
+  },
+  "a": {
+   "sólido DBS1D.IMG": 122,
+   "borda TTEPD.IMG": 6,
+   "sólido DMBS3.SET": 1490,
+   "sólido DBS3D.IMG": 140,
+   "sólido DTEPD.IMG": 6,
+   "sólido DBS2D.IMG": 59,
+   "sólido DNB1D.IMG": 25,
+   "sólido DMTAVERN.SET": 325,
+   "sólido DTAVD.IMG": 13,
+   "sólido DMEQUIP.SET": 354,
+   "sólido DEQD.IMG": 16,
+   "borda TEQD.IMG": 16,
+   "borda TTAVD.IMG": 12,
+   "sólido DMMUGUIL.SET": 41,
+   "borda TMUD.IMG": 1,
+   "sólido DMUD.IMG": 1,
+   "borda LAUNDRYD.IMG": 11
+  },
+  "p": {
+   "sólido DMBS2.SET": 720
+  },
+  "h": {
+   "transparente NHEDGED.IMG": 427
+  },
+  "j": {
+   "transparente GARDENGD.IMG": 32
+  },
+  "t": {
+   "sólido DMTEMPLE.SET": 176
+  },
+  "n": {
+   "sólido DMNOBLE.SET": 287
+  },
+  "c": {
+   "sólido CITYWALD.IMG": 26
+  }
+ },
+ "folhasPorPorta": {
+  "DBS1D.IMG": {
+   "parede": "DMBS1.SET",
+   "letraCorreta": "b",
+   "portas": 121,
+   "comParedeDoGrupoVizinha": 121,
+   "letraAtual": {
+    "a": 121
+   }
+  },
+  "DBS3D.IMG": {
+   "parede": "DMBS3.SET",
+   "letraCorreta": "sem material no contrato",
+   "portas": 139,
+   "comParedeDoGrupoVizinha": 139,
+   "letraAtual": {
+    "a": 139
+   }
+  },
+  "DTEPD.IMG": {
+   "parede": "DMTEMPLE.SET",
+   "letraCorreta": "t",
+   "portas": 6,
+   "comParedeDoGrupoVizinha": 6,
+   "letraAtual": {
+    "a": 6
+   }
+  },
+  "DBS2D.IMG": {
+   "parede": "DMBS2.SET",
+   "letraCorreta": "p",
+   "portas": 59,
+   "comParedeDoGrupoVizinha": 59,
+   "letraAtual": {
+    "a": 59
+   }
+  },
+  "DNB1D.IMG": {
+   "parede": "DMNOBLE.SET",
+   "letraCorreta": "n",
+   "portas": 25,
+   "comParedeDoGrupoVizinha": 25,
+   "letraAtual": {
+    "a": 25
+   }
+  },
+  "DTAVD.IMG": {
+   "parede": "DMTAVERN.SET",
+   "letraCorreta": "sem material no contrato",
+   "portas": 13,
+   "comParedeDoGrupoVizinha": 13,
+   "letraAtual": {
+    "a": 13
+   }
+  },
+  "DEQD.IMG": {
+   "parede": "DMEQUIP.SET",
+   "letraCorreta": "a",
+   "portas": 16,
+   "comParedeDoGrupoVizinha": 16,
+   "letraAtual": {
+    "a": 16
+   }
+  },
+  "DMUD.IMG": {
+   "parede": "DMMUGUIL.SET",
+   "letraCorreta": "sem material no contrato",
+   "portas": 1,
+   "comParedeDoGrupoVizinha": 1,
+   "letraAtual": {
+    "a": 1
+   }
+  }
+ },
+ "percentualDePixelsIguaisNaMesmaPosicao": {
+  "DEQD.IMG": {
+   "DMEQUIP.SET": 18.9,
+   "DMTAVERN.SET": 0.3,
+   "DMMUGUIL.SET": 3.6,
+   "DMTEMPLE.SET": 0.3,
+   "DMBS1.SET": 0.7,
+   "DMBS2.SET": 0.8,
+   "DMBS3.SET": 0.6,
+   "DMNOBLE.SET": 0.3
+  },
+  "DTAVD.IMG": {
+   "DMEQUIP.SET": 0.2,
+   "DMTAVERN.SET": 45.2,
+   "DMMUGUIL.SET": 10.8,
+   "DMTEMPLE.SET": 1,
+   "DMBS1.SET": 2.9,
+   "DMBS2.SET": 0.8,
+   "DMBS3.SET": 0.6,
+   "DMNOBLE.SET": 3.2
+  },
+  "DMUD.IMG": {
+   "DMEQUIP.SET": 4.5,
+   "DMTAVERN.SET": 0.7,
+   "DMMUGUIL.SET": 51.3,
+   "DMTEMPLE.SET": 0,
+   "DMBS1.SET": 0.6,
+   "DMBS2.SET": 0.5,
+   "DMBS3.SET": 1.7,
+   "DMNOBLE.SET": 0.4
+  },
+  "DTEPD.IMG": {
+   "DMEQUIP.SET": 0.4,
+   "DMTAVERN.SET": 0.7,
+   "DMMUGUIL.SET": 1.8,
+   "DMTEMPLE.SET": 34.2,
+   "DMBS1.SET": 0.8,
+   "DMBS2.SET": 0.8,
+   "DMBS3.SET": 0.7,
+   "DMNOBLE.SET": 0.6
+  },
+  "DBS1D.IMG": {
+   "DMEQUIP.SET": 1.1,
+   "DMTAVERN.SET": 0.8,
+   "DMMUGUIL.SET": 4.6,
+   "DMTEMPLE.SET": 0.6,
+   "DMBS1.SET": 54.1,
+   "DMBS2.SET": 1.8,
+   "DMBS3.SET": 1.8,
+   "DMNOBLE.SET": 1.3
+  },
+  "DBS2D.IMG": {
+   "DMEQUIP.SET": 1.5,
+   "DMTAVERN.SET": 1.1,
+   "DMMUGUIL.SET": 1.6,
+   "DMTEMPLE.SET": 1.5,
+   "DMBS1.SET": 2.5,
+   "DMBS2.SET": 58.7,
+   "DMBS3.SET": 3.2,
+   "DMNOBLE.SET": 1.6
+  },
+  "DBS3D.IMG": {
+   "DMEQUIP.SET": 1.4,
+   "DMTAVERN.SET": 0.3,
+   "DMMUGUIL.SET": 3.6,
+   "DMTEMPLE.SET": 0.8,
+   "DMBS1.SET": 2.5,
+   "DMBS2.SET": 1.6,
+   "DMBS3.SET": 51.3,
+   "DMNOBLE.SET": 0.5
+  },
+  "DNB1D.IMG": {
+   "DMEQUIP.SET": 0.2,
+   "DMTAVERN.SET": 4.5,
+   "DMMUGUIL.SET": 2.5,
+   "DMTEMPLE.SET": 0.3,
+   "DMBS1.SET": 1.7,
+   "DMBS2.SET": 1.9,
+   "DMBS3.SET": 0.9,
+   "DMNOBLE.SET": 57.3
+  }
+ },
+ "correcaoProposta": {
+  "celulas": 218,
+  "trocas": {
+   "DBS1D.IMG a->b": 122,
+   "TTEPD.IMG a->t": 6,
+   "DTEPD.IMG a->t": 6,
+   "DBS2D.IMG a->p": 59,
+   "DNB1D.IMG a->n": 25
+  },
+  "portasQueMudam": 211,
+  "flagsDasFamiliasEnvolvidas": [ 15 ],
+  "vizinhancaHoje": {
+   "igual": 166,
+   "misto": 16,
+   "diferente": 198
+  },
+  "vizinhancaSimulada": {
+   "igual": 368,
+   "misto": 12,
+   "diferente": 0,
+   "restantes": [
+    {
+     "porta": [ 279, 91 ],
+     "familia": "p",
+     "outras": [
+      "a = DMBS3.SET"
+     ]
+    },
+    {
+     "porta": [ 345, 94 ],
+     "familia": "t",
+     "outras": [
+      "h = NHEDGED.IMG"
+     ]
+    },
+    {
+     "porta": [ 186, 103 ],
+     "familia": "a",
+     "outras": [
+      "p = DMBS2.SET"
+     ]
+    },
+    {
+     "porta": [ 282, 142 ],
+     "familia": "p",
+     "outras": [
+      "a = LAUNDRYD.IMG"
+     ]
+    },
+    {
+     "porta": [ 282, 146 ],
+     "familia": "p",
+     "outras": [
+      "a = LAUNDRYD.IMG"
+     ]
+    },
+    {
+     "porta": [ 65, 168 ],
+     "familia": "a",
+     "outras": [
+      "j = GARDENGD.IMG",
+      "h = NHEDGED.IMG",
+      "l = NHEDGED.IMG"
+     ]
+    },
+    {
+     "porta": [ 216, 203 ],
+     "familia": "n",
+     "outras": [
+      "h = NHEDGED.IMG"
+     ]
+    },
+    {
+     "porta": [ 355, 231 ],
+     "familia": "a",
+     "outras": [
+      "p = DMBS2.SET"
+     ]
+    },
+    {
+     "porta": [ 171, 235 ],
+     "familia": "b",
+     "outras": [
+      "a = LAUNDRYD.IMG"
+     ]
+    },
+    {
+     "porta": [ 171, 239 ],
+     "familia": "b",
+     "outras": [
+      "a = LAUNDRYD.IMG"
+     ]
+    },
+    {
+     "porta": [ 231, 262 ],
+     "familia": "b",
+     "outras": [
+      "a = LAUNDRYD.IMG"
+     ]
+    },
+    {
+     "porta": [ 231, 266 ],
+     "familia": "b",
+     "outras": [
+      "a = LAUNDRYD.IMG"
+     ]
+    }
+   ]
+  }
+ },
+ "exemplos": [
+  {
+   "tipo": "Casa",
+   "mv": [ 336, 64 ],
+   "lado": "sul",
+   "mif": [ 16, 20 ],
+   "fachada": [ 16, 20 ],
+   "bloco": "TPBD9C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 307, 21 ],
+   "lado": "leste",
+   "mif": [ 26, 6 ],
+   "fachada": [ 26, 6 ],
+   "bloco": "TPBD11B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 323, 21 ],
+   "lado": "oeste",
+   "mif": [ 20, 6 ],
+   "fachada": [ 20, 6 ],
+   "bloco": "TPBD9C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 351, 53 ],
+   "lado": "norte",
+   "mif": [ 11, 17 ],
+   "fachada": [ 11, 17 ],
+   "bloco": "TPBD9C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Taverna",
+   "mv": [ 313, 42 ],
+   "lado": "leste",
+   "mif": [ 24, 13 ],
+   "fachada": [ 24, 13 ],
+   "bloco": "TPBD11B.MIF",
+   "map1": "0x0B0B",
+   "folha": "DTAVD.IMG",
+   "paredeDoGrupo": "DMTAVERN.SET",
+   "vizinhasNoOriginal": [
+    "DMTAVERN.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Templo",
+   "mv": [ 345, 94 ],
+   "lado": "sul",
+   "mif": [ 14, 30 ],
+   "fachada": [ 13, 30 ],
+   "bloco": "TPBD8B.MIF",
+   "map1": "0x1818",
+   "folha": "DTEPD.IMG",
+   "paredeDoGrupo": "DMTEMPLE.SET",
+   "vizinhasNoOriginal": [
+    "DMTEMPLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "t",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 117, 14 ],
+   "lado": "norte",
+   "mif": [ 89, 4 ],
+   "fachada": [ 89, 4 ],
+   "bloco": "TSBD6C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 219, 20 ],
+   "lado": "norte",
+   "mif": [ 55, 6 ],
+   "fachada": [ 55, 6 ],
+   "bloco": "NBBD1C.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Guilda dos Magos",
+   "mv": [ 225, 109 ],
+   "lado": "sul",
+   "mif": [ 54, 35 ],
+   "fachada": [ 53, 35 ],
+   "bloco": "MGBD4D.MIF",
+   "map1": "0x1111",
+   "folha": "DMUD.IMG",
+   "paredeDoGrupo": "DMMUGUIL.SET",
+   "vizinhasNoOriginal": [
+    "DMMUGUIL.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Equipamentos",
+   "mv": [ 126, 46 ],
+   "lado": "sul",
+   "mif": [ 85, 14 ],
+   "fachada": [ 86, 14 ],
+   "bloco": "TSBD6C.MIF",
+   "map1": "0x0606",
+   "folha": "DEQD.IMG",
+   "paredeDoGrupo": "DMEQUIP.SET",
+   "vizinhasNoOriginal": [
+    "DMEQUIP.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "a",
+   "mudaria": false
+  }
+ ],
+ "portas": [
+  {
+   "tipo": "Casa",
+   "mv": [ 336, 14 ],
+   "lado": "norte",
+   "mif": [ 16, 4 ],
+   "fachada": [ 16, 4 ],
+   "bloco": "TPBD9C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 150, 14 ],
+   "lado": "norte",
+   "mif": [ 78, 4 ],
+   "fachada": [ 78, 4 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 117, 14 ],
+   "lado": "norte",
+   "mif": [ 89, 4 ],
+   "fachada": [ 89, 4 ],
+   "bloco": "TSBD6C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 92, 15 ],
+   "lado": "oeste",
+   "mif": [ 97, 4 ],
+   "fachada": [ 97, 4 ],
+   "bloco": "TSBD6C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Templo",
+   "mv": [ 272, 15 ],
+   "lado": "oeste",
+   "mif": [ 37, 5 ],
+   "fachada": [ 37, 4 ],
+   "bloco": "TPBD11B.MIF",
+   "map1": "0x1818",
+   "folha": "DTEPD.IMG",
+   "paredeDoGrupo": "DMTEMPLE.SET",
+   "vizinhasNoOriginal": [
+    "DMTEMPLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "t",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 190, 18 ],
+   "lado": "leste",
+   "mif": [ 65, 5 ],
+   "fachada": [ 65, 5 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 125, 18 ],
+   "lado": "oeste",
+   "mif": [ 86, 5 ],
+   "fachada": [ 86, 5 ],
+   "bloco": "TSBD6C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 39, 17 ],
+   "lado": "norte",
+   "mif": [ 115, 5 ],
+   "fachada": [ 115, 5 ],
+   "bloco": "BSBD18D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 323, 21 ],
+   "lado": "oeste",
+   "mif": [ 20, 6 ],
+   "fachada": [ 20, 6 ],
+   "bloco": "TPBD9C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 307, 21 ],
+   "lado": "leste",
+   "mif": [ 26, 6 ],
+   "fachada": [ 26, 6 ],
+   "bloco": "TPBD11B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 219, 20 ],
+   "lado": "norte",
+   "mif": [ 55, 6 ],
+   "fachada": [ 55, 6 ],
+   "bloco": "NBBD1C.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 161, 21 ],
+   "lado": "oeste",
+   "mif": [ 74, 6 ],
+   "fachada": [ 74, 6 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 108, 22 ],
+   "lado": "sul",
+   "mif": [ 92, 6 ],
+   "fachada": [ 92, 6 ],
+   "bloco": "TSBD6C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 175, 24 ],
+   "lado": "leste",
+   "mif": [ 70, 7 ],
+   "fachada": [ 70, 7 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 147, 25 ],
+   "lado": "sul",
+   "mif": [ 79, 7 ],
+   "fachada": [ 79, 7 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 84, 25 ],
+   "lado": "sul",
+   "mif": [ 100, 7 ],
+   "fachada": [ 100, 7 ],
+   "bloco": "TSBD6C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 63, 23 ],
+   "lado": "norte",
+   "mif": [ 107, 7 ],
+   "fachada": [ 107, 7 ],
+   "bloco": "BSBD18D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 45, 25 ],
+   "lado": "sul",
+   "mif": [ 113, 7 ],
+   "fachada": [ 113, 7 ],
+   "bloco": "BSBD18D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 300, 28 ],
+   "lado": "sul",
+   "mif": [ 28, 8 ],
+   "fachada": [ 28, 8 ],
+   "bloco": "TPBD11B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 233, 27 ],
+   "lado": "oeste",
+   "mif": [ 50, 8 ],
+   "fachada": [ 50, 8 ],
+   "bloco": "NBBD1C.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 125, 27 ],
+   "lado": "oeste",
+   "mif": [ 86, 8 ],
+   "fachada": [ 86, 8 ],
+   "bloco": "TSBD6C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Templo",
+   "mv": [ 354, 31 ],
+   "lado": "sul",
+   "mif": [ 9, 9 ],
+   "fachada": [ 10, 9 ],
+   "bloco": "TPBD9C.MIF",
+   "map1": "0x1818",
+   "folha": "DTEPD.IMG",
+   "paredeDoGrupo": "DMTEMPLE.SET",
+   "vizinhasNoOriginal": [
+    "DMTEMPLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "t",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 237, 34 ],
+   "lado": "sul",
+   "mif": [ 49, 10 ],
+   "fachada": [ 49, 10 ],
+   "bloco": "NBBD1C.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 193, 33 ],
+   "lado": "leste",
+   "mif": [ 64, 10 ],
+   "fachada": [ 64, 10 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 73, 33 ],
+   "lado": "leste",
+   "mif": [ 104, 10 ],
+   "fachada": [ 104, 10 ],
+   "bloco": "BSBD18D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 288, 35 ],
+   "lado": "norte",
+   "mif": [ 32, 11 ],
+   "fachada": [ 32, 11 ],
+   "bloco": "TPBD11B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 46, 36 ],
+   "lado": "leste",
+   "mif": [ 113, 11 ],
+   "fachada": [ 113, 11 ],
+   "bloco": "BSBD18D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 31, 36 ],
+   "lado": "leste",
+   "mif": [ 118, 11 ],
+   "fachada": [ 118, 11 ],
+   "bloco": "BSBD18D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 323, 39 ],
+   "lado": "oeste",
+   "mif": [ 20, 12 ],
+   "fachada": [ 20, 12 ],
+   "bloco": "TPBD9C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 150, 40 ],
+   "lado": "sul",
+   "mif": [ 78, 12 ],
+   "fachada": [ 78, 12 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 36, 38 ],
+   "lado": "norte",
+   "mif": [ 116, 12 ],
+   "fachada": [ 116, 12 ],
+   "bloco": "BSBD18D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Taverna",
+   "mv": [ 313, 42 ],
+   "lado": "leste",
+   "mif": [ 24, 13 ],
+   "fachada": [ 24, 13 ],
+   "bloco": "TPBD11B.MIF",
+   "map1": "0x0B0B",
+   "folha": "DTAVD.IMG",
+   "paredeDoGrupo": "DMTAVERN.SET",
+   "vizinhasNoOriginal": [
+    "DMTAVERN.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 299, 42 ],
+   "lado": "oeste",
+   "mif": [ 28, 13 ],
+   "fachada": [ 28, 13 ],
+   "bloco": "TPBD11B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 260, 42 ],
+   "lado": "oeste",
+   "mif": [ 41, 13 ],
+   "fachada": [ 41, 13 ],
+   "bloco": "TPBD11B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 334, 45 ],
+   "lado": "leste",
+   "mif": [ 17, 14 ],
+   "fachada": [ 17, 14 ],
+   "bloco": "TPBD9C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 291, 46 ],
+   "lado": "sul",
+   "mif": [ 31, 14 ],
+   "fachada": [ 31, 14 ],
+   "bloco": "TPBD11B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 268, 45 ],
+   "lado": "leste",
+   "mif": [ 39, 14 ],
+   "fachada": [ 39, 14 ],
+   "bloco": "TPBD11B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 190, 45 ],
+   "lado": "leste",
+   "mif": [ 65, 14 ],
+   "fachada": [ 65, 14 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Equipamentos",
+   "mv": [ 126, 46 ],
+   "lado": "sul",
+   "mif": [ 85, 14 ],
+   "fachada": [ 86, 14 ],
+   "bloco": "TSBD6C.MIF",
+   "map1": "0x0606",
+   "folha": "DEQD.IMG",
+   "paredeDoGrupo": "DMEQUIP.SET",
+   "vizinhasNoOriginal": [
+    "DMEQUIP.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "a",
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 66, 44 ],
+   "lado": "norte",
+   "mif": [ 106, 14 ],
+   "fachada": [ 106, 14 ],
+   "bloco": "BSBD18D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 237, 47 ],
+   "lado": "norte",
+   "mif": [ 49, 15 ],
+   "fachada": [ 49, 15 ],
+   "bloco": "NBBD1C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 212, 48 ],
+   "lado": "oeste",
+   "mif": [ 57, 15 ],
+   "fachada": [ 57, 15 ],
+   "bloco": "NBBD1C.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 170, 48 ],
+   "lado": "oeste",
+   "mif": [ 71, 15 ],
+   "fachada": [ 71, 15 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 147, 47 ],
+   "lado": "norte",
+   "mif": [ 79, 15 ],
+   "fachada": [ 79, 15 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 223, 51 ],
+   "lado": "leste",
+   "mif": [ 54, 16 ],
+   "fachada": [ 54, 16 ],
+   "bloco": "NBBD1C.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 186, 52 ],
+   "lado": "sul",
+   "mif": [ 66, 16 ],
+   "fachada": [ 66, 16 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 144, 52 ],
+   "lado": "sul",
+   "mif": [ 80, 16 ],
+   "fachada": [ 80, 16 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 42, 50 ],
+   "lado": "norte",
+   "mif": [ 114, 16 ],
+   "fachada": [ 114, 16 ],
+   "bloco": "BSBD18D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 351, 53 ],
+   "lado": "norte",
+   "mif": [ 11, 17 ],
+   "fachada": [ 11, 17 ],
+   "bloco": "TPBD9C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 295, 54 ],
+   "lado": "leste",
+   "mif": [ 30, 17 ],
+   "fachada": [ 30, 17 ],
+   "bloco": "TPBD11B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 264, 53 ],
+   "lado": "norte",
+   "mif": [ 40, 17 ],
+   "fachada": [ 40, 17 ],
+   "bloco": "TPBD11B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 330, 56 ],
+   "lado": "norte",
+   "mif": [ 18, 18 ],
+   "fachada": [ 18, 18 ],
+   "bloco": "TPBD9C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 159, 56 ],
+   "lado": "norte",
+   "mif": [ 75, 18 ],
+   "fachada": [ 75, 18 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 153, 56 ],
+   "lado": "norte",
+   "mif": [ 77, 18 ],
+   "fachada": [ 77, 18 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 373, 60 ],
+   "lado": "leste",
+   "mif": [ 4, 19 ],
+   "fachada": [ 4, 19 ],
+   "bloco": "TPBD9C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 281, 60 ],
+   "lado": "oeste",
+   "mif": [ 34, 19 ],
+   "fachada": [ 34, 19 ],
+   "bloco": "TPBD11B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 179, 60 ],
+   "lado": "oeste",
+   "mif": [ 68, 19 ],
+   "fachada": [ 68, 19 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 166, 60 ],
+   "lado": "leste",
+   "mif": [ 73, 19 ],
+   "fachada": [ 73, 19 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 88, 60 ],
+   "lado": "leste",
+   "mif": [ 99, 19 ],
+   "fachada": [ 99, 19 ],
+   "bloco": "TSBD6C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 73, 60 ],
+   "lado": "leste",
+   "mif": [ 104, 19 ],
+   "fachada": [ 104, 19 ],
+   "bloco": "BSBD18D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 344, 63 ],
+   "lado": "oeste",
+   "mif": [ 13, 20 ],
+   "fachada": [ 13, 20 ],
+   "bloco": "TPBD9C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 336, 64 ],
+   "lado": "sul",
+   "mif": [ 16, 20 ],
+   "fachada": [ 16, 20 ],
+   "bloco": "TPBD9C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 270, 64 ],
+   "lado": "sul",
+   "mif": [ 38, 20 ],
+   "fachada": [ 38, 20 ],
+   "bloco": "TPBD11B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 129, 62 ],
+   "lado": "norte",
+   "mif": [ 85, 20 ],
+   "fachada": [ 85, 20 ],
+   "bloco": "TSBD6C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Taverna",
+   "mv": [ 110, 60 ],
+   "lado": "oeste",
+   "mif": [ 91, 20 ],
+   "fachada": [ 91, 19 ],
+   "bloco": "TSBD6C.MIF",
+   "map1": "0x0B0B",
+   "folha": "DTAVD.IMG",
+   "paredeDoGrupo": "DMTAVERN.SET",
+   "vizinhasNoOriginal": [
+    "DMTAVERN.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 62, 63 ],
+   "lado": "oeste",
+   "mif": [ 107, 20 ],
+   "fachada": [ 107, 20 ],
+   "bloco": "BSBD18D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 31, 63 ],
+   "lado": "leste",
+   "mif": [ 118, 20 ],
+   "fachada": [ 118, 20 ],
+   "bloco": "BSBD18D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 366, 67 ],
+   "lado": "sul",
+   "mif": [ 6, 21 ],
+   "fachada": [ 6, 21 ],
+   "bloco": "TPBD9C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 306, 67 ],
+   "lado": "sul",
+   "mif": [ 26, 21 ],
+   "fachada": [ 26, 21 ],
+   "bloco": "TPBD11B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 186, 67 ],
+   "lado": "sul",
+   "mif": [ 66, 21 ],
+   "fachada": [ 66, 21 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 147, 67 ],
+   "lado": "sul",
+   "mif": [ 79, 21 ],
+   "fachada": [ 79, 21 ],
+   "bloco": "BSBD14C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 24, 67 ],
+   "lado": "sul",
+   "mif": [ 120, 21 ],
+   "fachada": [ 120, 21 ],
+   "bloco": "BSBD18D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 189, 74 ],
+   "lado": "norte",
+   "mif": [ 65, 24 ],
+   "fachada": [ 65, 24 ],
+   "bloco": "EQBD10D.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 171, 74 ],
+   "lado": "norte",
+   "mif": [ 71, 24 ],
+   "fachada": [ 71, 24 ],
+   "bloco": "EQBD10D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 45, 74 ],
+   "lado": "norte",
+   "mif": [ 113, 24 ],
+   "fachada": [ 113, 24 ],
+   "bloco": "TVBD14B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 365, 78 ],
+   "lado": "oeste",
+   "mif": [ 6, 25 ],
+   "fachada": [ 6, 25 ],
+   "bloco": "TPBD8B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 306, 77 ],
+   "lado": "norte",
+   "mif": [ 26, 25 ],
+   "fachada": [ 26, 25 ],
+   "bloco": "BSBD12A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 105, 77 ],
+   "lado": "norte",
+   "mif": [ 93, 25 ],
+   "fachada": [ 93, 25 ],
+   "bloco": "BSBD19A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 97, 78 ],
+   "lado": "leste",
+   "mif": [ 96, 25 ],
+   "fachada": [ 96, 25 ],
+   "bloco": "BSBD19A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 291, 82 ],
+   "lado": "sul",
+   "mif": [ 31, 26 ],
+   "fachada": [ 31, 26 ],
+   "bloco": "BSBD12A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 276, 82 ],
+   "lado": "sul",
+   "mif": [ 36, 26 ],
+   "fachada": [ 36, 26 ],
+   "bloco": "BSBD12A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 178, 81 ],
+   "lado": "leste",
+   "mif": [ 69, 26 ],
+   "fachada": [ 69, 26 ],
+   "bloco": "EQBD10D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Equipamentos",
+   "mv": [ 156, 82 ],
+   "lado": "sul",
+   "mif": [ 75, 26 ],
+   "fachada": [ 76, 26 ],
+   "bloco": "EQBD10D.MIF",
+   "map1": "0x0606",
+   "folha": "DEQD.IMG",
+   "paredeDoGrupo": "DMEQUIP.SET",
+   "vizinhasNoOriginal": [
+    "DMEQUIP.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "a",
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 126, 82 ],
+   "lado": "sul",
+   "mif": [ 86, 26 ],
+   "fachada": [ 86, 26 ],
+   "bloco": "BSBD19A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 41, 81 ],
+   "lado": "oeste",
+   "mif": [ 114, 26 ],
+   "fachada": [ 114, 26 ],
+   "bloco": "TVBD14B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 109, 84 ],
+   "lado": "leste",
+   "mif": [ 92, 27 ],
+   "fachada": [ 92, 27 ],
+   "bloco": "BSBD19A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Taverna",
+   "mv": [ 27, 88 ],
+   "lado": "sul",
+   "mif": [ 119, 27 ],
+   "fachada": [ 119, 28 ],
+   "bloco": "TVBD14B.MIF",
+   "map1": "0x0B0B",
+   "folha": "DTAVD.IMG",
+   "paredeDoGrupo": "DMTAVERN.SET",
+   "vizinhasNoOriginal": [
+    "DMTAVERN.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 369, 88 ],
+   "lado": "sul",
+   "mif": [ 5, 28 ],
+   "fachada": [ 5, 28 ],
+   "bloco": "TPBD8B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 285, 86 ],
+   "lado": "norte",
+   "mif": [ 33, 28 ],
+   "fachada": [ 33, 28 ],
+   "bloco": "BSBD12A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Taverna",
+   "mv": [ 69, 88 ],
+   "lado": "sul",
+   "mif": [ 106, 28 ],
+   "fachada": [ 105, 28 ],
+   "bloco": "TVBD14B.MIF",
+   "map1": "0x0B0B",
+   "folha": "DTAVD.IMG",
+   "paredeDoGrupo": "DMTAVERN.SET",
+   "vizinhasNoOriginal": [
+    "DMTAVERN.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 306, 91 ],
+   "lado": "sul",
+   "mif": [ 26, 29 ],
+   "fachada": [ 26, 29 ],
+   "bloco": "BSBD12A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 279, 91 ],
+   "lado": "sul",
+   "mif": [ 35, 29 ],
+   "fachada": [ 35, 29 ],
+   "bloco": "BSBD12A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Templo",
+   "mv": [ 345, 94 ],
+   "lado": "sul",
+   "mif": [ 14, 30 ],
+   "fachada": [ 13, 30 ],
+   "bloco": "TPBD8B.MIF",
+   "map1": "0x1818",
+   "folha": "DTEPD.IMG",
+   "paredeDoGrupo": "DMTEMPLE.SET",
+   "vizinhasNoOriginal": [
+    "DMTEMPLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "t",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 196, 93 ],
+   "lado": "leste",
+   "mif": [ 63, 30 ],
+   "fachada": [ 63, 30 ],
+   "bloco": "EQBD10D.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 373, 96 ],
+   "lado": "leste",
+   "mif": [ 4, 31 ],
+   "fachada": [ 4, 31 ],
+   "bloco": "TPBD8B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 295, 96 ],
+   "lado": "leste",
+   "mif": [ 30, 31 ],
+   "fachada": [ 30, 31 ],
+   "bloco": "BSBD12A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 124, 96 ],
+   "lado": "leste",
+   "mif": [ 87, 31 ],
+   "fachada": [ 87, 31 ],
+   "bloco": "BSBD19A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 49, 96 ],
+   "lado": "leste",
+   "mif": [ 112, 31 ],
+   "fachada": [ 112, 31 ],
+   "bloco": "TVBD14B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 37, 96 ],
+   "lado": "leste",
+   "mif": [ 116, 31 ],
+   "fachada": [ 116, 31 ],
+   "bloco": "TVBD14B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 143, 99 ],
+   "lado": "oeste",
+   "mif": [ 80, 32 ],
+   "fachada": [ 80, 32 ],
+   "bloco": "EQBD10D.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Taverna",
+   "mv": [ 69, 100 ],
+   "lado": "sul",
+   "mif": [ 106, 32 ],
+   "fachada": [ 105, 32 ],
+   "bloco": "TVBD14B.MIF",
+   "map1": "0x0B0B",
+   "folha": "DTAVD.IMG",
+   "paredeDoGrupo": "DMTAVERN.SET",
+   "vizinhasNoOriginal": [
+    "DMTAVERN.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 23, 99 ],
+   "lado": "oeste",
+   "mif": [ 120, 32 ],
+   "fachada": [ 120, 32 ],
+   "bloco": "TVBD14B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 365, 102 ],
+   "lado": "oeste",
+   "mif": [ 6, 33 ],
+   "fachada": [ 6, 33 ],
+   "bloco": "TPBD8B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 285, 103 ],
+   "lado": "sul",
+   "mif": [ 33, 33 ],
+   "fachada": [ 33, 33 ],
+   "bloco": "BSBD12A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Equipamentos",
+   "mv": [ 186, 103 ],
+   "lado": "sul",
+   "mif": [ 67, 33 ],
+   "fachada": [ 66, 33 ],
+   "bloco": "EQBD10D.MIF",
+   "map1": "0x0606",
+   "folha": "DEQD.IMG",
+   "paredeDoGrupo": "DMEQUIP.SET",
+   "vizinhasNoOriginal": [
+    "DMEQUIP.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "a",
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 116, 102 ],
+   "lado": "oeste",
+   "mif": [ 89, 33 ],
+   "fachada": [ 89, 33 ],
+   "bloco": "BSBD19A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 41, 102 ],
+   "lado": "oeste",
+   "mif": [ 114, 33 ],
+   "fachada": [ 114, 33 ],
+   "bloco": "TVBD14B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 270, 106 ],
+   "lado": "sul",
+   "mif": [ 38, 34 ],
+   "fachada": [ 38, 34 ],
+   "bloco": "BSBD12A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Guilda dos Magos",
+   "mv": [ 225, 109 ],
+   "lado": "sul",
+   "mif": [ 54, 35 ],
+   "fachada": [ 53, 35 ],
+   "bloco": "MGBD4D.MIF",
+   "map1": "0x1111",
+   "folha": "DMUD.IMG",
+   "paredeDoGrupo": "DMMUGUIL.SET",
+   "vizinhasNoOriginal": [
+    "DMMUGUIL.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 196, 108 ],
+   "lado": "leste",
+   "mif": [ 63, 35 ],
+   "fachada": [ 63, 35 ],
+   "bloco": "EQBD10D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 169, 108 ],
+   "lado": "leste",
+   "mif": [ 72, 35 ],
+   "fachada": [ 72, 35 ],
+   "bloco": "EQBD10D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 124, 108 ],
+   "lado": "leste",
+   "mif": [ 87, 35 ],
+   "fachada": [ 87, 35 ],
+   "bloco": "BSBD19A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 105, 109 ],
+   "lado": "sul",
+   "mif": [ 93, 35 ],
+   "fachada": [ 93, 35 ],
+   "bloco": "BSBD19A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 295, 111 ],
+   "lado": "leste",
+   "mif": [ 30, 36 ],
+   "fachada": [ 30, 36 ],
+   "bloco": "BSBD12A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 23, 114 ],
+   "lado": "oeste",
+   "mif": [ 120, 37 ],
+   "fachada": [ 120, 37 ],
+   "bloco": "TVBD14B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 303, 116 ],
+   "lado": "norte",
+   "mif": [ 27, 38 ],
+   "fachada": [ 27, 38 ],
+   "bloco": "BSBD12A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 275, 117 ],
+   "lado": "oeste",
+   "mif": [ 36, 38 ],
+   "fachada": [ 36, 38 ],
+   "bloco": "BSBD12A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 271, 117 ],
+   "lado": "leste",
+   "mif": [ 38, 38 ],
+   "fachada": [ 38, 38 ],
+   "bloco": "BSBD12A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DBS3D.IMG",
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 91, 117 ],
+   "lado": "leste",
+   "mif": [ 98, 38 ],
+   "fachada": [ 98, 38 ],
+   "bloco": "BSBD19A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 44, 117 ],
+   "lado": "oeste",
+   "mif": [ 113, 38 ],
+   "fachada": [ 113, 38 ],
+   "bloco": "TVBD14B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Templo",
+   "mv": [ 362, 117 ],
+   "lado": "oeste",
+   "mif": [ 7, 39 ],
+   "fachada": [ 7, 38 ],
+   "bloco": "TPBD8B.MIF",
+   "map1": "0x1818",
+   "folha": "DTEPD.IMG",
+   "paredeDoGrupo": "DMTEMPLE.SET",
+   "vizinhasNoOriginal": [
+    "DMTEMPLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "t",
+   "mudaria": true
+  },
+  {
+   "tipo": "Taverna",
+   "mv": [ 344, 117 ],
+   "lado": "oeste",
+   "mif": [ 13, 39 ],
+   "fachada": [ 13, 38 ],
+   "bloco": "TPBD8B.MIF",
+   "map1": "0x0B0B",
+   "folha": "DTAVD.IMG",
+   "paredeDoGrupo": "DMTAVERN.SET",
+   "vizinhasNoOriginal": [
+    "DMTAVERN.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 179, 120 ],
+   "lado": "oeste",
+   "mif": [ 68, 39 ],
+   "fachada": [ 68, 39 ],
+   "bloco": "EQBD10D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 157, 120 ],
+   "lado": "leste",
+   "mif": [ 76, 39 ],
+   "fachada": [ 76, 39 ],
+   "bloco": "EQBD10D.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 143, 120 ],
+   "lado": "oeste",
+   "mif": [ 80, 39 ],
+   "fachada": [ 80, 39 ],
+   "bloco": "EQBD10D.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 101, 120 ],
+   "lado": "oeste",
+   "mif": [ 94, 39 ],
+   "fachada": [ 94, 39 ],
+   "bloco": "BSBD19A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 73, 120 ],
+   "lado": "leste",
+   "mif": [ 104, 39 ],
+   "fachada": [ 104, 39 ],
+   "bloco": "TVBD14B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 320, 123 ],
+   "lado": "oeste",
+   "mif": [ 21, 40 ],
+   "fachada": [ 21, 40 ],
+   "bloco": "TPBD8B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 285, 124 ],
+   "lado": "sul",
+   "mif": [ 33, 40 ],
+   "fachada": [ 33, 40 ],
+   "bloco": "BSBD12A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 196, 123 ],
+   "lado": "leste",
+   "mif": [ 63, 40 ],
+   "fachada": [ 63, 40 ],
+   "bloco": "EQBD10D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 129, 122 ],
+   "lado": "norte",
+   "mif": [ 85, 40 ],
+   "fachada": [ 85, 40 ],
+   "bloco": "BSBD19A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 108, 124 ],
+   "lado": "sul",
+   "mif": [ 92, 40 ],
+   "fachada": [ 92, 40 ],
+   "bloco": "BSBD19A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 330, 127 ],
+   "lado": "sul",
+   "mif": [ 18, 41 ],
+   "fachada": [ 18, 41 ],
+   "bloco": "TPBD8B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 165, 127 ],
+   "lado": "sul",
+   "mif": [ 73, 41 ],
+   "fachada": [ 73, 41 ],
+   "bloco": "EQBD10D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 48, 127 ],
+   "lado": "sul",
+   "mif": [ 112, 41 ],
+   "fachada": [ 112, 41 ],
+   "bloco": "TVBD14B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 327, 134 ],
+   "lado": "norte",
+   "mif": [ 19, 44 ],
+   "fachada": [ 19, 44 ],
+   "bloco": "TVBD7B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 288, 134 ],
+   "lado": "norte",
+   "mif": [ 32, 44 ],
+   "fachada": [ 32, 44 ],
+   "bloco": "BSBD6A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 246, 134 ],
+   "lado": "norte",
+   "mif": [ 46, 44 ],
+   "fachada": [ 46, 44 ],
+   "bloco": "NBBD9D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 179, 135 ],
+   "lado": "oeste",
+   "mif": [ 68, 44 ],
+   "fachada": [ 68, 44 ],
+   "bloco": "BSBD7A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 320, 138 ],
+   "lado": "oeste",
+   "mif": [ 21, 45 ],
+   "fachada": [ 21, 45 ],
+   "bloco": "TVBD7B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 171, 137 ],
+   "lado": "norte",
+   "mif": [ 71, 45 ],
+   "fachada": [ 71, 45 ],
+   "bloco": "BSBD7A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 160, 138 ],
+   "lado": "leste",
+   "mif": [ 75, 45 ],
+   "fachada": [ 75, 45 ],
+   "bloco": "BSBD7A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 25, 138 ],
+   "lado": "leste",
+   "mif": [ 120, 45 ],
+   "fachada": [ 120, 45 ],
+   "bloco": "EQBD12D.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 282, 142 ],
+   "lado": "sul",
+   "mif": [ 34, 46 ],
+   "fachada": [ 34, 46 ],
+   "bloco": "BSBD6A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 260, 141 ],
+   "lado": "oeste",
+   "mif": [ 41, 46 ],
+   "fachada": [ 41, 46 ],
+   "bloco": "BSBD6A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 253, 141 ],
+   "lado": "leste",
+   "mif": [ 44, 46 ],
+   "fachada": [ 44, 46 ],
+   "bloco": "NBBD9D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 59, 141 ],
+   "lado": "oeste",
+   "mif": [ 108, 46 ],
+   "fachada": [ 108, 46 ],
+   "bloco": "EQBD12D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Taverna",
+   "mv": [ 357, 145 ],
+   "lado": "sul",
+   "mif": [ 8, 47 ],
+   "fachada": [ 9, 47 ],
+   "bloco": "TVBD7B.MIF",
+   "map1": "0x0B0B",
+   "folha": "DTAVD.IMG",
+   "paredeDoGrupo": "DMTAVERN.SET",
+   "vizinhasNoOriginal": [
+    "DMTAVERN.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 299, 144 ],
+   "lado": "oeste",
+   "mif": [ 28, 47 ],
+   "fachada": [ 28, 47 ],
+   "bloco": "BSBD6A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 151, 144 ],
+   "lado": "leste",
+   "mif": [ 78, 47 ],
+   "fachada": [ 78, 47 ],
+   "bloco": "BSBD7A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 140, 144 ],
+   "lado": "oeste",
+   "mif": [ 81, 47 ],
+   "fachada": [ 81, 47 ],
+   "bloco": "BSBD7A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 20, 144 ],
+   "lado": "oeste",
+   "mif": [ 121, 47 ],
+   "fachada": [ 121, 47 ],
+   "bloco": "EQBD12D.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 352, 147 ],
+   "lado": "leste",
+   "mif": [ 11, 48 ],
+   "fachada": [ 11, 48 ],
+   "bloco": "TVBD7B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 282, 146 ],
+   "lado": "norte",
+   "mif": [ 34, 48 ],
+   "fachada": [ 34, 48 ],
+   "bloco": "BSBD6A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 271, 147 ],
+   "lado": "leste",
+   "mif": [ 38, 48 ],
+   "fachada": [ 38, 48 ],
+   "bloco": "BSBD6A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 187, 147 ],
+   "lado": "leste",
+   "mif": [ 66, 48 ],
+   "fachada": [ 66, 48 ],
+   "bloco": "BSBD7A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 61, 147 ],
+   "lado": "leste",
+   "mif": [ 108, 48 ],
+   "fachada": [ 108, 48 ],
+   "bloco": "EQBD12D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 345, 149 ],
+   "lado": "norte",
+   "mif": [ 13, 49 ],
+   "fachada": [ 13, 49 ],
+   "bloco": "TVBD7B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Templo",
+   "mv": [ 216, 154 ],
+   "lado": "sul",
+   "mif": [ 56, 49 ],
+   "fachada": [ 56, 50 ],
+   "bloco": "NBBD9D.MIF",
+   "map1": "0x1818",
+   "folha": "DTEPD.IMG",
+   "paredeDoGrupo": "DMTEMPLE.SET",
+   "vizinhasNoOriginal": [
+    "DMTEMPLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "t",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 180, 151 ],
+   "lado": "sul",
+   "mif": [ 68, 49 ],
+   "fachada": [ 68, 49 ],
+   "bloco": "BSBD7A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 162, 149 ],
+   "lado": "norte",
+   "mif": [ 74, 49 ],
+   "fachada": [ 74, 49 ],
+   "bloco": "BSBD7A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 110, 150 ],
+   "lado": "oeste",
+   "mif": [ 91, 49 ],
+   "fachada": [ 91, 49 ],
+   "bloco": "NBBD1A.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Templo",
+   "mv": [ 93, 154 ],
+   "lado": "sul",
+   "mif": [ 97, 49 ],
+   "fachada": [ 97, 50 ],
+   "bloco": "NBBD1A.MIF",
+   "map1": "0x1818",
+   "folha": "DTEPD.IMG",
+   "paredeDoGrupo": "DMTEMPLE.SET",
+   "vizinhasNoOriginal": [
+    "DMTEMPLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "t",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 324, 152 ],
+   "lado": "norte",
+   "mif": [ 20, 50 ],
+   "fachada": [ 20, 50 ],
+   "bloco": "TVBD7B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 286, 153 ],
+   "lado": "leste",
+   "mif": [ 33, 50 ],
+   "fachada": [ 33, 50 ],
+   "bloco": "BSBD6A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 155, 153 ],
+   "lado": "oeste",
+   "mif": [ 76, 50 ],
+   "fachada": [ 76, 50 ],
+   "bloco": "BSBD7A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 121, 153 ],
+   "lado": "leste",
+   "mif": [ 88, 50 ],
+   "fachada": [ 88, 50 ],
+   "bloco": "NBBD1A.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 239, 156 ],
+   "lado": "oeste",
+   "mif": [ 48, 51 ],
+   "fachada": [ 48, 51 ],
+   "bloco": "NBBD9D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Taverna",
+   "mv": [ 357, 160 ],
+   "lado": "sul",
+   "mif": [ 8, 52 ],
+   "fachada": [ 9, 52 ],
+   "bloco": "TVBD7B.MIF",
+   "map1": "0x0B0B",
+   "folha": "DTAVD.IMG",
+   "paredeDoGrupo": "DMTAVERN.SET",
+   "vizinhasNoOriginal": [
+    "DMTAVERN.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 330, 160 ],
+   "lado": "sul",
+   "mif": [ 18, 52 ],
+   "fachada": [ 18, 52 ],
+   "bloco": "TVBD7B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 312, 158 ],
+   "lado": "norte",
+   "mif": [ 24, 52 ],
+   "fachada": [ 24, 52 ],
+   "bloco": "BSBD6A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 264, 160 ],
+   "lado": "sul",
+   "mif": [ 40, 52 ],
+   "fachada": [ 40, 52 ],
+   "bloco": "BSBD6A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 20, 159 ],
+   "lado": "oeste",
+   "mif": [ 121, 52 ],
+   "fachada": [ 121, 52 ],
+   "bloco": "EQBD12D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 249, 163 ],
+   "lado": "sul",
+   "mif": [ 45, 53 ],
+   "fachada": [ 45, 53 ],
+   "bloco": "NBBD9D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 156, 161 ],
+   "lado": "norte",
+   "mif": [ 76, 53 ],
+   "fachada": [ 76, 53 ],
+   "bloco": "BSBD7A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 305, 165 ],
+   "lado": "oeste",
+   "mif": [ 26, 54 ],
+   "fachada": [ 26, 54 ],
+   "bloco": "BSBD6A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 186, 164 ],
+   "lado": "norte",
+   "mif": [ 66, 54 ],
+   "fachada": [ 66, 54 ],
+   "bloco": "BSBD7A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 145, 165 ],
+   "lado": "leste",
+   "mif": [ 80, 54 ],
+   "fachada": [ 80, 54 ],
+   "bloco": "BSBD7A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 348, 167 ],
+   "lado": "norte",
+   "mif": [ 12, 55 ],
+   "fachada": [ 12, 55 ],
+   "bloco": "TVBD7B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 342, 167 ],
+   "lado": "norte",
+   "mif": [ 14, 55 ],
+   "fachada": [ 14, 55 ],
+   "bloco": "TVBD7B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 264, 167 ],
+   "lado": "norte",
+   "mif": [ 40, 55 ],
+   "fachada": [ 40, 55 ],
+   "bloco": "BSBD6A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 96, 167 ],
+   "lado": "norte",
+   "mif": [ 96, 55 ],
+   "fachada": [ 96, 55 ],
+   "bloco": "NBBD1A.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 278, 171 ],
+   "lado": "oeste",
+   "mif": [ 35, 56 ],
+   "fachada": [ 35, 56 ],
+   "bloco": "BSBD6A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 250, 171 ],
+   "lado": "leste",
+   "mif": [ 45, 56 ],
+   "fachada": [ 45, 56 ],
+   "bloco": "NBBD9D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 200, 171 ],
+   "lado": "oeste",
+   "mif": [ 61, 56 ],
+   "fachada": [ 61, 56 ],
+   "bloco": "NBBD9D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 123, 172 ],
+   "lado": "sul",
+   "mif": [ 87, 56 ],
+   "fachada": [ 87, 56 ],
+   "bloco": "NBBD1A.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 114, 172 ],
+   "lado": "sul",
+   "mif": [ 90, 56 ],
+   "fachada": [ 90, 56 ],
+   "bloco": "NBBD1A.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Equipamentos",
+   "mv": [ 65, 168 ],
+   "lado": "oeste",
+   "mif": [ 106, 56 ],
+   "fachada": [ 106, 55 ],
+   "bloco": "EQBD12D.MIF",
+   "map1": "0x0606",
+   "folha": "DEQD.IMG",
+   "paredeDoGrupo": "DMEQUIP.SET",
+   "vizinhasNoOriginal": [
+    "DMEQUIP.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "a",
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 320, 174 ],
+   "lado": "oeste",
+   "mif": [ 21, 57 ],
+   "fachada": [ 21, 57 ],
+   "bloco": "TVBD7B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 261, 175 ],
+   "lado": "sul",
+   "mif": [ 41, 57 ],
+   "fachada": [ 41, 57 ],
+   "bloco": "BSBD6A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 231, 173 ],
+   "lado": "norte",
+   "mif": [ 51, 57 ],
+   "fachada": [ 51, 57 ],
+   "bloco": "NBBD9D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 141, 175 ],
+   "lado": "sul",
+   "mif": [ 81, 57 ],
+   "fachada": [ 81, 57 ],
+   "bloco": "BSBD7A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 100, 174 ],
+   "lado": "leste",
+   "mif": [ 95, 57 ],
+   "fachada": [ 95, 57 ],
+   "bloco": "NBBD1A.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Taverna",
+   "mv": [ 357, 178 ],
+   "lado": "sul",
+   "mif": [ 8, 58 ],
+   "fachada": [ 9, 58 ],
+   "bloco": "TVBD7B.MIF",
+   "map1": "0x0B0B",
+   "folha": "DTAVD.IMG",
+   "paredeDoGrupo": "DMTAVERN.SET",
+   "vizinhasNoOriginal": [
+    "DMTAVERN.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 242, 177 ],
+   "lado": "oeste",
+   "mif": [ 47, 58 ],
+   "fachada": [ 47, 58 ],
+   "bloco": "NBBD9D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 182, 177 ],
+   "lado": "oeste",
+   "mif": [ 67, 58 ],
+   "fachada": [ 67, 58 ],
+   "bloco": "BSBD7A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 149, 177 ],
+   "lado": "oeste",
+   "mif": [ 78, 58 ],
+   "fachada": [ 78, 58 ],
+   "bloco": "BSBD7A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 302, 180 ],
+   "lado": "oeste",
+   "mif": [ 27, 59 ],
+   "fachada": [ 27, 59 ],
+   "bloco": "BSBD6A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 288, 181 ],
+   "lado": "sul",
+   "mif": [ 32, 59 ],
+   "fachada": [ 32, 59 ],
+   "bloco": "BSBD6A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 165, 179 ],
+   "lado": "norte",
+   "mif": [ 73, 59 ],
+   "fachada": [ 73, 59 ],
+   "bloco": "BSBD7A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 42, 181 ],
+   "lado": "sul",
+   "mif": [ 114, 59 ],
+   "fachada": [ 114, 59 ],
+   "bloco": "EQBD12D.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 342, 184 ],
+   "lado": "sul",
+   "mif": [ 14, 60 ],
+   "fachada": [ 14, 60 ],
+   "bloco": "TVBD7B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 277, 183 ],
+   "lado": "leste",
+   "mif": [ 36, 60 ],
+   "fachada": [ 36, 60 ],
+   "bloco": "BSBD6A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 225, 184 ],
+   "lado": "sul",
+   "mif": [ 53, 60 ],
+   "fachada": [ 53, 60 ],
+   "bloco": "NBBD9D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 207, 184 ],
+   "lado": "sul",
+   "mif": [ 59, 60 ],
+   "fachada": [ 59, 60 ],
+   "bloco": "NBBD9D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 327, 187 ],
+   "lado": "sul",
+   "mif": [ 19, 61 ],
+   "fachada": [ 19, 61 ],
+   "bloco": "TVBD7B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 309, 187 ],
+   "lado": "sul",
+   "mif": [ 25, 61 ],
+   "fachada": [ 25, 61 ],
+   "bloco": "BSBD6A.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 144, 194 ],
+   "lado": "norte",
+   "mif": [ 80, 64 ],
+   "fachada": [ 80, 64 ],
+   "bloco": "BSBD6C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 84, 194 ],
+   "lado": "norte",
+   "mif": [ 100, 64 ],
+   "fachada": [ 100, 64 ],
+   "bloco": "BSBD1A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 350, 198 ],
+   "lado": "oeste",
+   "mif": [ 11, 65 ],
+   "fachada": [ 11, 65 ],
+   "bloco": "EQBD1B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 176, 198 ],
+   "lado": "oeste",
+   "mif": [ 69, 65 ],
+   "fachada": [ 69, 65 ],
+   "bloco": "BSBD6C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 288, 202 ],
+   "lado": "sul",
+   "mif": [ 32, 66 ],
+   "fachada": [ 32, 66 ],
+   "bloco": "BSBD7C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 165, 200 ],
+   "lado": "norte",
+   "mif": [ 73, 66 ],
+   "fachada": [ 73, 66 ],
+   "bloco": "BSBD6C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 151, 201 ],
+   "lado": "leste",
+   "mif": [ 78, 66 ],
+   "fachada": [ 78, 66 ],
+   "bloco": "BSBD6C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 46, 201 ],
+   "lado": "leste",
+   "mif": [ 113, 66 ],
+   "fachada": [ 113, 66 ],
+   "bloco": "EQBD8B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Equipamentos",
+   "mv": [ 342, 205 ],
+   "lado": "sul",
+   "mif": [ 15, 67 ],
+   "fachada": [ 14, 67 ],
+   "bloco": "EQBD1B.MIF",
+   "map1": "0x0606",
+   "folha": "DEQD.IMG",
+   "paredeDoGrupo": "DMEQUIP.SET",
+   "vizinhasNoOriginal": [
+    "DMEQUIP.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "a",
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 304, 204 ],
+   "lado": "leste",
+   "mif": [ 27, 67 ],
+   "fachada": [ 27, 67 ],
+   "bloco": "BSBD7C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 271, 204 ],
+   "lado": "leste",
+   "mif": [ 38, 67 ],
+   "fachada": [ 38, 67 ],
+   "bloco": "BSBD7C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 216, 203 ],
+   "lado": "norte",
+   "mif": [ 56, 67 ],
+   "fachada": [ 56, 67 ],
+   "bloco": "NBBD1D.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 126, 205 ],
+   "lado": "sul",
+   "mif": [ 86, 67 ],
+   "fachada": [ 86, 67 ],
+   "bloco": "BSBD1A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 363, 208 ],
+   "lado": "sul",
+   "mif": [ 7, 68 ],
+   "fachada": [ 7, 68 ],
+   "bloco": "EQBD1B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 312, 206 ],
+   "lado": "norte",
+   "mif": [ 24, 68 ],
+   "fachada": [ 24, 68 ],
+   "bloco": "BSBD7C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 192, 206 ],
+   "lado": "norte",
+   "mif": [ 64, 68 ],
+   "fachada": [ 64, 68 ],
+   "bloco": "BSBD6C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 86, 207 ],
+   "lado": "oeste",
+   "mif": [ 99, 68 ],
+   "fachada": [ 99, 68 ],
+   "bloco": "BSBD1A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Equipamentos",
+   "mv": [ 72, 211 ],
+   "lado": "sul",
+   "mif": [ 104, 68 ],
+   "fachada": [ 104, 69 ],
+   "bloco": "EQBD8B.MIF",
+   "map1": "0x0606",
+   "folha": "DEQD.IMG",
+   "paredeDoGrupo": "DMEQUIP.SET",
+   "vizinhasNoOriginal": [
+    "DMEQUIP.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "a",
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 233, 210 ],
+   "lado": "oeste",
+   "mif": [ 50, 69 ],
+   "fachada": [ 50, 69 ],
+   "bloco": "NBBD1D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 175, 210 ],
+   "lado": "leste",
+   "mif": [ 70, 69 ],
+   "fachada": [ 70, 69 ],
+   "bloco": "BSBD6C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 354, 214 ],
+   "lado": "sul",
+   "mif": [ 10, 70 ],
+   "fachada": [ 10, 70 ],
+   "bloco": "EQBD1B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 213, 214 ],
+   "lado": "sul",
+   "mif": [ 57, 70 ],
+   "fachada": [ 57, 70 ],
+   "bloco": "NBBD1D.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 189, 214 ],
+   "lado": "sul",
+   "mif": [ 65, 70 ],
+   "fachada": [ 65, 70 ],
+   "bloco": "BSBD6C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 27, 214 ],
+   "lado": "sul",
+   "mif": [ 119, 70 ],
+   "fachada": [ 119, 70 ],
+   "bloco": "EQBD8B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 308, 216 ],
+   "lado": "oeste",
+   "mif": [ 25, 71 ],
+   "fachada": [ 25, 71 ],
+   "bloco": "BSBD7C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 267, 217 ],
+   "lado": "sul",
+   "mif": [ 39, 71 ],
+   "fachada": [ 39, 71 ],
+   "bloco": "BSBD7C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 148, 216 ],
+   "lado": "leste",
+   "mif": [ 79, 71 ],
+   "fachada": [ 79, 71 ],
+   "bloco": "BSBD6C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 120, 215 ],
+   "lado": "norte",
+   "mif": [ 88, 71 ],
+   "fachada": [ 88, 71 ],
+   "bloco": "BSBD1A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 366, 218 ],
+   "lado": "norte",
+   "mif": [ 6, 72 ],
+   "fachada": [ 6, 72 ],
+   "bloco": "EQBD1B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 324, 218 ],
+   "lado": "norte",
+   "mif": [ 20, 72 ],
+   "fachada": [ 20, 72 ],
+   "bloco": "EQBD1B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 297, 220 ],
+   "lado": "sul",
+   "mif": [ 29, 72 ],
+   "fachada": [ 29, 72 ],
+   "bloco": "BSBD7C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 99, 220 ],
+   "lado": "sul",
+   "mif": [ 95, 72 ],
+   "fachada": [ 95, 72 ],
+   "bloco": "BSBD1A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 85, 219 ],
+   "lado": "leste",
+   "mif": [ 100, 72 ],
+   "fachada": [ 100, 72 ],
+   "bloco": "BSBD1A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 189, 221 ],
+   "lado": "norte",
+   "mif": [ 65, 73 ],
+   "fachada": [ 65, 73 ],
+   "bloco": "BSBD6C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 141, 223 ],
+   "lado": "sul",
+   "mif": [ 81, 73 ],
+   "fachada": [ 81, 73 ],
+   "bloco": "BSBD6C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 377, 225 ],
+   "lado": "oeste",
+   "mif": [ 2, 74 ],
+   "fachada": [ 2, 74 ],
+   "bloco": "CITYW1.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 352, 225 ],
+   "lado": "leste",
+   "mif": [ 11, 74 ],
+   "fachada": [ 11, 74 ],
+   "bloco": "EQBD1B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 338, 225 ],
+   "lado": "oeste",
+   "mif": [ 15, 74 ],
+   "fachada": [ 15, 74 ],
+   "bloco": "EQBD1B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 331, 225 ],
+   "lado": "leste",
+   "mif": [ 18, 74 ],
+   "fachada": [ 18, 74 ],
+   "bloco": "EQBD1B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 237, 224 ],
+   "lado": "norte",
+   "mif": [ 49, 74 ],
+   "fachada": [ 49, 74 ],
+   "bloco": "NBBD1D.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 96, 224 ],
+   "lado": "norte",
+   "mif": [ 96, 74 ],
+   "fachada": [ 96, 74 ],
+   "bloco": "BSBD1A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 84, 226 ],
+   "lado": "sul",
+   "mif": [ 100, 74 ],
+   "fachada": [ 100, 74 ],
+   "bloco": "BSBD1A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 369, 229 ],
+   "lado": "sul",
+   "mif": [ 5, 75 ],
+   "fachada": [ 5, 75 ],
+   "bloco": "EQBD1B.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 298, 228 ],
+   "lado": "leste",
+   "mif": [ 29, 75 ],
+   "fachada": [ 29, 75 ],
+   "bloco": "BSBD7C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 206, 228 ],
+   "lado": "oeste",
+   "mif": [ 59, 75 ],
+   "fachada": [ 59, 75 ],
+   "bloco": "NBBD1D.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 167, 228 ],
+   "lado": "oeste",
+   "mif": [ 72, 75 ],
+   "fachada": [ 72, 75 ],
+   "bloco": "BSBD6C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 108, 229 ],
+   "lado": "sul",
+   "mif": [ 92, 75 ],
+   "fachada": [ 92, 75 ],
+   "bloco": "BSBD1A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 67, 228 ],
+   "lado": "leste",
+   "mif": [ 106, 75 ],
+   "fachada": [ 106, 75 ],
+   "bloco": "EQBD8B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 291, 232 ],
+   "lado": "sul",
+   "mif": [ 31, 76 ],
+   "fachada": [ 31, 76 ],
+   "bloco": "BSBD7C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 273, 230 ],
+   "lado": "norte",
+   "mif": [ 37, 76 ],
+   "fachada": [ 37, 76 ],
+   "bloco": "BSBD7C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Equipamentos",
+   "mv": [ 45, 232 ],
+   "lado": "sul",
+   "mif": [ 114, 76 ],
+   "fachada": [ 113, 76 ],
+   "bloco": "EQBD8B.MIF",
+   "map1": "0x0606",
+   "folha": "DEQD.IMG",
+   "paredeDoGrupo": "DMEQUIP.SET",
+   "vizinhasNoOriginal": [
+    "DMEQUIP.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "a",
+   "mudaria": false
+  },
+  {
+   "tipo": "Equipamentos",
+   "mv": [ 355, 231 ],
+   "lado": "leste",
+   "mif": [ 10, 77 ],
+   "fachada": [ 10, 76 ],
+   "bloco": "EQBD1B.MIF",
+   "map1": "0x0606",
+   "folha": "DEQD.IMG",
+   "paredeDoGrupo": "DMEQUIP.SET",
+   "vizinhasNoOriginal": [
+    "DMEQUIP.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "a",
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 266, 234 ],
+   "lado": "oeste",
+   "mif": [ 39, 77 ],
+   "fachada": [ 39, 77 ],
+   "bloco": "BSBD7C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 234, 235 ],
+   "lado": "sul",
+   "mif": [ 50, 77 ],
+   "fachada": [ 50, 77 ],
+   "bloco": "NBBD1D.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 182, 234 ],
+   "lado": "oeste",
+   "mif": [ 67, 77 ],
+   "fachada": [ 67, 77 ],
+   "bloco": "BSBD6C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 171, 235 ],
+   "lado": "sul",
+   "mif": [ 71, 77 ],
+   "fachada": [ 71, 77 ],
+   "bloco": "BSBD6C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 102, 233 ],
+   "lado": "norte",
+   "mif": [ 94, 77 ],
+   "fachada": [ 94, 77 ],
+   "bloco": "BSBD1A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 313, 237 ],
+   "lado": "leste",
+   "mif": [ 24, 78 ],
+   "fachada": [ 24, 78 ],
+   "bloco": "BSBD7C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 302, 237 ],
+   "lado": "oeste",
+   "mif": [ 27, 78 ],
+   "fachada": [ 27, 78 ],
+   "bloco": "BSBD7C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 154, 237 ],
+   "lado": "leste",
+   "mif": [ 77, 78 ],
+   "fachada": [ 77, 78 ],
+   "bloco": "BSBD6C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 120, 238 ],
+   "lado": "sul",
+   "mif": [ 88, 78 ],
+   "fachada": [ 88, 78 ],
+   "bloco": "BSBD1A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 96, 238 ],
+   "lado": "sul",
+   "mif": [ 96, 78 ],
+   "fachada": [ 96, 78 ],
+   "bloco": "BSBD1A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 193, 240 ],
+   "lado": "leste",
+   "mif": [ 64, 79 ],
+   "fachada": [ 64, 79 ],
+   "bloco": "BSBD6C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 171, 239 ],
+   "lado": "norte",
+   "mif": [ 71, 79 ],
+   "fachada": [ 71, 79 ],
+   "bloco": "BSBD6C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 85, 240 ],
+   "lado": "leste",
+   "mif": [ 100, 79 ],
+   "fachada": [ 100, 79 ],
+   "bloco": "BSBD1A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 293, 243 ],
+   "lado": "oeste",
+   "mif": [ 30, 80 ],
+   "fachada": [ 30, 80 ],
+   "bloco": "BSBD7C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 282, 244 ],
+   "lado": "sul",
+   "mif": [ 34, 80 ],
+   "fachada": [ 34, 80 ],
+   "bloco": "BSBD7C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 133, 243 ],
+   "lado": "leste",
+   "mif": [ 84, 80 ],
+   "fachada": [ 84, 80 ],
+   "bloco": "BSBD1A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 59, 243 ],
+   "lado": "oeste",
+   "mif": [ 108, 80 ],
+   "fachada": [ 108, 80 ],
+   "bloco": "EQBD8B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Equipamentos",
+   "mv": [ 342, 250 ],
+   "lado": "sul",
+   "mif": [ 14, 81 ],
+   "fachada": [ 14, 82 ],
+   "bloco": "EQBD1B.MIF",
+   "map1": "0x0606",
+   "folha": "DEQD.IMG",
+   "paredeDoGrupo": "DMEQUIP.SET",
+   "vizinhasNoOriginal": [
+    "DMEQUIP.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "a",
+   "mudaria": false
+  },
+  {
+   "tipo": "Equipamentos",
+   "mv": [ 330, 250 ],
+   "lado": "sul",
+   "mif": [ 18, 81 ],
+   "fachada": [ 18, 82 ],
+   "bloco": "EQBD1B.MIF",
+   "map1": "0x0606",
+   "folha": "DEQD.IMG",
+   "paredeDoGrupo": "DMEQUIP.SET",
+   "vizinhasNoOriginal": [
+    "DMEQUIP.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "a",
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 273, 247 ],
+   "lado": "sul",
+   "mif": [ 37, 81 ],
+   "fachada": [ 37, 81 ],
+   "bloco": "BSBD7C.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 165, 247 ],
+   "lado": "sul",
+   "mif": [ 73, 81 ],
+   "fachada": [ 73, 81 ],
+   "bloco": "BSBD6C.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 108, 247 ],
+   "lado": "sul",
+   "mif": [ 92, 81 ],
+   "fachada": [ 92, 81 ],
+   "bloco": "BSBD1A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 359, 255 ],
+   "lado": "oeste",
+   "mif": [ 8, 84 ],
+   "fachada": [ 8, 84 ],
+   "bloco": "BSBD18A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 225, 254 ],
+   "lado": "norte",
+   "mif": [ 53, 84 ],
+   "fachada": [ 53, 84 ],
+   "bloco": "BSBD6B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 144, 254 ],
+   "lado": "norte",
+   "mif": [ 80, 84 ],
+   "fachada": [ 80, 84 ],
+   "bloco": "EQBD9D.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 351, 257 ],
+   "lado": "norte",
+   "mif": [ 11, 85 ],
+   "fachada": [ 11, 85 ],
+   "bloco": "BSBD18A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 340, 258 ],
+   "lado": "leste",
+   "mif": [ 15, 85 ],
+   "fachada": [ 15, 85 ],
+   "bloco": "BSBD18A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 253, 261 ],
+   "lado": "leste",
+   "mif": [ 44, 86 ],
+   "fachada": [ 44, 86 ],
+   "bloco": "BSBD6B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 231, 262 ],
+   "lado": "sul",
+   "mif": [ 51, 86 ],
+   "fachada": [ 51, 86 ],
+   "bloco": "BSBD6B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 163, 261 ],
+   "lado": "leste",
+   "mif": [ 74, 86 ],
+   "fachada": [ 74, 86 ],
+   "bloco": "EQBD9D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 80, 261 ],
+   "lado": "oeste",
+   "mif": [ 101, 86 ],
+   "fachada": [ 101, 86 ],
+   "bloco": "TVBD6B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 331, 264 ],
+   "lado": "leste",
+   "mif": [ 18, 87 ],
+   "fachada": [ 18, 87 ],
+   "bloco": "BSBD18A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 320, 264 ],
+   "lado": "oeste",
+   "mif": [ 21, 87 ],
+   "fachada": [ 21, 87 ],
+   "bloco": "BSBD18A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 214, 264 ],
+   "lado": "leste",
+   "mif": [ 57, 87 ],
+   "fachada": [ 57, 87 ],
+   "bloco": "BSBD6B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 140, 264 ],
+   "lado": "oeste",
+   "mif": [ 81, 87 ],
+   "fachada": [ 81, 87 ],
+   "bloco": "EQBD9D.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 120, 265 ],
+   "lado": "sul",
+   "mif": [ 88, 87 ],
+   "fachada": [ 88, 87 ],
+   "bloco": "TVBD6B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 367, 267 ],
+   "lado": "leste",
+   "mif": [ 6, 88 ],
+   "fachada": [ 6, 88 ],
+   "bloco": "BSBD18A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 282, 266 ],
+   "lado": "norte",
+   "mif": [ 34, 88 ],
+   "fachada": [ 34, 88 ],
+   "bloco": "NBBD3D.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 242, 267 ],
+   "lado": "oeste",
+   "mif": [ 47, 88 ],
+   "fachada": [ 47, 88 ],
+   "bloco": "BSBD6B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 231, 266 ],
+   "lado": "norte",
+   "mif": [ 51, 88 ],
+   "fachada": [ 51, 88 ],
+   "bloco": "BSBD6B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Equipamentos",
+   "mv": [ 192, 268 ],
+   "lado": "sul",
+   "mif": [ 65, 88 ],
+   "fachada": [ 64, 88 ],
+   "bloco": "EQBD9D.MIF",
+   "map1": "0x0606",
+   "folha": "DEQD.IMG",
+   "paredeDoGrupo": "DMEQUIP.SET",
+   "vizinhasNoOriginal": [
+    "DMEQUIP.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "a",
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 360, 271 ],
+   "lado": "sul",
+   "mif": [ 8, 89 ],
+   "fachada": [ 8, 89 ],
+   "bloco": "BSBD18A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 342, 269 ],
+   "lado": "norte",
+   "mif": [ 14, 89 ],
+   "fachada": [ 14, 89 ],
+   "bloco": "BSBD18A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Equipamentos",
+   "mv": [ 171, 271 ],
+   "lado": "sul",
+   "mif": [ 70, 89 ],
+   "fachada": [ 71, 89 ],
+   "bloco": "EQBD9D.MIF",
+   "map1": "0x0606",
+   "folha": "DEQD.IMG",
+   "paredeDoGrupo": "DMEQUIP.SET",
+   "vizinhasNoOriginal": [
+    "DMEQUIP.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "a",
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 101, 270 ],
+   "lado": "oeste",
+   "mif": [ 94, 89 ],
+   "fachada": [ 94, 89 ],
+   "bloco": "TVBD6B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 335, 273 ],
+   "lado": "oeste",
+   "mif": [ 16, 90 ],
+   "fachada": [ 16, 90 ],
+   "bloco": "BSBD18A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 227, 273 ],
+   "lado": "oeste",
+   "mif": [ 52, 90 ],
+   "fachada": [ 52, 90 ],
+   "bloco": "BSBD6B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 307, 276 ],
+   "lado": "leste",
+   "mif": [ 26, 91 ],
+   "fachada": [ 26, 91 ],
+   "bloco": "NBBD3D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 288, 275 ],
+   "lado": "norte",
+   "mif": [ 32, 91 ],
+   "fachada": [ 32, 91 ],
+   "bloco": "NBBD3D.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 249, 280 ],
+   "lado": "sul",
+   "mif": [ 45, 92 ],
+   "fachada": [ 45, 92 ],
+   "bloco": "BSBD6B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 201, 278 ],
+   "lado": "norte",
+   "mif": [ 61, 92 ],
+   "fachada": [ 61, 92 ],
+   "bloco": "BSBD6B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Equipamentos",
+   "mv": [ 78, 280 ],
+   "lado": "sul",
+   "mif": [ 101, 92 ],
+   "fachada": [ 102, 92 ],
+   "bloco": "TVBD6B.MIF",
+   "map1": "0x0606",
+   "folha": "DEQD.IMG",
+   "paredeDoGrupo": "DMEQUIP.SET",
+   "vizinhasNoOriginal": [
+    "DMEQUIP.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "a",
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 336, 281 ],
+   "lado": "norte",
+   "mif": [ 16, 93 ],
+   "fachada": [ 16, 93 ],
+   "bloco": "BSBD18A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 307, 282 ],
+   "lado": "leste",
+   "mif": [ 26, 93 ],
+   "fachada": [ 26, 93 ],
+   "bloco": "NBBD3D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 295, 282 ],
+   "lado": "leste",
+   "mif": [ 30, 93 ],
+   "fachada": [ 30, 93 ],
+   "bloco": "NBBD3D.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 281, 282 ],
+   "lado": "oeste",
+   "mif": [ 34, 93 ],
+   "fachada": [ 34, 93 ],
+   "bloco": "NBBD3D.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 130, 282 ],
+   "lado": "leste",
+   "mif": [ 85, 93 ],
+   "fachada": [ 85, 93 ],
+   "bloco": "TVBD6B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Taverna",
+   "mv": [ 114, 286 ],
+   "lado": "sul",
+   "mif": [ 90, 93 ],
+   "fachada": [ 90, 94 ],
+   "bloco": "TVBD6B.MIF",
+   "map1": "0x0B0B",
+   "folha": "DTAVD.IMG",
+   "paredeDoGrupo": "DMTAVERN.SET",
+   "vizinhasNoOriginal": [
+    "DMTAVERN.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 366, 284 ],
+   "lado": "norte",
+   "mif": [ 6, 94 ],
+   "fachada": [ 6, 94 ],
+   "bloco": "BSBD18A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 325, 285 ],
+   "lado": "leste",
+   "mif": [ 20, 94 ],
+   "fachada": [ 20, 94 ],
+   "bloco": "BSBD18A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 208, 285 ],
+   "lado": "leste",
+   "mif": [ 59, 94 ],
+   "fachada": [ 59, 94 ],
+   "bloco": "BSBD6B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 153, 284 ],
+   "lado": "norte",
+   "mif": [ 77, 94 ],
+   "fachada": [ 77, 94 ],
+   "bloco": "EQBD9D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 249, 287 ],
+   "lado": "norte",
+   "mif": [ 45, 95 ],
+   "fachada": [ 45, 95 ],
+   "bloco": "BSBD6B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 147, 289 ],
+   "lado": "sul",
+   "mif": [ 79, 95 ],
+   "fachada": [ 79, 95 ],
+   "bloco": "EQBD9D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 235, 291 ],
+   "lado": "leste",
+   "mif": [ 50, 96 ],
+   "fachada": [ 50, 96 ],
+   "bloco": "BSBD6B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 126, 290 ],
+   "lado": "norte",
+   "mif": [ 86, 96 ],
+   "fachada": [ 86, 96 ],
+   "bloco": "TVBD6B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 321, 295 ],
+   "lado": "sul",
+   "mif": [ 21, 97 ],
+   "fachada": [ 21, 97 ],
+   "bloco": "BSBD18A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 252, 295 ],
+   "lado": "sul",
+   "mif": [ 44, 97 ],
+   "fachada": [ 44, 97 ],
+   "bloco": "BSBD6B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 186, 293 ],
+   "lado": "norte",
+   "mif": [ 66, 97 ],
+   "fachada": [ 66, 97 ],
+   "bloco": "EQBD9D.MIF",
+   "map1": "0x2424",
+   "folha": "DBS2D.IMG",
+   "paredeDoGrupo": "DMBS2.SET",
+   "vizinhasNoOriginal": [
+    "DMBS2.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "p",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 362, 297 ],
+   "lado": "oeste",
+   "mif": [ 7, 98 ],
+   "fachada": [ 7, 98 ],
+   "bloco": "BSBD18A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 329, 297 ],
+   "lado": "oeste",
+   "mif": [ 18, 98 ],
+   "fachada": [ 18, 98 ],
+   "bloco": "BSBD18A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 264, 296 ],
+   "lado": "norte",
+   "mif": [ 40, 98 ],
+   "fachada": [ 40, 98 ],
+   "bloco": "NBBD3D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Equipamentos",
+   "mv": [ 159, 298 ],
+   "lado": "sul",
+   "mif": [ 76, 98 ],
+   "fachada": [ 75, 98 ],
+   "bloco": "EQBD9D.MIF",
+   "map1": "0x0606",
+   "folha": "DEQD.IMG",
+   "paredeDoGrupo": "DMEQUIP.SET",
+   "vizinhasNoOriginal": [
+    "DMEQUIP.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "a",
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 345, 299 ],
+   "lado": "norte",
+   "mif": [ 13, 99 ],
+   "fachada": [ 13, 99 ],
+   "bloco": "BSBD18A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Equipamentos",
+   "mv": [ 288, 304 ],
+   "lado": "sul",
+   "mif": [ 32, 99 ],
+   "fachada": [ 32, 100 ],
+   "bloco": "NBBD3D.MIF",
+   "map1": "0x0606",
+   "folha": "DEQD.IMG",
+   "paredeDoGrupo": "DMEQUIP.SET",
+   "vizinhasNoOriginal": [
+    "DMEQUIP.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "a",
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 225, 301 ],
+   "lado": "sul",
+   "mif": [ 53, 99 ],
+   "fachada": [ 53, 99 ],
+   "bloco": "BSBD6B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 211, 300 ],
+   "lado": "leste",
+   "mif": [ 58, 99 ],
+   "fachada": [ 58, 99 ],
+   "bloco": "BSBD6B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 178, 300 ],
+   "lado": "leste",
+   "mif": [ 69, 99 ],
+   "fachada": [ 69, 99 ],
+   "bloco": "EQBD9D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 170, 300 ],
+   "lado": "oeste",
+   "mif": [ 71, 99 ],
+   "fachada": [ 71, 99 ],
+   "bloco": "EQBD9D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 100, 300 ],
+   "lado": "leste",
+   "mif": [ 95, 99 ],
+   "fachada": [ 95, 99 ],
+   "bloco": "TVBD6B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 268, 303 ],
+   "lado": "leste",
+   "mif": [ 39, 100 ],
+   "fachada": [ 39, 100 ],
+   "bloco": "NBBD3D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 236, 303 ],
+   "lado": "oeste",
+   "mif": [ 49, 100 ],
+   "fachada": [ 49, 100 ],
+   "bloco": "BSBD6B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Equipamentos",
+   "mv": [ 147, 307 ],
+   "lado": "sul",
+   "mif": [ 79, 100 ],
+   "fachada": [ 79, 101 ],
+   "bloco": "EQBD9D.MIF",
+   "map1": "0x0606",
+   "folha": "DEQD.IMG",
+   "paredeDoGrupo": "DMEQUIP.SET",
+   "vizinhasNoOriginal": [
+    "DMEQUIP.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "a",
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 90, 304 ],
+   "lado": "sul",
+   "mif": [ 98, 100 ],
+   "fachada": [ 98, 100 ],
+   "bloco": "TVBD6B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 204, 307 ],
+   "lado": "sul",
+   "mif": [ 60, 101 ],
+   "fachada": [ 60, 101 ],
+   "bloco": "BSBD6B.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 114, 307 ],
+   "lado": "sul",
+   "mif": [ 90, 101 ],
+   "fachada": [ 90, 101 ],
+   "bloco": "TVBD6B.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 302, 315 ],
+   "lado": "oeste",
+   "mif": [ 27, 104 ],
+   "fachada": [ 27, 104 ],
+   "bloco": "BSBD16A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 246, 314 ],
+   "lado": "norte",
+   "mif": [ 46, 104 ],
+   "fachada": [ 46, 104 ],
+   "bloco": "TVBD7D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 294, 317 ],
+   "lado": "norte",
+   "mif": [ 30, 105 ],
+   "fachada": [ 30, 105 ],
+   "bloco": "BSBD16A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 283, 318 ],
+   "lado": "leste",
+   "mif": [ 34, 105 ],
+   "fachada": [ 34, 105 ],
+   "bloco": "BSBD16A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 231, 317 ],
+   "lado": "norte",
+   "mif": [ 51, 105 ],
+   "fachada": [ 51, 105 ],
+   "bloco": "TVBD7D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 332, 324 ],
+   "lado": "oeste",
+   "mif": [ 17, 107 ],
+   "fachada": [ 17, 107 ],
+   "bloco": "NBBD7B.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 274, 324 ],
+   "lado": "leste",
+   "mif": [ 37, 107 ],
+   "fachada": [ 37, 107 ],
+   "bloco": "BSBD16A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 263, 324 ],
+   "lado": "oeste",
+   "mif": [ 40, 107 ],
+   "fachada": [ 40, 107 ],
+   "bloco": "BSBD16A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Taverna",
+   "mv": [ 216, 325 ],
+   "lado": "sul",
+   "mif": [ 57, 107 ],
+   "fachada": [ 56, 107 ],
+   "bloco": "TVBD7D.MIF",
+   "map1": "0x0B0B",
+   "folha": "DTAVD.IMG",
+   "paredeDoGrupo": "DMTAVERN.SET",
+   "vizinhasNoOriginal": [
+    "DMTAVERN.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 310, 327 ],
+   "lado": "leste",
+   "mif": [ 25, 108 ],
+   "fachada": [ 25, 108 ],
+   "bloco": "BSBD16A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 253, 327 ],
+   "lado": "leste",
+   "mif": [ 44, 108 ],
+   "fachada": [ 44, 108 ],
+   "bloco": "TVBD7D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 339, 331 ],
+   "lado": "sul",
+   "mif": [ 15, 109 ],
+   "fachada": [ 15, 109 ],
+   "bloco": "NBBD7B.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 303, 331 ],
+   "lado": "sul",
+   "mif": [ 27, 109 ],
+   "fachada": [ 27, 109 ],
+   "bloco": "BSBD16A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 285, 329 ],
+   "lado": "norte",
+   "mif": [ 33, 109 ],
+   "fachada": [ 33, 109 ],
+   "bloco": "BSBD16A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 278, 333 ],
+   "lado": "oeste",
+   "mif": [ 35, 110 ],
+   "fachada": [ 35, 110 ],
+   "bloco": "BSBD16A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 231, 334 ],
+   "lado": "sul",
+   "mif": [ 51, 110 ],
+   "fachada": [ 51, 110 ],
+   "bloco": "TVBD7D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 225, 334 ],
+   "lado": "sul",
+   "mif": [ 53, 110 ],
+   "fachada": [ 53, 110 ],
+   "bloco": "TVBD7D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 363, 335 ],
+   "lado": "norte",
+   "mif": [ 7, 111 ],
+   "fachada": [ 7, 111 ],
+   "bloco": "NBBD7B.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 333, 341 ],
+   "lado": "norte",
+   "mif": [ 17, 113 ],
+   "fachada": [ 17, 113 ],
+   "bloco": "NBBD7B.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 279, 341 ],
+   "lado": "norte",
+   "mif": [ 35, 113 ],
+   "fachada": [ 35, 113 ],
+   "bloco": "BSBD16A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 243, 341 ],
+   "lado": "norte",
+   "mif": [ 47, 113 ],
+   "fachada": [ 47, 113 ],
+   "bloco": "TVBD7D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Taverna",
+   "mv": [ 216, 343 ],
+   "lado": "sul",
+   "mif": [ 57, 113 ],
+   "fachada": [ 56, 113 ],
+   "bloco": "TVBD7D.MIF",
+   "map1": "0x0B0B",
+   "folha": "DTAVD.IMG",
+   "paredeDoGrupo": "DMTAVERN.SET",
+   "vizinhasNoOriginal": [
+    "DMTAVERN.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 309, 344 ],
+   "lado": "norte",
+   "mif": [ 25, 114 ],
+   "fachada": [ 25, 114 ],
+   "bloco": "BSBD16A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 268, 345 ],
+   "lado": "leste",
+   "mif": [ 39, 114 ],
+   "fachada": [ 39, 114 ],
+   "bloco": "BSBD16A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 249, 349 ],
+   "lado": "sul",
+   "mif": [ 45, 115 ],
+   "fachada": [ 45, 115 ],
+   "bloco": "TVBD7D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 228, 352 ],
+   "lado": "sul",
+   "mif": [ 52, 116 ],
+   "fachada": [ 52, 116 ],
+   "bloco": "TVBD7D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 340, 354 ],
+   "lado": "leste",
+   "mif": [ 15, 117 ],
+   "fachada": [ 15, 117 ],
+   "bloco": "NBBD7B.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 264, 355 ],
+   "lado": "sul",
+   "mif": [ 40, 117 ],
+   "fachada": [ 40, 117 ],
+   "bloco": "BSBD16A.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 221, 354 ],
+   "lado": "oeste",
+   "mif": [ 54, 117 ],
+   "fachada": [ 54, 117 ],
+   "bloco": "TVBD7D.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa nobre",
+   "mv": [ 356, 357 ],
+   "lado": "oeste",
+   "mif": [ 9, 118 ],
+   "fachada": [ 9, 118 ],
+   "bloco": "NBBD7B.MIF",
+   "map1": "0x3636",
+   "folha": "DNB1D.IMG",
+   "paredeDoGrupo": "DMNOBLE.SET",
+   "vizinhasNoOriginal": [
+    "DMNOBLE.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "n",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 305, 357 ],
+   "lado": "oeste",
+   "mif": [ 26, 118 ],
+   "fachada": [ 26, 118 ],
+   "bloco": "BSBD16A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 272, 357 ],
+   "lado": "oeste",
+   "mif": [ 37, 118 ],
+   "fachada": [ 37, 118 ],
+   "bloco": "BSBD16A.MIF",
+   "map1": "0x1F1F",
+   "folha": "DBS1D.IMG",
+   "paredeDoGrupo": "DMBS1.SET",
+   "vizinhasNoOriginal": [
+    "DMBS1.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": "b",
+   "mudaria": true
+  },
+  {
+   "tipo": "Taverna",
+   "mv": [ 216, 358 ],
+   "lado": "sul",
+   "mif": [ 57, 118 ],
+   "fachada": [ 56, 118 ],
+   "bloco": "TVBD7D.MIF",
+   "map1": "0x0B0B",
+   "folha": "DTAVD.IMG",
+   "paredeDoGrupo": "DMTAVERN.SET",
+   "vizinhasNoOriginal": [
+    "DMTAVERN.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 253, 363 ],
+   "lado": "leste",
+   "mif": [ 44, 120 ],
+   "fachada": [ 44, 120 ],
+   "bloco": "TVBD7D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  },
+  {
+   "tipo": "Casa",
+   "mv": [ 246, 367 ],
+   "lado": "sul",
+   "mif": [ 46, 121 ],
+   "fachada": [ 46, 121 ],
+   "bloco": "TVBD7D.MIF",
+   "map1": "0x2929",
+   "folha": "DBS3D.IMG",
+   "paredeDoGrupo": "DMBS3.SET",
+   "vizinhasNoOriginal": [
+    "DMBS3.SET"
+   ],
+   "letraAtual": "a",
+   "familiaNoMapa": "a",
+   "letraCorreta": null,
+   "mudaria": false
+  }
+ ]
+}
