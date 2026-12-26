@@ -1,0 +1,150 @@
+{
+  "delta": {
+    "base": "b572191e71e57e0df74bba76c82aad172699e1ad",
+    "contractCells": 218,
+    "layer0Tiles": 1962,
+    "layers1to5Unchanged": true,
+    "doorMaterialReferences": 211,
+    "dimensionsEventsRegionsAndOtherMetadataUnchanged": true,
+    "tilesetsAndPassageFlagsUnchanged": true,
+    "combinationsBefore": 16,
+    "combinationsAfter": 66,
+    "counts": {
+      "DBS1D.IMG": 122,
+      "TTEPD.IMG": 6,
+      "DTEPD.IMG": 6,
+      "DBS2D.IMG": 59,
+      "DNB1D.IMG": 25
+    }
+  },
+  "arrivalObservedMs": 659,
+  "compilation": {
+    "parts": 760,
+    "entries": 380,
+    "shared": 66,
+    "allReady": true,
+    "sizes": [
+      "144,144,144,144"
+    ]
+  },
+  "captures": [
+    {
+      "file": "b-sul-placa.png",
+      "door": [
+        336,
+        64
+      ],
+      "approach": [
+        336,
+        65
+      ],
+      "side": 2,
+      "family": "b"
+    },
+    {
+      "file": "p-leste.png",
+      "door": [
+        307,
+        21
+      ],
+      "approach": [
+        308,
+        21
+      ],
+      "side": 6,
+      "family": "p"
+    },
+    {
+      "file": "b-oeste.png",
+      "door": [
+        323,
+        21
+      ],
+      "approach": [
+        322,
+        21
+      ],
+      "side": 4,
+      "family": "b"
+    },
+    {
+      "file": "b-norte.png",
+      "door": [
+        351,
+        53
+      ],
+      "approach": [
+        351,
+        52
+      ],
+      "side": 8,
+      "family": "b"
+    },
+    {
+      "file": "n-norte.png",
+      "door": [
+        219,
+        20
+      ],
+      "approach": [
+        219,
+        19
+      ],
+      "side": 8,
+      "family": "n"
+    },
+    {
+      "file": "t-sul.png",
+      "door": [
+        345,
+        94
+      ],
+      "approach": [
+        345,
+        95
+      ],
+      "side": 2,
+      "family": "t"
+    },
+    {
+      "file": "p-leste-placa.png",
+      "door": [
+        373,
+        96
+      ],
+      "approach": [
+        374,
+        96
+      ],
+      "side": 6,
+      "family": "p"
+    },
+    {
+      "file": "pousada-pendente.png",
+      "door": [
+        313,
+        42
+      ],
+      "approach": [
+        314,
+        42
+      ],
+      "side": 6,
+      "family": "a"
+    }
+  ],
+  "frameIntervals": {
+    "frames": 60,
+    "maxMs": 17.100000000000364,
+    "meanMs": 16.51666666626931
+  },
+  "browser": "159.0.8154.113",
+  "errors": [],
+  "missing": [],
+  "stateUnchanged": true,
+  "limits": [
+    "Controlled RAM positions near doors, not a normal route/full campaign",
+    "Observed headless timing is not a benchmark or owner visual acceptance",
+    "Missing DMBS3/tavern/guild materials and architectural/sign caveats intentionally preserved"
+  ]
+}

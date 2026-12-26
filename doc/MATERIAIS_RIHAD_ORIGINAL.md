@@ -1,8 +1,8 @@
 # Materiais dos edifícios de Rihad: original e contrato atual
 
-Pesquisa de 26/12/2026, continuação do caso R5 da auditoria de perspectiva e colisão (commit `77b985f`, branch `feature/qualidade-auditoria-rihad`). Branch `feature/qualidade-materiais-rihad`, origem `759e6abe554790177b2353f908f51547bbbe0567` (develop). Nada foi corrigido: mapa, contrato, gerador e arte estão como no develop.
+Pesquisa de 26/12/2026, continuação do caso R5 da auditoria de perspectiva e colisão (commit `77b985f`, branch `feature/qualidade-auditoria-rihad`). Branch `feature/qualidade-materiais-rihad`, origem `759e6abe554790177b2353f908f51547bbbe0567` (develop). Esse foi o registro autoral, anterior à correção. A aplicação autorizada posterior está documentada abaixo:218células corrigidas no contrato e Map009 reconstruído, sem alterar o gerador ou atlas. Avaliação visual/manual permanece adiada.
 
-## Conclusão
+## Diagnóstico autoral — antes da aplicação
 
 **O erro existe, mas está no contrato de materiais, e não no gerador.** A letra `a` é uma família legítima, a das lojas de equipamento (`DMEQUIP`). A [matriz de materiais](mapas/RIHAD_MATERIAIS_M02.json) também a usa para tudo que não recebeu letra própria, inclusive todas as portas. O gerador apenas obedece à letra.
 
@@ -117,9 +117,9 @@ A placa do templo entra porque o projeto desenha a fachada na célula dela. Uma 
 5. Percorrer portão, pousada e corte, conferindo carregamento e fluidez.
 6. Avaliação manual do responsável, que continua adiada.
 
-## Próximo passo recomendado
+## Continuidade fora desta entrega
 
-O Análise/PO autorizar o Codex a aplicar só as 218 trocas, junto do REF08. A aparência de `DMBS3`, tavernas e guilda deve ser decidida depois, em tarefa própria: são 2.023 células, e a escolha é artística.
+As218trocas foram posteriormente autorizadas e aplicadas no recorte abaixo. A aparência de `DMBS3`, tavernas e guilda continua para tarefa própria:2.023células, sem família confirmada no atlas atual. Não atribuir-lhes novo material por associação. Os11varais e as dúvidas de fidelidade de p/t continuam independentes.
 
 ## Evidências consultadas
 
@@ -129,4 +129,70 @@ O Análise/PO autorizar o Codex a aplicar só as 218 trocas, junto do REF08. A a
 
 As texturas originais foram vistas em uma prancha técnica temporária, fora do repositório. Nenhuma imagem do original foi versionada.
 
-**Reprodução:** `node tools/check-rihad-materiais-original.cjs [saida.json]`. Precisa da instalação original e do executável descompactado (`ARENA_ORIGINAL` e `ARENA_EXE_UNPACKED`). Só grava o JSON indicado. A simulação do gerador foi feita com um script temporário, não entregue.
+**Reprodução:** `node tools/check-rihad-materiais-original.cjs [saida.json]`. Precisa da instalação original e do executável descompactado (`ARENA_ORIGINAL` e `ARENA_EXE_UNPACKED`). Só grava o JSON indicado. A simulação autoral usou um script temporário, não entregue; o procedimento versionado abaixo substitui essa lacuna sem converter a simulação em observação do original.
+
+
+## Aplicação restrita e reprodução entregue
+
+Branch `feature/integracao-materiais-rihad`, base develop `b572191e71e57e0df74bba76c82aad172699e1ad`. Pesquisa remota `c9714124df9c0822a7aca7a4df26fef8831987b0` integrada sozinha. A leitura original foi repetida e produziu JSON **idêntico** ao autoral, inclusive hashes. Instalação e imagem descompactada existentes foram apenas lidas; nenhum pixel original, executável ou dump foi acrescentado ao Git, e nenhum save pessoal foi acessado. É reconstrução/consulta estática, não observação no DOS.
+
+**Antes de alterar o contrato**, o comando oficial reproduziu os92JSONs de data/ da base atual, comparados com finais de linha normalizados para LF, sem diferença de conteúdo. O procedimento entregue repete essa pré-condição e interrompe se divergir. Depois aplica somente o plano de [218células](mapas/RIHAD_MATERIAIS_CORRECAO_V01.json), derivado do mesmo leitor original; não escolhe paredes por proximidade.
+
+Correção funcional registrada em `ac2a8e7`. Resultado efetivo:
+
+|Correção|Células originais|Tiles camada0|
+|---|---:|---:|
+|DBS1D: a→b|122|1098|
+|DBS2D: a→p|59|531|
+|DNB1D: a→n|25|225|
+|DTEPD/TTEPD: a→t|6+6|108|
+|**Total**|**218**|**1962**|
+
+Referências de material atualizadas em **211portas**, nas duas listas derivadas de entradas/seções; mesma identidade, posição, orientação, retângulo, soleira e aproximação. As7células restantes são6placas TTEPD e1porta DBS1D fora das380cadastradas; nenhum evento/acesso novo foi acrescentado. Camadas1–5, eventos, regiões, dimensões, tilesets/flags, portão/PALM2/placas, diário, ajuda do inventário, quests e saves preservados. Só o Map009 mudou em data/. O atlas, os plugins e o gerador oficial permanecem intactos.
+
+Duas reconstruções posteriores foram idênticas e restritas ao delta acima. Nova execução do procedimento reconheceu o estado já aplicado e também reconstruiu de forma estável. O verificador original passou a indicar **0substituições/0portas pendentes**,368vizinhanças iguais,12mistas e0diferentes. As12residuais são exatamente as previstas na pesquisa, não diferenças novas: contatos com outro edifício/DMBS3, sebe/grade de jardim ou varal. Coordenadas e recursos estão no [resultado após correção](evidencias/rihad-materiais-integracao/apos.json).
+
+### Procedimento versionado
+
+Usar Node e a instalação nas variáveis opcionais `ARENA_ORIGINAL`/`ARENA_EXE_UNPACKED`, conforme o verificador original. Playwright/sharp em NODE_PATH para as verificações de navegador. Em uma worktree própria, sem alterações preexistentes nos dados gerados:
+
+```text
+node tools/check-rihad-materiais-original.cjs tmp/rihad-material-before.json
+node tools/rihad-material-correction.cjs --apply --out tmp/rihad-material-apply.json
+node tools/check-rihad-materiais-original.cjs tmp/rihad-material-after.json
+node tools/rihad-material-correction.cjs --verify --out tmp/rihad-material-delta.json
+node tools/test-rihad-material-delta.cjs
+node tools/test-rihad-materials.cjs tmp/rihad-material-scene
+node tools/test-rihad-portao-palmeiras.cjs portao tmp/rihad-material-gate --material-base b572191
+node tools/test-rihad-portao-palmeiras.cjs palmeiras tmp/rihad-material-palms --material-base b572191
+node tools/test-rihad-placas.cjs tmp/rihad-material-signs --material-base b572191
+```
+
+`rihad-material-correction.cjs --apply` faz o preflight, gera/confere o plano pelas fontes, modifica somente o contrato e chama **build-rihad-arrival.cjs** duas vezes. Não monta ou mescla manualmente o JSON do mapa. Se já aplicado, confere o plano e apenas reconstrói/valida. O modo verify é somente leitura; todas as contagens são verificadas, sem alterar dados para alcançá-las. Os relatórios devem ir para tmp/ ou doc/evidencias/, preservando a evidência autoral.
+
+A comparação histórica opcional **não ignora diferenças arbitrárias**: aceita somente a base congelada b572191, confere as218células e cada um dos1962tiles, referências211, flags e todo o restante do mapa; só então normaliza os campos de material para a comparação com os snapshots antigos. Seis mutações controladas (tile fora do plano, camada1, região, evento, geometria e referência) e uma base arbitrária foram rejeitadas. As demais expectativas dos testes de R1/R2/R3 permanecem intactas e o navegador recebe o mapa novo real. Comparadores históricos mais amplos não foram reexecutados ou corrigidos; não se declara suíte completa aprovada.
+
+### Evidências da combinação
+
+[Manifesto](evidencias/rihad-materiais-integracao/verificacao.json) · [preflight](evidencias/rihad-materiais-integracao/preflight.json) · [aplicação](evidencias/rihad-materiais-integracao/aplicacao.json) · [idempotência](evidencias/rihad-materiais-integracao/idempotencia.json) · [controles negativos](evidencias/rihad-materiais-integracao/negativos.json) · [cena](evidencias/rihad-materiais-integracao/cena.json) · [portão](evidencias/rihad-materiais-integracao/portao.json) · [palmeiras](evidencias/rihad-materiais-integracao/palmeiras.json) · [placas](evidencias/rihad-materiais-integracao/placas.json).
+
+Chrome159 headless, servidores próprios e contextos descartáveis; posições controladas na sessão RAM existente, com salvamento normal bloqueado. Portão,12PALM2 e6placas passaram nos testes pertinentes, incluindo teclado/clique/toque emulado, entrada na pousada, ida/retorno reais da corte e retomadas RAM do teste de portão. A volta da pousada no teste de placas é transferência técnica da fixture, não percurso interior. Nenhuma aprovação manual inferida, sem campanha completa ou teste físico de aparelho.
+
+As combinações compartilhadas passaram16→66, todas prontas:380entradas/760partes, duas imagens locais144×144 por combinação; nenhum canvas do tamanho da cidade ou recurso ausente. Entrada observada659ms e amostra de60quadros média16,52ms/máximo17,10ms neste contexto headless com NPCs pausados pela fixture. Esses valores são observações focais, **não benchmark comparativo nem aprovação de desempenho**.
+
+|Captura técnica|Família/orientação|
+|---|---|
+|[Casa(336,64), placa próxima](evidencias/rihad-materiais-integracao/b-sul-placa.png)|b, sul|
+|[Casa(307,21)](evidencias/rihad-materiais-integracao/p-leste.png)|p, leste|
+|[Casa(323,21)](evidencias/rihad-materiais-integracao/b-oeste.png)|b, oeste|
+|[Casa(351,53)](evidencias/rihad-materiais-integracao/b-norte.png)|b, norte|
+|[Casa nobre(219,20)](evidencias/rihad-materiais-integracao/n-norte.png)|n, norte|
+|[Templo(345,94)](evidencias/rihad-materiais-integracao/t-sul.png)|t, sul|
+|[Casa(373,96), placa(373,97)](evidencias/rihad-materiais-integracao/p-leste-placa.png)|p, leste|
+|[Pousada(313,42), família adiada preservada](evidencias/rihad-materiais-integracao/pousada-pendente.png)|a atual, leste|
+
+A amostra inicialmente escolhida(334,45) era DMBS3 e permanece em a; foi trocada **somente na fixture de captura** por(373,96), DBS2D confirmado. Nenhuma família ausente foi corrigida por suposição.
+
+### Ressalvas preservadas
+
+DMBS3, DMTAVERN e DMMUGUIL continuam sem solução nesta entrega. Varais, toldos, postigos, perspectiva, colisões e arte do atlas não foram alterados. A fidelidade visual de p/t, o portão como exceção arquitetônica e o acabamento das placasR3 (largura/extravasamento/altura sul) seguem pendentes; a correção de atribuição de material não aprova seu desenho ou contraste. Testes manuais e M02-BAL continuam adiados, sem aprovação presumida ou fechamento de marco. Spellsword v02, review/hammerfell39-visuais-combinados, seleção do mapa mundial e outras propostas permanecem separadas. Pages mantido em `mq02-test-42bd59e`, fonte `42bd59eeae94b13a634d9976557a75d0b357252f`; sem publicação, tag ou release.

@@ -1,0 +1,12 @@
+{
+  "validDeltaAccepted": true,
+  "unauthorizedMutationsRejected": [
+    "unrelated layer0",
+    "layer1 tile",
+    "region",
+    "event",
+    "geometry",
+    "material reference"
+  ],
+  "arbitraryBaseRejected": true
+}
