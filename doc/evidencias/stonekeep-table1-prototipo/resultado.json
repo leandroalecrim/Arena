@@ -1,0 +1,1537 @@
+{
+  "focus": "combined",
+  "approved": "fb9a9f8500b3011ba92e994d64f65b204b7c78a1",
+  "assetSha256": "e811c812d0adfac498384c3f9f22c96f1916a383d70320318a4a5b7f9cf1b1e7",
+  "browser": "159.0.8154.113",
+  "compilation": {
+    "sourceEvents": 860,
+    "technicalEvents": 870,
+    "stableCompilations": 2,
+    "layersUnchanged": true,
+    "sourceUntouched": true
+  },
+  "results": [
+    {
+      "original": [
+        38,
+        39
+      ],
+      "logical": [
+        156,
+        120
+      ],
+      "blockedCells": [
+        [
+          156,
+          120
+        ],
+        [
+          157,
+          120
+        ]
+      ],
+      "approach": [
+        {
+          "from": [
+            156,
+            119
+          ],
+          "to": [
+            156,
+            120
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            155,
+            120
+          ],
+          "to": [
+            156,
+            120
+          ],
+          "d": 6,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            156,
+            121
+          ],
+          "to": [
+            156,
+            120
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            157,
+            119
+          ],
+          "to": [
+            157,
+            120
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            158,
+            120
+          ],
+          "to": [
+            157,
+            120
+          ],
+          "d": 4,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            157,
+            121
+          ],
+          "to": [
+            157,
+            120
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            155,
+            119
+          ]
+        ],
+        [
+          [
+            155,
+            119
+          ],
+          [
+            156,
+            119
+          ]
+        ],
+        [
+          [
+            155,
+            119
+          ],
+          [
+            156,
+            119
+          ],
+          [
+            157,
+            119
+          ]
+        ],
+        [
+          [
+            155,
+            119
+          ],
+          [
+            156,
+            119
+          ],
+          [
+            157,
+            119
+          ],
+          [
+            158,
+            119
+          ]
+        ],
+        [
+          [
+            155,
+            119
+          ],
+          [
+            155,
+            120
+          ]
+        ],
+        [
+          [
+            155,
+            119
+          ],
+          [
+            156,
+            119
+          ],
+          [
+            157,
+            119
+          ],
+          [
+            158,
+            119
+          ],
+          [
+            158,
+            120
+          ]
+        ],
+        [
+          [
+            155,
+            119
+          ],
+          [
+            155,
+            120
+          ],
+          [
+            155,
+            121
+          ]
+        ],
+        [
+          [
+            155,
+            119
+          ],
+          [
+            155,
+            120
+          ],
+          [
+            155,
+            121
+          ],
+          [
+            156,
+            121
+          ]
+        ],
+        [
+          [
+            155,
+            119
+          ],
+          [
+            155,
+            120
+          ],
+          [
+            155,
+            121
+          ],
+          [
+            156,
+            121
+          ],
+          [
+            157,
+            121
+          ]
+        ],
+        [
+          [
+            155,
+            119
+          ],
+          [
+            156,
+            119
+          ],
+          [
+            157,
+            119
+          ],
+          [
+            158,
+            119
+          ],
+          [
+            158,
+            120
+          ],
+          [
+            158,
+            121
+          ]
+        ]
+      ],
+      "renderOffset": [
+        24,
+        0
+      ],
+      "frame": [
+        96,
+        96
+      ],
+      "norte": {
+        "tableY": 336,
+        "playerY": 282,
+        "tableIndex": 385,
+        "playerIndex": 378
+      },
+      "sul": {
+        "tableY": 336,
+        "playerY": 378,
+        "tableIndex": 381,
+        "playerIndex": 387
+      }
+    },
+    {
+      "original": [
+        32,
+        13
+      ],
+      "logical": [
+        174,
+        42
+      ],
+      "blockedCells": [
+        [
+          174,
+          42
+        ],
+        [
+          175,
+          42
+        ]
+      ],
+      "approach": [
+        {
+          "from": [
+            174,
+            41
+          ],
+          "to": [
+            174,
+            42
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            173,
+            42
+          ],
+          "to": [
+            174,
+            42
+          ],
+          "d": 6,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            174,
+            43
+          ],
+          "to": [
+            174,
+            42
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            175,
+            41
+          ],
+          "to": [
+            175,
+            42
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            176,
+            42
+          ],
+          "to": [
+            175,
+            42
+          ],
+          "d": 4,
+          "accessible": false,
+          "reason": "Existing wall/event; not opened"
+        },
+        {
+          "from": [
+            175,
+            43
+          ],
+          "to": [
+            175,
+            42
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            173,
+            41
+          ]
+        ],
+        [
+          [
+            173,
+            41
+          ],
+          [
+            174,
+            41
+          ]
+        ],
+        [
+          [
+            173,
+            41
+          ],
+          [
+            174,
+            41
+          ],
+          [
+            175,
+            41
+          ]
+        ],
+        [
+          [
+            173,
+            41
+          ],
+          [
+            173,
+            42
+          ]
+        ],
+        [
+          [
+            173,
+            41
+          ],
+          [
+            173,
+            42
+          ],
+          [
+            173,
+            43
+          ]
+        ],
+        [
+          [
+            173,
+            41
+          ],
+          [
+            173,
+            42
+          ],
+          [
+            173,
+            43
+          ],
+          [
+            174,
+            43
+          ]
+        ],
+        [
+          [
+            173,
+            41
+          ],
+          [
+            173,
+            42
+          ],
+          [
+            173,
+            43
+          ],
+          [
+            174,
+            43
+          ],
+          [
+            175,
+            43
+          ]
+        ]
+      ],
+      "renderOffset": [
+        24,
+        0
+      ],
+      "frame": [
+        96,
+        96
+      ],
+      "norte": {
+        "tableY": 336,
+        "playerY": 282,
+        "tableIndex": 81,
+        "playerIndex": 76
+      },
+      "sul": {
+        "tableY": 336,
+        "playerY": 378,
+        "tableIndex": 77,
+        "playerIndex": 81
+      }
+    },
+    {
+      "original": [
+        48,
+        38
+      ],
+      "logical": [
+        126,
+        117
+      ],
+      "blockedCells": [
+        [
+          126,
+          117
+        ],
+        [
+          127,
+          117
+        ]
+      ],
+      "approach": [
+        {
+          "from": [
+            126,
+            116
+          ],
+          "to": [
+            126,
+            117
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            125,
+            117
+          ],
+          "to": [
+            126,
+            117
+          ],
+          "d": 6,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            126,
+            118
+          ],
+          "to": [
+            126,
+            117
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            127,
+            116
+          ],
+          "to": [
+            127,
+            117
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            128,
+            117
+          ],
+          "to": [
+            127,
+            117
+          ],
+          "d": 4,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            127,
+            118
+          ],
+          "to": [
+            127,
+            117
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            125,
+            116
+          ]
+        ],
+        [
+          [
+            125,
+            116
+          ],
+          [
+            126,
+            116
+          ]
+        ],
+        [
+          [
+            125,
+            116
+          ],
+          [
+            126,
+            116
+          ],
+          [
+            127,
+            116
+          ]
+        ],
+        [
+          [
+            125,
+            116
+          ],
+          [
+            126,
+            116
+          ],
+          [
+            127,
+            116
+          ],
+          [
+            128,
+            116
+          ]
+        ],
+        [
+          [
+            125,
+            116
+          ],
+          [
+            125,
+            117
+          ]
+        ],
+        [
+          [
+            125,
+            116
+          ],
+          [
+            126,
+            116
+          ],
+          [
+            127,
+            116
+          ],
+          [
+            128,
+            116
+          ],
+          [
+            128,
+            117
+          ]
+        ],
+        [
+          [
+            125,
+            116
+          ],
+          [
+            125,
+            117
+          ],
+          [
+            125,
+            118
+          ]
+        ],
+        [
+          [
+            125,
+            116
+          ],
+          [
+            125,
+            117
+          ],
+          [
+            125,
+            118
+          ],
+          [
+            126,
+            118
+          ]
+        ],
+        [
+          [
+            125,
+            116
+          ],
+          [
+            125,
+            117
+          ],
+          [
+            125,
+            118
+          ],
+          [
+            126,
+            118
+          ],
+          [
+            127,
+            118
+          ]
+        ],
+        [
+          [
+            125,
+            116
+          ],
+          [
+            126,
+            116
+          ],
+          [
+            127,
+            116
+          ],
+          [
+            128,
+            116
+          ],
+          [
+            128,
+            117
+          ],
+          [
+            128,
+            118
+          ]
+        ]
+      ],
+      "renderOffset": [
+        24,
+        0
+      ],
+      "frame": [
+        96,
+        96
+      ],
+      "norte": {
+        "tableY": 336,
+        "playerY": 282,
+        "tableIndex": 367,
+        "playerIndex": 352
+      },
+      "sul": {
+        "tableY": 336,
+        "playerY": 378,
+        "tableIndex": 363,
+        "playerIndex": 373
+      }
+    },
+    {
+      "original": [
+        49,
+        38
+      ],
+      "logical": [
+        123,
+        117
+      ],
+      "blockedCells": [
+        [
+          123,
+          117
+        ],
+        [
+          124,
+          117
+        ]
+      ],
+      "approach": [
+        {
+          "from": [
+            123,
+            116
+          ],
+          "to": [
+            123,
+            117
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            122,
+            117
+          ],
+          "to": [
+            123,
+            117
+          ],
+          "d": 6,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            123,
+            118
+          ],
+          "to": [
+            123,
+            117
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            124,
+            116
+          ],
+          "to": [
+            124,
+            117
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            125,
+            117
+          ],
+          "to": [
+            124,
+            117
+          ],
+          "d": 4,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            124,
+            118
+          ],
+          "to": [
+            124,
+            117
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            122,
+            116
+          ]
+        ],
+        [
+          [
+            122,
+            116
+          ],
+          [
+            123,
+            116
+          ]
+        ],
+        [
+          [
+            122,
+            116
+          ],
+          [
+            123,
+            116
+          ],
+          [
+            124,
+            116
+          ]
+        ],
+        [
+          [
+            122,
+            116
+          ],
+          [
+            123,
+            116
+          ],
+          [
+            124,
+            116
+          ],
+          [
+            125,
+            116
+          ]
+        ],
+        [
+          [
+            122,
+            116
+          ],
+          [
+            122,
+            117
+          ]
+        ],
+        [
+          [
+            122,
+            116
+          ],
+          [
+            123,
+            116
+          ],
+          [
+            124,
+            116
+          ],
+          [
+            125,
+            116
+          ],
+          [
+            125,
+            117
+          ]
+        ],
+        [
+          [
+            122,
+            116
+          ],
+          [
+            122,
+            117
+          ],
+          [
+            122,
+            118
+          ]
+        ],
+        [
+          [
+            122,
+            116
+          ],
+          [
+            122,
+            117
+          ],
+          [
+            122,
+            118
+          ],
+          [
+            123,
+            118
+          ]
+        ],
+        [
+          [
+            122,
+            116
+          ],
+          [
+            122,
+            117
+          ],
+          [
+            122,
+            118
+          ],
+          [
+            123,
+            118
+          ],
+          [
+            124,
+            118
+          ]
+        ],
+        [
+          [
+            122,
+            116
+          ],
+          [
+            123,
+            116
+          ],
+          [
+            124,
+            116
+          ],
+          [
+            125,
+            116
+          ],
+          [
+            125,
+            117
+          ],
+          [
+            125,
+            118
+          ]
+        ]
+      ],
+      "renderOffset": [
+        24,
+        0
+      ],
+      "frame": [
+        96,
+        96
+      ],
+      "norte": {
+        "tableY": 336,
+        "playerY": 282,
+        "tableIndex": 368,
+        "playerIndex": 352
+      },
+      "sul": {
+        "tableY": 336,
+        "playerY": 378,
+        "tableIndex": 364,
+        "playerIndex": 373
+      }
+    },
+    {
+      "original": [
+        50,
+        38
+      ],
+      "logical": [
+        120,
+        117
+      ],
+      "blockedCells": [
+        [
+          120,
+          117
+        ],
+        [
+          121,
+          117
+        ]
+      ],
+      "approach": [
+        {
+          "from": [
+            120,
+            116
+          ],
+          "to": [
+            120,
+            117
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            119,
+            117
+          ],
+          "to": [
+            120,
+            117
+          ],
+          "d": 6,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            120,
+            118
+          ],
+          "to": [
+            120,
+            117
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            121,
+            116
+          ],
+          "to": [
+            121,
+            117
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            122,
+            117
+          ],
+          "to": [
+            121,
+            117
+          ],
+          "d": 4,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            121,
+            118
+          ],
+          "to": [
+            121,
+            117
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            119,
+            116
+          ]
+        ],
+        [
+          [
+            119,
+            116
+          ],
+          [
+            120,
+            116
+          ]
+        ],
+        [
+          [
+            119,
+            116
+          ],
+          [
+            120,
+            116
+          ],
+          [
+            121,
+            116
+          ]
+        ],
+        [
+          [
+            119,
+            116
+          ],
+          [
+            120,
+            116
+          ],
+          [
+            121,
+            116
+          ],
+          [
+            122,
+            116
+          ]
+        ],
+        [
+          [
+            119,
+            116
+          ],
+          [
+            119,
+            117
+          ]
+        ],
+        [
+          [
+            119,
+            116
+          ],
+          [
+            120,
+            116
+          ],
+          [
+            121,
+            116
+          ],
+          [
+            122,
+            116
+          ],
+          [
+            122,
+            117
+          ]
+        ],
+        [
+          [
+            119,
+            116
+          ],
+          [
+            119,
+            117
+          ],
+          [
+            119,
+            118
+          ]
+        ],
+        [
+          [
+            119,
+            116
+          ],
+          [
+            119,
+            117
+          ],
+          [
+            119,
+            118
+          ],
+          [
+            120,
+            118
+          ]
+        ],
+        [
+          [
+            119,
+            116
+          ],
+          [
+            119,
+            117
+          ],
+          [
+            119,
+            118
+          ],
+          [
+            120,
+            118
+          ],
+          [
+            121,
+            118
+          ]
+        ],
+        [
+          [
+            119,
+            116
+          ],
+          [
+            120,
+            116
+          ],
+          [
+            121,
+            116
+          ],
+          [
+            122,
+            116
+          ],
+          [
+            122,
+            117
+          ],
+          [
+            122,
+            118
+          ]
+        ]
+      ],
+      "renderOffset": [
+        24,
+        0
+      ],
+      "frame": [
+        96,
+        96
+      ],
+      "norte": {
+        "tableY": 336,
+        "playerY": 282,
+        "tableIndex": 369,
+        "playerIndex": 352
+      },
+      "sul": {
+        "tableY": 336,
+        "playerY": 378,
+        "tableIndex": 365,
+        "playerIndex": 373
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "x": 122,
+      "y": 117,
+      "widthTiles": 1,
+      "roundTrip": true
+    },
+    {
+      "x": 125,
+      "y": 117,
+      "widthTiles": 1,
+      "roundTrip": true
+    }
+  ],
+  "repairs": [
+    {
+      "repair": {
+        "from": [
+          156,
+          120
+        ],
+        "to": [
+          156,
+          121
+        ]
+      },
+      "count": 10,
+      "normalSave": false
+    },
+    {
+      "repair": {
+        "from": [
+          157,
+          120
+        ],
+        "to": [
+          157,
+          121
+        ]
+      },
+      "count": 10,
+      "normalSave": false
+    },
+    {
+      "repair": {
+        "from": [
+          174,
+          42
+        ],
+        "to": [
+          174,
+          43
+        ]
+      },
+      "count": 10,
+      "normalSave": false
+    },
+    {
+      "repair": {
+        "from": [
+          175,
+          42
+        ],
+        "to": [
+          175,
+          43
+        ]
+      },
+      "count": 10,
+      "normalSave": false
+    },
+    {
+      "repair": {
+        "from": [
+          126,
+          117
+        ],
+        "to": [
+          126,
+          118
+        ]
+      },
+      "count": 10,
+      "normalSave": false
+    },
+    {
+      "repair": {
+        "from": [
+          127,
+          117
+        ],
+        "to": [
+          127,
+          118
+        ]
+      },
+      "count": 10,
+      "normalSave": false
+    },
+    {
+      "repair": {
+        "from": [
+          123,
+          117
+        ],
+        "to": [
+          123,
+          118
+        ]
+      },
+      "count": 10,
+      "normalSave": false
+    },
+    {
+      "repair": {
+        "from": [
+          124,
+          117
+        ],
+        "to": [
+          124,
+          118
+        ]
+      },
+      "count": 10,
+      "normalSave": false
+    },
+    {
+      "repair": {
+        "from": [
+          120,
+          117
+        ],
+        "to": [
+          120,
+          118
+        ]
+      },
+      "count": 10,
+      "normalSave": false
+    },
+    {
+      "repair": {
+        "from": [
+          121,
+          117
+        ],
+        "to": [
+          121,
+          118
+        ]
+      },
+      "count": 10,
+      "normalSave": false
+    }
+  ],
+  "reentryCount": 10,
+  "normalSavingBlocked": true,
+  "persistentStorageUntouched": true,
+  "titleDiscard": true,
+  "debugDisabledEntryRefused": true,
+  "errors": [],
+  "missing": [],
+  "limits": "Controlled RAM fixtures and native accelerated local moves; no32table distribution, original movement observation, live campaign/save format change, or owner manual contract approval.",
+  "captureSha256": {
+    "mif32-13-norte.png": "a241faf56d881563203f231040eec0b1f9256524599376a75cda0ffe44a88fb7",
+    "mif32-13-sul.png": "1eff928c3f3a08a411c39ff17df705efbd70c94d62d21a24c1960796815dc1f8",
+    "mif38-39-norte.png": "5d532007fc32e1141c48d24ad3331ba2eb1dfd31b1d997d1f71fe1cee9e2a084",
+    "mif38-39-sul.png": "f5ea06299b1485f7b9cc61626d69839905c2190518d8bcb36dbc27bfb2fc6b74",
+    "mif48-38-norte.png": "89e12ac30ed6c38a43483a932813d9755b7bf6e07530096914164133b56bf187",
+    "mif48-38-sul.png": "b76a243a317d40dcc5489e084a4db23770a3b94c68bcbc29f2fc698b5f71e617",
+    "mif49-38-norte.png": "8ffb4fe15f75d96c8f87b166390ef30e23d850d53bfd583abc3ed5fdd21c36a0",
+    "mif49-38-sul.png": "fbeea3aa8539302ea270a2e135c132c80e1c67d4d43244bda367b4957608af11",
+    "mif50-38-norte.png": "7f004cc0b75f548ed6d0965590ad28b8044ccb9a4fba60c37893489a6a40fb04",
+    "mif50-38-sul.png": "647e04e5a458937215b04c236d9daf166e00d441fe360b44ddead311e0435978",
+    "sequencia-intervalo-122.png": "84b65af55149c4fdb4ff3648f223b0d9c33abcfdaaa6e303c380a57a17117a87",
+    "sequencia-intervalo-125.png": "ba1b3b3a61653db2da4b5f0a7d69488ba7a7efe96554a253cea5eabd429b9dda"
+  }
+}

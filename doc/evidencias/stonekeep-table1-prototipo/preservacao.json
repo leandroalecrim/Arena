@@ -1,0 +1,24 @@
+{
+  "comparedTo": "fb9a9f8500b3011ba92e994d64f65b204b7c78a1",
+  "protectedPathDiff": [],
+  "files": {
+    "art/candidates/stonekeep-table1-v01/table1-ew.png": "e811c812d0adfac498384c3f9f22c96f1916a383d70320318a4a5b7f9cf1b1e7",
+    "data/Map015.json": "5dc98bb5248b6277464a5f31aff088d36603a6e2fd676f276b14f1a472284e4f",
+    "data/ArenaM02DungeonObjects.json": "a65545b289b26efe758dd9fcb54633e54ae8dd64f74312bfe6e63819ca256a31",
+    "doc/mapas/M02_OBJETOS_DUNGEONS.json": "63c0ece75a90d2dff0a4012a3d306b95a4cc2f2bb6d2444ac954f436a4483ab2",
+    "js/plugins/Arena_M02DungeonObjects.js": "4157814c4156dfe85041a1cfda4c5c64cb7235a1782ac7be61a3886839a6834e",
+    "js/plugins/Arena_RihadDecor.js": "fd234835187767e9c82b98f98f917122f490d6d353af0942790ae5423f515499",
+    "js/plugins.js": "abfba7982603ba5b42520ea149e4fc6120a9945bd8bdbce7be527574c3125062",
+    "data/ArenaStonekeepWhole.json": "171cd986c640bfa53775f5c019158fae9261223b8983bc3602b8a37508661894",
+    "data/ArenaLoot.json": "4d4fdb072b8b23ccefffedb9fadc52722ab2224be02c0253ffca3a7e33efc639"
+  },
+  "imagePixelChange": false,
+  "nativeCapturesInspected": 12,
+  "sourceMapEventSlots": 860,
+  "technicalRamEventSlots": 870,
+  "campaignTablesAdded": 0,
+  "activeCoverageUnchanged": true,
+  "mainDevelopIntegration": false,
+  "PagesChanged": false,
+  "ownerApproval": "Image only; manual collision/placement assessment pending"
+}

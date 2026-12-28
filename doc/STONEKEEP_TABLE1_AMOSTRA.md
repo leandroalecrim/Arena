@@ -1,5 +1,11 @@
 # Stonekeep — TABLE1, primeira amostra visual
 
+## Aprovação posterior da imagem
+
+O responsável aprovou a imagem da branch feature/m02-stonekeep-table1-amostra, commit fb9a9f8500b3011ba92e994d64f65b204b7c78a1, candidato table1-ew.png. Essa aprovação cobre o desenho, não a colisão, a ancoragem funcional ou todas as 32 posições. Pixels, mestres, exportação e pranchas originais foram preservados. [Protótipo técnico isolado](STONEKEEP_TABLE1_PROTOTIPO.md) trata o contrato sem distribuição na campanha.
+
+## Registro histórico da primeira entrega
+
 **Candidata aguardando avaliação visual.** Base develop bded0fc3dee8caec24670fa83f18cb9479e44c1d; branch feature/m02-stonekeep-table1-amostra. Uma orientação, um PNG candidato, sem cadastro ou distribuição. As 32 ocorrências continuam sem representação específica na campanha. TABLE3.IMG é outra família, com cinco posições; não foi usada como equivalente.
 
 ## Referência e decisão de reuso

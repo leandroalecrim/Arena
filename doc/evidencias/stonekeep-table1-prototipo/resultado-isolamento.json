@@ -1,0 +1,55 @@
+{
+  "approved": "fb9a9f8500b3011ba92e994d64f65b204b7c78a1",
+  "assetSha256": "e811c812d0adfac498384c3f9f22c96f1916a383d70320318a4a5b7f9cf1b1e7",
+  "browser": "159.0.8154.113",
+  "compilation": {
+    "sourceEvents": 860,
+    "technicalEvents": 870,
+    "stableCompilations": 2,
+    "layersUnchanged": true,
+    "sourceUntouched": true
+  },
+  "results": [],
+  "gaps": [],
+  "repairs": [
+    {
+      "repair": {
+        "from": [
+          156,
+          120
+        ],
+        "to": [
+          156,
+          121
+        ]
+      },
+      "count": 10,
+      "normalSave": false
+    },
+    {
+      "repair": {
+        "from": [
+          157,
+          120
+        ],
+        "to": [
+          157,
+          121
+        ]
+      },
+      "count": 10,
+      "normalSave": false
+    }
+  ],
+  "reentryCount": 10,
+  "normalSavingBlocked": true,
+  "persistentStorageUntouched": true,
+  "titleDiscard": true,
+  "debugDisabledEntryRefused": true,
+  "errors": [],
+  "missing": [],
+  "limits": "Focused rerun after outgoing-scene bitmap error fix:2RAM repair cases and session isolation only; not the five native-placement cases",
+  "captureSha256": {},
+  "focus": "isolation",
+  "note": "Focused session-isolation rerun; no captures produced in this phase. Combined native-placement evidence is separate."
+}

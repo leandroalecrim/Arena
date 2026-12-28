@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 1,
+  "approvedCommit": "fb9a9f8500b3011ba92e994d64f65b204b7c78a1",
+  "approvedAsset": "art/candidates/stonekeep-table1-v01/table1-ew.png",
+  "approvedSha256": "e811c812d0adfac498384c3f9f22c96f1916a383d70320318a4a5b7f9cf1b1e7",
+  "sourceMapId": 15,
+  "sourceEventSlots": 860,
+  "projection": "MV=(3+3*(89-MIFx),3+3*MIFy); original east/west reflected",
+  "image": {
+    "cell": [
+      96,
+      96
+    ],
+    "canvasAnchor": [
+      48,
+      96
+    ],
+    "visibleSupport": [
+      48,
+      94
+    ],
+    "nativeCarrierTile": "original logical (x,y), western base cell",
+    "renderOffset": [
+      24,
+      0
+    ],
+    "worldCanvasOrigin": "(48*x,48*(y-1))",
+    "worldAnchor": "(48*(x+1),48*(y+1))",
+    "frame": "96x96 repeated12times in a RAM bitmap, no new image or orientation"
+  },
+  "physical": {
+    "method": "Two normal-priority solid static native events; no alpha-derived collision",
+    "cellsRelative": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "rectLocal": [
+      0,
+      48,
+      96,
+      48
+    ],
+    "nativeBasePriority": 1,
+    "interaction": false
+  },
+  "cases": [
+    {
+      "id": "table1.technical.38.39",
+      "label": "Área aberta",
+      "original": [
+        38,
+        39
+      ],
+      "logical": [
+        156,
+        120
+      ],
+      "eventIds": [
+        860,
+        861
+      ],
+      "blockedCells": [
+        [
+          156,
+          120
+        ],
+        [
+          157,
+          120
+        ]
+      ],
+      "perimeter": [
+        [
+          155,
+          119
+        ],
+        [
+          156,
+          119
+        ],
+        [
+          157,
+          119
+        ],
+        [
+          158,
+          119
+        ],
+        [
+          155,
+          120
+        ],
+        [
+          158,
+          120
+        ],
+        [
+          155,
+          121
+        ],
+        [
+          156,
+          121
+        ],
+        [
+          157,
+          121
+        ],
+        [
+          158,
+          121
+        ]
+      ],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [],
+      "nearbyDoors6": []
+    },
+    {
+      "id": "table1.technical.32.13",
+      "label": "Junto à parede",
+      "original": [
+        32,
+        13
+      ],
+      "logical": [
+        174,
+        42
+      ],
+      "eventIds": [
+        862,
+        863
+      ],
+      "blockedCells": [
+        [
+          174,
+          42
+        ],
+        [
+          175,
+          42
+        ]
+      ],
+      "perimeter": [
+        [
+          173,
+          41
+        ],
+        [
+          174,
+          41
+        ],
+        [
+          175,
+          41
+        ],
+        [
+          176,
+          41
+        ],
+        [
+          173,
+          42
+        ],
+        [
+          176,
+          42
+        ],
+        [
+          173,
+          43
+        ],
+        [
+          174,
+          43
+        ],
+        [
+          175,
+          43
+        ],
+        [
+          176,
+          43
+        ]
+      ],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents4": [],
+      "nearbyDoors6": [
+        {
+          "id": "stonekeep.door.34.14",
+          "center": [
+            168,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "table1.technical.48.38",
+      "label": "Sequência leste",
+      "original": [
+        48,
+        38
+      ],
+      "logical": [
+        126,
+        117
+      ],
+      "eventIds": [
+        864,
+        865
+      ],
+      "blockedCells": [
+        [
+          126,
+          117
+        ],
+        [
+          127,
+          117
+        ]
+      ],
+      "perimeter": [
+        [
+          125,
+          116
+        ],
+        [
+          126,
+          116
+        ],
+        [
+          127,
+          116
+        ],
+        [
+          128,
+          116
+        ],
+        [
+          125,
+          117
+        ],
+        [
+          128,
+          117
+        ],
+        [
+          125,
+          118
+        ],
+        [
+          126,
+          118
+        ],
+        [
+          127,
+          118
+        ],
+        [
+          128,
+          118
+        ]
+      ],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [
+        {
+          "id": 340,
+          "note": "ArenaEncounter:stonekeep.b2.enemy.mif48.37",
+          "position": [
+            126,
+            114
+          ]
+        },
+        {
+          "id": 341,
+          "note": "ArenaEncounter:stonekeep.b2.enemy.mif49.37",
+          "position": [
+            123,
+            114
+          ]
+        }
+      ],
+      "nearbyDoors6": []
+    },
+    {
+      "id": "table1.technical.49.38",
+      "label": "Sequência centro",
+      "original": [
+        49,
+        38
+      ],
+      "logical": [
+        123,
+        117
+      ],
+      "eventIds": [
+        866,
+        867
+      ],
+      "blockedCells": [
+        [
+          123,
+          117
+        ],
+        [
+          124,
+          117
+        ]
+      ],
+      "perimeter": [
+        [
+          122,
+          116
+        ],
+        [
+          123,
+          116
+        ],
+        [
+          124,
+          116
+        ],
+        [
+          125,
+          116
+        ],
+        [
+          122,
+          117
+        ],
+        [
+          125,
+          117
+        ],
+        [
+          122,
+          118
+        ],
+        [
+          123,
+          118
+        ],
+        [
+          124,
+          118
+        ],
+        [
+          125,
+          118
+        ]
+      ],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents4": [
+        {
+          "id": 340,
+          "note": "ArenaEncounter:stonekeep.b2.enemy.mif48.37",
+          "position": [
+            126,
+            114
+          ]
+        },
+        {
+          "id": 341,
+          "note": "ArenaEncounter:stonekeep.b2.enemy.mif49.37",
+          "position": [
+            123,
+            114
+          ]
+        },
+        {
+          "id": 342,
+          "note": "ArenaEncounter:stonekeep.b2.enemy.mif50.37",
+          "position": [
+            120,
+            114
+          ]
+        }
+      ],
+      "nearbyDoors6": []
+    },
+    {
+      "id": "table1.technical.50.38",
+      "label": "Sequência oeste",
+      "original": [
+        50,
+        38
+      ],
+      "logical": [
+        120,
+        117
+      ],
+      "eventIds": [
+        868,
+        869
+      ],
+      "blockedCells": [
+        [
+          120,
+          117
+        ],
+        [
+          121,
+          117
+        ]
+      ],
+      "perimeter": [
+        [
+          119,
+          116
+        ],
+        [
+          120,
+          116
+        ],
+        [
+          121,
+          116
+        ],
+        [
+          122,
+          116
+        ],
+        [
+          119,
+          117
+        ],
+        [
+          122,
+          117
+        ],
+        [
+          119,
+          118
+        ],
+        [
+          120,
+          118
+        ],
+        [
+          121,
+          118
+        ],
+        [
+          122,
+          118
+        ]
+      ],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents4": [
+        {
+          "id": 341,
+          "note": "ArenaEncounter:stonekeep.b2.enemy.mif49.37",
+          "position": [
+            123,
+            114
+          ]
+        },
+        {
+          "id": 342,
+          "note": "ArenaEncounter:stonekeep.b2.enemy.mif50.37",
+          "position": [
+            120,
+            114
+          ]
+        }
+      ],
+      "nearbyDoors6": []
+    }
+  ],
+  "isolation": "Tools-only server injects adapter; Map015 cloned in RAM only; existing debug/continuation RAM session and save blocks reused; no campaign map/registry/namespace changed",
+  "approval": "Image approved by owner; collision/placement contract and32occurrences not presumed approved"
+}
