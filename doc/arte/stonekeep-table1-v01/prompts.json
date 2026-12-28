@@ -1,0 +1,22 @@
+{
+  "tool": "image_gen built-in",
+  "model": "Not exposed by tool",
+  "seed": "Not exposed by tool",
+  "generation": "Use case: stylized-concept. Asset type: ONE isolated transparent game prop, first candidate for TABLE1.IMG in Stonekeep, The Elder Scrolls Arena adaptation. References: image1 original TABLE1 is factual identity/silhouette only, do not copy its pixels or first-person projection. Image2 existing round Rihad table is painted finish only, do NOT make it round or metal-rimmed. Image3 in-game Stonekeep context is palette/scale/projection only, no background to include. Produce exactly ONE plain elongated rectangular wooden table, no items on it. Worn dark honey-brown oak, parallel boards, simple straight apron, four plain sturdy square wooden legs, no carving, no metal ornament. Preserve modest utilitarian character of original. Hand-painted dark fantasy, textured painted volume, aged matte wood, enough midtone contrast over dark stone. View for an orthogonal top-down 48px tile RPG: long axis exactly horizontal EAST-WEST, projected sides parallel to screen axes, rectangular tabletop with horizontal long edges and vertical short edges. View from elevated south, see flat top and short front apron/legs below, far legs mostly hidden. No isometric diamond, diagonal camera, converging lines, exaggerated thick furniture, photoreal render or cartoon outlines. Object's projected width approximately 1.7-2 times full visible height. Center single table with generous transparent margins. True transparent alpha, NO floor, wall, room, people, projected ground shadow, checkerboard, labels, border, text or interface. This is a single static candidate, no sheet, no alternate views or variants. Suitable for proportional export into a 96x96 canvas with maximum width92px, bottom support y94; do not paint any grid or numeric labels.",
+  "alphaRefinement": "Edit only background/alpha of this exact table candidate. Preserve table pixels, silhouette, tabletop shape, camera, legs, wood color, highlights and grain. Remove ALL the warm brown outer glow/haze and every projected ground shadow outside the physical wooden table. Make the background and the empty area between/below the legs truly alpha zero, with clean normal antialiased edges only. Object must be isolated with no surrounding atmosphere, vignette, dark rectangle, matte, floor or shadow. Do not add detail or change the table, do not produce a second view or variant. Keep the same framing and pixel dimensions, with generous transparent margins.",
+  "references": [
+    {
+      "file": "tmp/stonekeep-table1/TABLE1.IMG.png",
+      "role": "Original factual shape/color reference only, not distributed"
+    },
+    {
+      "file": "tmp/stonekeep-table1/active-table.png",
+      "role": "Existing active Rihad/Guild table: finish comparison, not silhouette; owner visual evaluation deferred"
+    },
+    {
+      "file": "doc/evidencias/stonekeep-bagagens/mif13-5-norte.png",
+      "role": "Active Stonekeep palette/projection context; owner visual evaluation deferred"
+    }
+  ],
+  "status": "One candidate awaiting visual evaluation; no runtime integration"
+}

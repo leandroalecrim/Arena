@@ -1,0 +1,18 @@
+{
+  "base": "bded0fc3dee8caec24670fa83f18cb9479e44c1d",
+  "singleCandidate": true,
+  "repeatExports": 2,
+  "alphaBBox": [
+    2,
+    51,
+    94,
+    94
+  ],
+  "transparentTopAndEmptyBetweenLegs": true,
+  "hashesAndLinks": true,
+  "runtimeMapsAssetsAndCoverageUnchanged": true,
+  "originalPixelsIgnored": true,
+  "visualInspection": "Master, light-alpha composite, all comparison/context boards inspected; no owner visual approval",
+  "notExecuted": "No game, collision, map builds, campaign or saves tests: no functional integration",
+  "status": "Candidate awaiting visual evaluation"
+}

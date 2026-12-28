@@ -1,0 +1,277 @@
+{
+  "baseDevelop": "bded0fc3dee8caec24670fa83f18cb9479e44c1d",
+  "branch": "feature/m02-stonekeep-table1-amostra",
+  "status": "One candidate awaiting visual assessment; no runtime integration",
+  "original": {
+    "file": "TABLE1.IMG",
+    "name": "TABLE1.IMG",
+    "offset": 13073883,
+    "size": [
+      69,
+      35
+    ],
+    "sha256": "04a18b063b42d5f17145b1f4bf83d34f7dfa707ad3a815d4b35a4ed3c1f1d8da",
+    "headerOffsets": [
+      127,
+      79
+    ],
+    "decode": "12-byte header, flags0, raw palette indices; existing PAL.COL image reader",
+    "paletteSha256": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a",
+    "reader": "tmp/original-review/decode-consult.py definitions",
+    "readerSha256": "49108288e05943b07f7304302e82ff882c248a2ffeacc08cecbf8979baca3f67",
+    "indexSha256": "9682578902945240441bfdb891785d5ce7d484a91aaa969a18b09f6b72fd8a1d",
+    "pixels": "Only ignored tmp/stonekeep-table1",
+    "comparisonLocalOnly": "tmp/stonekeep-table1/comparacao-original.png"
+  },
+  "reuse": {
+    "table": {
+      "path": "img\\tilesets\\Arena_Rihad_Interiors_V01_D.png",
+      "rect": [
+        96,
+        0,
+        192,
+        96
+      ],
+      "sha256": "6314bdda32e6698c738ec34e78edeab70e90d17c03a9f4f03117ef1d865abc06",
+      "decision": "Rejected for TABLE1: round metal-rimmed table differs from simple rectangular plank top with legs.",
+      "state": "Active interiors; owner visual evaluation deferred"
+    },
+    "guild": {
+      "path": "img\\tilesets\\Arena_Winterhold_Guild_V01_D.png",
+      "rect": [
+        0,
+        192,
+        96,
+        288
+      ],
+      "samePixels": true,
+      "independentAlternative": false
+    },
+    "counter": {
+      "rect": [
+        192,
+        0,
+        336,
+        48
+      ],
+      "decision": "Rejected: service-counter top, bottle/trim, no matching table legs/shape; no artistic replacement from crop."
+    }
+  },
+  "export": {
+    "cropBox": [
+      275,
+      282,
+      1261,
+      742
+    ],
+    "cropCriterion": "alpha>8 bounding box plus2px; source alpha pixels otherwise unchanged",
+    "size": [
+      92,
+      43
+    ],
+    "cell": [
+      96,
+      96
+    ],
+    "offset": [
+      2,
+      51
+    ],
+    "alphaBBox": [
+      2,
+      51,
+      94,
+      94
+    ],
+    "scaling": "Proportional premultiplied-alpha Lanczos; no stretching, recolor or procedural drawing",
+    "orientation": "Long axis E-W, elevated orthogonal southern view; camera adaptation, not original placement direction",
+    "canvasAnchor": [
+      48,
+      96
+    ],
+    "visibleSupport": [
+      48,
+      94
+    ],
+    "proposedPhysicalRect": [
+      0,
+      48,
+      96,
+      48
+    ],
+    "collisionImplemented": false,
+    "placementLimit": "Even two-tile width needs grid-left origin; native one-tile event centre alone would be offset24px. No placement mechanism designed or changed."
+  },
+  "positionsConsulted": [
+    [
+      43,
+      10
+    ],
+    [
+      32,
+      13
+    ],
+    [
+      26,
+      34
+    ],
+    [
+      58,
+      35
+    ],
+    [
+      48,
+      38
+    ],
+    [
+      49,
+      38
+    ],
+    [
+      50,
+      38
+    ],
+    [
+      52,
+      38
+    ],
+    [
+      38,
+      39
+    ],
+    [
+      41,
+      40
+    ],
+    [
+      39,
+      41
+    ],
+    [
+      40,
+      41
+    ],
+    [
+      50,
+      41
+    ],
+    [
+      52,
+      41
+    ],
+    [
+      36,
+      42
+    ],
+    [
+      42,
+      42
+    ],
+    [
+      51,
+      50
+    ],
+    [
+      58,
+      50
+    ],
+    [
+      29,
+      51
+    ],
+    [
+      63,
+      52
+    ],
+    [
+      45,
+      53
+    ],
+    [
+      67,
+      53
+    ],
+    [
+      43,
+      55
+    ],
+    [
+      75,
+      55
+    ],
+    [
+      34,
+      57
+    ],
+    [
+      52,
+      58
+    ],
+    [
+      54,
+      59
+    ],
+    [
+      62,
+      59
+    ],
+    [
+      67,
+      62
+    ],
+    [
+      53,
+      64
+    ],
+    [
+      58,
+      66
+    ],
+    [
+      65,
+      72
+    ]
+  ],
+  "quantity": 32,
+  "orientationLimit": "Source flat is billboard-like; no encoded E-W orientation inferred. Adjacent MIF cells project3tiles apart. All32 footprints/wall cases unvalidated.",
+  "TABLE3": "Separate family,5positions; not sampled or treated as equivalent",
+  "context": {
+    "source": "doc\\evidencias\\stonekeep-barris\\mif55-32-norte.png",
+    "crop": [
+      180,
+      390,
+      468,
+      582
+    ],
+    "sha256": "796b422406f77d461e557b7626a790c7fb93422cd8c6848323b6194f6a19c6d3",
+    "hero": "img\\characters\\$Arena_breton_female_r02.png",
+    "heroSha256": "967c6c9244edd3c8205911e4a62d1d2d9179320e3075dc6d5fc99a5a357a50f0",
+    "method": "Static crop/composite only, not a modified map or runtime screenshot of the candidate"
+  },
+  "files": {
+    "art/masters/stonekeep-table1-v01/table1-source.png": {
+      "sha256": "2ca82b4f9a3a3583f53798e0063c2c7663088b6867fbed8d038a686643e5c64e",
+      "bytes": 1296225
+    },
+    "art/masters/stonekeep-table1-v01/table1-alpha-source.png": {
+      "sha256": "98dbac0e60e5799a17e0975892f8e6114865370389ceaf178c06916aab40dfcd",
+      "bytes": 1488851
+    },
+    "art/candidates/stonekeep-table1-v01/table1-ew.png": {
+      "sha256": "e811c812d0adfac498384c3f9f22c96f1916a383d70320318a4a5b7f9cf1b1e7",
+      "bytes": 7639
+    },
+    "doc/arte/stonekeep-table1-v01/prompts.json": {
+      "sha256": "1e29955cbd19577a78e4cc7348f727a3222891c4c2b1745d904e6704fbb8fb47",
+      "bytes": 3145
+    },
+    "doc/arte/stonekeep-table1-v01/comparacao.png": {
+      "sha256": "527bd0a54d393d011a5a298fd221df0070f1dca6c40079baf746e778b41e73a3",
+      "bytes": 55634
+    },
+    "doc/arte/stonekeep-table1-v01/preview.png": {
+      "sha256": "0eb5a24359c965a8262b3200d6aec809013b849ab7899332bfbc0ce5b9f16e68",
+      "bytes": 226978
+    }
+  }
+}
