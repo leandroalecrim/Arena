@@ -1,0 +1,783 @@
+{
+  "schemaVersion": 1,
+  "kind": "WARDROBE",
+  "baseDevelop": "33c879cb15ff7067d4a27d202137baa0ae936efb",
+  "approvedCommit": "a2314e605bb7aec222f7bc8bee1e6dc13bfde8c2",
+  "approvedAsset": "art/candidates/stonekeep-wardrobe-v01/wardrobe-south.png",
+  "approvedSha256": "1fbcb760d85ca0a9f8640eedc1769ed34f53c1492e267fb0e786d68c0a8c8954",
+  "sourceMapId": 15,
+  "sourceEventSlots": 939,
+  "sourceMapSha256": "8efc693995c36902289d3a955c01b16c2c3f0db4657efbcc06b0128e0383b864",
+  "sourceLayersCacheSha256": "066c812ab9ef29401f90374dff7b6b66f6113af73fe2b0ce3ce4db4b6c2cd563",
+  "sourceResource": "WARDROBE.IMG / STKEEP1 flat48 / MAP1 0x8030;14existing inventory entries; no new extraction",
+  "originalsConsulted": [
+    {
+      "original": [
+        26,
+        11
+      ],
+      "map015": [
+        192,
+        36
+      ],
+      "map1": "0x8030",
+      "flor": "0x200",
+      "supportRegionsWestCentreEast": [
+        4,
+        4,
+        4
+      ],
+      "status": "Inventoried only; no placement/collision/route assessment"
+    },
+    {
+      "original": [
+        29,
+        11
+      ],
+      "map015": [
+        183,
+        36
+      ],
+      "map1": "0x8030",
+      "flor": "0x200",
+      "supportRegionsWestCentreEast": [
+        4,
+        4,
+        4
+      ],
+      "status": "Inventoried only; no placement/collision/route assessment"
+    },
+    {
+      "original": [
+        49,
+        11
+      ],
+      "map015": [
+        123,
+        36
+      ],
+      "map1": "0x8030",
+      "flor": "0x200",
+      "supportRegionsWestCentreEast": [
+        4,
+        4,
+        4
+      ],
+      "status": "Inventoried only; no placement/collision/route assessment"
+    },
+    {
+      "original": [
+        51,
+        11
+      ],
+      "map015": [
+        117,
+        36
+      ],
+      "map1": "0x8030",
+      "flor": "0x200",
+      "supportRegionsWestCentreEast": [
+        4,
+        4,
+        4
+      ],
+      "status": "Inventoried only; no placement/collision/route assessment"
+    },
+    {
+      "original": [
+        55,
+        11
+      ],
+      "map015": [
+        105,
+        36
+      ],
+      "map1": "0x8030",
+      "flor": "0x200",
+      "supportRegionsWestCentreEast": [
+        4,
+        4,
+        4
+      ],
+      "status": "Inventoried only; no placement/collision/route assessment"
+    },
+    {
+      "original": [
+        22,
+        16
+      ],
+      "map015": [
+        204,
+        51
+      ],
+      "map1": "0x8030",
+      "flor": "0x200",
+      "supportRegionsWestCentreEast": [
+        4,
+        4,
+        4
+      ],
+      "status": "Inventoried only; no placement/collision/route assessment"
+    },
+    {
+      "original": [
+        58,
+        16
+      ],
+      "map015": [
+        96,
+        51
+      ],
+      "map1": "0x8030",
+      "flor": "0x200",
+      "supportRegionsWestCentreEast": [
+        4,
+        4,
+        4
+      ],
+      "status": "Inventoried only; no placement/collision/route assessment"
+    },
+    {
+      "original": [
+        27,
+        23
+      ],
+      "map015": [
+        189,
+        72
+      ],
+      "map1": "0x8030",
+      "flor": "0x200",
+      "supportRegionsWestCentreEast": [
+        4,
+        4,
+        4
+      ],
+      "status": "Inventoried only; no placement/collision/route assessment"
+    },
+    {
+      "original": [
+        29,
+        23
+      ],
+      "map015": [
+        183,
+        72
+      ],
+      "map1": "0x8030",
+      "flor": "0x200",
+      "supportRegionsWestCentreEast": [
+        4,
+        4,
+        4
+      ],
+      "status": "Inventoried only; no placement/collision/route assessment"
+    },
+    {
+      "original": [
+        48,
+        23
+      ],
+      "map015": [
+        126,
+        72
+      ],
+      "map1": "0x8030",
+      "flor": "0x200",
+      "supportRegionsWestCentreEast": [
+        4,
+        4,
+        4
+      ],
+      "status": "Inventoried only; no placement/collision/route assessment"
+    },
+    {
+      "original": [
+        52,
+        23
+      ],
+      "map015": [
+        114,
+        72
+      ],
+      "map1": "0x8030",
+      "flor": "0x200",
+      "supportRegionsWestCentreEast": [
+        4,
+        4,
+        4
+      ],
+      "status": "Inventoried only; no placement/collision/route assessment"
+    },
+    {
+      "original": [
+        55,
+        23
+      ],
+      "map015": [
+        105,
+        72
+      ],
+      "map1": "0x8030",
+      "flor": "0x200",
+      "supportRegionsWestCentreEast": [
+        4,
+        4,
+        4
+      ],
+      "status": "Inventoried only; no placement/collision/route assessment"
+    },
+    {
+      "original": [
+        43,
+        61
+      ],
+      "map015": [
+        141,
+        186
+      ],
+      "map1": "0x8030",
+      "flor": "0x200",
+      "supportRegionsWestCentreEast": [
+        4,
+        4,
+        4
+      ],
+      "status": "Inventoried only; no placement/collision/route assessment"
+    },
+    {
+      "original": [
+        35,
+        67
+      ],
+      "map015": [
+        165,
+        204
+      ],
+      "map1": "0x8030",
+      "flor": "0x200",
+      "supportRegionsWestCentreEast": [
+        4,
+        4,
+        4
+      ],
+      "status": "Inventoried only; no placement/collision/route assessment"
+    }
+  ],
+  "image": {
+    "cell": [
+      144,
+      144
+    ],
+    "canvasAnchor": [
+      72,
+      144
+    ],
+    "visibleSupportY": 142,
+    "alphaBBox": [
+      19,
+      18,
+      124,
+      142
+    ],
+    "renderOffset": [
+      0,
+      0
+    ],
+    "front": "south",
+    "worldCanvasOrigin": "(48*(x-1),48*(y-2))",
+    "frame": "Approved original PNG, unmodified native scale1"
+  },
+  "physical": {
+    "cellsRelative": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "rectLocal": [
+      0,
+      96,
+      144,
+      48
+    ],
+    "priority": 1,
+    "through": false,
+    "interaction": false,
+    "status": "proposed only; independent cabinet-volume model, not alpha-derived or blanket TABLE3 inheritance"
+  },
+  "cases": [
+    {
+      "id": "wardrobe.technical.0",
+      "original": null,
+      "logical": [
+        155,
+        197
+      ],
+      "label": "Livre / técnico",
+      "selectionReason": "Open floor control; no original wardrobe claimed",
+      "arrival": [
+        155,
+        196
+      ],
+      "eventIds": [
+        939,
+        940,
+        941
+      ],
+      "visualEventId": 940,
+      "blockedCells": [
+        [
+          154,
+          197
+        ],
+        [
+          155,
+          197
+        ],
+        [
+          156,
+          197
+        ]
+      ],
+      "perimeter": [
+        [
+          153,
+          196
+        ],
+        [
+          154,
+          196
+        ],
+        [
+          155,
+          196
+        ],
+        [
+          156,
+          196
+        ],
+        [
+          157,
+          196
+        ],
+        [
+          153,
+          197
+        ],
+        [
+          157,
+          197
+        ],
+        [
+          153,
+          198
+        ],
+        [
+          154,
+          198
+        ],
+        [
+          155,
+          198
+        ],
+        [
+          156,
+          198
+        ],
+        [
+          157,
+          198
+        ]
+      ],
+      "targetPOIs": [],
+      "nearbyEvents": []
+    },
+    {
+      "id": "wardrobe.technical.1",
+      "original": [
+        58,
+        16
+      ],
+      "logical": [
+        96,
+        51
+      ],
+      "label": "MIF(58,16)",
+      "selectionReason": "North/west wall corner, one free side for contour",
+      "arrival": [
+        96,
+        52
+      ],
+      "eventIds": [
+        942,
+        943,
+        944
+      ],
+      "visualEventId": 943,
+      "blockedCells": [
+        [
+          95,
+          51
+        ],
+        [
+          96,
+          51
+        ],
+        [
+          97,
+          51
+        ]
+      ],
+      "perimeter": [
+        [
+          94,
+          50
+        ],
+        [
+          95,
+          50
+        ],
+        [
+          96,
+          50
+        ],
+        [
+          97,
+          50
+        ],
+        [
+          98,
+          50
+        ],
+        [
+          94,
+          51
+        ],
+        [
+          98,
+          51
+        ],
+        [
+          94,
+          52
+        ],
+        [
+          95,
+          52
+        ],
+        [
+          96,
+          52
+        ],
+        [
+          97,
+          52
+        ],
+        [
+          98,
+          52
+        ]
+      ],
+      "targetPOIs": [],
+      "nearbyEvents": []
+    },
+    {
+      "id": "wardrobe.technical.2",
+      "original": [
+        49,
+        11
+      ],
+      "logical": [
+        123,
+        36
+      ],
+      "label": "MIF(49,11)",
+      "selectionReason": "Three-wide niche near second wardrobe MIF(51,11), existing wall between them",
+      "arrival": [
+        123,
+        37
+      ],
+      "eventIds": [
+        945,
+        946,
+        947
+      ],
+      "visualEventId": 946,
+      "blockedCells": [
+        [
+          122,
+          36
+        ],
+        [
+          123,
+          36
+        ],
+        [
+          124,
+          36
+        ]
+      ],
+      "perimeter": [
+        [
+          121,
+          35
+        ],
+        [
+          122,
+          35
+        ],
+        [
+          123,
+          35
+        ],
+        [
+          124,
+          35
+        ],
+        [
+          125,
+          35
+        ],
+        [
+          121,
+          36
+        ],
+        [
+          125,
+          36
+        ],
+        [
+          121,
+          37
+        ],
+        [
+          122,
+          37
+        ],
+        [
+          123,
+          37
+        ],
+        [
+          124,
+          37
+        ],
+        [
+          125,
+          37
+        ]
+      ],
+      "targetPOIs": [],
+      "nearbyEvents": []
+    },
+    {
+      "id": "wardrobe.technical.3",
+      "original": [
+        51,
+        11
+      ],
+      "logical": [
+        117,
+        36
+      ],
+      "label": "MIF(51,11)",
+      "selectionReason": "Neighbour control, 6tiles between centres and existing separating wall",
+      "arrival": [
+        117,
+        37
+      ],
+      "eventIds": [
+        948,
+        949,
+        950
+      ],
+      "visualEventId": 949,
+      "blockedCells": [
+        [
+          116,
+          36
+        ],
+        [
+          117,
+          36
+        ],
+        [
+          118,
+          36
+        ]
+      ],
+      "perimeter": [
+        [
+          115,
+          35
+        ],
+        [
+          116,
+          35
+        ],
+        [
+          117,
+          35
+        ],
+        [
+          118,
+          35
+        ],
+        [
+          119,
+          35
+        ],
+        [
+          115,
+          36
+        ],
+        [
+          119,
+          36
+        ],
+        [
+          115,
+          37
+        ],
+        [
+          116,
+          37
+        ],
+        [
+          117,
+          37
+        ],
+        [
+          118,
+          37
+        ],
+        [
+          119,
+          37
+        ]
+      ],
+      "targetPOIs": [],
+      "nearbyEvents": []
+    },
+    {
+      "id": "wardrobe.technical.4",
+      "original": [
+        48,
+        23
+      ],
+      "logical": [
+        126,
+        72
+      ],
+      "label": "MIF(48,23)",
+      "selectionReason": "Three-wide dead end south of treasure823; possible visual cover of approach",
+      "arrival": [
+        126,
+        71
+      ],
+      "eventIds": [
+        951,
+        952,
+        953
+      ],
+      "visualEventId": 952,
+      "blockedCells": [
+        [
+          125,
+          72
+        ],
+        [
+          126,
+          72
+        ],
+        [
+          127,
+          72
+        ]
+      ],
+      "perimeter": [
+        [
+          124,
+          71
+        ],
+        [
+          125,
+          71
+        ],
+        [
+          126,
+          71
+        ],
+        [
+          127,
+          71
+        ],
+        [
+          128,
+          71
+        ],
+        [
+          124,
+          72
+        ],
+        [
+          128,
+          72
+        ],
+        [
+          124,
+          73
+        ],
+        [
+          125,
+          73
+        ],
+        [
+          126,
+          73
+        ],
+        [
+          127,
+          73
+        ],
+        [
+          128,
+          73
+        ]
+      ],
+      "targetPOIs": [
+        823
+      ],
+      "nearbyEvents": [
+        {
+          "id": 823,
+          "position": [
+            126,
+            69
+          ],
+          "note": "MQ02.stonekeep.treasure.48.22"
+        }
+      ]
+    }
+  ],
+  "reuse": {
+    "source": "99f23ab100551def1f2425f07f930190f6756f8f",
+    "server": "same loopback injection and existing ArenaDebugHub/ArenaContinuation session",
+    "adapterChanges": "contract-selected arrival/labels, frame144x144, safe repair destination connected to arrival; tools-only",
+    "activeObjects": "TABLE1, TABLE3 and all55 props unchanged"
+  },
+  "retention": {
+    "worktree": "Keep single proposal checkout pending contract evaluation",
+    "output": "doc/evidencias/stonekeep-wardrobe-prototipo selected captures/results",
+    "temporary": "tmp/stonekeep-wardrobe-prototipo checkpoints until completion/diagnosis; no duplicate original caches; browser/context/server disposed in finally"
+  }
+}

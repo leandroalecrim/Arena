@@ -1,0 +1,153 @@
+{
+  "baseDevelop": "33c879cb15ff7067d4a27d202137baa0ae936efb",
+  "imageAndProportionsApproved": true,
+  "sampleCommit": "a2314e605bb7aec222f7bc8bee1e6dc13bfde8c2",
+  "approvedAssetSha256": "1fbcb760d85ca0a9f8640eedc1769ed34f53c1492e267fb0e786d68c0a8c8954",
+  "physicalContractOwnerApproved": false,
+  "recommendation": "3x1 has full contour in open control and corner; three narrow niches lose rear floor. Do not authorize blanket14placement. Northern player occlusion needs localized technical treatment, not art regeneration.",
+  "runtimeChangedFiles": [],
+  "sourceMapSlots": 939,
+  "prototypeMapSlots": 954,
+  "technicalEventCount": 15,
+  "compileCountStable": 2,
+  "cases": 5,
+  "originalCases": 4,
+  "openControls": 1,
+  "physicalConflicts": [
+    {
+      "original": [
+        49,
+        11
+      ],
+      "lostOther": [
+        "123,35",
+        "124,35",
+        "122,35"
+      ],
+      "isolatedPerimeter": [
+        [
+          122,
+          35
+        ],
+        [
+          123,
+          35
+        ],
+        [
+          124,
+          35
+        ]
+      ]
+    },
+    {
+      "original": [
+        51,
+        11
+      ],
+      "lostOther": [
+        "117,35",
+        "118,35",
+        "116,35"
+      ],
+      "isolatedPerimeter": [
+        [
+          116,
+          35
+        ],
+        [
+          117,
+          35
+        ],
+        [
+          118,
+          35
+        ]
+      ]
+    },
+    {
+      "original": [
+        48,
+        23
+      ],
+      "lostOther": [
+        "126,73",
+        "127,73",
+        "125,73"
+      ],
+      "isolatedPerimeter": [
+        [
+          125,
+          73
+        ],
+        [
+          126,
+          73
+        ],
+        [
+          127,
+          73
+        ]
+      ]
+    }
+  ],
+  "visualOcclusion": {
+    "northAdjacentPercent": 100,
+    "northTwoTilesPercent": 31.7,
+    "southAndAvailableSidesPercent": 0,
+    "opacityChanged": false,
+    "alphaOnlyVisualMeasurement": true
+  },
+  "repairs": {
+    "count": 15,
+    "safeDestinationsConnectedLocallyToArrival": true,
+    "onlyToolsAdapterChanged": true
+  },
+  "preservedProps": {
+    "total": 55,
+    "TABLE1": 32,
+    "TABLE3": 5
+  },
+  "isolation": {
+    "normalSavingBlocked": true,
+    "persistentStorageUnchanged": true,
+    "ordinaryCampaignFixtureRestored": true,
+    "titleDiscard": true,
+    "artificialGoldGainDiscarded": 123,
+    "debugDisabledEntryRefused": true,
+    "personalOrHistoricalSavesUsed": false
+  },
+  "captures": {
+    "comparacao-norte-sul.png": "8e29c39e9ccba327e2117245b7981d4c8bee04282d878e94583927661f457696",
+    "controle-aberto-leste.png": "9f849664a15cab7df7afe92463801a1c2e2f04e2588bae042d3e4787907209eb",
+    "controle-aberto-norte.png": "ef529079aaf07ee8c8a911134ad44118f7cb6113dc9f7e7b565e2b1c9e43f59d",
+    "controle-aberto-norte2.png": "ac5fc3210b9f0e41653f81b798719866a0699d3a605f2e71ea59e53da879f3d3",
+    "controle-aberto-oeste.png": "c664227790f9437b2c02bd425353ca6b99c830072ed6d5aa5a57143a3e41785a",
+    "controle-aberto-sul.png": "a5737d88583a37159ccbaaf4073e70f16a0bb907291b4b6b9ce345a0373bf208",
+    "laterais-altura.png": "a3cce93c0f65413cff8b15141d2343c7f23fde98f935a3bdbb9821c7b60aaae5",
+    "mif48-23-norte.png": "cfeb2659c9ebe551d7b52028bf51d0851dfd85b0e28b038628663f463e2537af",
+    "mif48-23-norte2.png": "27eda20a644ad851d27442526cd574655ad3b2f3f937e5c6a99d79bc0371b5d8",
+    "mif48-23-sul.png": "5b7a10146700bb6fec29a9312b4301ca519ac20d452a3f30bff3819956120e9c",
+    "mif49-11-norte.png": "a50a09d2c3fb727e56227e9e7e4a93d9ecdde12752af86a2bf7d5138ff56d260",
+    "mif49-11-sul.png": "d978d30f5759a836f0ea5a421d0836cbdc5b32c5a0f7d49094e8763e0c48f549",
+    "mif51-11-norte.png": "33c0084d7a33c4debaa8b6ce3c21017ef9ecf7e2d39969feb62cd8917788a4f7",
+    "mif51-11-sul.png": "911d619bdf5cb3f3dce879f3ac181c8952bd5b0af4a0c0eafc48b15325bc2ca7",
+    "mif58-16-leste.png": "d23f3f81668472079786b5a651b707f1a2b2f944fb6ccac4f98c39823b426dea",
+    "mif58-16-norte.png": "cff09db375c45d3ae955a4213fff2dbea76c21c995898d25287e33a9118edfa7",
+    "mif58-16-sul.png": "d806e86118793451f54ae5fc943e97e3df0d13635c545845932c8e778f5d8b65"
+  },
+  "toolHashesUtf8LF": {
+    "tools/build-wardrobe-prototype-contract.py": "d980cd4e90405fa8fc4b8d174cedfcac9c2b6b9edfdb720ebc763a8b0fc84b78",
+    "tools/serve-stonekeep-object.cjs": "992eb773d8636e28b412ca9429932babade81c001a60b74ae065329afa1106df",
+    "tools/prototypes/stonekeep-object.js": "163a13c3c18fbfb5f676434b3b4f7f6912f64305118ffbad922fe218c0fa9b12",
+    "tools/test-stonekeep-wardrobe-prototype.cjs": "dbc817f5843ae986983df706d2a731e6a55d5b66d7beabbc66ed0bd05b49ace3",
+    "tools/review-wardrobe-prototype-captures.py": "5f13698ade534a41ef7104a0b4ba6c58614633665364b1e10873cb6622301499"
+  },
+  "retention": {
+    "worktree": "Keep single proposal checkout pending contract evaluation",
+    "output": "doc/evidencias/stonekeep-wardrobe-prototipo selected captures/results",
+    "temporary": "tmp/stonekeep-wardrobe-prototipo checkpoints until completion/diagnosis; no duplicate original caches; browser/context/server disposed in finally"
+  },
+  "manualTests": "Pending, no approval inferred",
+  "campaignReconstruction": false,
+  "testLimitNoteCorrection": "Result scope label corrected from inherited7x5 to actual9x9; measurement/test logic unchanged."
+}

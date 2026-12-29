@@ -1,5 +1,7 @@
 # Stonekeep — WARDROBE: primeira amostra visual
 
+**Atualização posterior:** o responsável aprovou a imagem e as proporções de `a2314e605bb7aec222f7bc8bee1e6dc13bfde8c2`. Os pixels permanecem intactos; o [protótipo técnico isolado](STONEKEEP_WARDROBE_PROTOTIPO.md) avalia ancoragem, oclusão e base, sem aprovar por associação o contrato físico ou as 14 posições. O texto abaixo preserva o registro histórico da produção e seu estado naquela ocasião.
+
 **Uma candidata aguardando avaliação da imagem e da base física.** Branch `feature/m02-stonekeep-wardrobe-amostra`, base develop `33c879cb15ff7067d4a27d202137baa0ae936efb`, com TABLE1 e TABLE3 já integradas. Nenhum armário foi cadastrado, distribuído ou tornado sólido. A campanha continua com 55/194 adereços representados; esta proposta não acrescenta cobertura funcional.
 
 [Preview identificado como montagem](arte/stonekeep-wardrobe-v01/preview.png) · [comparação de reuso](arte/stonekeep-wardrobe-v01/comparacao.png) · [candidata PNG](../art/candidates/stonekeep-wardrobe-v01/wardrobe-south.png) · [mestre](../art/masters/stonekeep-wardrobe-v01/wardrobe-source.png).

@@ -1,0 +1,3191 @@
+{
+  "focus": "combined",
+  "discardedGold": {
+    "before": 0,
+    "after": 123,
+    "artificialFixtureGain": 123
+  },
+  "base": "33c879cb15ff7067d4a27d202137baa0ae936efb",
+  "approved": "a2314e605bb7aec222f7bc8bee1e6dc13bfde8c2",
+  "assetSha256": "1fbcb760d85ca0a9f8640eedc1769ed34f53c1492e267fb0e786d68c0a8c8954",
+  "browser": "159.0.8154.113",
+  "compilation": {
+    "sourceSlots": 939,
+    "technicalSlots": 954,
+    "stableCompilations": 2,
+    "layersAndOriginalEventsUnchanged": true,
+    "sourceUntouched": true
+  },
+  "results": [
+    {
+      "label": "Livre / técnico",
+      "original": null,
+      "logical": [
+        155,
+        197
+      ],
+      "eventIds": [
+        939,
+        940,
+        941
+      ],
+      "visualEventId": 940,
+      "base": [
+        [
+          154,
+          197
+        ],
+        [
+          155,
+          197
+        ],
+        [
+          156,
+          197
+        ]
+      ],
+      "approaches": [
+        {
+          "from": [
+            154,
+            196
+          ],
+          "to": [
+            154,
+            197
+          ],
+          "d": 2,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            153,
+            197
+          ],
+          "to": [
+            154,
+            197
+          ],
+          "d": 6,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            154,
+            198
+          ],
+          "to": [
+            154,
+            197
+          ],
+          "d": 8,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            155,
+            196
+          ],
+          "to": [
+            155,
+            197
+          ],
+          "d": 2,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            155,
+            198
+          ],
+          "to": [
+            155,
+            197
+          ],
+          "d": 8,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            156,
+            196
+          ],
+          "to": [
+            156,
+            197
+          ],
+          "d": 2,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            157,
+            197
+          ],
+          "to": [
+            156,
+            197
+          ],
+          "d": 4,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            156,
+            198
+          ],
+          "to": [
+            156,
+            197
+          ],
+          "d": 8,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            155,
+            196
+          ],
+          [
+            154,
+            196
+          ],
+          [
+            153,
+            196
+          ]
+        ],
+        [
+          [
+            155,
+            196
+          ],
+          [
+            154,
+            196
+          ]
+        ],
+        [
+          [
+            155,
+            196
+          ]
+        ],
+        [
+          [
+            155,
+            196
+          ],
+          [
+            156,
+            196
+          ]
+        ],
+        [
+          [
+            155,
+            196
+          ],
+          [
+            156,
+            196
+          ],
+          [
+            157,
+            196
+          ]
+        ],
+        [
+          [
+            155,
+            196
+          ],
+          [
+            154,
+            196
+          ],
+          [
+            153,
+            196
+          ],
+          [
+            153,
+            197
+          ]
+        ],
+        [
+          [
+            155,
+            196
+          ],
+          [
+            156,
+            196
+          ],
+          [
+            157,
+            196
+          ],
+          [
+            157,
+            197
+          ]
+        ],
+        [
+          [
+            155,
+            196
+          ],
+          [
+            154,
+            196
+          ],
+          [
+            153,
+            196
+          ],
+          [
+            153,
+            197
+          ],
+          [
+            153,
+            198
+          ]
+        ],
+        [
+          [
+            155,
+            196
+          ],
+          [
+            154,
+            196
+          ],
+          [
+            153,
+            196
+          ],
+          [
+            153,
+            197
+          ],
+          [
+            153,
+            198
+          ],
+          [
+            154,
+            198
+          ]
+        ],
+        [
+          [
+            155,
+            196
+          ],
+          [
+            156,
+            196
+          ],
+          [
+            157,
+            196
+          ],
+          [
+            157,
+            197
+          ],
+          [
+            157,
+            198
+          ],
+          [
+            156,
+            198
+          ],
+          [
+            155,
+            198
+          ]
+        ],
+        [
+          [
+            155,
+            196
+          ],
+          [
+            156,
+            196
+          ],
+          [
+            157,
+            196
+          ],
+          [
+            157,
+            197
+          ],
+          [
+            157,
+            198
+          ],
+          [
+            156,
+            198
+          ]
+        ],
+        [
+          [
+            155,
+            196
+          ],
+          [
+            156,
+            196
+          ],
+          [
+            157,
+            196
+          ],
+          [
+            157,
+            197
+          ],
+          [
+            157,
+            198
+          ]
+        ]
+      ],
+      "isolatedPerimeter": [],
+      "localConnectivity": {
+        "window": [
+          151,
+          193,
+          159,
+          201
+        ],
+        "before": 81,
+        "after": 78,
+        "legitimateBlockedCells": 3,
+        "lostOther": []
+      },
+      "points": [],
+      "reachableLocal": [
+        "155,196",
+        "156,196",
+        "154,196",
+        "155,195",
+        "157,196",
+        "156,195",
+        "153,196",
+        "154,195",
+        "155,194",
+        "158,196",
+        "157,197",
+        "157,195",
+        "156,194",
+        "152,196",
+        "153,197",
+        "153,195",
+        "154,194",
+        "155,193",
+        "159,196",
+        "158,197",
+        "158,195",
+        "157,198",
+        "157,194",
+        "156,193",
+        "151,196",
+        "152,197",
+        "152,195",
+        "153,198",
+        "153,194",
+        "154,193",
+        "159,197",
+        "159,195",
+        "158,198",
+        "158,194",
+        "156,198",
+        "157,199",
+        "157,193",
+        "151,197",
+        "151,195",
+        "152,198",
+        "152,194",
+        "154,198",
+        "153,199",
+        "153,193",
+        "159,198",
+        "159,194",
+        "158,199",
+        "158,193",
+        "155,198",
+        "156,199",
+        "157,200",
+        "151,198",
+        "151,194",
+        "152,199",
+        "152,193",
+        "154,199",
+        "153,200",
+        "159,199",
+        "159,193",
+        "158,200",
+        "155,199",
+        "156,200",
+        "157,201",
+        "151,199",
+        "151,193",
+        "152,200",
+        "154,200",
+        "153,201",
+        "159,200",
+        "158,201",
+        "155,200",
+        "156,201",
+        "151,200",
+        "152,201",
+        "154,201",
+        "159,201",
+        "155,201",
+        "151,201"
+      ],
+      "fullContour": true,
+      "views": {
+        "norte": {
+          "available": true,
+          "player": [
+            155,
+            196
+          ],
+          "frame": [
+            144,
+            144
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "sort": {
+            "table": 881,
+            "player": 878
+          },
+          "coveredPlayerPixels": 919,
+          "playerOpaquePixels": 919,
+          "coverageRatio": 1,
+          "opacity": 255,
+          "note": "Alpha measured only for visual occlusion, never collision; inspection positioning may cross disconnected components",
+          "reachableFromArrival": true,
+          "capture": "controle-aberto-norte.png"
+        },
+        "norte2": {
+          "available": true,
+          "player": [
+            155,
+            195
+          ],
+          "frame": [
+            144,
+            144
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "sort": {
+            "table": 881,
+            "player": 877
+          },
+          "coveredPlayerPixels": 291,
+          "playerOpaquePixels": 919,
+          "coverageRatio": 0.31664853101196955,
+          "opacity": 255,
+          "note": "Alpha measured only for visual occlusion, never collision; inspection positioning may cross disconnected components",
+          "reachableFromArrival": true,
+          "capture": "controle-aberto-norte2.png"
+        },
+        "sul": {
+          "available": true,
+          "player": [
+            155,
+            198
+          ],
+          "frame": [
+            144,
+            144
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "sort": {
+            "table": 877,
+            "player": 887
+          },
+          "coveredPlayerPixels": 0,
+          "playerOpaquePixels": 975,
+          "coverageRatio": 0,
+          "opacity": 255,
+          "note": "Alpha measured only for visual occlusion, never collision; inspection positioning may cross disconnected components",
+          "reachableFromArrival": true,
+          "capture": "controle-aberto-sul.png"
+        },
+        "oeste": {
+          "available": true,
+          "player": [
+            153,
+            197
+          ],
+          "frame": [
+            144,
+            144
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "sort": {
+            "table": 881,
+            "player": 880
+          },
+          "coveredPlayerPixels": 0,
+          "playerOpaquePixels": 712,
+          "coverageRatio": 0,
+          "opacity": 255,
+          "note": "Alpha measured only for visual occlusion, never collision; inspection positioning may cross disconnected components",
+          "reachableFromArrival": true,
+          "capture": "controle-aberto-oeste.png"
+        },
+        "leste": {
+          "available": true,
+          "player": [
+            157,
+            197
+          ],
+          "frame": [
+            144,
+            144
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "sort": {
+            "table": 881,
+            "player": 880
+          },
+          "coveredPlayerPixels": 0,
+          "playerOpaquePixels": 706,
+          "coverageRatio": 0,
+          "opacity": 255,
+          "note": "Alpha measured only for visual occlusion, never collision; inspection positioning may cross disconnected components",
+          "reachableFromArrival": true,
+          "capture": "controle-aberto-leste.png"
+        }
+      }
+    },
+    {
+      "label": "MIF(58,16)",
+      "original": [
+        58,
+        16
+      ],
+      "logical": [
+        96,
+        51
+      ],
+      "eventIds": [
+        942,
+        943,
+        944
+      ],
+      "visualEventId": 943,
+      "base": [
+        [
+          95,
+          51
+        ],
+        [
+          96,
+          51
+        ],
+        [
+          97,
+          51
+        ]
+      ],
+      "approaches": [
+        {
+          "from": [
+            95,
+            50
+          ],
+          "to": [
+            95,
+            51
+          ],
+          "d": 2,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            94,
+            51
+          ],
+          "to": [
+            95,
+            51
+          ],
+          "d": 6,
+          "accessibleFloor": false,
+          "reason": "Existing scenario preserved"
+        },
+        {
+          "from": [
+            95,
+            52
+          ],
+          "to": [
+            95,
+            51
+          ],
+          "d": 8,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            96,
+            50
+          ],
+          "to": [
+            96,
+            51
+          ],
+          "d": 2,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            96,
+            52
+          ],
+          "to": [
+            96,
+            51
+          ],
+          "d": 8,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            97,
+            50
+          ],
+          "to": [
+            97,
+            51
+          ],
+          "d": 2,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            98,
+            51
+          ],
+          "to": [
+            97,
+            51
+          ],
+          "d": 4,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            97,
+            52
+          ],
+          "to": [
+            97,
+            51
+          ],
+          "d": 8,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            96,
+            52
+          ],
+          [
+            97,
+            52
+          ],
+          [
+            98,
+            52
+          ],
+          [
+            98,
+            51
+          ],
+          [
+            98,
+            50
+          ],
+          [
+            97,
+            50
+          ],
+          [
+            96,
+            50
+          ],
+          [
+            95,
+            50
+          ]
+        ],
+        [
+          [
+            96,
+            52
+          ],
+          [
+            97,
+            52
+          ],
+          [
+            98,
+            52
+          ],
+          [
+            98,
+            51
+          ],
+          [
+            98,
+            50
+          ],
+          [
+            97,
+            50
+          ],
+          [
+            96,
+            50
+          ]
+        ],
+        [
+          [
+            96,
+            52
+          ],
+          [
+            97,
+            52
+          ],
+          [
+            98,
+            52
+          ],
+          [
+            98,
+            51
+          ],
+          [
+            98,
+            50
+          ],
+          [
+            97,
+            50
+          ]
+        ],
+        [
+          [
+            96,
+            52
+          ],
+          [
+            97,
+            52
+          ],
+          [
+            98,
+            52
+          ],
+          [
+            98,
+            51
+          ],
+          [
+            98,
+            50
+          ]
+        ],
+        [
+          [
+            96,
+            52
+          ],
+          [
+            97,
+            52
+          ],
+          [
+            98,
+            52
+          ],
+          [
+            98,
+            51
+          ]
+        ],
+        [
+          [
+            96,
+            52
+          ],
+          [
+            95,
+            52
+          ]
+        ],
+        [
+          [
+            96,
+            52
+          ]
+        ],
+        [
+          [
+            96,
+            52
+          ],
+          [
+            97,
+            52
+          ]
+        ],
+        [
+          [
+            96,
+            52
+          ],
+          [
+            97,
+            52
+          ],
+          [
+            98,
+            52
+          ]
+        ]
+      ],
+      "isolatedPerimeter": [],
+      "localConnectivity": {
+        "window": [
+          92,
+          47,
+          100,
+          55
+        ],
+        "before": 36,
+        "after": 33,
+        "legitimateBlockedCells": 3,
+        "lostOther": []
+      },
+      "points": [],
+      "reachableLocal": [
+        "96,52",
+        "97,52",
+        "95,52",
+        "96,53",
+        "98,52",
+        "97,53",
+        "95,53",
+        "96,54",
+        "99,52",
+        "98,53",
+        "98,51",
+        "97,54",
+        "95,54",
+        "96,55",
+        "100,52",
+        "99,53",
+        "99,51",
+        "98,54",
+        "98,50",
+        "97,55",
+        "95,55",
+        "100,53",
+        "100,51",
+        "99,54",
+        "99,50",
+        "98,55",
+        "97,50",
+        "100,54",
+        "100,50",
+        "99,55",
+        "96,50",
+        "100,55",
+        "95,50"
+      ],
+      "fullContour": true,
+      "views": {
+        "norte": {
+          "available": true,
+          "player": [
+            96,
+            50
+          ],
+          "frame": [
+            144,
+            144
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "sort": {
+            "table": 166,
+            "player": 158
+          },
+          "coveredPlayerPixels": 919,
+          "playerOpaquePixels": 919,
+          "coverageRatio": 1,
+          "opacity": 255,
+          "note": "Alpha measured only for visual occlusion, never collision; inspection positioning may cross disconnected components",
+          "reachableFromArrival": true,
+          "capture": "mif58-16-norte.png"
+        },
+        "norte2": {
+          "available": false,
+          "reason": "Existing wall/scenario; no player placed inside obstacle"
+        },
+        "sul": {
+          "available": true,
+          "player": [
+            96,
+            52
+          ],
+          "frame": [
+            144,
+            144
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "sort": {
+            "table": 162,
+            "player": 166
+          },
+          "coveredPlayerPixels": 0,
+          "playerOpaquePixels": 975,
+          "coverageRatio": 0,
+          "opacity": 255,
+          "note": "Alpha measured only for visual occlusion, never collision; inspection positioning may cross disconnected components",
+          "reachableFromArrival": true,
+          "capture": "mif58-16-sul.png"
+        },
+        "oeste": {
+          "available": false,
+          "reason": "Existing wall/scenario; no player placed inside obstacle"
+        },
+        "leste": {
+          "available": true,
+          "player": [
+            98,
+            51
+          ],
+          "frame": [
+            144,
+            144
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "sort": {
+            "table": 166,
+            "player": 164
+          },
+          "coveredPlayerPixels": 0,
+          "playerOpaquePixels": 706,
+          "coverageRatio": 0,
+          "opacity": 255,
+          "note": "Alpha measured only for visual occlusion, never collision; inspection positioning may cross disconnected components",
+          "reachableFromArrival": true,
+          "capture": "mif58-16-leste.png"
+        }
+      }
+    },
+    {
+      "label": "MIF(49,11)",
+      "original": [
+        49,
+        11
+      ],
+      "logical": [
+        123,
+        36
+      ],
+      "eventIds": [
+        945,
+        946,
+        947
+      ],
+      "visualEventId": 946,
+      "base": [
+        [
+          122,
+          36
+        ],
+        [
+          123,
+          36
+        ],
+        [
+          124,
+          36
+        ]
+      ],
+      "approaches": [
+        {
+          "from": [
+            122,
+            35
+          ],
+          "to": [
+            122,
+            36
+          ],
+          "d": 2,
+          "accessibleFloor": true,
+          "reachableFromArrival": false,
+          "blocked": true
+        },
+        {
+          "from": [
+            121,
+            36
+          ],
+          "to": [
+            122,
+            36
+          ],
+          "d": 6,
+          "accessibleFloor": false,
+          "reason": "Existing scenario preserved"
+        },
+        {
+          "from": [
+            122,
+            37
+          ],
+          "to": [
+            122,
+            36
+          ],
+          "d": 8,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            123,
+            35
+          ],
+          "to": [
+            123,
+            36
+          ],
+          "d": 2,
+          "accessibleFloor": true,
+          "reachableFromArrival": false,
+          "blocked": true
+        },
+        {
+          "from": [
+            123,
+            37
+          ],
+          "to": [
+            123,
+            36
+          ],
+          "d": 8,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            124,
+            35
+          ],
+          "to": [
+            124,
+            36
+          ],
+          "d": 2,
+          "accessibleFloor": true,
+          "reachableFromArrival": false,
+          "blocked": true
+        },
+        {
+          "from": [
+            125,
+            36
+          ],
+          "to": [
+            124,
+            36
+          ],
+          "d": 4,
+          "accessibleFloor": false,
+          "reason": "Existing scenario preserved"
+        },
+        {
+          "from": [
+            124,
+            37
+          ],
+          "to": [
+            124,
+            36
+          ],
+          "d": 8,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            123,
+            37
+          ],
+          [
+            122,
+            37
+          ]
+        ],
+        [
+          [
+            123,
+            37
+          ]
+        ],
+        [
+          [
+            123,
+            37
+          ],
+          [
+            124,
+            37
+          ]
+        ]
+      ],
+      "isolatedPerimeter": [
+        [
+          122,
+          35
+        ],
+        [
+          123,
+          35
+        ],
+        [
+          124,
+          35
+        ]
+      ],
+      "localConnectivity": {
+        "window": [
+          119,
+          32,
+          127,
+          40
+        ],
+        "before": 18,
+        "after": 12,
+        "legitimateBlockedCells": 3,
+        "lostOther": [
+          "123,35",
+          "124,35",
+          "122,35"
+        ]
+      },
+      "points": [],
+      "reachableLocal": [
+        "123,37",
+        "124,37",
+        "122,37",
+        "123,38",
+        "124,38",
+        "122,38",
+        "123,39",
+        "124,39",
+        "122,39",
+        "123,40",
+        "124,40",
+        "122,40"
+      ],
+      "fullContour": false,
+      "views": {
+        "norte": {
+          "available": true,
+          "player": [
+            123,
+            35
+          ],
+          "frame": [
+            144,
+            144
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "sort": {
+            "table": 63,
+            "player": 56
+          },
+          "coveredPlayerPixels": 919,
+          "playerOpaquePixels": 919,
+          "coverageRatio": 1,
+          "opacity": 255,
+          "note": "Alpha measured only for visual occlusion, never collision; inspection positioning may cross disconnected components",
+          "reachableFromArrival": false,
+          "capture": "mif49-11-norte.png"
+        },
+        "norte2": {
+          "available": false,
+          "reason": "Existing wall/scenario; no player placed inside obstacle"
+        },
+        "sul": {
+          "available": true,
+          "player": [
+            123,
+            37
+          ],
+          "frame": [
+            144,
+            144
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "sort": {
+            "table": 59,
+            "player": 64
+          },
+          "coveredPlayerPixels": 0,
+          "playerOpaquePixels": 975,
+          "coverageRatio": 0,
+          "opacity": 255,
+          "note": "Alpha measured only for visual occlusion, never collision; inspection positioning may cross disconnected components",
+          "reachableFromArrival": true,
+          "capture": "mif49-11-sul.png"
+        },
+        "oeste": {
+          "available": false,
+          "reason": "Existing wall/scenario; no player placed inside obstacle"
+        },
+        "leste": {
+          "available": false,
+          "reason": "Existing wall/scenario; no player placed inside obstacle"
+        }
+      }
+    },
+    {
+      "label": "MIF(51,11)",
+      "original": [
+        51,
+        11
+      ],
+      "logical": [
+        117,
+        36
+      ],
+      "eventIds": [
+        948,
+        949,
+        950
+      ],
+      "visualEventId": 949,
+      "base": [
+        [
+          116,
+          36
+        ],
+        [
+          117,
+          36
+        ],
+        [
+          118,
+          36
+        ]
+      ],
+      "approaches": [
+        {
+          "from": [
+            116,
+            35
+          ],
+          "to": [
+            116,
+            36
+          ],
+          "d": 2,
+          "accessibleFloor": true,
+          "reachableFromArrival": false,
+          "blocked": true
+        },
+        {
+          "from": [
+            115,
+            36
+          ],
+          "to": [
+            116,
+            36
+          ],
+          "d": 6,
+          "accessibleFloor": false,
+          "reason": "Existing scenario preserved"
+        },
+        {
+          "from": [
+            116,
+            37
+          ],
+          "to": [
+            116,
+            36
+          ],
+          "d": 8,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            117,
+            35
+          ],
+          "to": [
+            117,
+            36
+          ],
+          "d": 2,
+          "accessibleFloor": true,
+          "reachableFromArrival": false,
+          "blocked": true
+        },
+        {
+          "from": [
+            117,
+            37
+          ],
+          "to": [
+            117,
+            36
+          ],
+          "d": 8,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            118,
+            35
+          ],
+          "to": [
+            118,
+            36
+          ],
+          "d": 2,
+          "accessibleFloor": true,
+          "reachableFromArrival": false,
+          "blocked": true
+        },
+        {
+          "from": [
+            119,
+            36
+          ],
+          "to": [
+            118,
+            36
+          ],
+          "d": 4,
+          "accessibleFloor": false,
+          "reason": "Existing scenario preserved"
+        },
+        {
+          "from": [
+            118,
+            37
+          ],
+          "to": [
+            118,
+            36
+          ],
+          "d": 8,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            117,
+            37
+          ],
+          [
+            116,
+            37
+          ]
+        ],
+        [
+          [
+            117,
+            37
+          ]
+        ],
+        [
+          [
+            117,
+            37
+          ],
+          [
+            118,
+            37
+          ]
+        ]
+      ],
+      "isolatedPerimeter": [
+        [
+          116,
+          35
+        ],
+        [
+          117,
+          35
+        ],
+        [
+          118,
+          35
+        ]
+      ],
+      "localConnectivity": {
+        "window": [
+          113,
+          32,
+          121,
+          40
+        ],
+        "before": 18,
+        "after": 12,
+        "legitimateBlockedCells": 3,
+        "lostOther": [
+          "117,35",
+          "118,35",
+          "116,35"
+        ]
+      },
+      "points": [],
+      "reachableLocal": [
+        "117,37",
+        "118,37",
+        "116,37",
+        "117,38",
+        "118,38",
+        "116,38",
+        "117,39",
+        "118,39",
+        "116,39",
+        "117,40",
+        "118,40",
+        "116,40"
+      ],
+      "fullContour": false,
+      "views": {
+        "norte": {
+          "available": true,
+          "player": [
+            117,
+            35
+          ],
+          "frame": [
+            144,
+            144
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "sort": {
+            "table": 64,
+            "player": 56
+          },
+          "coveredPlayerPixels": 919,
+          "playerOpaquePixels": 919,
+          "coverageRatio": 1,
+          "opacity": 255,
+          "note": "Alpha measured only for visual occlusion, never collision; inspection positioning may cross disconnected components",
+          "reachableFromArrival": false,
+          "capture": "mif51-11-norte.png"
+        },
+        "norte2": {
+          "available": false,
+          "reason": "Existing wall/scenario; no player placed inside obstacle"
+        },
+        "sul": {
+          "available": true,
+          "player": [
+            117,
+            37
+          ],
+          "frame": [
+            144,
+            144
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "sort": {
+            "table": 60,
+            "player": 64
+          },
+          "coveredPlayerPixels": 0,
+          "playerOpaquePixels": 975,
+          "coverageRatio": 0,
+          "opacity": 255,
+          "note": "Alpha measured only for visual occlusion, never collision; inspection positioning may cross disconnected components",
+          "reachableFromArrival": true,
+          "capture": "mif51-11-sul.png"
+        },
+        "oeste": {
+          "available": false,
+          "reason": "Existing wall/scenario; no player placed inside obstacle"
+        },
+        "leste": {
+          "available": false,
+          "reason": "Existing wall/scenario; no player placed inside obstacle"
+        }
+      }
+    },
+    {
+      "label": "MIF(48,23)",
+      "original": [
+        48,
+        23
+      ],
+      "logical": [
+        126,
+        72
+      ],
+      "eventIds": [
+        951,
+        952,
+        953
+      ],
+      "visualEventId": 952,
+      "base": [
+        [
+          125,
+          72
+        ],
+        [
+          126,
+          72
+        ],
+        [
+          127,
+          72
+        ]
+      ],
+      "approaches": [
+        {
+          "from": [
+            125,
+            71
+          ],
+          "to": [
+            125,
+            72
+          ],
+          "d": 2,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            124,
+            72
+          ],
+          "to": [
+            125,
+            72
+          ],
+          "d": 6,
+          "accessibleFloor": false,
+          "reason": "Existing scenario preserved"
+        },
+        {
+          "from": [
+            125,
+            73
+          ],
+          "to": [
+            125,
+            72
+          ],
+          "d": 8,
+          "accessibleFloor": true,
+          "reachableFromArrival": false,
+          "blocked": true
+        },
+        {
+          "from": [
+            126,
+            71
+          ],
+          "to": [
+            126,
+            72
+          ],
+          "d": 2,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            126,
+            73
+          ],
+          "to": [
+            126,
+            72
+          ],
+          "d": 8,
+          "accessibleFloor": true,
+          "reachableFromArrival": false,
+          "blocked": true
+        },
+        {
+          "from": [
+            127,
+            71
+          ],
+          "to": [
+            127,
+            72
+          ],
+          "d": 2,
+          "accessibleFloor": true,
+          "reachableFromArrival": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            128,
+            72
+          ],
+          "to": [
+            127,
+            72
+          ],
+          "d": 4,
+          "accessibleFloor": false,
+          "reason": "Existing scenario preserved"
+        },
+        {
+          "from": [
+            127,
+            73
+          ],
+          "to": [
+            127,
+            72
+          ],
+          "d": 8,
+          "accessibleFloor": true,
+          "reachableFromArrival": false,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            126,
+            71
+          ],
+          [
+            125,
+            71
+          ]
+        ],
+        [
+          [
+            126,
+            71
+          ]
+        ],
+        [
+          [
+            126,
+            71
+          ],
+          [
+            127,
+            71
+          ]
+        ]
+      ],
+      "isolatedPerimeter": [
+        [
+          125,
+          73
+        ],
+        [
+          126,
+          73
+        ],
+        [
+          127,
+          73
+        ]
+      ],
+      "localConnectivity": {
+        "window": [
+          122,
+          68,
+          130,
+          76
+        ],
+        "before": 18,
+        "after": 12,
+        "legitimateBlockedCells": 3,
+        "lostOther": [
+          "126,73",
+          "127,73",
+          "125,73"
+        ]
+      },
+      "points": [
+        {
+          "id": 823,
+          "position": [
+            126,
+            69
+          ],
+          "approaches": [
+            {
+              "position": [
+                126,
+                68
+              ],
+              "before": true,
+              "after": true
+            },
+            {
+              "position": [
+                126,
+                70
+              ],
+              "before": true,
+              "after": true
+            },
+            {
+              "position": [
+                125,
+                69
+              ],
+              "before": true,
+              "after": true
+            },
+            {
+              "position": [
+                127,
+                69
+              ],
+              "before": true,
+              "after": true
+            }
+          ]
+        }
+      ],
+      "reachableLocal": [
+        "126,71",
+        "127,71",
+        "125,71",
+        "126,70",
+        "127,70",
+        "125,70",
+        "126,69",
+        "127,69",
+        "125,69",
+        "126,68",
+        "127,68",
+        "125,68"
+      ],
+      "fullContour": false,
+      "views": {
+        "norte": {
+          "available": true,
+          "player": [
+            126,
+            71
+          ],
+          "frame": [
+            144,
+            144
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "sort": {
+            "table": 273,
+            "player": 265
+          },
+          "coveredPlayerPixels": 919,
+          "playerOpaquePixels": 919,
+          "coverageRatio": 1,
+          "opacity": 255,
+          "note": "Alpha measured only for visual occlusion, never collision; inspection positioning may cross disconnected components",
+          "reachableFromArrival": true,
+          "capture": "mif48-23-norte.png"
+        },
+        "norte2": {
+          "available": true,
+          "player": [
+            126,
+            70
+          ],
+          "frame": [
+            144,
+            144
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "sort": {
+            "table": 273,
+            "player": 265
+          },
+          "coveredPlayerPixels": 291,
+          "playerOpaquePixels": 919,
+          "coverageRatio": 0.31664853101196955,
+          "opacity": 255,
+          "note": "Alpha measured only for visual occlusion, never collision; inspection positioning may cross disconnected components",
+          "reachableFromArrival": true,
+          "capture": "mif48-23-norte2.png"
+        },
+        "sul": {
+          "available": true,
+          "player": [
+            126,
+            73
+          ],
+          "frame": [
+            144,
+            144
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "sort": {
+            "table": 269,
+            "player": 273
+          },
+          "coveredPlayerPixels": 0,
+          "playerOpaquePixels": 975,
+          "coverageRatio": 0,
+          "opacity": 255,
+          "note": "Alpha measured only for visual occlusion, never collision; inspection positioning may cross disconnected components",
+          "reachableFromArrival": false,
+          "capture": "mif48-23-sul.png"
+        },
+        "oeste": {
+          "available": false,
+          "reason": "Existing wall/scenario; no player placed inside obstacle"
+        },
+        "leste": {
+          "available": false,
+          "reason": "Existing wall/scenario; no player placed inside obstacle"
+        }
+      }
+    }
+  ],
+  "preservation": [
+    {
+      "id": 842,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 843,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 844,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 845,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 846,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 847,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 848,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 849,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 850,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 851,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 852,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 853,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 854,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 855,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 856,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 857,
+      "kind": "baggage",
+      "file": "!$Arena_Fang_baggage_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 858,
+      "kind": "baggage",
+      "file": "!$Arena_Fang_baggage_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 859,
+      "kind": "baggage",
+      "file": "!$Arena_Fang_baggage_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 860,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 862,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 864,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 866,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 868,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 870,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 872,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 874,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 876,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 878,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 880,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 882,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 884,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 886,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 888,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 890,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 892,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 894,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 896,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 898,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 900,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 902,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 904,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 906,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 908,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 910,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 912,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 914,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 916,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 918,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 920,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 922,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 924,
+      "kind": "table3",
+      "file": "!Arena_Stonekeep_Table3_V01",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 927,
+      "kind": "table3",
+      "file": "!Arena_Stonekeep_Table3_V01",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 930,
+      "kind": "table3",
+      "file": "!Arena_Stonekeep_Table3_V01",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 933,
+      "kind": "table3",
+      "file": "!Arena_Stonekeep_Table3_V01",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 936,
+      "kind": "table3",
+      "file": "!Arena_Stonekeep_Table3_V01",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "repairs": [
+    {
+      "repair": {
+        "from": [
+          154,
+          197
+        ],
+        "to": [
+          154,
+          198
+        ],
+        "arrival": [
+          155,
+          196
+        ],
+        "reachableFromArrival": true,
+        "method": "one native legal adjacent step, destination connected locally to case arrival"
+      },
+      "count": 15,
+      "save": false,
+      "original": null
+    },
+    {
+      "repair": {
+        "from": [
+          155,
+          197
+        ],
+        "to": [
+          155,
+          198
+        ],
+        "arrival": [
+          155,
+          196
+        ],
+        "reachableFromArrival": true,
+        "method": "one native legal adjacent step, destination connected locally to case arrival"
+      },
+      "count": 15,
+      "save": false,
+      "original": null
+    },
+    {
+      "repair": {
+        "from": [
+          156,
+          197
+        ],
+        "to": [
+          156,
+          198
+        ],
+        "arrival": [
+          155,
+          196
+        ],
+        "reachableFromArrival": true,
+        "method": "one native legal adjacent step, destination connected locally to case arrival"
+      },
+      "count": 15,
+      "save": false,
+      "original": null
+    },
+    {
+      "repair": {
+        "from": [
+          95,
+          51
+        ],
+        "to": [
+          95,
+          52
+        ],
+        "arrival": [
+          96,
+          52
+        ],
+        "reachableFromArrival": true,
+        "method": "one native legal adjacent step, destination connected locally to case arrival"
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        58,
+        16
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          96,
+          51
+        ],
+        "to": [
+          96,
+          52
+        ],
+        "arrival": [
+          96,
+          52
+        ],
+        "reachableFromArrival": true,
+        "method": "one native legal adjacent step, destination connected locally to case arrival"
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        58,
+        16
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          97,
+          51
+        ],
+        "to": [
+          97,
+          52
+        ],
+        "arrival": [
+          96,
+          52
+        ],
+        "reachableFromArrival": true,
+        "method": "one native legal adjacent step, destination connected locally to case arrival"
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        58,
+        16
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          122,
+          36
+        ],
+        "to": [
+          122,
+          37
+        ],
+        "arrival": [
+          123,
+          37
+        ],
+        "reachableFromArrival": true,
+        "method": "one native legal adjacent step, destination connected locally to case arrival"
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        49,
+        11
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          123,
+          36
+        ],
+        "to": [
+          123,
+          37
+        ],
+        "arrival": [
+          123,
+          37
+        ],
+        "reachableFromArrival": true,
+        "method": "one native legal adjacent step, destination connected locally to case arrival"
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        49,
+        11
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          124,
+          36
+        ],
+        "to": [
+          124,
+          37
+        ],
+        "arrival": [
+          123,
+          37
+        ],
+        "reachableFromArrival": true,
+        "method": "one native legal adjacent step, destination connected locally to case arrival"
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        49,
+        11
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          116,
+          36
+        ],
+        "to": [
+          116,
+          37
+        ],
+        "arrival": [
+          117,
+          37
+        ],
+        "reachableFromArrival": true,
+        "method": "one native legal adjacent step, destination connected locally to case arrival"
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        51,
+        11
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          117,
+          36
+        ],
+        "to": [
+          117,
+          37
+        ],
+        "arrival": [
+          117,
+          37
+        ],
+        "reachableFromArrival": true,
+        "method": "one native legal adjacent step, destination connected locally to case arrival"
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        51,
+        11
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          118,
+          36
+        ],
+        "to": [
+          118,
+          37
+        ],
+        "arrival": [
+          117,
+          37
+        ],
+        "reachableFromArrival": true,
+        "method": "one native legal adjacent step, destination connected locally to case arrival"
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        51,
+        11
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          125,
+          72
+        ],
+        "to": [
+          125,
+          71
+        ],
+        "arrival": [
+          126,
+          71
+        ],
+        "reachableFromArrival": true,
+        "method": "one native legal adjacent step, destination connected locally to case arrival"
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        48,
+        23
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          126,
+          72
+        ],
+        "to": [
+          126,
+          71
+        ],
+        "arrival": [
+          126,
+          71
+        ],
+        "reachableFromArrival": true,
+        "method": "one native legal adjacent step, destination connected locally to case arrival"
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        48,
+        23
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          127,
+          72
+        ],
+        "to": [
+          127,
+          71
+        ],
+        "arrival": [
+          126,
+          71
+        ],
+        "reachableFromArrival": true,
+        "method": "one native legal adjacent step, destination connected locally to case arrival"
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        48,
+        23
+      ]
+    }
+  ],
+  "reentryCount": 15,
+  "normalSavingBlocked": true,
+  "persistentLocalStorageAndControlledIndexedDBUnchanged": true,
+  "normalCampaignFixtureRestored": true,
+  "titleDiscard": true,
+  "debugDisabledEntryRefused": true,
+  "errors": [],
+  "missing": [],
+  "captures": {
+    "controle-aberto-leste.png": "9f849664a15cab7df7afe92463801a1c2e2f04e2588bae042d3e4787907209eb",
+    "controle-aberto-norte.png": "ef529079aaf07ee8c8a911134ad44118f7cb6113dc9f7e7b565e2b1c9e43f59d",
+    "controle-aberto-norte2.png": "ac5fc3210b9f0e41653f81b798719866a0699d3a605f2e71ea59e53da879f3d3",
+    "controle-aberto-oeste.png": "c664227790f9437b2c02bd425353ca6b99c830072ed6d5aa5a57143a3e41785a",
+    "controle-aberto-sul.png": "a5737d88583a37159ccbaaf4073e70f16a0bb907291b4b6b9ce345a0373bf208",
+    "mif48-23-norte.png": "cfeb2659c9ebe551d7b52028bf51d0851dfd85b0e28b038628663f463e2537af",
+    "mif48-23-norte2.png": "27eda20a644ad851d27442526cd574655ad3b2f3f937e5c6a99d79bc0371b5d8",
+    "mif48-23-sul.png": "5b7a10146700bb6fec29a9312b4301ca519ac20d452a3f30bff3819956120e9c",
+    "mif49-11-norte.png": "a50a09d2c3fb727e56227e9e7e4a93d9ecdde12752af86a2bf7d5138ff56d260",
+    "mif49-11-sul.png": "d978d30f5759a836f0ea5a421d0836cbdc5b32c5a0f7d49094e8763e0c48f549",
+    "mif51-11-norte.png": "33c0084d7a33c4debaa8b6ce3c21017ef9ecf7e2d39969feb62cd8917788a4f7",
+    "mif51-11-sul.png": "911d619bdf5cb3f3dce879f3ac181c8952bd5b0af4a0c0eafc48b15325bc2ca7",
+    "mif58-16-leste.png": "d23f3f81668472079786b5a651b707f1a2b2f944fb6ccac4f98c39823b426dea",
+    "mif58-16-norte.png": "cff09db375c45d3ae955a4213fff2dbea76c21c995898d25287e33a9118edfa7",
+    "mif58-16-sul.png": "d806e86118793451f54ae5fc943e97e3df0d13635c545845932c8e778f5d8b65"
+  },
+  "limits": "Physical conflicts retained, not a pass for all placements. Controlled fixtures and native accelerated local movement; local9x9 connectivity only. No personal/historical saves, campaign-wide test, original movement observation or owner approval of3x1 contract."
+}
