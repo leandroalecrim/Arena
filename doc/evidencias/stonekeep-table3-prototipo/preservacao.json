@@ -1,0 +1,69 @@
+{
+  "baseDevelop": "459ab1674a27c5eed96c5fc18fa26956954955f4",
+  "imageApproval": {
+    "by": "Responsável, instrução desta entrega",
+    "commit": "8a808481998227d85b3487c8d21c13049c77cfe3",
+    "asset": "art/candidates/stonekeep-table3-v01/table3-ew.png",
+    "sha256": "0e585fab732f80e7c857c193c40bfa95532f6570e8b8ab13310cd6c5545e4974",
+    "approved": true
+  },
+  "contractOwnerApproved": false,
+  "technicalRecommendation": "3x1 viable in five RAM cases; no change to artwork/coordinate/geometry; owner assessment pending",
+  "runtimeFilesChanged": [],
+  "TABLE1PixelsAndActiveContractUnchanged": true,
+  "RAMSlots": [
+    924,
+    939
+  ],
+  "sourceMapSlots": 924,
+  "prototypeEvents": 15,
+  "combined": {
+    "cases": 5,
+    "repairs": 15,
+    "existingPropsChecked": 50,
+    "TABLE1Checked": 32
+  },
+  "additionalIsolationFocus": {
+    "artificialGoldDiscarded": 123,
+    "normalSavingBlocked": true,
+    "normalFixtureReloadedWithoutPrototype": true,
+    "localStorageAndControlledIndexedDBUnchanged": true,
+    "debugOffHiddenAndRefused": true
+  },
+  "captureProvenance": {
+    "nativeCanvasCount": 10,
+    "combined": "Native captures from combined run",
+    "isolation": "Hashes refer to existing combined captures, no recapture",
+    "contactBoard": "1:1 native crops, no asset resampling"
+  },
+  "retention": {
+    "worktree": "One evaluation checkout, keep pending contract assessment",
+    "output": "doc/evidencias/stonekeep-table3-prototipo, selected native captures/results retained",
+    "temporary": "Browser contexts/server live only during test; disposed in finally. No per-case checkout, duplicated extraction or persistent profile"
+  },
+  "files": {
+    "comparacao-norte-sul.png": "0db16b5c41e2f88928d7a75e6cb30a01d11b1108f2fe6a335442ebe76250acc7",
+    "mif23-37-norte.png": "38b327b2d382644d9c6b623b3025f15400e1e14b5f683b27cce7bc227c1576ea",
+    "mif23-37-sul.png": "297bc30396a7eb360ce596812aef76b8f36cf8dec4943a61cee3583ce4a5740f",
+    "mif32-50-norte.png": "c2997e446c445b4396f1b58826bd8f3d8fdacbad4074401fc818bbfdd7e337a0",
+    "mif32-50-sul.png": "8c1b7d463b047b4e4adc0f6ae37026534bf4479cf5d474c3f9f5d6b5edb09893",
+    "mif43-65-norte.png": "5a3aa47e10cef53a5253df298bfda97f0e9b55cbb51bdb7b0c79910632f8729e",
+    "mif43-65-sul.png": "d2f41b5c0233eb07e64f665c946425988e70fc7e466fa2d43629fe8389cd09e9",
+    "mif46-13-norte.png": "e7ddbb1695b24e6e7656556d5303bd922dc28e4c0666a9507d447f318e43103c",
+    "mif46-13-sul.png": "a8afeb09752f8b11de48426977522292923a6b5ac7d330c2c9dd19530effc771",
+    "mif72-21-norte.png": "e26660c12ae364cc76228549053a8ddfcea1fc33af5d7f48f244ad49fbdbbfff",
+    "mif72-21-sul.png": "79d41600c325c9ce275c6a116721acecf167d684f95a10f04a30ec85fa3f9aaf"
+  },
+  "contractReproducibility": {
+    "stableGenerations": 2,
+    "sha256": "1a6d49f2f3850d24d2a95040ffd2c9793196f9c2cb5226c6e8a01a9e61d666ca",
+    "campaignMapRebuilt": false
+  },
+  "toolHashes": {
+    "tools/build-table3-prototype-contract.py": "24d2a05401102e55251316fa0db8dd5149e888eb9f66ac79789b20200433bf8b",
+    "tools/serve-stonekeep-object.cjs": "f4e7c97542f4d325763c57812050f463393d229d3b7381adb00bc4eb42e83b8b",
+    "tools/prototypes/stonekeep-object.js": "b5d2363d522fa9aca80bbdf0575ce5e6f614f2c98f6f5aa84b848ca77e034887",
+    "tools/test-stonekeep-table3-prototype.cjs": "2690bb037a03dd8a76426213c1d50955cda563611bc1b6e68b3702d6816d6f81",
+    "tools/review-table3-prototype-captures.py": "9131dc2cc26a2b1ec8bb8e48caed2e461962c71a84b1c7977e7f6997efcced55"
+  }
+}

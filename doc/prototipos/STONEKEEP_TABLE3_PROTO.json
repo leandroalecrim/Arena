@@ -1,0 +1,682 @@
+{
+  "schemaVersion": 1,
+  "kind": "TABLE3",
+  "approvedCommit": "8a808481998227d85b3487c8d21c13049c77cfe3",
+  "approvedAsset": "art/candidates/stonekeep-table3-v01/table3-ew.png",
+  "approvedSha256": "0e585fab732f80e7c857c193c40bfa95532f6570e8b8ab13310cd6c5545e4974",
+  "baseDevelop": "459ab1674a27c5eed96c5fc18fa26956954955f4",
+  "sourceMapId": 15,
+  "sourceEventSlots": 924,
+  "sourceMapSha256": "5c9dca457eaa17f70ea28c87338514f4f6c14b73e2b9f59329c782b6121cb39b",
+  "sourceLayersCacheSha256": "066c812ab9ef29401f90374dff7b6b66f6113af73fe2b0ce3ce4db4b6c2cd563",
+  "sourceResource": "STKEEP1 flat47 / TABLE3.IMG / MAP1 0x802f; cached layers reused, no new extraction",
+  "projection": "MV=(3+3*(89-MIFx),3+3*MIFy); original X reflected",
+  "image": {
+    "cell": [
+      144,
+      96
+    ],
+    "canvasAnchor": [
+      72,
+      96
+    ],
+    "visibleSupportY": 94,
+    "alphaBBox": [
+      16,
+      44,
+      128,
+      94
+    ],
+    "carrier": "Centre tile(x,y), middle event ID",
+    "renderOffset": [
+      0,
+      0
+    ],
+    "worldCanvasOrigin": "(48*(x-1),48*(y-1))",
+    "worldAnchor": "(48*(x+0.5),48*(y+1))",
+    "frame": "Original approved single PNG, native scale1; prototype-only frame selection, no pixel export/sheet"
+  },
+  "physical": {
+    "cellsRelative": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "rectLocal": [
+      0,
+      48,
+      144,
+      48
+    ],
+    "priority": 1,
+    "through": false,
+    "interaction": false,
+    "status": "3x1 proposed, not owner approved; explicit tabletop-volume grid model, not alpha-derived"
+  },
+  "reuse": {
+    "sourcePrototype": "fb5a632e0d96892a545e41b201ef18ea3b4565a9",
+    "components": "Loopback HTML injection, RAM map clone, native event colliders, existing ArenaDebugHub/ArenaContinuation and safe hydration/repair pattern; generalized tools-only adapter",
+    "TABLE1": "Active96x96 consumer and all32placements unchanged; no prototype2x1 contract copied"
+  },
+  "retention": {
+    "worktree": "One evaluation checkout, keep pending contract assessment",
+    "output": "doc/evidencias/stonekeep-table3-prototipo, selected native captures/results retained",
+    "temporary": "Browser contexts/server live only during test; disposed in finally. No per-case checkout, duplicated extraction or persistent profile"
+  },
+  "cases": [
+    {
+      "id": "table3.technical.46.13",
+      "label": "TABLE3 MIF(46,13)",
+      "original": [
+        46,
+        13
+      ],
+      "logical": [
+        132,
+        42
+      ],
+      "eventIds": [
+        924,
+        925,
+        926
+      ],
+      "visualEventId": 925,
+      "blockedCells": [
+        [
+          131,
+          42
+        ],
+        [
+          132,
+          42
+        ],
+        [
+          133,
+          42
+        ]
+      ],
+      "perimeter": [
+        [
+          130,
+          41
+        ],
+        [
+          131,
+          41
+        ],
+        [
+          132,
+          41
+        ],
+        [
+          133,
+          41
+        ],
+        [
+          134,
+          41
+        ],
+        [
+          130,
+          42
+        ],
+        [
+          134,
+          42
+        ],
+        [
+          130,
+          43
+        ],
+        [
+          131,
+          43
+        ],
+        [
+          132,
+          43
+        ],
+        [
+          133,
+          43
+        ],
+        [
+          134,
+          43
+        ]
+      ],
+      "regions5x3": [
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents": []
+    },
+    {
+      "id": "table3.technical.72.21",
+      "label": "TABLE3 MIF(72,21)",
+      "original": [
+        72,
+        21
+      ],
+      "logical": [
+        54,
+        66
+      ],
+      "eventIds": [
+        927,
+        928,
+        929
+      ],
+      "visualEventId": 928,
+      "blockedCells": [
+        [
+          53,
+          66
+        ],
+        [
+          54,
+          66
+        ],
+        [
+          55,
+          66
+        ]
+      ],
+      "perimeter": [
+        [
+          52,
+          65
+        ],
+        [
+          53,
+          65
+        ],
+        [
+          54,
+          65
+        ],
+        [
+          55,
+          65
+        ],
+        [
+          56,
+          65
+        ],
+        [
+          52,
+          66
+        ],
+        [
+          56,
+          66
+        ],
+        [
+          52,
+          67
+        ],
+        [
+          53,
+          67
+        ],
+        [
+          54,
+          67
+        ],
+        [
+          55,
+          67
+        ],
+        [
+          56,
+          67
+        ]
+      ],
+      "regions5x3": [
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ]
+      ],
+      "nearbyEvents": [
+        {
+          "id": 822,
+          "position": [
+            51,
+            63
+          ],
+          "note": "MQ02.stonekeep.treasure.73.20"
+        },
+        {
+          "id": 824,
+          "position": [
+            54,
+            69
+          ],
+          "note": "MQ02.stonekeep.treasure.72.22"
+        }
+      ]
+    },
+    {
+      "id": "table3.technical.23.37",
+      "label": "TABLE3 MIF(23,37)",
+      "original": [
+        23,
+        37
+      ],
+      "logical": [
+        201,
+        114
+      ],
+      "eventIds": [
+        930,
+        931,
+        932
+      ],
+      "visualEventId": 931,
+      "blockedCells": [
+        [
+          200,
+          114
+        ],
+        [
+          201,
+          114
+        ],
+        [
+          202,
+          114
+        ]
+      ],
+      "perimeter": [
+        [
+          199,
+          113
+        ],
+        [
+          200,
+          113
+        ],
+        [
+          201,
+          113
+        ],
+        [
+          202,
+          113
+        ],
+        [
+          203,
+          113
+        ],
+        [
+          199,
+          114
+        ],
+        [
+          203,
+          114
+        ],
+        [
+          199,
+          115
+        ],
+        [
+          200,
+          115
+        ],
+        [
+          201,
+          115
+        ],
+        [
+          202,
+          115
+        ],
+        [
+          203,
+          115
+        ]
+      ],
+      "regions5x3": [
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ]
+      ],
+      "nearbyEvents": []
+    },
+    {
+      "id": "table3.technical.32.50",
+      "label": "TABLE3 MIF(32,50)",
+      "original": [
+        32,
+        50
+      ],
+      "logical": [
+        174,
+        153
+      ],
+      "eventIds": [
+        933,
+        934,
+        935
+      ],
+      "visualEventId": 934,
+      "blockedCells": [
+        [
+          173,
+          153
+        ],
+        [
+          174,
+          153
+        ],
+        [
+          175,
+          153
+        ]
+      ],
+      "perimeter": [
+        [
+          172,
+          152
+        ],
+        [
+          173,
+          152
+        ],
+        [
+          174,
+          152
+        ],
+        [
+          175,
+          152
+        ],
+        [
+          176,
+          152
+        ],
+        [
+          172,
+          153
+        ],
+        [
+          176,
+          153
+        ],
+        [
+          172,
+          154
+        ],
+        [
+          173,
+          154
+        ],
+        [
+          174,
+          154
+        ],
+        [
+          175,
+          154
+        ],
+        [
+          176,
+          154
+        ]
+      ],
+      "regions5x3": [
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ]
+      ],
+      "nearbyEvents": [
+        {
+          "id": 192,
+          "position": [
+            173,
+            150
+          ],
+          "note": "A2 central native door / no LOCK"
+        },
+        {
+          "id": 193,
+          "position": [
+            174,
+            150
+          ],
+          "note": "A2 central native door / no LOCK"
+        },
+        {
+          "id": 194,
+          "position": [
+            175,
+            150
+          ],
+          "note": "A2 central native door / no LOCK"
+        },
+        {
+          "id": 195,
+          "position": [
+            173,
+            151
+          ],
+          "note": "A2 central native door / no LOCK"
+        },
+        {
+          "id": 196,
+          "position": [
+            174,
+            151
+          ],
+          "note": "A2 central native door / no LOCK"
+        },
+        {
+          "id": 197,
+          "position": [
+            175,
+            151
+          ],
+          "note": "A2 central native door / no LOCK"
+        }
+      ]
+    },
+    {
+      "id": "table3.technical.43.65",
+      "label": "TABLE3 MIF(43,65)",
+      "original": [
+        43,
+        65
+      ],
+      "logical": [
+        141,
+        198
+      ],
+      "eventIds": [
+        936,
+        937,
+        938
+      ],
+      "visualEventId": 937,
+      "blockedCells": [
+        [
+          140,
+          198
+        ],
+        [
+          141,
+          198
+        ],
+        [
+          142,
+          198
+        ]
+      ],
+      "perimeter": [
+        [
+          139,
+          197
+        ],
+        [
+          140,
+          197
+        ],
+        [
+          141,
+          197
+        ],
+        [
+          142,
+          197
+        ],
+        [
+          143,
+          197
+        ],
+        [
+          139,
+          198
+        ],
+        [
+          143,
+          198
+        ],
+        [
+          139,
+          199
+        ],
+        [
+          140,
+          199
+        ],
+        [
+          141,
+          199
+        ],
+        [
+          142,
+          199
+        ],
+        [
+          143,
+          199
+        ]
+      ],
+      "regions5x3": [
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents": [
+        {
+          "id": 509,
+          "position": [
+            144,
+            198
+          ],
+          "note": "ArenaEncounter:stonekeep.c2n.enemy.mif42.65"
+        }
+      ]
+    }
+  ]
+}

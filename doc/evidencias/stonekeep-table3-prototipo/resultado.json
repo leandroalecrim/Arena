@@ -1,0 +1,2810 @@
+{
+  "base": "459ab1674a27c5eed96c5fc18fa26956954955f4",
+  "approved": "8a808481998227d85b3487c8d21c13049c77cfe3",
+  "assetSha256": "0e585fab732f80e7c857c193c40bfa95532f6570e8b8ab13310cd6c5545e4974",
+  "browser": "159.0.8154.113",
+  "compilation": {
+    "sourceSlots": 924,
+    "technicalSlots": 939,
+    "stableCompilations": 2,
+    "layersAndOriginalEventsUnchanged": true,
+    "sourceUntouched": true
+  },
+  "results": [
+    {
+      "original": [
+        46,
+        13
+      ],
+      "logical": [
+        132,
+        42
+      ],
+      "eventIds": [
+        924,
+        925,
+        926
+      ],
+      "visualEventId": 925,
+      "base": [
+        [
+          131,
+          42
+        ],
+        [
+          132,
+          42
+        ],
+        [
+          133,
+          42
+        ]
+      ],
+      "approaches": [
+        {
+          "from": [
+            131,
+            41
+          ],
+          "to": [
+            131,
+            42
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            130,
+            42
+          ],
+          "to": [
+            131,
+            42
+          ],
+          "d": 6,
+          "accessible": false,
+          "reason": "Existing wall/event preserved"
+        },
+        {
+          "from": [
+            131,
+            43
+          ],
+          "to": [
+            131,
+            42
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            132,
+            41
+          ],
+          "to": [
+            132,
+            42
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            132,
+            43
+          ],
+          "to": [
+            132,
+            42
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            133,
+            41
+          ],
+          "to": [
+            133,
+            42
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            134,
+            42
+          ],
+          "to": [
+            133,
+            42
+          ],
+          "d": 4,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            133,
+            43
+          ],
+          "to": [
+            133,
+            42
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            131,
+            41
+          ]
+        ],
+        [
+          [
+            131,
+            41
+          ],
+          [
+            132,
+            41
+          ]
+        ],
+        [
+          [
+            131,
+            41
+          ],
+          [
+            132,
+            41
+          ],
+          [
+            133,
+            41
+          ]
+        ],
+        [
+          [
+            131,
+            41
+          ],
+          [
+            132,
+            41
+          ],
+          [
+            133,
+            41
+          ],
+          [
+            134,
+            41
+          ]
+        ],
+        [
+          [
+            131,
+            41
+          ],
+          [
+            132,
+            41
+          ],
+          [
+            133,
+            41
+          ],
+          [
+            134,
+            41
+          ],
+          [
+            134,
+            42
+          ]
+        ],
+        [
+          [
+            131,
+            41
+          ],
+          [
+            132,
+            41
+          ],
+          [
+            133,
+            41
+          ],
+          [
+            134,
+            41
+          ],
+          [
+            134,
+            42
+          ],
+          [
+            134,
+            43
+          ],
+          [
+            133,
+            43
+          ],
+          [
+            132,
+            43
+          ],
+          [
+            131,
+            43
+          ]
+        ],
+        [
+          [
+            131,
+            41
+          ],
+          [
+            132,
+            41
+          ],
+          [
+            133,
+            41
+          ],
+          [
+            134,
+            41
+          ],
+          [
+            134,
+            42
+          ],
+          [
+            134,
+            43
+          ],
+          [
+            133,
+            43
+          ],
+          [
+            132,
+            43
+          ]
+        ],
+        [
+          [
+            131,
+            41
+          ],
+          [
+            132,
+            41
+          ],
+          [
+            133,
+            41
+          ],
+          [
+            134,
+            41
+          ],
+          [
+            134,
+            42
+          ],
+          [
+            134,
+            43
+          ],
+          [
+            133,
+            43
+          ]
+        ],
+        [
+          [
+            131,
+            41
+          ],
+          [
+            132,
+            41
+          ],
+          [
+            133,
+            41
+          ],
+          [
+            134,
+            41
+          ],
+          [
+            134,
+            42
+          ],
+          [
+            134,
+            43
+          ]
+        ]
+      ],
+      "localConnectivity": {
+        "window": [
+          129,
+          40,
+          135,
+          44
+        ],
+        "before": 20,
+        "after": 17,
+        "legitimateBlockedCells": 3,
+        "lostOther": []
+      },
+      "captures": {
+        "norte": [
+          132,
+          41
+        ],
+        "sul": [
+          132,
+          43
+        ]
+      },
+      "norte": {
+        "player": [
+          132,
+          41
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1
+        ],
+        "anchor": [
+          0.5,
+          1
+        ],
+        "tableIndex": 86,
+        "playerIndex": 78
+      },
+      "sul": {
+        "player": [
+          132,
+          43
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1
+        ],
+        "anchor": [
+          0.5,
+          1
+        ],
+        "tableIndex": 82,
+        "playerIndex": 86
+      }
+    },
+    {
+      "original": [
+        72,
+        21
+      ],
+      "logical": [
+        54,
+        66
+      ],
+      "eventIds": [
+        927,
+        928,
+        929
+      ],
+      "visualEventId": 928,
+      "base": [
+        [
+          53,
+          66
+        ],
+        [
+          54,
+          66
+        ],
+        [
+          55,
+          66
+        ]
+      ],
+      "approaches": [
+        {
+          "from": [
+            53,
+            65
+          ],
+          "to": [
+            53,
+            66
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            52,
+            66
+          ],
+          "to": [
+            53,
+            66
+          ],
+          "d": 6,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            53,
+            67
+          ],
+          "to": [
+            53,
+            66
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            54,
+            65
+          ],
+          "to": [
+            54,
+            66
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            54,
+            67
+          ],
+          "to": [
+            54,
+            66
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            55,
+            65
+          ],
+          "to": [
+            55,
+            66
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            56,
+            66
+          ],
+          "to": [
+            55,
+            66
+          ],
+          "d": 4,
+          "accessible": false,
+          "reason": "Existing wall/event preserved"
+        },
+        {
+          "from": [
+            55,
+            67
+          ],
+          "to": [
+            55,
+            66
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            52,
+            65
+          ]
+        ],
+        [
+          [
+            52,
+            65
+          ],
+          [
+            53,
+            65
+          ]
+        ],
+        [
+          [
+            52,
+            65
+          ],
+          [
+            53,
+            65
+          ],
+          [
+            54,
+            65
+          ]
+        ],
+        [
+          [
+            52,
+            65
+          ],
+          [
+            53,
+            65
+          ],
+          [
+            54,
+            65
+          ],
+          [
+            55,
+            65
+          ]
+        ],
+        [
+          [
+            52,
+            65
+          ],
+          [
+            52,
+            66
+          ]
+        ],
+        [
+          [
+            52,
+            65
+          ],
+          [
+            52,
+            66
+          ],
+          [
+            52,
+            67
+          ]
+        ],
+        [
+          [
+            52,
+            65
+          ],
+          [
+            52,
+            66
+          ],
+          [
+            52,
+            67
+          ],
+          [
+            53,
+            67
+          ]
+        ],
+        [
+          [
+            52,
+            65
+          ],
+          [
+            52,
+            66
+          ],
+          [
+            52,
+            67
+          ],
+          [
+            53,
+            67
+          ],
+          [
+            54,
+            67
+          ]
+        ],
+        [
+          [
+            52,
+            65
+          ],
+          [
+            52,
+            66
+          ],
+          [
+            52,
+            67
+          ],
+          [
+            53,
+            67
+          ],
+          [
+            54,
+            67
+          ],
+          [
+            55,
+            67
+          ]
+        ]
+      ],
+      "localConnectivity": {
+        "window": [
+          51,
+          64,
+          57,
+          68
+        ],
+        "before": 22,
+        "after": 19,
+        "legitimateBlockedCells": 3,
+        "lostOther": []
+      },
+      "captures": {
+        "norte": [
+          54,
+          65
+        ],
+        "sul": [
+          54,
+          67
+        ]
+      },
+      "norte": {
+        "player": [
+          54,
+          65
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1
+        ],
+        "anchor": [
+          0.5,
+          1
+        ],
+        "tableIndex": 255,
+        "playerIndex": 247
+      },
+      "sul": {
+        "player": [
+          54,
+          67
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1
+        ],
+        "anchor": [
+          0.5,
+          1
+        ],
+        "tableIndex": 251,
+        "playerIndex": 255
+      }
+    },
+    {
+      "original": [
+        23,
+        37
+      ],
+      "logical": [
+        201,
+        114
+      ],
+      "eventIds": [
+        930,
+        931,
+        932
+      ],
+      "visualEventId": 931,
+      "base": [
+        [
+          200,
+          114
+        ],
+        [
+          201,
+          114
+        ],
+        [
+          202,
+          114
+        ]
+      ],
+      "approaches": [
+        {
+          "from": [
+            200,
+            113
+          ],
+          "to": [
+            200,
+            114
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            199,
+            114
+          ],
+          "to": [
+            200,
+            114
+          ],
+          "d": 6,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            200,
+            115
+          ],
+          "to": [
+            200,
+            114
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            201,
+            113
+          ],
+          "to": [
+            201,
+            114
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            201,
+            115
+          ],
+          "to": [
+            201,
+            114
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            202,
+            113
+          ],
+          "to": [
+            202,
+            114
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            203,
+            114
+          ],
+          "to": [
+            202,
+            114
+          ],
+          "d": 4,
+          "accessible": false,
+          "reason": "Existing wall/event preserved"
+        },
+        {
+          "from": [
+            202,
+            115
+          ],
+          "to": [
+            202,
+            114
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            199,
+            113
+          ]
+        ],
+        [
+          [
+            199,
+            113
+          ],
+          [
+            200,
+            113
+          ]
+        ],
+        [
+          [
+            199,
+            113
+          ],
+          [
+            200,
+            113
+          ],
+          [
+            201,
+            113
+          ]
+        ],
+        [
+          [
+            199,
+            113
+          ],
+          [
+            200,
+            113
+          ],
+          [
+            201,
+            113
+          ],
+          [
+            202,
+            113
+          ]
+        ],
+        [
+          [
+            199,
+            113
+          ],
+          [
+            199,
+            114
+          ]
+        ],
+        [
+          [
+            199,
+            113
+          ],
+          [
+            199,
+            114
+          ],
+          [
+            199,
+            115
+          ]
+        ],
+        [
+          [
+            199,
+            113
+          ],
+          [
+            199,
+            114
+          ],
+          [
+            199,
+            115
+          ],
+          [
+            200,
+            115
+          ]
+        ],
+        [
+          [
+            199,
+            113
+          ],
+          [
+            199,
+            114
+          ],
+          [
+            199,
+            115
+          ],
+          [
+            200,
+            115
+          ],
+          [
+            201,
+            115
+          ]
+        ],
+        [
+          [
+            199,
+            113
+          ],
+          [
+            199,
+            114
+          ],
+          [
+            199,
+            115
+          ],
+          [
+            200,
+            115
+          ],
+          [
+            201,
+            115
+          ],
+          [
+            202,
+            115
+          ]
+        ]
+      ],
+      "localConnectivity": {
+        "window": [
+          198,
+          112,
+          204,
+          116
+        ],
+        "before": 17,
+        "after": 14,
+        "legitimateBlockedCells": 3,
+        "lostOther": []
+      },
+      "captures": {
+        "norte": [
+          201,
+          113
+        ],
+        "sul": [
+          201,
+          115
+        ]
+      },
+      "norte": {
+        "player": [
+          201,
+          113
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1
+        ],
+        "anchor": [
+          0.5,
+          1
+        ],
+        "tableIndex": 358,
+        "playerIndex": 348
+      },
+      "sul": {
+        "player": [
+          201,
+          115
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1
+        ],
+        "anchor": [
+          0.5,
+          1
+        ],
+        "tableIndex": 354,
+        "playerIndex": 360
+      }
+    },
+    {
+      "original": [
+        32,
+        50
+      ],
+      "logical": [
+        174,
+        153
+      ],
+      "eventIds": [
+        933,
+        934,
+        935
+      ],
+      "visualEventId": 934,
+      "base": [
+        [
+          173,
+          153
+        ],
+        [
+          174,
+          153
+        ],
+        [
+          175,
+          153
+        ]
+      ],
+      "approaches": [
+        {
+          "from": [
+            173,
+            152
+          ],
+          "to": [
+            173,
+            153
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            172,
+            153
+          ],
+          "to": [
+            173,
+            153
+          ],
+          "d": 6,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            173,
+            154
+          ],
+          "to": [
+            173,
+            153
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            174,
+            152
+          ],
+          "to": [
+            174,
+            153
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            174,
+            154
+          ],
+          "to": [
+            174,
+            153
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            175,
+            152
+          ],
+          "to": [
+            175,
+            153
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            176,
+            153
+          ],
+          "to": [
+            175,
+            153
+          ],
+          "d": 4,
+          "accessible": false,
+          "reason": "Existing wall/event preserved"
+        },
+        {
+          "from": [
+            175,
+            154
+          ],
+          "to": [
+            175,
+            153
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            172,
+            152
+          ]
+        ],
+        [
+          [
+            172,
+            152
+          ],
+          [
+            173,
+            152
+          ]
+        ],
+        [
+          [
+            172,
+            152
+          ],
+          [
+            173,
+            152
+          ],
+          [
+            174,
+            152
+          ]
+        ],
+        [
+          [
+            172,
+            152
+          ],
+          [
+            173,
+            152
+          ],
+          [
+            174,
+            152
+          ],
+          [
+            175,
+            152
+          ]
+        ],
+        [
+          [
+            172,
+            152
+          ],
+          [
+            172,
+            153
+          ]
+        ],
+        [
+          [
+            172,
+            152
+          ],
+          [
+            172,
+            153
+          ],
+          [
+            172,
+            154
+          ]
+        ],
+        [
+          [
+            172,
+            152
+          ],
+          [
+            172,
+            153
+          ],
+          [
+            172,
+            154
+          ],
+          [
+            173,
+            154
+          ]
+        ],
+        [
+          [
+            172,
+            152
+          ],
+          [
+            172,
+            153
+          ],
+          [
+            172,
+            154
+          ],
+          [
+            173,
+            154
+          ],
+          [
+            174,
+            154
+          ]
+        ],
+        [
+          [
+            172,
+            152
+          ],
+          [
+            172,
+            153
+          ],
+          [
+            172,
+            154
+          ],
+          [
+            173,
+            154
+          ],
+          [
+            174,
+            154
+          ],
+          [
+            175,
+            154
+          ]
+        ]
+      ],
+      "localConnectivity": {
+        "window": [
+          171,
+          151,
+          177,
+          155
+        ],
+        "before": 20,
+        "after": 17,
+        "legitimateBlockedCells": 3,
+        "lostOther": []
+      },
+      "captures": {
+        "norte": [
+          174,
+          152
+        ],
+        "sul": [
+          174,
+          154
+        ]
+      },
+      "norte": {
+        "player": [
+          174,
+          152
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1
+        ],
+        "anchor": [
+          0.5,
+          1
+        ],
+        "tableIndex": 598,
+        "playerIndex": 591
+      },
+      "sul": {
+        "player": [
+          174,
+          154
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1
+        ],
+        "anchor": [
+          0.5,
+          1
+        ],
+        "tableIndex": 594,
+        "playerIndex": 598
+      }
+    },
+    {
+      "original": [
+        43,
+        65
+      ],
+      "logical": [
+        141,
+        198
+      ],
+      "eventIds": [
+        936,
+        937,
+        938
+      ],
+      "visualEventId": 937,
+      "base": [
+        [
+          140,
+          198
+        ],
+        [
+          141,
+          198
+        ],
+        [
+          142,
+          198
+        ]
+      ],
+      "approaches": [
+        {
+          "from": [
+            140,
+            197
+          ],
+          "to": [
+            140,
+            198
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            139,
+            198
+          ],
+          "to": [
+            140,
+            198
+          ],
+          "d": 6,
+          "accessible": false,
+          "reason": "Existing wall/event preserved"
+        },
+        {
+          "from": [
+            140,
+            199
+          ],
+          "to": [
+            140,
+            198
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            141,
+            197
+          ],
+          "to": [
+            141,
+            198
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            141,
+            199
+          ],
+          "to": [
+            141,
+            198
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            142,
+            197
+          ],
+          "to": [
+            142,
+            198
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            143,
+            198
+          ],
+          "to": [
+            142,
+            198
+          ],
+          "d": 4,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            142,
+            199
+          ],
+          "to": [
+            142,
+            198
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            140,
+            197
+          ]
+        ],
+        [
+          [
+            140,
+            197
+          ],
+          [
+            141,
+            197
+          ]
+        ],
+        [
+          [
+            140,
+            197
+          ],
+          [
+            141,
+            197
+          ],
+          [
+            142,
+            197
+          ]
+        ],
+        [
+          [
+            140,
+            197
+          ],
+          [
+            141,
+            197
+          ],
+          [
+            142,
+            197
+          ],
+          [
+            143,
+            197
+          ]
+        ],
+        [
+          [
+            140,
+            197
+          ],
+          [
+            141,
+            197
+          ],
+          [
+            142,
+            197
+          ],
+          [
+            143,
+            197
+          ],
+          [
+            143,
+            198
+          ]
+        ],
+        [
+          [
+            140,
+            197
+          ],
+          [
+            141,
+            197
+          ],
+          [
+            142,
+            197
+          ],
+          [
+            143,
+            197
+          ],
+          [
+            143,
+            198
+          ],
+          [
+            143,
+            199
+          ],
+          [
+            142,
+            199
+          ],
+          [
+            141,
+            199
+          ],
+          [
+            140,
+            199
+          ]
+        ],
+        [
+          [
+            140,
+            197
+          ],
+          [
+            141,
+            197
+          ],
+          [
+            142,
+            197
+          ],
+          [
+            143,
+            197
+          ],
+          [
+            143,
+            198
+          ],
+          [
+            143,
+            199
+          ],
+          [
+            142,
+            199
+          ],
+          [
+            141,
+            199
+          ]
+        ],
+        [
+          [
+            140,
+            197
+          ],
+          [
+            141,
+            197
+          ],
+          [
+            142,
+            197
+          ],
+          [
+            143,
+            197
+          ],
+          [
+            143,
+            198
+          ],
+          [
+            143,
+            199
+          ],
+          [
+            142,
+            199
+          ]
+        ],
+        [
+          [
+            140,
+            197
+          ],
+          [
+            141,
+            197
+          ],
+          [
+            142,
+            197
+          ],
+          [
+            143,
+            197
+          ],
+          [
+            143,
+            198
+          ],
+          [
+            143,
+            199
+          ]
+        ]
+      ],
+      "localConnectivity": {
+        "window": [
+          138,
+          196,
+          144,
+          200
+        ],
+        "before": 24,
+        "after": 21,
+        "legitimateBlockedCells": 3,
+        "lostOther": []
+      },
+      "captures": {
+        "norte": [
+          141,
+          197
+        ],
+        "sul": [
+          141,
+          199
+        ]
+      },
+      "norte": {
+        "player": [
+          141,
+          197
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1
+        ],
+        "anchor": [
+          0.5,
+          1
+        ],
+        "tableIndex": 873,
+        "playerIndex": 866
+      },
+      "sul": {
+        "player": [
+          141,
+          199
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1
+        ],
+        "anchor": [
+          0.5,
+          1
+        ],
+        "tableIndex": 869,
+        "playerIndex": 873
+      }
+    }
+  ],
+  "preservation": [
+    {
+      "id": 842,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 843,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 844,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 845,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 846,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 847,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 848,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 849,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 850,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 851,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 852,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 853,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 854,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 855,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 856,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 857,
+      "kind": "baggage",
+      "file": "!$Arena_Fang_baggage_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 858,
+      "kind": "baggage",
+      "file": "!$Arena_Fang_baggage_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 859,
+      "kind": "baggage",
+      "file": "!$Arena_Fang_baggage_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 860,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 862,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 864,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 866,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 868,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 870,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 872,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 874,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 876,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 878,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 880,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 882,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 884,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 886,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 888,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 890,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 892,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 894,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 896,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 898,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 900,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 902,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 904,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 906,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 908,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 910,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 912,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 914,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 916,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 918,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 920,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 922,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    }
+  ],
+  "repairs": [
+    {
+      "repair": {
+        "from": [
+          131,
+          42
+        ],
+        "to": [
+          131,
+          43
+        ]
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        46,
+        13
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          132,
+          42
+        ],
+        "to": [
+          132,
+          43
+        ]
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        46,
+        13
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          133,
+          42
+        ],
+        "to": [
+          133,
+          43
+        ]
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        46,
+        13
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          53,
+          66
+        ],
+        "to": [
+          53,
+          67
+        ]
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        72,
+        21
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          54,
+          66
+        ],
+        "to": [
+          54,
+          67
+        ]
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        72,
+        21
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          55,
+          66
+        ],
+        "to": [
+          55,
+          67
+        ]
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        72,
+        21
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          200,
+          114
+        ],
+        "to": [
+          200,
+          115
+        ]
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        23,
+        37
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          201,
+          114
+        ],
+        "to": [
+          201,
+          115
+        ]
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        23,
+        37
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          202,
+          114
+        ],
+        "to": [
+          202,
+          115
+        ]
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        23,
+        37
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          173,
+          153
+        ],
+        "to": [
+          173,
+          154
+        ]
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        32,
+        50
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          174,
+          153
+        ],
+        "to": [
+          174,
+          154
+        ]
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        32,
+        50
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          175,
+          153
+        ],
+        "to": [
+          175,
+          154
+        ]
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        32,
+        50
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          140,
+          198
+        ],
+        "to": [
+          140,
+          199
+        ]
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        43,
+        65
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          141,
+          198
+        ],
+        "to": [
+          141,
+          199
+        ]
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        43,
+        65
+      ]
+    },
+    {
+      "repair": {
+        "from": [
+          142,
+          198
+        ],
+        "to": [
+          142,
+          199
+        ]
+      },
+      "count": 15,
+      "save": false,
+      "original": [
+        43,
+        65
+      ]
+    }
+  ],
+  "reentryCount": 15,
+  "normalSavingBlocked": true,
+  "persistentLocalStorageAndControlledIndexedDBUnchanged": true,
+  "normalCampaignFixtureRestored": true,
+  "titleDiscard": true,
+  "debugDisabledEntryRefused": true,
+  "errors": [],
+  "missing": [],
+  "captures": {
+    "mif23-37-norte.png": "38b327b2d382644d9c6b623b3025f15400e1e14b5f683b27cce7bc227c1576ea",
+    "mif23-37-sul.png": "297bc30396a7eb360ce596812aef76b8f36cf8dec4943a61cee3583ce4a5740f",
+    "mif32-50-norte.png": "c2997e446c445b4396f1b58826bd8f3d8fdacbad4074401fc818bbfdd7e337a0",
+    "mif32-50-sul.png": "8c1b7d463b047b4e4adc0f6ae37026534bf4479cf5d474c3f9f5d6b5edb09893",
+    "mif43-65-norte.png": "5a3aa47e10cef53a5253df298bfda97f0e9b55cbb51bdb7b0c79910632f8729e",
+    "mif43-65-sul.png": "d2f41b5c0233eb07e64f665c946425988e70fc7e466fa2d43629fe8389cd09e9",
+    "mif46-13-norte.png": "e7ddbb1695b24e6e7656556d5303bd922dc28e4c0666a9507d447f318e43103c",
+    "mif46-13-sul.png": "a8afeb09752f8b11de48426977522292923a6b5ac7d330c2c9dd19530effc771",
+    "mif72-21-norte.png": "e26660c12ae364cc76228549053a8ddfcea1fc33af5d7f48f244ad49fbdbbfff",
+    "mif72-21-sul.png": "79d41600c325c9ce275c6a116721acecf167d684f95a10f04a30ec85fa3f9aaf"
+  },
+  "limits": "Controlled fixtures and native accelerated local movement; local7x5 connectivity only. No personal/historical saves, campaign-wide test, original movement observation or owner approval of3x1 contract."
+}

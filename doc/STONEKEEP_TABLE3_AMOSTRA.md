@@ -1,5 +1,7 @@
 # Stonekeep — TABLE3: primeira amostra visual
 
+**Atualização posterior à amostra:** o responsável aprovou a imagem de `8a808481998227d85b3487c8d21c13049c77cfe3`. Pixels e mestres preservados. A base física 3×1 não foi aprovada por associação; está em [protótipo técnico isolado](STONEKEEP_TABLE3_PROTOTIPO.md). O texto de produção abaixo é o registro histórico da primeira entrega, incluindo seu estado de avaliação naquela ocasião.
+
 **Uma candidata aguardando avaliação visual.** Branch `feature/m02-stonekeep-table3-amostra`, base develop `3dd1621ad7574705bbaa979f5f827217baa8e761`, com a distribuição de TABLE1 já integrada. Sem cadastro, distribuição ou mudança de colisão. As cinco TABLE3 continuam sem representação na campanha; a cobertura permanece 50/194 adereços. Esta proposta não é conteúdo entregue no runtime.
 
 ## Referência e comparação de reuso
