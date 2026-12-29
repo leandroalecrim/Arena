@@ -1,0 +1,13 @@
+{
+  "source": "Decisão explícita do responsável nesta entrega",
+  "reviewedCommit": "96b9f30a2678effcd4195cc4b051446b9e611226",
+  "imageApproved": true,
+  "proportionsApproved": true,
+  "localizedTransparencyV02Approved": true,
+  "nichePhysicalContract": "pending",
+  "distributionAuthorized": false,
+  "technicalAdapterIntegrationAuthorized": false,
+  "mainDevelopIntegrationAuthorized": false,
+  "manualIntegratedTests": "deferred, no additional approval inferred",
+  "researchRepeated": false
+}

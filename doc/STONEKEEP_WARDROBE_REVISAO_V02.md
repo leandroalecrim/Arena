@@ -1,5 +1,7 @@
 # Stonekeep — WARDROBE: colisão e transparência, revisão V02
 
+**Decisão posterior do responsável:** transparência localizada V02 de `96b9f30a2678effcd4195cc4b051446b9e611226` aprovada. Imagem e proporções continuam aprovadas; contrato físico dos nichos permanece pendente. A decisão não autoriza distribuir WARDROBE, integrar o adaptador técnico ou promover a proposta a main/develop. O texto e as evidências abaixo preservam o histórico da revisão técnica; não se repetiu a investigação dos nichos. [Registro da aprovação delimitada](arte/stonekeep-wardrobe-v02/aprovacao.json).
+
 **Imagem/proporções preservadas e aprovadas; contrato físico continua pendente.** Branch `feature/m02-stonekeep-wardrobe-oclusao-v02`, baseada em `974e971460a26002596ca008780e49142fc51677`. Usada a mesma worktree de avaliação; o commit/branch anteriores e suas capturas/resultados permanecem preservados. Não houve merge em main/develop nem distribuição de armários.
 
 [Resultados focais](evidencias/stonekeep-wardrobe-v02/resultado.json) · [preservação e comparação](evidencias/stonekeep-wardrobe-v02/preservacao.json) · [antes/depois ao norte](evidencias/stonekeep-wardrobe-v02/norte-antes-depois.png) · [altura, sul e laterais](evidencias/stonekeep-wardrobe-v02/altura-sul-laterais.png) · [análise física](evidencias/stonekeep-wardrobe-v02/base-justificativa.png) · [vídeo silencioso](evidencias/stonekeep-wardrobe-v02/ativacao-restauracao.webm) · [decodificação do vídeo](evidencias/stonekeep-wardrobe-v02/media-verificacao.json).
