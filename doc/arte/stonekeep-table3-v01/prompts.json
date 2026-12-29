@@ -1,0 +1,28 @@
+{
+  "tool": "image_gen built-in",
+  "model": "Not exposed",
+  "seed": "Not exposed",
+  "category": "stylized-concept",
+  "status": "One TABLE3 candidate pending owner visual assessment",
+  "references": [
+    {
+      "path": "tmp/stonekeep-table3/TABLE3.IMG.png",
+      "role": "Original identity only; local original pixels stay ignored"
+    },
+    {
+      "path": "img/characters/!Arena_Stonekeep_Table1_V01.png",
+      "role": "Approved finish and orthogonal camera only; different family, pixels preserved"
+    }
+  ],
+  "calls": [
+    {
+      "output": "art/masters/stonekeep-table3-v01/table3-initial-source.png",
+      "prompt": "PROJETO: Releitura de The Elder Scrolls Arena em RPG Maker MV.\nESTILO FIXO: Fantasia medieval sombria; pintura digital figurativa, materiais críveis e envelhecidos, paleta terrosa pouco saturada, sombras frias, acentos quentes discretos, silhueta clara. NÃO pixel art, anime, chibi ou renderização 3D fotográfica.\nCATEGORIA E USO: UMA única primeira amostra de objeto de mapa, a mesa TABLE3.IMG de Stonekeep; objeto isolado, sem cenário. Reinterpretar a referência em pintura nova, sem reutilizar ou ampliar seus pixels.\nREFERÊNCIAS: imagem 1 (TABLE3 original, 84x42) serve para identidade e construção, não para câmera nem acabamento; imagem 2 (TABLE1 já aprovada) serve SOMENTE para linguagem pintada, câmera ortogonal e leitura pequena; NÃO copiar suas pernas simples ou sua silhueta.\nIDENTIDADE: mesa de madeira castanho-avermelhada escura, tampo retangular alongado e grosso com bordo simples levemente chanfrado, sem acessórios em cima. Suporte por UM pedestal central de madeira torneada, abaulado/bulboso, terminado numa base baixa com pés abertos/radiais de madeira. A silhueta característica é tampo largo + pedestal central + pés lobulados, não quatro pernas nos cantos. O número e a construção dos apoios ocultos são interpretação artística, não acrescentar decoração histórica específica.\nCÂMERA E COMPOSIÇÃO: converter para exploração superior ortogonal com frente ao sul, mesmo sistema de projeção da referência 2. Eixo longo horizontal leste–oeste, bordas do tampo horizontal/vertical paralelas à grade, SEM losango, SEM rotação diagonal, SEM perspectiva isométrica e SEM ponto de fuga. Ver o tampo de cima e a parte frontal do pedestal abaixo dele; pedestal e pés devem permanecer legíveis. Objeto centralizado, inteiro, com margens. Aproximadamente duas vezes mais largo que alto; silhueta preparada para redução proporcional a cerca de112 px de largura em célula144x96 px. Não incluir grade, medidas, letras ou prancha na própria arte.\nLUZ E MATERIAIS: luz suave superior esquerda; madeira avermelhada envelhecida, veios sóbrios, arestas gastas, volume pintado, detalhes de torneado legíveis sem filigrana ou dourados inventados. Superfície vazia. Sem aro metálico, caneca, livros, garrafas, cadeiras ou outros objetos.\nSAÍDA: somente um mestre pintado da mesa; fundo REALMENTE transparente com canal alfa, inclusive embaixo e entre os pés. Sem piso, parede, paisagem, moldura, texto, assinatura, sombra projetada ou elipse escura de contato incorporada. A própria madeira pode ter sombras de volume. Não gerar alternativas, variantes ou folhas de múltiplas orientações."
+    },
+    {
+      "output": "art/masters/stonekeep-table3-v01/table3-source.png",
+      "prompt": "Refino técnico da MESMA primeira amostra TABLE3, não criar alternativa.\nImagem 1: mestre da mesa recém-gerado, alvo desta correção. Imagem 2: TABLE1 aprovada, SOMENTE referência de projeção ortogonal para a câmera.\nPreserve rigorosamente a identidade do objeto da imagem1: madeira castanho-avermelhada envelhecida, tampo alongado, pedestal central abaulado/torneado, pés radiais baixos, ausência de objetos em cima, pintura dark fantasy e luz suave superior esquerda. NÃO trocar por pernas simples da imagem2.\nCorrigir somente dois problemas técnicos: (a) eliminar a convergência trapezoidal das bordas externas do tampo; (b) garantir margem transparente generosa em todos os lados. A mesa será usada em mapa ortogonal de grade, não em cena com ponto de fuga.\nMostre o mesmo objeto em vista superior ortográfica frontal ao sul: tampo como retângulo horizontal com quatro arestas paralelas aos eixos da imagem, frente e fundo com a MESMA largura, laterais do tampo paralelas à vertical da imagem; pequenos chanfros nos cantos são permitidos, mas não linhas laterais convergentes. Sem losango, sem rotação diagonal, sem isometria. Continue mostrando o pedestal e os pés abaixo da borda frontal como no contrato gráfico da referência2; volume pintado pelas faces e luz, sem distorcer o tampo para criar profundidade. O pedestal tem uma base central em cruz/pés radiais, mantendo os apoios em uma projeção coerente.\nObjeto único inteiro, centralizado, largura visual aproximadamente duas vezes sua altura, com cerca de10% de margem transparente lateral e vertical; nenhum detalhe de madeira deve tocar a borda do canvas. Fundo realmente transparente com alfa, inclusive entre os pés; sem chão, parede, sombra projetada, elipse de contato, texto, grade, moldura ou variantes. Não adicionar objetos, efeitos, metal ou ornamentos novos. Não compor uma prancha.",
+      "purpose": "Technical refinement of same sample: parallel tabletop edges and transparent margins; no alternative exported"
+    }
+  ]
+}
