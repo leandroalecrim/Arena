@@ -1,0 +1,146 @@
+{
+  "status": "Uma candidata aguardando avaliação visual e de base física",
+  "baseDevelop": "33c879cb15ff7067d4a27d202137baa0ae936efb",
+  "generation": "image_gen native, exactly one call, no procedural prop painting",
+  "producer": {
+    "file": "tools/prepare-stonekeep-wardrobe-sample.py",
+    "sha256": "c14526c1c2aca199e49bd6456516bc8e1315d7d63b8b13daea87676bd11e1193"
+  },
+  "master": {
+    "file": "art\\masters\\stonekeep-wardrobe-v01\\wardrobe-source.png",
+    "sha256": "f87b91badf6bfe70155e4ce1f56dfe1d3da129ceb158ea9c321a036ea92d76bc",
+    "size": [
+      1212,
+      1298
+    ],
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "alphaAbove8BBox": [
+      73,
+      20,
+      1127,
+      1264
+    ],
+    "crop": [
+      71,
+      18,
+      1129,
+      1266
+    ],
+    "borderMaxAlpha": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "export": {
+    "file": "art\\candidates\\stonekeep-wardrobe-v01\\wardrobe-south.png",
+    "size": [
+      144,
+      144
+    ],
+    "fittedSize": [
+      105,
+      124
+    ],
+    "offset": [
+      19,
+      18
+    ],
+    "alphaBBox": [
+      19,
+      18,
+      124,
+      142
+    ],
+    "occupiedSize": [
+      105,
+      124
+    ],
+    "anchor": [
+      72,
+      144
+    ],
+    "visibleSupportY": 142,
+    "front": "south",
+    "process": "crop alpha>8 bbox plus2pixels; peripheral generated alpha<=8 dust excluded by crop; retain interior alpha; uniform proportional scale; premultiplied-alpha Lanczos; transparent canvas; no recolour/rotation/paint",
+    "sha256": "1fbcb760d85ca0a9f8640eedc1769ed34f53c1492e267fb0e786d68c0a8c8954"
+  },
+  "physicalProposal": {
+    "approved": false,
+    "implemented": false,
+    "cellsRelative": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "rectLocal": [
+      0,
+      96,
+      144,
+      48
+    ],
+    "logicalAnchor": "central tile(x,y), visual offset0 if tested later",
+    "basis": "Explicit conservative reservation of freestanding cabinet volume; not an alpha-derived or inherited TABLE3 collision mask",
+    "requires": "Future isolated prototype, support/depth/overlap/circulation assessment after visual decision"
+  },
+  "preview": {
+    "kind": "static montage, no functional object",
+    "floorSource": "doc\\evidencias\\stonekeep-table1-campanha\\mif26-34-sul.png",
+    "floorRect": [
+      480,
+      288,
+      768,
+      480
+    ],
+    "heroFile": "img\\characters\\$Arena_breton_female_r02.png",
+    "heroFrame": [
+      48,
+      0,
+      48,
+      64
+    ],
+    "heroBBox": [
+      11,
+      6,
+      37,
+      62
+    ],
+    "heroPlacement": [
+      192,
+      80
+    ],
+    "candidatePlacement": [
+      48,
+      0
+    ],
+    "supportY": 142,
+    "zoom": "1:1 native,2x nearest only for review"
+  },
+  "files": {
+    "art\\masters\\stonekeep-wardrobe-v01\\wardrobe-source.png": "f87b91badf6bfe70155e4ce1f56dfe1d3da129ceb158ea9c321a036ea92d76bc",
+    "art\\candidates\\stonekeep-wardrobe-v01\\wardrobe-south.png": "1fbcb760d85ca0a9f8640eedc1769ed34f53c1492e267fb0e786d68c0a8c8954",
+    "doc\\arte\\stonekeep-wardrobe-v01\\comparacao.png": "df9c433060636093c665843b95dc56e27d9a96d8a625f3d6043ebf2620b2917d",
+    "doc\\arte\\stonekeep-wardrobe-v01\\preview.png": "6245e4f65a23fd288cc12aba1a0fd66cd4686aef8618cb2cd01624ee9c8b8a6b",
+    "doc\\arte\\stonekeep-wardrobe-v01\\prompts.json": "3f3e173538b4421bffc78fba077a78e2cd26b84bfd85dfc90fc4dcb633787e47",
+    "doc\\arte\\stonekeep-wardrobe-v01\\sources.json": "d440064ca47ce8ed49aae1831e565a225bb559b2ef0b20b4e9e10438d429ba44"
+  },
+  "retention": {
+    "worktree": "Keep proposal worktree pending evaluation; one checkout for all14references",
+    "temporary": "tmp/stonekeep-wardrobe: original reference and comparison/inspection only, ignored; retained pending evaluation, no automatic deletion",
+    "originalCaches": "Canonical existing caches read-only, not duplicated",
+    "generatedServiceCopy": "Default generated_images source preserved; project master copied into art/"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "status": "technical checks passed; owner visual/physical assessment pending",
+  "candidateCount": 1,
+  "calls": 1,
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "alphaBBox": [
+    19,
+    18,
+    124,
+    142
+  ],
+  "canvas": [
+    144,
+    144
+  ],
+  "transparentMargins": true,
+  "supportY": 142,
+  "masterMeaningfulEdgesNotClipped": true,
+  "peripheralAlphaDust": "Border max alpha<=1, meaningful alpha>8 safely inset; crop documented",
+  "runtimeChangedFiles": [],
+  "TABLE1TABLE3PixelsPreserved": true,
+  "originalPixelsOnlyIgnoredTmp": true,
+  "reconstructionOrCampaignTestsExecuted": false,
+  "limits": [
+    "No original gameplay observation",
+    "No functional/physics approval",
+    "No assessment of14placements",
+    "One front-facing south view; narrow visible top and height must be assessed",
+    "Carving, exact wood and support count are interpretation"
+  ]
+}
