@@ -1,0 +1,32 @@
+{
+  "status": "Technical art checks passed, owner evaluation pending",
+  "candidateCount": 1,
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "canvas": [
+    96,
+    96
+  ],
+  "alphaBBox": [
+    8,
+    55,
+    88,
+    94
+  ],
+  "meaningfulMasterNotClipped": true,
+  "transparentMargins": true,
+  "occupiedLowerEdgeY": 94,
+  "skel01ReferencesConfirmed": 10,
+  "skel03Produced": false,
+  "activeFilesChanged": [],
+  "campaignTestsOrRebuilds": 0,
+  "noLootOrCorpseSystem": true,
+  "limits": [
+    "One orientation, not all10placements",
+    "Blue-gray fragment/rust remnant interpretation",
+    "Original collision/use not observed",
+    "Image/base/transitability not approved"
+  ]
+}

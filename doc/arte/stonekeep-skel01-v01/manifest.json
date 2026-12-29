@@ -1,0 +1,120 @@
+{
+  "status": "one candidate awaiting owner visual/physical evaluation",
+  "baseDevelop": "33c879cb15ff7067d4a27d202137baa0ae936efb",
+  "tool": "image_gen native, one call",
+  "master": {
+    "file": "art\\masters\\stonekeep-skel01-v01\\skel01-source.png",
+    "size": [
+      1731,
+      909
+    ],
+    "sha256": "b28d780a92ebc7a2dbfd1fa2e94ab4a004eb87795fdc9037ef802e53451d57fa",
+    "alphaAbove8BBox": [
+      20,
+      32,
+      1694,
+      843
+    ],
+    "crop": [
+      18,
+      30,
+      1696,
+      845
+    ]
+  },
+  "export": {
+    "file": "art\\candidates\\stonekeep-skel01-v01\\skel01-head-east.png",
+    "canvas": [
+      96,
+      96
+    ],
+    "fittedSize": [
+      80,
+      39
+    ],
+    "placement": [
+      8,
+      55
+    ],
+    "alphaBBox": [
+      8,
+      55,
+      88,
+      94
+    ],
+    "occupiedSize": [
+      80,
+      39
+    ],
+    "anchor": [
+      48,
+      96
+    ],
+    "visibleLowerEdgeY": 94,
+    "orientation": "west-east, skull east, feet west",
+    "sha256": "56b43ae4109246a45fb1867d4b9fb8d7b43bf21e6748d835208a12678c4e75bb",
+    "process": "Crop alpha>8 bbox plus2px; uniform scale, premultiplied-alpha Lanczos; no recolour/mirror/rotation/procedural bone painting"
+  },
+  "physicalProposal": {
+    "approved": false,
+    "implemented": false,
+    "occupancyRectLocal": [
+      0,
+      48,
+      96,
+      48
+    ],
+    "blockedCells": [],
+    "type": "flat/passable decorative ground plane2x1; explicit adaptation, not alpha-derived or proof of original collision",
+    "mountHypothesis": "logical west tile(x,y), visual offset(+24,0) for even-width alignment; no event registered"
+  },
+  "context": {
+    "floorFile": "doc\\evidencias\\stonekeep-table1-campanha\\mif26-34-sul.png",
+    "floorCrop": [
+      480,
+      288,
+      768,
+      480
+    ],
+    "heroFile": "img\\characters\\$Arena_breton_female_r02.png",
+    "heroFrame": [
+      48,
+      0,
+      48,
+      64
+    ],
+    "heroBBox": [
+      11,
+      6,
+      37,
+      62
+    ],
+    "heroPlacement": [
+      192,
+      80
+    ],
+    "candidatePlacement": [
+      48,
+      48
+    ],
+    "type": "Static montage1:1 and2x nearest, not runtime/collision demonstration"
+  },
+  "producer": {
+    "file": "tools/prepare-stonekeep-skel01-sample.py",
+    "sha256": "70bdebcd561b3f06ef4eefc36dd614646621e28ce9c4d61f5f247afe2fb8edb6"
+  },
+  "files": {
+    "art\\masters\\stonekeep-skel01-v01\\skel01-source.png": "b28d780a92ebc7a2dbfd1fa2e94ab4a004eb87795fdc9037ef802e53451d57fa",
+    "art\\candidates\\stonekeep-skel01-v01\\skel01-head-east.png": "56b43ae4109246a45fb1867d4b9fb8d7b43bf21e6748d835208a12678c4e75bb",
+    "doc\\arte\\stonekeep-skel01-v01\\prompts.json": "910e3077b4c63d66fdf98ffadee5884512419c6287a2883b7e06ff20914af8e3",
+    "doc\\arte\\stonekeep-skel01-v01\\sources.json": "be0f72d3f39814796e16498be6077017c2ae6e40a2c9fba98268015a5abe9152",
+    "doc\\arte\\stonekeep-skel01-v01\\comparacao.png": "91208868c1065594c0546f9555e7b90ba2a60e3a95f9872cd721ac3c301daecb",
+    "doc\\arte\\stonekeep-skel01-v01\\preview.png": "418af82fd7c73550bdc1b08479516a62f8f8c34648235c7b9e059b511cb81633"
+  },
+  "retention": {
+    "worktree": "One new proposal checkout, retain pending evaluation",
+    "originalReferences": "tmp/stonekeep-skel01 only, ignored; focal2IMG references and original comparison, retained pending assessment",
+    "canonicalCaches": "Read-only reuse; no full cache copies",
+    "serviceMaster": "Generated service original preserved; project master copied to art/"
+  }
+}
