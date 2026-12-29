@@ -1,0 +1,14 @@
+{
+  "tool": "image_gen native / imagegen skill",
+  "calls": 1,
+  "type": "single original generation, reference-led reinterpretation",
+  "prompt": "Use case: stylized-concept. Produce ONE isolated painted game prop, a freestanding closed two-door WARDROBE for the dark fantasy Arena project. Reference image 1 is the original WARDROBE.IMG flat, identity ONLY, not pixels to copy; image 2 is approved Stonekeep TABLE1, material/brushwork/camera finish; image 3 is approved Stonekeep TABLE3, finish/clarity only, NOT the subject. Reinterpret the wardrobe as newly painted art. Preserve its broad near-square upright silhouette, two distinct closed vertical leaves with a central seam, raised framed panels with restrained shallow ornate incised carving, projecting overhanging straight cornice with slightly flared ends, sturdy stepped low plinth and short visible supports. Dark aged walnut-brown wood with muted ochre edge highlights and dark recesses; the original does not prove species or exact carving, so avoid adding heraldry, inscriptions, figurines, skulls, books, drawers, lock icons or any new lore. No contents or open doors. Standalone solid furniture, complete outline, no attached wall. FRONT FACES SOUTH toward viewer. Orthographic top-down RPG map camera: horizontal front cornice and base remain horizontal, vertical edges remain vertical, top surface visible as a modest rectangular depth receding toward screen north; no diagonal isometric axes, no three-quarter side-dominant view, no vanishing point or leaning sides. Subtle painted dimensional volume, same fine dark fantasy brushwork and readable aged material as approved tables. Warm diffuse upper-left light, low specularity, retain separation of both panels at small scale. This is one static pose, not a sheet of variations. Entire prop including cornice and feet fits comfortably within generous transparent margins, centered. Actual transparent alpha background, NO floor, wall, backdrop, ground shadow or checkerboard. NO labels, text, border, UI, symbols, extra objects. Target later export is 144x144 pixels with approximately 112 pixels width and 120 pixels height of the furniture; do not paint pixel art, generate a high resolution master with intact silhouette for proportional downsampling. Do not draw a table, bookshelf, counter or throne.",
+  "referenceRoles": {
+    "original": "WARDROBE.IMG identity, no pixel copy",
+    "TABLE1": "approved finish/camera only",
+    "TABLE3": "approved finish/clarity only"
+  },
+  "modelAndSeed": "not exposed by tool",
+  "returnedFile": "C:\\Users\\hplea\\.codex\\generated_images\\01a174c8-fc02-7100-bd7c-ad4775302730\\exec-b2cf9ab8-8b58-4459-a44d-c9c30f457aef.png",
+  "status": "candidate awaiting visual and physical-contract evaluation"
+}

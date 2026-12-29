@@ -1,0 +1,23 @@
+{
+  "baseDevelop": "33c879cb15ff7067d4a27d202137baa0ae936efb",
+  "imageGenerationCalls": 1,
+  "candidateCount": 1,
+  "exportReproductionsCompared": 2,
+  "identicalSelectedOutputs": true,
+  "hashesJSONLinksASTPassed": true,
+  "runtimeChangedFiles": [],
+  "originalPixelsOnlyIgnoredTmp": true,
+  "campaignRebuildsOrTests": 0,
+  "visualReview": "Technical review of native scale/alpha/support/outline only; owner assessment pending",
+  "limitations": [
+    "Relative height and narrow visible top pending visual decision",
+    "Carving/wood/support count interpreted",
+    "No collision/access/14-placement assessment; no other directions"
+  ],
+  "selectedHashes": {
+    "art\\candidates\\stonekeep-wardrobe-v01\\wardrobe-south.png": "1fbcb760d85ca0a9f8640eedc1769ed34f53c1492e267fb0e786d68c0a8c8954",
+    "doc\\arte\\stonekeep-wardrobe-v01\\manifest.json": "af5688dd731a4c686d5367b85fc9772bf711881f810038ff96fb1e5441cc8d3d",
+    "doc\\arte\\stonekeep-wardrobe-v01\\validacao.json": "e299db261e3d654bf5e5236a299a67a18954185ebc4ac9c6ae5e7bd3be5e2244",
+    "doc\\STONEKEEP_WARDROBE_AMOSTRA.md": "9b10c786572efbc8fbcb874f69ff52e5e3bbdda2adb9275ec9b5114593b981d7"
+  }
+}
