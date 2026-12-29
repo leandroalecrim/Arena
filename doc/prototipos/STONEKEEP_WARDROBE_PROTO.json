@@ -779,5 +779,21 @@
     "worktree": "Keep single proposal checkout pending contract evaluation",
     "output": "doc/evidencias/stonekeep-wardrobe-prototipo selected captures/results",
     "temporary": "tmp/stonekeep-wardrobe-prototipo checkpoints until completion/diagnosis; no duplicate original caches; browser/context/server disposed in finally"
+  },
+  "reviewV02": {
+    "baseline": "974e971460a26002596ca008780e49142fc51677",
+    "physicalMaskChanged": false,
+    "unsupportedAlternatives": "No narrower mask or extra depth has a physical justification; not instantiated just to improve connectivity counts"
+  },
+  "occlusion": {
+    "enabled": true,
+    "spriteOpacity": 128,
+    "normalOpacity": 255,
+    "alphaThreshold": 32,
+    "minimumEntryPixels": 16,
+    "entryFrames": 3,
+    "exit": "immediate if no pixel intersection or actor is no longer behind",
+    "state": "WeakMap per Sprite_Character, never Game_Event/save",
+    "scope": "Only virtual WARDROBE props during this technical RAM session"
   }
 }

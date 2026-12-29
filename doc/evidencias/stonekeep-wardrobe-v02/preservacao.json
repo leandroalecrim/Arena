@@ -1,0 +1,362 @@
+{
+  "baselinePrototype": "974e971460a26002596ca008780e49142fc51677",
+  "baseDevelop": "33c879cb15ff7067d4a27d202137baa0ae936efb",
+  "imageAndProportionsApproved": true,
+  "physicalContractOwnerApproved": false,
+  "approvedAssetSha256": "1fbcb760d85ca0a9f8640eedc1769ed34f53c1492e267fb0e786d68c0a8c8954",
+  "physicalChanged": false,
+  "physicalResultsExactlyMatchPrevious": true,
+  "alternatives": {
+    "3x1": "tested before/after, unchanged",
+    "1x1": "rejected, not instantiated; omits side body/supports",
+    "2x1": "rejected, not instantiated; omits a side or requires another anchor",
+    "3x2": "not justified, not instantiated; depth not established; would not restore contour"
+  },
+  "pendingNiches": [
+    [
+      49,
+      11
+    ],
+    [
+      51,
+      11
+    ],
+    [
+      48,
+      23
+    ]
+  ],
+  "isolatedFloorCellsTotal": 9,
+  "occlusion": {
+    "enabled": true,
+    "spriteOpacity": 128,
+    "normalOpacity": 255,
+    "alphaThreshold": 32,
+    "minimumEntryPixels": 16,
+    "entryFrames": 3,
+    "exit": "immediate if no pixel intersection or actor is no longer behind",
+    "state": "WeakMap per Sprite_Character, never Game_Event/save",
+    "scope": "Only virtual WARDROBE props during this technical RAM session"
+  },
+  "visualChecks": {
+    "border": {
+      "method": "Controlled sub-tile rendered player positions on open floor; frame updates, not time acceleration of video",
+      "entryFrames": 3,
+      "edge": {
+        "dx": 1.1484375,
+        "pixels": 10
+      },
+      "entry": {
+        "dx": 1.1328125,
+        "pixels": 25
+      },
+      "outside": {
+        "dx": 1.15625,
+        "pixels": 0
+      },
+      "jitterFrames": 12,
+      "jitterOpacities": [
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "holdOpacities": [
+        255,
+        255,
+        128
+      ],
+      "retainedOpacity": 128,
+      "restoredOpacity": 255
+    },
+    "independence": [
+      {
+        "case": 2,
+        "states": [
+          {
+            "eventId": 940,
+            "active": false,
+            "pending": 0,
+            "overlapPixels": 0,
+            "behind": true,
+            "opacity": 255,
+            "eventOpacity": 255
+          },
+          {
+            "eventId": 943,
+            "active": false,
+            "pending": 0,
+            "overlapPixels": 0,
+            "behind": true,
+            "opacity": 255,
+            "eventOpacity": 255
+          },
+          {
+            "eventId": 946,
+            "active": true,
+            "pending": 3,
+            "overlapPixels": 919,
+            "behind": true,
+            "opacity": 128,
+            "eventOpacity": 255
+          },
+          {
+            "eventId": 949,
+            "active": false,
+            "pending": 0,
+            "overlapPixels": 0,
+            "behind": true,
+            "opacity": 255,
+            "eventOpacity": 255
+          },
+          {
+            "eventId": 952,
+            "active": false,
+            "pending": 0,
+            "overlapPixels": 0,
+            "behind": true,
+            "opacity": 255,
+            "eventOpacity": 255
+          }
+        ]
+      },
+      {
+        "case": 3,
+        "states": [
+          {
+            "eventId": 940,
+            "active": false,
+            "pending": 0,
+            "overlapPixels": 0,
+            "behind": true,
+            "opacity": 255,
+            "eventOpacity": 255
+          },
+          {
+            "eventId": 943,
+            "active": false,
+            "pending": 0,
+            "overlapPixels": 0,
+            "behind": true,
+            "opacity": 255,
+            "eventOpacity": 255
+          },
+          {
+            "eventId": 946,
+            "active": false,
+            "pending": 0,
+            "overlapPixels": 0,
+            "behind": true,
+            "opacity": 255,
+            "eventOpacity": 255
+          },
+          {
+            "eventId": 949,
+            "active": true,
+            "pending": 3,
+            "overlapPixels": 919,
+            "behind": true,
+            "opacity": 128,
+            "eventOpacity": 255
+          },
+          {
+            "eventId": 952,
+            "active": false,
+            "pending": 0,
+            "overlapPixels": 0,
+            "behind": true,
+            "opacity": 255,
+            "eventOpacity": 255
+          }
+        ]
+      }
+    ],
+    "noSaveState": {
+      "normalContentsBlocked": true,
+      "allEventOpacities255": true,
+      "transientFields": [],
+      "inspection": "JsonEx map projection only; actual RAM save/load verified separately",
+      "storage": "WeakMap keyed by sprite only"
+    },
+    "caseChangeRestored": true,
+    "reentryRestoredAtNonOverlap": true,
+    "memoryLoadReevaluatedRatherThanSavedOpacity": true,
+    "video": {
+      "available": true,
+      "mime": "video/webm;codecs=vp9",
+      "audioTracks": 0,
+      "file": "ativacao-restauracao.webm",
+      "width": 816,
+      "height": 624,
+      "bytes": 321015,
+      "sha256": "68d7a1901a42d5ee5bc0e24fda61805abab58a757135fb944d844cd460a1638f",
+      "method": "Native Game_Player.moveStraight commands completed by normal render/update loop, no FPS or movement acceleration, canvas-only silent capture",
+      "wallClockMs": 27357.799999952316
+    },
+    "sequence": [
+      {
+        "label": "N1 without transparency",
+        "position": [
+          155,
+          196
+        ],
+        "visual": {
+          "eventId": 940,
+          "active": false,
+          "pending": 0,
+          "overlapPixels": 919,
+          "behind": true,
+          "opacity": 255,
+          "eventOpacity": 255
+        }
+      },
+      {
+        "label": "N1 opacity128",
+        "position": [
+          155,
+          196
+        ],
+        "visual": {
+          "eventId": 940,
+          "active": true,
+          "pending": 3,
+          "overlapPixels": 919,
+          "behind": true,
+          "opacity": 128,
+          "eventOpacity": 255
+        }
+      },
+      {
+        "label": "East outside visual overlap",
+        "position": [
+          157,
+          196
+        ],
+        "visual": {
+          "eventId": 940,
+          "active": false,
+          "pending": 0,
+          "overlapPixels": 0,
+          "behind": true,
+          "opacity": 255,
+          "eventOpacity": 255
+        }
+      },
+      {
+        "label": "South opacity255",
+        "position": [
+          155,
+          198
+        ],
+        "visual": {
+          "eventId": 940,
+          "active": false,
+          "pending": 0,
+          "overlapPixels": 0,
+          "behind": false,
+          "opacity": 255,
+          "eventOpacity": 255
+        }
+      },
+      {
+        "label": "N1 opacity128 again",
+        "position": [
+          155,
+          196
+        ],
+        "visual": {
+          "eventId": 940,
+          "active": true,
+          "pending": 3,
+          "overlapPixels": 706,
+          "behind": true,
+          "opacity": 128,
+          "eventOpacity": 255
+        }
+      },
+      {
+        "label": "N3 restored255",
+        "position": [
+          155,
+          194
+        ],
+        "visual": {
+          "eventId": 940,
+          "active": false,
+          "pending": 0,
+          "overlapPixels": 0,
+          "behind": true,
+          "opacity": 255,
+          "eventOpacity": 255
+        }
+      }
+    ]
+  },
+  "technicalCases": 5,
+  "repairs": 15,
+  "oldPropsPreserved": 55,
+  "runtimeChangedFiles": [],
+  "oldEvidenceUnchanged": true,
+  "oldRunnerGuardTest": "Expected refusal prevents overwriting V01 evidence",
+  "firstAttempt": "New test incorrectly called normal save-contents API inside lab; existing protection worked. Corrected only test inspection to JsonEx RAM map; final combined run passed. No game/save guard change.",
+  "reportLabelCorrection": "video wallClockMs names measured wall time; encoded22.1988s from separate Chrome decode, no change to video or test behaviour",
+  "videoEncodedDurationSeconds": 22.1988,
+  "reconstructionOrCampaignTestsExecuted": false,
+  "files": {
+    "altura-sul-laterais.png": "b5359385115a6b2ecae59b22baacc8ecaafdb20ac75bc0d2be09896c9c8912d7",
+    "ativacao-restauracao.webm": "68d7a1901a42d5ee5bc0e24fda61805abab58a757135fb944d844cd460a1638f",
+    "base-justificativa.png": "9de06445e8a146f55863911775d86d75cac65b7096eac83833bd4b8c5ee59561",
+    "controle-aberto-leste-off.png": "466072cf1deb3729cec7c3b5990776678897e8ae5d8c8dbbf09f7e3a8bfb1836",
+    "controle-aberto-leste-on.png": "da650be9a1e43747a6180147f493eded4468840796102c34a4bbfde979196af5",
+    "controle-aberto-norte-off.png": "3d7651a11c4839e42cc22d732116aa547af70ee320b46e60e4801e10d977cd3c",
+    "controle-aberto-norte-on.png": "626b1ffae1a0ff5da0281cecb280aa9599f004d5372b94a9acc04e758957304d",
+    "controle-aberto-norte2-off.png": "62370601d90b0f5efdcfdf7b8f2a97f081b82b9f3f5711fc28b442868cc707ee",
+    "controle-aberto-norte2-on.png": "e116af8f034449a705ea7242604b3148b9a859d68d06d6a744c5cf57dd77461c",
+    "controle-aberto-oeste-off.png": "44d81707ddc2182a46b97fe21def271aa89351d949a10fffadd6ec693996f484",
+    "controle-aberto-oeste-on.png": "4015bb2515ecbb1c7876f7c1affe4b974e22e3219cb3a47b49186beb1ba6ffe2",
+    "controle-aberto-sul-off.png": "faf9cfe30b1ee432bb989912141cb79ed02cfd1697bc46020751630598f39752",
+    "controle-aberto-sul-on.png": "88f6e1462b44a3448362264fea56d230d57073ae4215b8d3ce1f4037e451a4f5",
+    "mif48-23-norte-off.png": "3b3a2cb88b2959fc1f069b1640ab5abdc15d9d0d8b9924b89ac91bbc0dd449bb",
+    "mif48-23-norte-on.png": "f97434df3932e287232762fc4767ee82a14d135438c5a02609c4e56e48704171",
+    "mif48-23-norte2-off.png": "7d5540b3bdc6955fdbf9d6a93aec20177f53e9c7b9295f1a648a4c4f2b30c0b5",
+    "mif48-23-norte2-on.png": "6495d13fabfc14d64400693a07327bca9d9a464596aceb78052e48331fc356b8",
+    "mif48-23-sul-off.png": "845fc3ce0f91b5f06e679799329be94644f8bffa8ea8f22159d85a20ccce1911",
+    "mif48-23-sul-on.png": "8a79b9b6c93000de1c8462fc1f232280ce27c20412ce9a089a796777a26cc986",
+    "mif49-11-norte-off.png": "53d2883aa163ad84f1dae3688417809ddf6f3648cd4610aab7611767df72ebd4",
+    "mif49-11-norte-on.png": "b729df40304e9c36f89143aa16be464a79cc52f6ecc687bb3045b89f4beecfe0",
+    "mif49-11-sul-off.png": "7b5328fb0e25b420a083c23674a71ffc8b0d2e1f95cc493b6f34e2ed33fe8244",
+    "mif49-11-sul-on.png": "765fe2d076b5ed067ec1b3dc0d186ee2e3c72307a0570aa0219fa55ac4812167",
+    "mif51-11-norte-off.png": "ca49ac05a880fc3d5bf13dab543ec8766a1478aeed9995b8af53783afae1fb41",
+    "mif51-11-norte-on.png": "c30d974b933b863ac968ece04a797e4291f99121d62bd9c8e008373483ac70a9",
+    "mif51-11-sul-off.png": "d5900b4fdf72d307b5dc7db80e4545e5e2f6172e4f5cb88e81e9f254162221d6",
+    "mif51-11-sul-on.png": "24ea126a530fe01c6c14a7f2538a78d08ecd70056b0709e3ef709e9b47696d57",
+    "mif58-16-leste-off.png": "ec339ac3ead2f7021c8a9b1589a4c16a5b058866b03d54e7a71a2ed2d90413c4",
+    "mif58-16-leste-on.png": "3e34dab0f0a0da33cf9e66f4489d76f48070f49064efdc22331a906581f9d06f",
+    "mif58-16-norte-off.png": "85212c550153a10ed9501e1fcb681fa4d9c138480ae2cd1ee5d70b3d3c394938",
+    "mif58-16-norte-on.png": "4340ad33d4d4fad56e4a70cadff415d165c88ec676676b3f884aff0d52a7e00e",
+    "mif58-16-sul-off.png": "dda2cabd66a6c1a3177c2a04987b45b2ad55b4bc1e6f18a42f2374ea68a67ae4",
+    "mif58-16-sul-on.png": "62ef4aeff392f5d9c0bc8db91c9f906689f917561f5daa8c2afb26e13510431c",
+    "norte-antes-depois.png": "c177838055664ccb3c3b739bf2fde04cd550dd266e8c027c95c437aff0dde954"
+  },
+  "toolHashesUtf8LF": {
+    "tools/prototypes/stonekeep-object.js": "4b9d895b147438aaa7bc3af05ec20c768d6d93d52bef7592b295311ddec35af1",
+    "tools/build-wardrobe-prototype-contract.py": "204b7e407d741737e73a56611337afc920dadd5f75747349b8b2cd0be5289a0b",
+    "tools/test-stonekeep-wardrobe-v02.cjs": "b86b167d7fc26e040ee495379e97e03b3393d1a7652f58cd3b61ce8ab1da02a4",
+    "tools/review-wardrobe-v02-captures.py": "35a0398184381c5a519b816da3a2b83e3876552be3a09900c11e270b7c231807"
+  },
+  "retention": {
+    "worktree": "Same existing evaluation checkout retained; old branch/commit/evidence preserved, no per-case copies",
+    "temporary": "tmp/stonekeep-wardrobe-v02: failed-attempt note and decoded video review frames/metadata retained pending assessment; redundant checkpoints cleaned after success",
+    "caches": "Existing canonical references only, not duplicated"
+  },
+  "manualApproval": "Owner tests remain deferred; technical measurements are not fit approval",
+  "pagesFrozen": "mq02-test-42bd59e / 42bd59eeae94b13a634d9976557a75d0b357252f"
+}

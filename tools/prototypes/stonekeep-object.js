@@ -27,6 +27,36 @@ window.addEventListener('load',function(){
   if(!bitmap){const at=c.approvedAsset.lastIndexOf('/');bitmap=ImageManager.loadBitmap(c.approvedAsset.slice(0,at+1),c.approvedAsset.slice(at+1,-4),0,false);}return bitmap;
  };
  const technical=s=>s._character instanceof Game_Event&&s._character.characterName()===name;
+ // V02: presentation state belongs to sprites, never serialized game objects.
+ const oc=c.occlusion||{},managed=new Set(),maskCache=new WeakMap();let fadeState=new WeakMap(),fadeEnabled=oc.enabled!==false,visualReports=[];
+ function resetVisuals(){managed.forEach(sp=>{sp.opacity=sp._character.opacity();});managed.clear();fadeState=new WeakMap();visualReports=[];}
+ function mask(sp){
+  const f=sp._frame,b=sp.bitmap;if(!b||!b.isReady()||!f.width||!f.height)return null;
+  let frames=maskCache.get(b);if(!frames){frames=new Map();maskCache.set(b,frames);}const key=[f.x,f.y,f.width,f.height].join();let pixels=frames.get(key);
+  if(!pixels){const cv=document.createElement('canvas');cv.width=f.width;cv.height=f.height;cv.getContext('2d').drawImage(b._image||b._canvas,f.x,f.y,f.width,f.height,0,0,f.width,f.height);pixels=cv.getContext('2d').getImageData(0,0,f.width,f.height).data;frames.set(key,pixels);}
+  return{width:f.width,height:f.height,left:Math.round(sp.x-sp.anchor.x*f.width),top:Math.round(sp.y-sp.anchor.y*f.height),pixels};
+ }
+ function intersection(a,b){
+  const am=mask(a),bm=mask(b);if(!am||!bm)return 0;let count=0;
+  const left=Math.max(am.left,bm.left),top=Math.max(am.top,bm.top),right=Math.min(am.left+am.width,bm.left+bm.width),bottom=Math.min(am.top+am.height,bm.top+bm.height);
+  for(let y=top;y<bottom;y++)for(let x=left;x<right;x++)if(am.pixels[((y-am.top)*am.width+x-am.left)*4+3]>=oc.alphaThreshold&&bm.pixels[((y-bm.top)*bm.width+x-bm.left)*4+3]>=oc.alphaThreshold)count++;
+  return count;
+ }
+ function updateTransparency(ss){
+  if(!active()||c.kind!=='WARDROBE'){resetVisuals();return;}
+  const player=ss._characterSprites.find(sp=>sp._character===$gamePlayer);if(!player)return;
+  ss._tilemap._sortChildren();const playerOrder=ss._tilemap.children.indexOf(player);visualReports=[];
+  ss._characterSprites.filter(technical).forEach(sp=>{
+   managed.add(sp);const order=ss._tilemap.children.indexOf(sp),behind=order>playerOrder,overlap=behind?intersection(sp,player):0;
+   let state=fadeState.get(sp)||{active:false,pending:0};
+   if(!fadeEnabled||!behind||overlap===0){state={active:false,pending:0};}
+   else if(!state.active){state.pending=overlap>=oc.minimumEntryPixels?state.pending+1:0;state.active=state.pending>=oc.entryFrames;}
+   sp.opacity=state.active?oc.spriteOpacity:sp._character.opacity();fadeState.set(sp,state);
+   visualReports.push({eventId:sp._character.eventId(),active:state.active,pending:state.pending,overlapPixels:overlap,behind,opacity:sp.opacity,eventOpacity:sp._character.opacity()});
+  });
+ }
+ const spritesUpdate=Spriteset_Map.prototype.update;Spriteset_Map.prototype.update=function(){spritesUpdate.apply(this,arguments);updateTransparency(this);};
+ const terminate=Scene_Map.prototype.terminate;Scene_Map.prototype.terminate=function(){resetVisuals();terminate.apply(this,arguments);};
  const width=Sprite_Character.prototype.patternWidth,height=Sprite_Character.prototype.patternHeight,frame=Sprite_Character.prototype.updateCharacterFrame;
  Sprite_Character.prototype.patternWidth=function(){return technical(this)?c.image.cell[0]:width.apply(this,arguments);};
  Sprite_Character.prototype.patternHeight=function(){return technical(this)?c.image.cell[1]:height.apply(this,arguments);};
@@ -53,13 +83,16 @@ window.addEventListener('load',function(){
  const loaded=Scene_Map.prototype.onMapLoaded;Scene_Map.prototype.onMapLoaded=function(){if(active()&&!$gamePlayer.isTransferring())hydrate();loaded.apply(this,arguments);if(active()){freeze();repair();}};
  const update=Scene_Map.prototype.update;Scene_Map.prototype.update=function(){freeze();update.apply(this,arguments);if(active()){
   if(!this._objectLabel){this._objectLabel=new Sprite(new Bitmap(Graphics.width,34));this._objectLabel.y=8;this.addChild(this._objectLabel);}
-  const text='TÉCNICO / '+c.kind+' / RAM · '+c.cases[selected].label+' · base3×1 EM AVALIAÇÃO';
+  const text='TÉCNICO / '+c.kind+' / RAM · '+c.cases[selected].label+' · base3×1 · transparência '+(fadeEnabled?'ON':'OFF');
   if(this._objectLabelText!==text){this._objectLabelText=text;const b=this._objectLabel.bitmap;b.clear();b.fillRect(0,0,Graphics.width,34,'rgba(15,20,25,.93)');b.fontSize=17;b.drawText(text,8,0,Graphics.width-16,34,'center');}
  }};
- const title=Scene_Title.prototype.start;Scene_Title.prototype.start=function(){mode=false;title.apply(this,arguments);};
+ const title=Scene_Title.prototype.start;Scene_Title.prototype.start=function(){resetVisuals();mode=false;title.apply(this,arguments);};
  const P=window.StonekeepObjectPrototype={contract:c,lastRepair:null,active,
+  setTransparency:function(on){resetVisuals();fadeEnabled=!!on;return fadeEnabled;},
+  transparencyEnabled:()=>fadeEnabled,visualState:()=>visualReports.map(v=>Object.assign({},v)),
+  refreshVisuals:function(){const ss=SceneManager._scene&&SceneManager._scene._spriteset;if(ss)updateTransparency(ss);},
   start:function(){if(!ArenaDebugHub.enabled()||ArenaContinuation.labActive()||SceneManager.isSceneChanging())return false;mode=true;selected=0;const[x,y]=c.cases[0].arrival;const ok=ArenaContinuation.previewArrival({id:'technical.object.arrival',mapId:c.sourceMapId,x,y,direction:2},true);if(!ok)mode=false;return ok;},
-  at:function(i){if(!active()||!(SceneManager._scene instanceof Scene_Map)||$gameMap.isEventRunning()||$gamePlayer.isTransferring()||!c.cases[i])return false;selected=i;const[x,y]=c.cases[i].arrival;$gameTemp.clearDestination();$gamePlayer.locate(x,y);$gamePlayer.setDirection(2);$gamePlayer.center(...c.cases[i].logical);return true;},
+  at:function(i){if(!active()||!(SceneManager._scene instanceof Scene_Map)||$gameMap.isEventRunning()||$gamePlayer.isTransferring()||!c.cases[i])return false;resetVisuals();selected=i;const[x,y]=c.cases[i].arrival;$gameTemp.clearDestination();$gamePlayer.locate(x,y);$gamePlayer.setDirection(2);$gamePlayer.center(...c.cases[i].logical);return true;},
   inspect:function(side){
    if(!active()||!(SceneManager._scene instanceof Scene_Map)||$gameMap.isEventRunning()||$gamePlayer.isTransferring())return false;
    const s=c.cases[selected],d={norte:[0,-1,2],norte2:[0,-2,2],sul:[0,1,8],oeste:[-2,0,6],leste:[2,0,4]}[side];if(!d)return false;
@@ -68,12 +101,12 @@ window.addEventListener('load',function(){
    $gameTemp.clearDestination();$gamePlayer.locate(x,y);$gamePlayer.setDirection(d[2]);$gamePlayer.center(...s.logical);P.inspection=side;return true;
   },
   store:()=>active()&&ArenaContinuation.memorySave(),
-  load:function(){if(!active()||!ArenaContinuation.memoryLoad())return false;SceneManager.goto(Scene_Map);return true;},
-  reenter:function(){if(!active())return false;const[x,y]=c.cases[selected].arrival;$gamePlayer.reserveTransfer(c.sourceMapId,x,y,2,0);SceneManager.goto(Scene_Map);return true;},
-  leave:function(){if(session())ArenaContinuation.leaveLab();},compileForTest:compile
+  load:function(){if(!active())return false;resetVisuals();if(!ArenaContinuation.memoryLoad())return false;SceneManager.goto(Scene_Map);return true;},
+  reenter:function(){if(!active())return false;resetVisuals();const[x,y]=c.cases[selected].arrival;$gamePlayer.reserveTransfer(c.sourceMapId,x,y,2,0);SceneManager.goto(Scene_Map);return true;},
+  leave:function(){resetVisuals();if(session())ArenaContinuation.leaveLab();},compileForTest:compile
  };
  ArenaDebugHub.register({symbol:'stonekeepObjectPrototype',name:'Stonekeep · '+c.kind+' / protótipo RAM',category:'campaign',description:'Imagem/proporções aprovadas; base3×1 em avaliação. Casos RAM, sem distribuição na campanha.',saving:'Somente RAM · slots bloqueados'},P.start);
  const panel=document.createElement('div');panel.id='object-prototype-tools';panel.style.cssText='display:none;position:fixed;top:0;left:0;right:0;z-index:9999;background:#151c23;color:white;padding:5px;font:13px sans-serif;text-align:center';
- [['Entrar '+c.kind+' RAM',P.start],...c.cases.map((s,i)=>[(i+1)+' '+s.label,()=>P.at(i)]),...['norte','norte2','sul','oeste','leste'].map(side=>[side+' (inspeção)',()=>P.inspect(side)]),['Guardar RAM',P.store],['Carregar RAM',P.load],['Reentrar',P.reenter],['Título',P.leave]].forEach(([text,fn],i)=>{const b=document.createElement('button');b.textContent=text;b.style.margin='2px';b.onclick=()=>fn();b.dataset.entry=i===0?'1':'0';panel.appendChild(b);});document.body.appendChild(panel);
+ [['Entrar '+c.kind+' RAM',P.start],...c.cases.map((s,i)=>[(i+1)+' '+s.label,()=>P.at(i)]),...['norte','norte2','sul','oeste','leste'].map(side=>[side+' (inspeção)',()=>P.inspect(side)]),['Transparência ON',()=>P.setTransparency(true)],['Transparência OFF',()=>P.setTransparency(false)],['Guardar RAM',P.store],['Carregar RAM',P.load],['Reentrar',P.reenter],['Título',P.leave]].forEach(([text,fn],i)=>{const b=document.createElement('button');b.textContent=text;b.style.margin='2px';b.onclick=()=>fn();b.dataset.entry=i===0?'1':'0';panel.appendChild(b);});document.body.appendChild(panel);
  setInterval(()=>{panel.style.display=ArenaDebugHub.enabled()?'block':'none';panel.querySelectorAll('button').forEach(b=>b.disabled=b.dataset.entry==='1'?!ArenaDebugHub.enabled()||ArenaContinuation.labActive():!active());},150);
 });

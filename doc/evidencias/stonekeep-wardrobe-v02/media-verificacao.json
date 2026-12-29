@@ -1,0 +1,40 @@
+{
+  "status": "decoded with Chrome",
+  "samples": [
+    {
+      "time": 0.5,
+      "width": 816,
+      "height": 624,
+      "file": "tmp/stonekeep-wardrobe-v02/video-0.5.png"
+    },
+    {
+      "time": 3,
+      "width": 816,
+      "height": 624,
+      "file": "tmp/stonekeep-wardrobe-v02/video-3.png"
+    },
+    {
+      "time": 12,
+      "width": 816,
+      "height": 624,
+      "file": "tmp/stonekeep-wardrobe-v02/video-12.png"
+    },
+    {
+      "time": 22.1988,
+      "width": 816,
+      "height": 624,
+      "file": "tmp/stonekeep-wardrobe-v02/video-23.png"
+    }
+  ],
+  "metadata": {
+    "durationSeconds": 22.1988,
+    "lastTime": 22.1988,
+    "width": 816,
+    "height": 624
+  },
+  "video": "ativacao-restauracao.webm",
+  "sha256": "68d7a1901a42d5ee5bc0e24fda61805abab58a757135fb944d844cd460a1638f",
+  "audioTracks": 0,
+  "review": "Agent inspected decoded3s/12s frames: localized opacity during overlap, full opacity south. Technical review, not owner manual approval.",
+  "timeSemantics": "Encoded duration22.1988s from Chrome demux; result wallClockMs includes capture/control/metadata handling and is not encoded duration."
+}

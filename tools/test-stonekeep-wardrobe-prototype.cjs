@@ -3,6 +3,7 @@ const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_pro
 const {chromium}=require('playwright'),{createServer,root,contractFile}=require('./serve-stonekeep-object.cjs');
 const read=f=>JSON.parse(fs.readFileSync(path.join(root,f),'utf8')),hash=f=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,f))).digest('hex');
 const c=read(contractFile),source=read('data/Map015.json'),base='33c879cb15ff7067d4a27d202137baa0ae936efb',out=path.join(root,'doc/evidencias/stonekeep-wardrobe-prototipo');fs.mkdirSync(out,{recursive:true});
+if(c.reviewV02)throw Error('V01 evidence frozen at974e971; use tools/test-stonekeep-wardrobe-v02.cjs for this revision.');
 assert.equal(hash(c.approvedAsset),c.approvedSha256);assert.equal(hash('data/Map015.json'),c.sourceMapSha256);assert.equal(source.events.length,939);
 assert.equal(cp.execFileSync('git',['diff','--name-only',base,'--','data','js','img','audio','.github','doc/mapas'],{cwd:root,encoding:'utf8'}).trim(),'');
 assert.equal(cp.execFileSync('git',['diff','--name-only',c.approvedCommit,'--','art/candidates','art/masters'],{cwd:root,encoding:'utf8'}).trim(),'');

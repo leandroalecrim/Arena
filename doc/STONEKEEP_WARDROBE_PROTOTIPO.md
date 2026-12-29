@@ -1,5 +1,7 @@
 # Stonekeep — WARDROBE: protótipo técnico isolado
 
+**Histórico V01:** este relatório registra `974e971460a26002596ca008780e49142fc51677`, sem transparência. A [revisão V02](STONEKEEP_WARDROBE_REVISAO_V02.md) testa o efeito visual localizado, mantém a base e os conflitos físicos e preserva estas evidências anteriores.
+
 **Imagem e proporções aprovadas; contrato físico ainda pendente.** Branch `feature/m02-stonekeep-wardrobe-prototipo`, base develop `33c879cb15ff7067d4a27d202137baa0ae936efb`. Dependência explícita: amostra `a2314e605bb7aec222f7bc8bee1e6dc13bfde8c2`, incorporada somente nesta branch. Sem merge em main/develop, distribuição dos 14 armários ou alteração da campanha.
 
 [Contrato testado](prototipos/STONEKEEP_WARDROBE_PROTO.json) · [resultado focal](evidencias/stonekeep-wardrobe-prototipo/resultado.json) · [preservação/aprovações](evidencias/stonekeep-wardrobe-prototipo/preservacao.json) · [capturas N/S](evidencias/stonekeep-wardrobe-prototipo/comparacao-norte-sul.png) · [laterais e altura](evidencias/stonekeep-wardrobe-prototipo/laterais-altura.png).
