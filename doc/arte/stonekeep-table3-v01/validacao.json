@@ -1,0 +1,45 @@
+{
+  "baseDevelop": "3dd1621ad7574705bbaa979f5f827217baa8e761",
+  "scope": "One visual candidate; not a campaign test or owner approval",
+  "checks": {
+    "originalResourceHash": true,
+    "flat47AndFiveProjections": true,
+    "candidateCount": 1,
+    "rgba": true,
+    "canvas": [
+      144,
+      96
+    ],
+    "alphaBBox": [
+      16,
+      44,
+      128,
+      94
+    ],
+    "transparentBorders": true,
+    "twoStableExports": true,
+    "fileHashes": true,
+    "originalPixelsIgnored": true,
+    "TABLE1Unchanged": true,
+    "runtimeMapsAssetsContractsUnchanged": true,
+    "montageInspectedAt1to1And2x": true,
+    "pedestalAndSupportVisible": true,
+    "cropMarginsNoCuts": true
+  },
+  "notExecuted": [
+    "Campaign reconstruction",
+    "Collision/circulation/interaction",
+    "Save/load",
+    "Personal/historical saves",
+    "Original gameplay observation",
+    "Owner visual assessment",
+    "M02-BAL"
+  ],
+  "limitations": [
+    "3x1 footprint is conservative proposal only, not validated collision.",
+    "No original orientation or exact world scale inferred.",
+    "Hidden support construction/wood species interpreted artistically.",
+    "144x96 not supported by active TABLE1-only singleFrame contract; no extension implemented."
+  ],
+  "status": "Candidata aguardando avaliação visual"
+}
