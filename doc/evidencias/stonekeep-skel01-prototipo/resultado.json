@@ -1,0 +1,2196 @@
+{
+  "base": "33c879cb15ff7067d4a27d202137baa0ae936efb",
+  "approved": "6ec03361059e49d76de9ebedacd00bd1cd46be6c",
+  "assetSha256": "56b43ae4109246a45fb1867d4b9fb8d7b43bf21e6748d835208a12678c4e75bb",
+  "browser": "159.0.8154.113",
+  "compilation": {
+    "sourceSlots": 939,
+    "technicalSlots": 943,
+    "stableCompilations": 2,
+    "layersAndOriginalEventsUnchanged": true,
+    "sourceUntouched": true
+  },
+  "results": [
+    {
+      "original": [
+        39,
+        18
+      ],
+      "logical": [
+        153,
+        57
+      ],
+      "event": 939,
+      "routes": [
+        [
+          [
+            152,
+            57
+          ],
+          [
+            153,
+            57
+          ],
+          [
+            154,
+            57
+          ]
+        ],
+        [
+          [
+            153,
+            56
+          ],
+          [
+            153,
+            57
+          ],
+          [
+            153,
+            58
+          ]
+        ],
+        [
+          [
+            154,
+            56
+          ],
+          [
+            154,
+            57
+          ],
+          [
+            154,
+            58
+          ]
+        ]
+      ],
+      "regionFlags": [
+        {
+          "at": [
+            152,
+            56
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            153,
+            56
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            154,
+            56
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            155,
+            56
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            152,
+            57
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            153,
+            57
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            154,
+            57
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            155,
+            57
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            152,
+            58
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            153,
+            58
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            154,
+            58
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            155,
+            58
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "nearbyPreserved": [],
+      "passable": true,
+      "noBlockedCells": true,
+      "sort": [
+        {
+          "side": "norte",
+          "player": [
+            153,
+            56
+          ],
+          "frame": [
+            96,
+            96
+          ],
+          "offset": [
+            24,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "z": 1,
+          "propBeforePlayer": true
+        },
+        {
+          "side": "sobre-oeste",
+          "player": [
+            153,
+            57
+          ],
+          "frame": [
+            96,
+            96
+          ],
+          "offset": [
+            24,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "z": 1,
+          "propBeforePlayer": true
+        },
+        {
+          "side": "sobre-leste",
+          "player": [
+            154,
+            57
+          ],
+          "frame": [
+            96,
+            96
+          ],
+          "offset": [
+            24,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "z": 1,
+          "propBeforePlayer": true
+        },
+        {
+          "side": "sul",
+          "player": [
+            153,
+            58
+          ],
+          "frame": [
+            96,
+            96
+          ],
+          "offset": [
+            24,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "z": 1,
+          "propBeforePlayer": true
+        }
+      ],
+      "enemyOrder": {
+        "image": "$Arena_rat_walk_r02",
+        "controlledVisualOnly": true,
+        "notGameMapEvent": true,
+        "propBelowEnemy": true
+      }
+    },
+    {
+      "original": [
+        6,
+        22
+      ],
+      "logical": [
+        252,
+        69
+      ],
+      "event": 940,
+      "routes": [
+        [
+          [
+            251,
+            69
+          ],
+          [
+            252,
+            69
+          ],
+          [
+            253,
+            69
+          ]
+        ],
+        [
+          [
+            252,
+            68
+          ],
+          [
+            252,
+            69
+          ],
+          [
+            252,
+            70
+          ]
+        ],
+        [
+          [
+            253,
+            68
+          ],
+          [
+            253,
+            69
+          ],
+          [
+            253,
+            70
+          ]
+        ]
+      ],
+      "regionFlags": [
+        {
+          "at": [
+            251,
+            68
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            252,
+            68
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            253,
+            68
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            254,
+            68
+          ],
+          "region": 1,
+          "pass": [
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "at": [
+            251,
+            69
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            252,
+            69
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            253,
+            69
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            254,
+            69
+          ],
+          "region": 1,
+          "pass": [
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "at": [
+            251,
+            70
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            252,
+            70
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            253,
+            70
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            254,
+            70
+          ],
+          "region": 1,
+          "pass": [
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      ],
+      "nearbyPreserved": [],
+      "passable": true,
+      "noBlockedCells": true,
+      "sort": [
+        {
+          "side": "norte",
+          "player": [
+            252,
+            68
+          ],
+          "frame": [
+            96,
+            96
+          ],
+          "offset": [
+            24,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "z": 1,
+          "propBeforePlayer": true
+        },
+        {
+          "side": "sobre-oeste",
+          "player": [
+            252,
+            69
+          ],
+          "frame": [
+            96,
+            96
+          ],
+          "offset": [
+            24,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "z": 1,
+          "propBeforePlayer": true
+        },
+        {
+          "side": "sobre-leste",
+          "player": [
+            253,
+            69
+          ],
+          "frame": [
+            96,
+            96
+          ],
+          "offset": [
+            24,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "z": 1,
+          "propBeforePlayer": true
+        },
+        {
+          "side": "sul",
+          "player": [
+            252,
+            70
+          ],
+          "frame": [
+            96,
+            96
+          ],
+          "offset": [
+            24,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "z": 1,
+          "propBeforePlayer": true
+        }
+      ],
+      "enemyOrder": {
+        "image": "$Arena_rat_walk_r02",
+        "controlledVisualOnly": true,
+        "notGameMapEvent": true,
+        "propBelowEnemy": true
+      }
+    },
+    {
+      "original": [
+        12,
+        6
+      ],
+      "logical": [
+        234,
+        21
+      ],
+      "event": 941,
+      "routes": [
+        [
+          [
+            233,
+            21
+          ],
+          [
+            234,
+            21
+          ],
+          [
+            235,
+            21
+          ]
+        ],
+        [
+          [
+            234,
+            20
+          ],
+          [
+            234,
+            21
+          ],
+          [
+            234,
+            22
+          ]
+        ],
+        [
+          [
+            235,
+            20
+          ],
+          [
+            235,
+            21
+          ],
+          [
+            235,
+            22
+          ]
+        ]
+      ],
+      "regionFlags": [
+        {
+          "at": [
+            233,
+            20
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            234,
+            20
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            235,
+            20
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            236,
+            20
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            233,
+            21
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            234,
+            21
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            235,
+            21
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            236,
+            21
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            233,
+            22
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            234,
+            22
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            235,
+            22
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            236,
+            22
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "nearbyPreserved": [
+        {
+          "id": 838,
+          "position": [
+            234,
+            18
+          ],
+          "pageCommands": [
+            355,
+            0
+          ]
+        },
+        {
+          "id": 857,
+          "position": [
+            231,
+            18
+          ],
+          "pageCommands": [
+            0
+          ]
+        }
+      ],
+      "passable": true,
+      "noBlockedCells": true,
+      "sort": [
+        {
+          "side": "norte",
+          "player": [
+            234,
+            20
+          ],
+          "frame": [
+            96,
+            96
+          ],
+          "offset": [
+            24,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "z": 1,
+          "propBeforePlayer": true
+        },
+        {
+          "side": "sobre-oeste",
+          "player": [
+            234,
+            21
+          ],
+          "frame": [
+            96,
+            96
+          ],
+          "offset": [
+            24,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "z": 1,
+          "propBeforePlayer": true
+        },
+        {
+          "side": "sobre-leste",
+          "player": [
+            235,
+            21
+          ],
+          "frame": [
+            96,
+            96
+          ],
+          "offset": [
+            24,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "z": 1,
+          "propBeforePlayer": true
+        },
+        {
+          "side": "sul",
+          "player": [
+            234,
+            22
+          ],
+          "frame": [
+            96,
+            96
+          ],
+          "offset": [
+            24,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "z": 1,
+          "propBeforePlayer": true
+        }
+      ],
+      "enemyOrder": {
+        "image": "$Arena_rat_walk_r02",
+        "controlledVisualOnly": true,
+        "notGameMapEvent": true,
+        "propBelowEnemy": true
+      }
+    },
+    {
+      "original": [
+        21,
+        30
+      ],
+      "logical": [
+        207,
+        93
+      ],
+      "event": 942,
+      "routes": [
+        [
+          [
+            206,
+            93
+          ],
+          [
+            207,
+            93
+          ],
+          [
+            208,
+            93
+          ]
+        ],
+        [
+          [
+            207,
+            92
+          ],
+          [
+            207,
+            93
+          ],
+          [
+            207,
+            94
+          ]
+        ],
+        [
+          [
+            208,
+            92
+          ],
+          [
+            208,
+            93
+          ],
+          [
+            208,
+            94
+          ]
+        ]
+      ],
+      "regionFlags": [
+        {
+          "at": [
+            206,
+            92
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            207,
+            92
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            208,
+            92
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            209,
+            92
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            206,
+            93
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            207,
+            93
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            208,
+            93
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            209,
+            93
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            206,
+            94
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            207,
+            94
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            208,
+            94
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "at": [
+            209,
+            94
+          ],
+          "region": 4,
+          "pass": [
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "nearbyPreserved": [
+        {
+          "id": 585,
+          "position": [
+            209,
+            95
+          ],
+          "pageCommands": [
+            355,
+            0
+          ]
+        },
+        {
+          "id": 586,
+          "position": [
+            210,
+            95
+          ],
+          "pageCommands": [
+            355,
+            0
+          ]
+        },
+        {
+          "id": 587,
+          "position": [
+            211,
+            95
+          ],
+          "pageCommands": [
+            355,
+            0
+          ]
+        },
+        {
+          "id": 588,
+          "position": [
+            209,
+            96
+          ],
+          "pageCommands": [
+            355,
+            0
+          ]
+        },
+        {
+          "id": 589,
+          "position": [
+            210,
+            96
+          ],
+          "pageCommands": [
+            355,
+            0
+          ]
+        },
+        {
+          "id": 590,
+          "position": [
+            211,
+            96
+          ],
+          "pageCommands": [
+            355,
+            0
+          ]
+        }
+      ],
+      "passable": true,
+      "noBlockedCells": true,
+      "sort": [
+        {
+          "side": "norte",
+          "player": [
+            207,
+            92
+          ],
+          "frame": [
+            96,
+            96
+          ],
+          "offset": [
+            24,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "z": 1,
+          "propBeforePlayer": true
+        },
+        {
+          "side": "sobre-oeste",
+          "player": [
+            207,
+            93
+          ],
+          "frame": [
+            96,
+            96
+          ],
+          "offset": [
+            24,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "z": 1,
+          "propBeforePlayer": true
+        },
+        {
+          "side": "sobre-leste",
+          "player": [
+            208,
+            93
+          ],
+          "frame": [
+            96,
+            96
+          ],
+          "offset": [
+            24,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "z": 1,
+          "propBeforePlayer": true
+        },
+        {
+          "side": "sul",
+          "player": [
+            207,
+            94
+          ],
+          "frame": [
+            96,
+            96
+          ],
+          "offset": [
+            24,
+            0
+          ],
+          "scale": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            1
+          ],
+          "z": 1,
+          "propBeforePlayer": true
+        }
+      ],
+      "enemyOrder": {
+        "image": "$Arena_rat_walk_r02",
+        "controlledVisualOnly": true,
+        "notGameMapEvent": true,
+        "propBelowEnemy": true
+      }
+    }
+  ],
+  "preservation": [
+    {
+      "id": 842,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 843,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 844,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 845,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 846,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 847,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 848,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 849,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 850,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 851,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 852,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 853,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 854,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 855,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 856,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 857,
+      "kind": "baggage",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 858,
+      "kind": "baggage",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 859,
+      "kind": "baggage",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 860,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 862,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 864,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 866,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 868,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 870,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 872,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 874,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 876,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 878,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 880,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 882,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 884,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 886,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 888,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 890,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 892,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 894,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 896,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 898,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 900,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 902,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 904,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 906,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 908,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 910,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 912,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 914,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 916,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 918,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 920,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 922,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 924,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 927,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 930,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 933,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 936,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "reloads": [
+    {
+      "original": [
+        39,
+        18
+      ],
+      "position": [
+        153,
+        57
+      ],
+      "repair": null,
+      "count": 4
+    },
+    {
+      "original": [
+        39,
+        18
+      ],
+      "position": [
+        154,
+        57
+      ],
+      "repair": null,
+      "count": 4
+    },
+    {
+      "original": [
+        6,
+        22
+      ],
+      "position": [
+        252,
+        69
+      ],
+      "repair": null,
+      "count": 4
+    },
+    {
+      "original": [
+        6,
+        22
+      ],
+      "position": [
+        253,
+        69
+      ],
+      "repair": null,
+      "count": 4
+    },
+    {
+      "original": [
+        12,
+        6
+      ],
+      "position": [
+        234,
+        21
+      ],
+      "repair": null,
+      "count": 4
+    },
+    {
+      "original": [
+        12,
+        6
+      ],
+      "position": [
+        235,
+        21
+      ],
+      "repair": null,
+      "count": 4
+    },
+    {
+      "original": [
+        21,
+        30
+      ],
+      "position": [
+        207,
+        93
+      ],
+      "repair": null,
+      "count": 4
+    },
+    {
+      "original": [
+        21,
+        30
+      ],
+      "position": [
+        208,
+        93
+      ],
+      "repair": null,
+      "count": 4
+    }
+  ],
+  "reentryCount": 4,
+  "discardedGold": {
+    "before": 0,
+    "after": 123,
+    "artificialFixtureGain": 123
+  },
+  "normalSavingBlocked": true,
+  "persistentLocalStorageAndControlledIndexedDBUnchanged": true,
+  "normalCampaignFixtureRestored": true,
+  "titleDiscard": true,
+  "debugDisabledEntryRefused": true,
+  "errors": [],
+  "missing": [],
+  "captures": {
+    "mif12-6-inimigo-tecnico.png": "253e13084f7240e546da8cc7dd201aeaaae518c32a0d419e38e18a3b964a26ca",
+    "mif12-6-norte.png": "f9cfb147b8c6cfeadb162c66be1752575ac3fd1e6a3e999d4591090c58abde95",
+    "mif12-6-sobre-leste.png": "007b682b47462c27291a9ae9e1128404f7dc4e11f608c212b41a3815853b9d5a",
+    "mif12-6-sobre-oeste.png": "ea4c6e3dd2b12fb0e664f402e35f1cbb1a59be9e57cf28a4c1b41fee309eca29",
+    "mif12-6-sul.png": "d37cd0543df333202c90d91135b327c839515047a0f34db879551acca1146375",
+    "mif21-30-inimigo-tecnico.png": "acf43ad1c3ba9ba821479d672d1738ebdb8da732c25a10c4c4061ae2f981f900",
+    "mif21-30-norte.png": "71cf7e09e11997f316c4ac7ca154df90d9f5304705514bc2d0aa0dfaa327e5c4",
+    "mif21-30-sobre-leste.png": "350c5a2e3bfc693b6d2dafd0ff212bc7ea3af275957fe56b0c13a90bd72f07e4",
+    "mif21-30-sobre-oeste.png": "9279994ac37d6b0f9e5833207ba4cec859bd4448ccb2ee9b521904ca727f900a",
+    "mif21-30-sul.png": "f434b3f403721f9220ab0174d3d9c0956bf6f85fa48570d680f96cea848b0021",
+    "mif39-18-inimigo-tecnico.png": "683e6e53fe6153b9da87dcbd452c894a1a8d3b974aa76ed979ee00c07acb1b21",
+    "mif39-18-norte.png": "08d979c3d1a6f9cae6d45143db2256ecea49955d622e87274ec52675c1bb1a9a",
+    "mif39-18-sobre-leste.png": "61a58fec5c71e37cfe267c10c99d72be2952651f8b6d86dd4db80fed221e5899",
+    "mif39-18-sobre-oeste.png": "80e640fefb7aee59a7969e991c0ecf10ab0efbf7ae41587b937848b10c06e028",
+    "mif39-18-sul.png": "17fb3a56cb55943bdd99056801fb93996ead7b4cd496b1e86c7516f5c61cce60",
+    "mif6-22-inimigo-tecnico.png": "17879322cc281ca16a9b28f1beb20e89fdb6a2eda0f10f0677cb7ae2748e79da",
+    "mif6-22-norte.png": "c9fe6341d0b2384d716ce617629f49c88ffd337ce161da6ece1de18308f0510f",
+    "mif6-22-sobre-leste.png": "07cf4e633bb6cc2ae99cc8a575b99897ec598ea64dff01f006e7f6be0d973769",
+    "mif6-22-sobre-oeste.png": "f796cc448dbbae6991fe5b91782afa51dc058454627961cc6b949fe09a13acc4",
+    "mif6-22-sul.png": "ceb303efee5bf521832dbf606cd34c66d4052ecf7bf6d24a55fc3ba72d7ad435"
+  },
+  "limits": "Controlled synthetic fixtures; accelerated native local steps, not campaign traversal, historical saves, original physics observation or owner contract approval. Enemy visual fixture has no contact/battle/patrol."
+}

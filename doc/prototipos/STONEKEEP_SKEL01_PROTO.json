@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "kind": "SKEL01",
+  "approvedCommit": "6ec03361059e49d76de9ebedacd00bd1cd46be6c",
+  "imageApprovedByOwner": true,
+  "contractApproved": false,
+  "approvedAsset": "art/candidates/stonekeep-skel01-v01/skel01-head-east.png",
+  "approvedSha256": "56b43ae4109246a45fb1867d4b9fb8d7b43bf21e6748d835208a12678c4e75bb",
+  "baseDevelop": "33c879cb15ff7067d4a27d202137baa0ae936efb",
+  "sourceMapId": 15,
+  "sourceEventSlots": 939,
+  "sourceMapSha256": "8efc693995c36902289d3a955c01b16c2c3f0db4657efbcc06b0128e0383b864",
+  "sourceLayersCacheSha256": "066c812ab9ef29401f90374dff7b6b66f6113af73fe2b0ce3ce4db4b6c2cd563",
+  "image": {
+    "cell": [
+      96,
+      96
+    ],
+    "canvasAnchor": [
+      48,
+      96
+    ],
+    "visibleSupportY": 94,
+    "renderOffset": [
+      24,
+      0
+    ],
+    "worldAnchor": "(48*(x+1),48*(y+1))",
+    "canvasOrigin": "(48*x,48*(y-1))",
+    "scale": 1
+  },
+  "physical": {
+    "blockedCells": [],
+    "priority": 0,
+    "through": true,
+    "interaction": false,
+    "visualOccupancyRelative": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "status": "Passable ground prop adaptation under evaluation; not original physics proof"
+  },
+  "reuse": {
+    "infrastructure": "TABLE3 prototype99f23ab: loopback injection, map RAM, native events and existing ArenaContinuation/DebugHub; tools only",
+    "changes": "One below-character through event per prop, full96x96 frame, offset24,0; no physical repair for passable props"
+  },
+  "cases": [
+    {
+      "id": "skel01.technical.39.18",
+      "original": [
+        39,
+        18
+      ],
+      "logical": [
+        153,
+        57
+      ],
+      "reason": "Open floor control from actual inventory",
+      "visualCells": [
+        [
+          153,
+          57
+        ],
+        [
+          154,
+          57
+        ]
+      ],
+      "eventCells": [
+        [
+          153,
+          57
+        ]
+      ],
+      "eventIds": [
+        939
+      ],
+      "visualEventId": 939,
+      "blockedCells": [],
+      "nearbyEvents": []
+    },
+    {
+      "id": "skel01.technical.6.22",
+      "original": [
+        6,
+        22
+      ],
+      "logical": [
+        252,
+        69
+      ],
+      "reason": "East wall/limited corridor",
+      "visualCells": [
+        [
+          252,
+          69
+        ],
+        [
+          253,
+          69
+        ]
+      ],
+      "eventCells": [
+        [
+          252,
+          69
+        ]
+      ],
+      "eventIds": [
+        940
+      ],
+      "visualEventId": 940,
+      "blockedCells": [],
+      "nearbyEvents": []
+    },
+    {
+      "id": "skel01.technical.12.6",
+      "original": [
+        12,
+        6
+      ],
+      "logical": [
+        234,
+        21
+      ],
+      "reason": "Treasure838 and baggage857 nearby",
+      "visualCells": [
+        [
+          234,
+          21
+        ],
+        [
+          235,
+          21
+        ]
+      ],
+      "eventCells": [
+        [
+          234,
+          21
+        ]
+      ],
+      "eventIds": [
+        941
+      ],
+      "visualEventId": 941,
+      "blockedCells": [],
+      "nearbyEvents": [
+        {
+          "id": 838,
+          "name": "Tesouro de Stonekeep",
+          "position": [
+            234,
+            18
+          ]
+        },
+        {
+          "id": 857,
+          "name": "Objeto de Stonekeep / stonekeep.prop.baggage.mif13.5",
+          "position": [
+            231,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skel01.technical.21.30",
+      "original": [
+        21,
+        30
+      ],
+      "logical": [
+        207,
+        93
+      ],
+      "reason": "Approach to door MIF20,31",
+      "visualCells": [
+        [
+          207,
+          93
+        ],
+        [
+          208,
+          93
+        ]
+      ],
+      "eventCells": [
+        [
+          207,
+          93
+        ]
+      ],
+      "eventIds": [
+        942
+      ],
+      "visualEventId": 942,
+      "blockedCells": [],
+      "nearbyEvents": [
+        {
+          "id": 585,
+          "name": "stonekeep.b3.door.mif20.31 / 0,0",
+          "position": [
+            209,
+            95
+          ]
+        },
+        {
+          "id": 586,
+          "name": "stonekeep.b3.door.mif20.31 / 1,0",
+          "position": [
+            210,
+            95
+          ]
+        },
+        {
+          "id": 587,
+          "name": "stonekeep.b3.door.mif20.31 / 2,0",
+          "position": [
+            211,
+            95
+          ]
+        },
+        {
+          "id": 588,
+          "name": "stonekeep.b3.door.mif20.31 / 0,1",
+          "position": [
+            209,
+            96
+          ]
+        },
+        {
+          "id": 589,
+          "name": "stonekeep.b3.door.mif20.31 / 1,1",
+          "position": [
+            210,
+            96
+          ]
+        },
+        {
+          "id": 590,
+          "name": "stonekeep.b3.door.mif20.31 / 2,1",
+          "position": [
+            211,
+            96
+          ]
+        }
+      ]
+    }
+  ]
+}

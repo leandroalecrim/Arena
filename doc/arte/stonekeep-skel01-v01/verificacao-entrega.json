@@ -1,0 +1,13 @@
+{
+  "status": "passed focal documentary/art checks; owner evaluation pending",
+  "twoReexportsIdentical": true,
+  "jsonParsed": 4,
+  "localDocumentLinks": 9,
+  "manifestHashesVerified": true,
+  "producerSyntaxValid": true,
+  "originalDerivedPixelsOnlyIgnoredTmp": true,
+  "protectedRuntimeDiff": [],
+  "campaignRebuildsAndTests": 0,
+  "manualApproval": false,
+  "sourceBase": "33c879cb15ff7067d4a27d202137baa0ae936efb"
+}

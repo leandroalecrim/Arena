@@ -1,0 +1,237 @@
+{
+  "originals": [
+    {
+      "name": "SKEL01.IMG",
+      "record": {
+        "name": "SKEL01.IMG",
+        "offset": 11838591,
+        "size": 4476
+      },
+      "header": [
+        69,
+        50,
+        93,
+        48,
+        0,
+        4464
+      ],
+      "sha256": "46f8c81640e04b5f51cdf3ab3e37bbfd0d8d06ad3d2298a235544e56960ed912",
+      "derivedPngSha256": "1b87909c7cdabdececf5f1d9d8388ef31e5778bf3bcb8b5fec914dbd273573c6",
+      "headerOffsetsAreNotMIFCoordinates": true
+    },
+    {
+      "name": "SKEL03.IMG",
+      "record": {
+        "name": "SKEL03.IMG",
+        "offset": 11848531,
+        "size": 3960
+      },
+      "header": [
+        128,
+        88,
+        94,
+        42,
+        0,
+        3948
+      ],
+      "sha256": "58f890086d4c6a8b90cd64634d5fbadede956af535b55010946337631c56d874",
+      "derivedPngSha256": "0628bbf8ccaca479702c565b991c82e315959443b13ead75cdd9a010f49055cd",
+      "headerOffsetsAreNotMIFCoordinates": true
+    }
+  ],
+  "archive": "GLOBAL.BSA",
+  "archiveSha256": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+  "paletteSha256": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a",
+  "decoder": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\original-review\\decode-consult.py",
+  "decoderSha256": "49108288e05943b07f7304302e82ff882c248a2ffeacc08cecbf8979baca3f67",
+  "indexSha256": "9682578902945240441bfdb891785d5ce7d484a91aaa969a18b09f6b72fd8a1d",
+  "infCacheSha256": "dde24f1c598acf3d3901e8ba5fdd14989c9af54b60a395fc84a35f218ee3d4f1",
+  "layersCacheSha256": "066c812ab9ef29401f90374dff7b6b66f6113af73fe2b0ce3ce4db4b6c2cd563",
+  "mifSha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+  "positions": [
+    {
+      "original": [
+        12,
+        6
+      ],
+      "map015": [
+        234,
+        21
+      ],
+      "flat": 44,
+      "map1": "0x802c",
+      "flor": "0x600",
+      "status": "inventory only, no placement/route/interaction/collision test"
+    },
+    {
+      "original": [
+        39,
+        18
+      ],
+      "map015": [
+        153,
+        57
+      ],
+      "flat": 44,
+      "map1": "0x802c",
+      "flor": "0x800",
+      "status": "inventory only, no placement/route/interaction/collision test"
+    },
+    {
+      "original": [
+        6,
+        22
+      ],
+      "map015": [
+        252,
+        69
+      ],
+      "flat": 44,
+      "map1": "0x802c",
+      "flor": "0x600",
+      "status": "inventory only, no placement/route/interaction/collision test"
+    },
+    {
+      "original": [
+        21,
+        30
+      ],
+      "map015": [
+        207,
+        93
+      ],
+      "flat": 44,
+      "map1": "0x802c",
+      "flor": "0x600",
+      "status": "inventory only, no placement/route/interaction/collision test"
+    },
+    {
+      "original": [
+        20,
+        33
+      ],
+      "map015": [
+        210,
+        102
+      ],
+      "flat": 44,
+      "map1": "0x802c",
+      "flor": "0x600",
+      "status": "inventory only, no placement/route/interaction/collision test"
+    },
+    {
+      "original": [
+        26,
+        43
+      ],
+      "map015": [
+        192,
+        132
+      ],
+      "flat": 44,
+      "map1": "0x802c",
+      "flor": "0x200",
+      "status": "inventory only, no placement/route/interaction/collision test"
+    },
+    {
+      "original": [
+        15,
+        49
+      ],
+      "map015": [
+        225,
+        150
+      ],
+      "flat": 44,
+      "map1": "0x802c",
+      "flor": "0x600",
+      "status": "inventory only, no placement/route/interaction/collision test"
+    },
+    {
+      "original": [
+        21,
+        51
+      ],
+      "map015": [
+        207,
+        156
+      ],
+      "flat": 44,
+      "map1": "0x802c",
+      "flor": "0x200",
+      "status": "inventory only, no placement/route/interaction/collision test"
+    },
+    {
+      "original": [
+        70,
+        85
+      ],
+      "map015": [
+        60,
+        258
+      ],
+      "flat": 44,
+      "map1": "0x802c",
+      "flor": "0x600",
+      "status": "inventory only, no placement/route/interaction/collision test"
+    },
+    {
+      "original": [
+        68,
+        87
+      ],
+      "map015": [
+        66,
+        264
+      ],
+      "flat": 44,
+      "map1": "0x802c",
+      "flor": "0x600",
+      "status": "inventory only, no placement/route/interaction/collision test"
+    }
+  ],
+  "sourceMeaning": "SKEL01 decorative inventory separate from SKEL03 and two existing DEADBODY treasure sources; no new functional inference",
+  "reuse": [
+    {
+      "file": "img\\pictures\\Arena_M03_Circulation_V01.png",
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "sha256": "e253fa5a6c1840fee55229f0313c0d932838fe75b064d9279edb260080fd6a7f",
+      "state": "Active technical M03 sample, visual evaluation deferred",
+      "decision": "Scatter, not full SKEL01 pose"
+    },
+    {
+      "file": "img\\enemies\\Arena_Combat_skeleton_v01.png",
+      "frame": [
+        960,
+        384,
+        192,
+        128
+      ],
+      "tightCropWithinFrame": [
+        52,
+        95,
+        140,
+        120
+      ],
+      "sha256": "04aadc9af05bffe82e5251f8f4a672f29c7eb9724aba1118be18cc835c496dca",
+      "state": "Active enemy asset; enemy approval does not approve this decorative prop",
+      "decision": "Wrong direction/layout and battle camera; no automatic mirror/reuse"
+    }
+  ],
+  "styleReference": {
+    "file": "img\\characters\\!Arena_Stonekeep_Table3_V01.png",
+    "sha256": "0e585fab732f80e7c857c193c40bfa95532f6570e8b8ab13310cd6c5545e4974",
+    "state": "Approved image/contract and integrated TABLE3; manual campaign evaluation deferred",
+    "role": "Painted finish only; no table identity/pixels used"
+  },
+  "unknowns": [
+    "Blue-gray projecting fragment and rust patch function/material unconfirmed; painted as subordinate ambiguous remnants",
+    "Exact bone damage/occluded joints not established by original pixels",
+    "Original collision/use not observed in gameplay"
+  ]
+}
