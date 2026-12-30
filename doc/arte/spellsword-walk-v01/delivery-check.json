@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "verifierSha256": "1521ac7e458d850e010e35ed708241f10c5b52caf48c5d591d0866d9738f57b8",
+  "contract": "spellsword-walk-v01",
+  "contractSha256": "f00b06131906f34fb05dfd52b6b7ee184d67785307aa0124a9389cb38e56a44a",
+  "base": {
+    "ref": "4a81915f96eac6f88f3a949152117edd51d11475",
+    "commit": "4a81915f96eac6f88f3a949152117edd51d11475"
+  },
+  "delivery": {
+    "ref": "HEAD",
+    "commit": "a403d588f172dd38d727975d4c2d7a4325ca5d56"
+  },
+  "status": "technical_pass",
+  "checks": [
+    {
+      "id": "scope",
+      "required": true,
+      "observed": {
+        "changed": {
+          "count": 25,
+          "shown": [
+            "art/candidates/spellsword-walk-v01/$Arena_spellsword_walk_v01.png",
+            "art/masters/spellsword-walk-v01/east-opposite-source.png",
+            "art/masters/spellsword-walk-v01/east-source.png",
+            "art/masters/spellsword-walk-v01/north-source.png",
+            "art/masters/spellsword-walk-v01/south-source.png",
+            "art/masters/spellsword-walk-v01/west-opposite-source.png",
+            "art/masters/spellsword-walk-v01/west-source.png",
+            "doc/SPELLSWORD_CAMINHADA_V01.md",
+            "doc/arte/spellsword-walk-v01/briefing.json",
+            "doc/arte/spellsword-walk-v01/generation-corrections.json",
+            "doc/arte/spellsword-walk-v01/prancha-caminhada-1x1-3x.png",
+            "doc/arte/spellsword-walk-v01/prompts.json"
+          ],
+          "omitted": 13,
+          "sha256": "0915e63dba3ed3ba3156b639588085366e02ad51677a24a3ddb3778b1edd293e"
+        },
+        "outsideScope": 0
+      },
+      "status": "pass"
+    },
+    {
+      "id": "protected.files",
+      "required": true,
+      "observed": {
+        "filesCompared": 815,
+        "method": "Raw Git tree diff for unchanged blobs; byte comparison for changed protected files"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "protected.fields",
+      "required": false,
+      "status": "not_declared"
+    },
+    {
+      "id": "assets",
+      "required": true,
+      "observed": {
+        "assetsCompared": 3
+      },
+      "status": "pass"
+    },
+    {
+      "id": "counts",
+      "required": false,
+      "status": "not_declared"
+    },
+    {
+      "id": "proposal.0",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/feature/m02-stonekeep-wardrobe-oclusao-v02",
+        "commit": "d6cd4369bfb8e5bf19213b59db097a71d4b5166c",
+        "ancestor": false,
+        "contentPaths": [
+          "art/candidates/stonekeep-wardrobe-v01/**",
+          "tools/prototypes/stonekeep-object.js"
+        ],
+        "filesCompared": 0,
+        "emptyPathsVerifiedAbsent": true,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.1",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/review/hammerfell39-visuais-combinados",
+        "commit": "84c7507d817b5296eb579270bf4b4d42fee86aca",
+        "ancestor": false,
+        "contentPaths": [
+          "data/Map026.json",
+          "data/ArenaHammerfellDungeon39.json",
+          "data/Tilesets.json",
+          "js/plugins/Arena_HammerfellDungeon39.js",
+          "img/characters/!$Arena_Hammerfell39_Column_V01.png",
+          "img/characters/!$Arena_Hammerfell39_Roots1_V01.png",
+          "img/characters/!$Arena_Hammerfell39_Roots2_V01.png",
+          "img/characters/!$Arena_Hammerfell39_StairUp_V01.png",
+          "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png"
+        ],
+        "filesCompared": 4,
+        "emptyPathsVerifiedAbsent": false,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.2",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/feature/qualidade-mapa-mundial-selecao",
+        "commit": "b32de9eb5ec68d6d954798f2f899488b27b5898e",
+        "ancestor": false,
+        "contentPaths": [
+          "js/plugins/Arena_WorldMap.js"
+        ],
+        "filesCompared": 1,
+        "emptyPathsVerifiedAbsent": false,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.3",
+      "required": true,
+      "observed": {
+        "ref": "origin/feature/qualidade-aranha-geracoes",
+        "commit": "899b71a77cdd940ae0baa44f8945f84d47a30c97",
+        "ancestor": false,
+        "contentPaths": [
+          "img/enemies/Arena_Combat_spider_v01.png",
+          "art/candidates/aranha-geracoes/**"
+        ],
+        "filesCompared": 1,
+        "emptyPathsVerifiedAbsent": false,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "pages.local-declaration",
+      "required": true,
+      "observed": {
+        "version": "mq02-test-42bd59e",
+        "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+        "manifestSha256": "9d3d2ce72474c2f2b38e08e4d82c5323de52b1c8cbfcf7e52ffe84971f9d33ec",
+        "publicationVerified": false
+      },
+      "status": "pass"
+    },
+    {
+      "id": "pages.online",
+      "required": false,
+      "status": "not_executed",
+      "issue": "Local declaration only; publication not queried"
+    }
+  ],
+  "manualTests": [
+    {
+      "id": "integrated-M02",
+      "status": "deferred",
+      "note": "No presumed owner gameplay/visual/balance approval"
+    },
+    {
+      "id": "M02-BAL",
+      "status": "pending"
+    },
+    {
+      "id": "WARDROBE-niches",
+      "status": "pending"
+    },
+    {
+      "id": "Spellsword-walk-visual",
+      "status": "pending",
+      "note": "Approved c653c9d static poses; walking remains candidate"
+    }
+  ],
+  "notExecuted": [
+    "Browser/gameplay/sprite ordering",
+    "Reconstruction/determinism of generators",
+    "Save/load and personal/browser storage",
+    "Original-source fidelity and balance",
+    "Public Pages publication",
+    "Remote freshness: no fetch performed"
+  ],
+  "limits": [
+    "Contract-scoped static verification only; not milestone or manual approval",
+    "Proposal ancestry and declared-path equality do not rule out copies elsewhere"
+  ]
+}
