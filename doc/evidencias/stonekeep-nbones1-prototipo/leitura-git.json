@@ -1,0 +1,22 @@
+{
+  "unchanged": true,
+  "scope": "HEAD/index/config/packed-refs hashes and mtime unchanged by verifier",
+  "beforeAndAfter": {
+    "D:\\RPG Maker MV\\Projects\\Arena\\.git\\worktrees\\m02-nbones1\\HEAD": [
+      "7c11a5b96e79807eef9d6ad8337915b5aa192d0e998c7ebc08e035b29a9f5b6d",
+      1798652230492302500
+    ],
+    "D:\\RPG Maker MV\\Projects\\Arena\\.git\\worktrees\\m02-nbones1\\index": [
+      "1473c20881ddaddd9cdfbbc78546c8ba87c31a5db0e3e93a1dd38a96acc09714",
+      1798653151514800500
+    ],
+    "D:\\RPG Maker MV\\Projects\\Arena\\.git\\config": [
+      "b93dba3077c411fca9fc921559cbbe5eadb4be525bc292b5289fab09c91aa661",
+      1798649729673454500
+    ],
+    "D:\\RPG Maker MV\\Projects\\Arena\\.git\\packed-refs": [
+      "cfab6124c6f4b3212629c1d287d0a5c4b93d5ef52339fcc0861f9354eef49c91",
+      1798230668994835000
+    ]
+  }
+}

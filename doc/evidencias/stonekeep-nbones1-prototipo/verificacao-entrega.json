@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "verifierSha256": "1521ac7e458d850e010e35ed708241f10c5b52caf48c5d591d0866d9738f57b8",
+  "contract": "stonekeep-nbones1-prototype-v1",
+  "contractSha256": "5521e64c3020028812bfae85e5e5693b4fb74659825bc14854e4bc8f657a21f8",
+  "base": {
+    "ref": "c5e7ab96f020c08d6bf3bae1bc35b990316c2dde",
+    "commit": "c5e7ab96f020c08d6bf3bae1bc35b990316c2dde"
+  },
+  "delivery": {
+    "ref": "HEAD",
+    "commit": "a9e353ee6b4210a95c7535ebcf34f905ed2be3cb"
+  },
+  "status": "technical_pass",
+  "checks": [
+    {
+      "id": "scope",
+      "required": true,
+      "observed": {
+        "changed": {
+          "count": 19,
+          "shown": [
+            "doc/STONEKEEP_NBONES1_PROTOTIPO.md",
+            "doc/evidencias/stonekeep-nbones1-prototipo/aprovacao-imagem.json",
+            "doc/evidencias/stonekeep-nbones1-prototipo/familia.txt",
+            "doc/evidencias/stonekeep-nbones1-prototipo/limites-harness.json",
+            "doc/evidencias/stonekeep-nbones1-prototipo/mif11-14-contexto.png",
+            "doc/evidencias/stonekeep-nbones1-prototipo/mif11-29-contexto.png",
+            "doc/evidencias/stonekeep-nbones1-prototipo/mif12-20-contexto.png",
+            "doc/evidencias/stonekeep-nbones1-prototipo/mif13-8-contexto.png",
+            "doc/evidencias/stonekeep-nbones1-prototipo/mif55-4-contexto.png",
+            "doc/evidencias/stonekeep-nbones1-prototipo/ordenacao-inimigo-fixture.png",
+            "doc/evidencias/stonekeep-nbones1-prototipo/piso-escuro-sobre-adereco.png",
+            "doc/evidencias/stonekeep-nbones1-prototipo/preflight.json"
+          ],
+          "omitted": 7,
+          "sha256": "8b67f462d4e1f8f316fba2731d265f9956611d2bae4173a3784e0f6df6bf9daa"
+        },
+        "outsideScope": 0
+      },
+      "status": "pass"
+    },
+    {
+      "id": "protected.files",
+      "required": true,
+      "observed": {
+        "filesCompared": 901,
+        "method": "Raw Git tree diff for unchanged blobs; byte comparison for changed protected files"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "protected.fields",
+      "required": false,
+      "status": "not_declared"
+    },
+    {
+      "id": "assets",
+      "required": true,
+      "observed": {
+        "assetsCompared": 5
+      },
+      "status": "pass"
+    },
+    {
+      "id": "counts",
+      "required": true,
+      "observed": {
+        "countsCompared": 2
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.0",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/feature/m02-stonekeep-wardrobe-oclusao-v02",
+        "commit": "d6cd4369bfb8e5bf19213b59db097a71d4b5166c",
+        "ancestor": false,
+        "contentPaths": [
+          "art/candidates/stonekeep-wardrobe-v01/**",
+          "tools/prototypes/stonekeep-object.js"
+        ],
+        "filesCompared": 0,
+        "emptyPathsVerifiedAbsent": true,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.1",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/review/hammerfell39-visuais-combinados",
+        "commit": "84c7507d817b5296eb579270bf4b4d42fee86aca",
+        "ancestor": false,
+        "contentPaths": [
+          "data/Map026.json",
+          "data/ArenaHammerfellDungeon39.json",
+          "data/Tilesets.json",
+          "js/plugins/Arena_HammerfellDungeon39.js",
+          "img/characters/!$Arena_Hammerfell39_Column_V01.png",
+          "img/characters/!$Arena_Hammerfell39_Roots1_V01.png",
+          "img/characters/!$Arena_Hammerfell39_Roots2_V01.png",
+          "img/characters/!$Arena_Hammerfell39_StairUp_V01.png",
+          "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png"
+        ],
+        "filesCompared": 4,
+        "emptyPathsVerifiedAbsent": false,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.2",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/feature/opcional-hammerfell39-spellsword-v02",
+        "commit": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+        "ancestor": false,
+        "contentPaths": [
+          "art/candidates/spellsword-v02/**",
+          "img/characters/!Arena_Spellsword_V02.png"
+        ],
+        "filesCompared": 0,
+        "emptyPathsVerifiedAbsent": true,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.3",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/feature/qualidade-mapa-mundial-selecao",
+        "commit": "b32de9eb5ec68d6d954798f2f899488b27b5898e",
+        "ancestor": false,
+        "contentPaths": [
+          "js/plugins/Arena_WorldMap.js"
+        ],
+        "filesCompared": 1,
+        "emptyPathsVerifiedAbsent": false,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "pages.local-declaration",
+      "required": true,
+      "observed": {
+        "version": "mq02-test-42bd59e",
+        "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+        "manifestSha256": "9d3d2ce72474c2f2b38e08e4d82c5323de52b1c8cbfcf7e52ffe84971f9d33ec",
+        "publicationVerified": false
+      },
+      "status": "pass"
+    },
+    {
+      "id": "pages.online",
+      "required": false,
+      "status": "not_executed",
+      "issue": "Local declaration only; publication not queried"
+    }
+  ],
+  "manualTests": [
+    {
+      "id": "integrated-M02",
+      "status": "deferred",
+      "note": "No presumed owner gameplay/visual/balance approval"
+    },
+    {
+      "id": "M02-BAL",
+      "status": "pending"
+    },
+    {
+      "id": "WARDROBE-niches",
+      "status": "pending"
+    },
+    {
+      "id": "NBONES1-contract",
+      "status": "pending",
+      "note": "Image approved at c5e7ab9; physical contract/distribution not approved"
+    }
+  ],
+  "notExecuted": [
+    "Browser/gameplay/sprite ordering",
+    "Reconstruction/determinism of generators",
+    "Save/load and personal/browser storage",
+    "Original-source fidelity and balance",
+    "Public Pages publication",
+    "Remote freshness: no fetch performed"
+  ],
+  "limits": [
+    "Contract-scoped static verification only; not milestone or manual approval",
+    "Proposal ancestry and declared-path equality do not rule out copies elsewhere"
+  ]
+}
