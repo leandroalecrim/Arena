@@ -125,6 +125,14 @@
     {
       "path": "img/characters/!Arena_Stonekeep_Table3_V01.png",
       "sha256": "0e585fab732f80e7c857c193c40bfa95532f6570e8b8ab13310cd6c5545e4974"
+    },
+    {
+      "path": "art/candidates/stonekeep-nbones1-v01/nbones1-pile-ew.png",
+      "sha256": "99c46cbf75836ab00a67dfbb6070719bb63e67e3b06c89ddaefd91b5d396f0b2",
+      "size": [
+        96,
+        96
+      ]
     }
   ]
 }

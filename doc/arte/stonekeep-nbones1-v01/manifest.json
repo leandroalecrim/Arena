@@ -1,0 +1,91 @@
+{
+  "status": "candidate awaiting visual assessment",
+  "generation": "one native image_gen call; no variants",
+  "serviceOriginal": "C:\\Users\\hplea\\.codex\\generated_images\\01a174c8-fc02-7100-bd7c-ad4775302730\\exec-98c21880-c01c-4db2-a465-4ad0926c2c9e.png",
+  "master": {
+    "path": "art\\masters\\stonekeep-nbones1-v01\\nbones1-source.png",
+    "size": [
+      1817,
+      866
+    ],
+    "sha256": "6fe6e9692a1d3d59a85a29c578213a2b1232b2da7edd3b073e77cd105d60b087",
+    "meaningfulBBox": [
+      76,
+      95,
+      1741,
+      759
+    ]
+  },
+  "candidate": {
+    "path": "art\\candidates\\stonekeep-nbones1-v01\\nbones1-pile-ew.png",
+    "canvas": [
+      96,
+      96
+    ],
+    "sha256": "99c46cbf75836ab00a67dfbb6070719bb63e67e3b06c89ddaefd91b5d396f0b2",
+    "crop": [
+      74,
+      93,
+      1743,
+      761
+    ],
+    "uniformFit": [
+      80,
+      32
+    ],
+    "placement": [
+      8,
+      62
+    ],
+    "alphaBBox": [
+      8,
+      62,
+      88,
+      94
+    ],
+    "anchorSuggested": [
+      48,
+      96
+    ],
+    "visualLowerEdge": 94,
+    "physics": "not defined / no implementation",
+    "orientation": "horizontal irregular heap; dominant arched cluster center/right"
+  },
+  "transform": "Alpha>8 bbox +2px crop margin; proportional premultiplied-alpha Lanczos resize; no rotation, reflection, recolouring, procedural drawing or original pixel copying",
+  "preview": {
+    "type": "static montage, not runtime",
+    "floor": "doc\\evidencias\\stonekeep-table1-campanha\\mif26-34-sul.png",
+    "floorRect": [
+      480,
+      288,
+      768,
+      480
+    ],
+    "hero": "img\\characters\\$Arena_breton_female_r02.png",
+    "heroFrame": [
+      48,
+      0,
+      48,
+      64
+    ],
+    "heroFrameSize": [
+      48,
+      64
+    ],
+    "candidateAt": [
+      48,
+      48
+    ],
+    "heroAt": [
+      173,
+      80
+    ]
+  },
+  "retention": "One sparse worktree, preserved pending visual assessment; original reference/comparison only tmp/stonekeep-nbones1; no cache duplication or cleanup",
+  "hashes": {
+    "doc\\arte\\stonekeep-nbones1-v01\\preview.png": "13dea8b4fb755836f41f1261a5b2ff318b3d1e937e27b7b524e5462e42702050",
+    "doc\\arte\\stonekeep-nbones1-v01\\comparacao.png": "84b8d61007248bf7a145d015674ec450b2097f7ac61a03e110803923e7740987",
+    "doc\\arte\\stonekeep-nbones1-v01\\sources.json": "87fdba9a408f087b6f0e4dee9c0fc84a8107dd1f16dbd2227b5445a490b70f33",
+    "doc\\arte\\stonekeep-nbones1-v01\\prompts.json": "9d30f4fe5bed1ec33a6bb2ac19e5006cb9d1398170b3df44ec0139d05790031b"
+  }
+}

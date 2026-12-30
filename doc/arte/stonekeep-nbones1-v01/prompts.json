@@ -1,0 +1,19 @@
+{
+  "tool": "native image_gen",
+  "calls": 1,
+  "prompt": "Use case: stylized-concept. Create ONE standalone decorative bone-pile sprite for an orthogonal top-down RPG map, not an enemy and not an articulated complete skeleton. Image 1 is the ORIGINAL NBONES1.IMG identity/layout reference (low-resolution pixels only for study, do not copy pixels). Image 2 is approved SKEL01 and image 3 approved SKEL03, PAINTED FINISH AND MATERIAL only, not their body poses. Faithfully interpret the original irregular low heap: larger arched rib-like curved bones in the center/right raised cluster, a few broad pale broken fragments low at the left, and thin disordered bones extending low to the right. Sparse muted dark green moss/vegetation visible BETWEEN parts of the pile as in original, not a green floor or green shadow. Do not turn the pile into a recognizable complete human body. No added weapons, clothing, equipment, blood, magical effects or loose skull dominating the pile. Ancient weathered gray/ivory bone, desaturated dark fantasy hand-painted volume with soft upper-left lighting, very restrained cracks. Orthogonal ground-plane camera coherent with the approved map props; no isometric diamonds, no frontal museum display, no cinematic perspective. Fairly wide shallow horizontal footprint, roughly 2.1:1 occupied bounds. Strong readable grouping at an eventual ~80x38 pixels, simplified detail. One pile centered with generous clear margins; genuinely transparent RGBA background, no floor, wall, cast shadow, frame, text, grid, or labels. Generate only this one static pile, no alternatives and no animation.",
+  "references": [
+    {
+      "path": "tmp/stonekeep-nbones1/NBONES1-6x.png",
+      "role": "Original identity/layout only"
+    },
+    {
+      "path": "img/characters/!Arena_Stonekeep_Skel01_V01.png",
+      "role": "Approved painted finish; not pose"
+    },
+    {
+      "path": "img/characters/!Arena_Stonekeep_Skel03_V01.png",
+      "role": "Approved painted finish; not pose"
+    }
+  ]
+}

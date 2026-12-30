@@ -1,0 +1,46 @@
+{
+  "initialCommit": "592f70476b60dc13f3af3d4e1410105ef89371b6",
+  "resource": {
+    "name": "NBONES1.IMG",
+    "offset": 9475640,
+    "size": 1236
+  },
+  "header": [
+    115,
+    160,
+    51,
+    24,
+    0,
+    1224
+  ],
+  "resourceSha256": "bdac470bc0ccc3bcce08c2dacb37d70ab5ae8f5c11c142b81bf3d471ed164f24",
+  "paletteSha256": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a",
+  "method": "Read-only focal slice using existing BSA index; uncompressed IMG and existing PAL.COL interpretation; no original pixels in Git",
+  "retention": "tmp/stonekeep-nbones1: sole focal extraction and original comparison retained while proposal pending; no cache copy",
+  "references": [
+    {
+      "file": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-nbones1\\img\\characters\\!Arena_Stonekeep_Skel01_V01.png",
+      "sha256": "56b43ae4109246a45fb1867d4b9fb8d7b43bf21e6748d835208a12678c4e75bb",
+      "role": "Approved finish only, pose reuse rejected; integrated manual test deferred"
+    },
+    {
+      "file": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-nbones1\\img\\characters\\!Arena_Stonekeep_Skel03_V01.png",
+      "sha256": "29daa69c7dd4d638b686796cf127a8efec99c32ab13425efc63e3e2b975c7aa5",
+      "role": "Approved finish only, pose reuse rejected; integrated manual test deferred"
+    }
+  ],
+  "originalReference": {
+    "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-nbones1\\tmp\\stonekeep-nbones1\\NBONES1.IMG.png",
+    "sha256": "16585969b864f740bf0bd9c4833812ba153eec09384b4b47443974f6624c3db3",
+    "size": [
+      51,
+      24
+    ],
+    "originalPixelsInGit": false
+  },
+  "interpretation": [
+    "Unarticulated heap, curved central/right pieces, low fragments left/right",
+    "Green source pixels interpreted as sparse moss/vegetation; exact botany/species and occluded anatomy not established",
+    "Top/side volume and painted bone details artistic, not gameplay observation"
+  ]
+}

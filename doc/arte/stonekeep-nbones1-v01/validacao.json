@@ -1,0 +1,24 @@
+{
+  "oneCandidate": true,
+  "canvas": [
+    96,
+    96
+  ],
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "alphaBBox": [
+    8,
+    62,
+    88,
+    94
+  ],
+  "marginsPreserved": true,
+  "sourceIdentity": "Original 51x24 uncompressed flat3; 16 occurrences confirmed by separate tool",
+  "masterAndCandidateOnlyOutsideImg": true,
+  "eventsOrPhysicsImplemented": false,
+  "runtimeDiff": [],
+  "campaignTestsOrRebuilds": 0,
+  "manualApproval": "pending"
+}
