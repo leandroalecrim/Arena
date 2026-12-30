@@ -373,6 +373,14 @@
         "ref": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
         "path": "art/candidates/spellsword-v02/$Arena_spellsword_south_v02.png"
       }
+    },
+    {
+      "path": "art/candidates/spellsword-walk-v01/$Arena_spellsword_walk_v01.png",
+      "sha256": "89e313ed9fa2272c9fc88df8e3935d5742e016878582e35fead6f198b4736d07",
+      "size": [
+        192,
+        320
+      ]
     }
   ]
 }

@@ -1,0 +1,155 @@
+{
+  "status": "technical-pass_visual-pending",
+  "cells": 12,
+  "previews": 4,
+  "exactApprovedSouth": true,
+  "approvedFilesPinned": true,
+  "originalReferencesAvailable": 19,
+  "indicators": [
+    {
+      "direction": "south",
+      "occupancyIndicators": [
+        {
+          "box": [
+            20,
+            24,
+            44,
+            76
+          ],
+          "height": 52,
+          "width": 24
+        },
+        {
+          "box": [
+            20,
+            24,
+            46,
+            76
+          ],
+          "height": 52,
+          "width": 26
+        },
+        {
+          "box": [
+            20,
+            24,
+            45,
+            76
+          ],
+          "height": 52,
+          "width": 25
+        }
+      ]
+    },
+    {
+      "direction": "west",
+      "occupancyIndicators": [
+        {
+          "box": [
+            13,
+            24,
+            52,
+            76
+          ],
+          "height": 52,
+          "width": 39
+        },
+        {
+          "box": [
+            14,
+            24,
+            44,
+            76
+          ],
+          "height": 52,
+          "width": 30
+        },
+        {
+          "box": [
+            11,
+            24,
+            54,
+            76
+          ],
+          "height": 52,
+          "width": 43
+        }
+      ]
+    },
+    {
+      "direction": "east",
+      "occupancyIndicators": [
+        {
+          "box": [
+            14,
+            24,
+            49,
+            76
+          ],
+          "height": 52,
+          "width": 35
+        },
+        {
+          "box": [
+            22,
+            24,
+            39,
+            76
+          ],
+          "height": 52,
+          "width": 17
+        },
+        {
+          "box": [
+            14,
+            24,
+            48,
+            76
+          ],
+          "height": 52,
+          "width": 34
+        }
+      ]
+    },
+    {
+      "direction": "north",
+      "occupancyIndicators": [
+        {
+          "box": [
+            20,
+            24,
+            44,
+            76
+          ],
+          "height": 52,
+          "width": 24
+        },
+        {
+          "box": [
+            21,
+            25,
+            44,
+            76
+          ],
+          "height": 51,
+          "width": 23
+        },
+        {
+          "box": [
+            21,
+            24,
+            44,
+            76
+          ],
+          "height": 52,
+          "width": 23
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "No runtime movement test; GIFs are montages",
+    "Bounding boxes and non-mirroring do not prove anatomy, handedness or fluidity",
+    "No visual approval, combat integration or campaign test"
+  ]
+}

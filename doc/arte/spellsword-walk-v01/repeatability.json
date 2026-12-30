@@ -1,0 +1,12 @@
+{
+  "twoExplicitExportsIdentical": true,
+  "hashes": {
+    "art/candidates/spellsword-walk-v01/$Arena_spellsword_walk_v01.png": "89e313ed9fa2272c9fc88df8e3935d5742e016878582e35fead6f198b4736d07",
+    "doc/arte/spellsword-walk-v01/walk-preview/east.gif": "60e3ba9a694d70e3efed8660b1a843e75f3d5c59db8837f6e0611af003464a46",
+    "doc/arte/spellsword-walk-v01/walk-preview/north.gif": "2eb03cf30f20847f88c03b06ad93f9e2673705948487f2196eb40805359d8112",
+    "doc/arte/spellsword-walk-v01/walk-preview/south.gif": "6a6a1ecc7b6ad225bcc15b8a6f9e57b6f8c00b2dd00ea00e5ddb636922d9c4fa",
+    "doc/arte/spellsword-walk-v01/walk-preview/west.gif": "99294321b0625cca2c04db955fa8dcb196b2d37f94b35b38df16344b225e33c3",
+    "doc/arte/spellsword-walk-v01/prancha-caminhada-1x1-3x.png": "0449d921505251f498113ddcc384576903bdf7aa7f9e285e2b62815a401e5a6b",
+    "doc/arte/spellsword-walk-v01/walk-exports.json": "65cc0b35d50af74ae7f9acdd59e87e4c5c3ceedf0057c9d6b8b80e49e1f0e2e0"
+  }
+}

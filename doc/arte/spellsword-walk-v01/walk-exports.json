@@ -1,0 +1,528 @@
+{
+  "status": "caminhada candidata aguardando avaliação visual",
+  "method": "Generated painted poses; component isolation alpha>16, proportional premultiplied-alpha LANCZOS once per source master, head pivot/support alignment. No drawing, pose warping, recolor, reflection or interpolation.",
+  "bodyMeasurement": "head crown to lowest shoe; sword inside this vertical span in selected sources",
+  "candidate": {
+    "file": "art/candidates/spellsword-walk-v01/$Arena_spellsword_walk_v01.png",
+    "size": [
+      192,
+      320
+    ],
+    "cell": [
+      64,
+      80
+    ],
+    "sha256": "89e313ed9fa2272c9fc88df8e3935d5742e016878582e35fead6f198b4736d07",
+    "alphaRange": [
+      0,
+      255
+    ]
+  },
+  "approvedSouth": {
+    "file": "doc/arte/spellsword-walk-v01/referencias/approved-south.png",
+    "sha256": "b1fc8007496f71484a85af22c2d1db0627494730c91f99cf9dad9f5c6d15dcb1",
+    "pattern1PixelIdentical": true
+  },
+  "transforms": [
+    {
+      "direction": 2,
+      "name": "south",
+      "source": "art/masters/spellsword-walk-v01/south-source.png",
+      "sourceSha256": "d7f1b3f7561904479e228e40b771fe57f652c76a132e3a0c0367f3fea729dead",
+      "scalePerRow": 0.05279187817258883,
+      "frames": [
+        {
+          "pattern": 0,
+          "source": "art/masters/spellsword-walk-v01/south-source.png",
+          "sourceIndex": 0,
+          "sourceBox": [
+            159,
+            22,
+            622,
+            1007
+          ],
+          "bodyHeightSource": 985,
+          "headPivotSource": 262.0,
+          "proportionalScale": 0.05279187817258883,
+          "resizedFigure": [
+            24,
+            52
+          ],
+          "destination": [
+            20,
+            24
+          ],
+          "occupiedBox": [
+            20,
+            24,
+            44,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "c3186b75b84fd83bdebcf73329e4479218ea2093b5e0b7c607694b3ac0aa0fcd"
+        },
+        {
+          "pattern": 1,
+          "reuse": "doc/arte/spellsword-walk-v01/referencias/approved-south.png",
+          "sha256": "b1fc8007496f71484a85af22c2d1db0627494730c91f99cf9dad9f5c6d15dcb1",
+          "method": "exact RGBA pixels, no transform",
+          "occupiedBox": [
+            20,
+            24,
+            46,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "dcfa6282f5fc74964ff24fd45e602a82ec689165a419c9e2c2b11beaeb945f54"
+        },
+        {
+          "pattern": 2,
+          "source": "art/masters/spellsword-walk-v01/south-source.png",
+          "sourceIndex": 1,
+          "sourceBox": [
+            844,
+            22,
+            1325,
+            1007
+          ],
+          "bodyHeightSource": 985,
+          "headPivotSource": 274.0,
+          "proportionalScale": 0.05279187817258883,
+          "resizedFigure": [
+            25,
+            52
+          ],
+          "destination": [
+            20,
+            24
+          ],
+          "occupiedBox": [
+            20,
+            24,
+            45,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "b922e5f9145af6426f50b1ba0d9c144bf00c1b82f76b951b161f1c73ef1e307a"
+        }
+      ]
+    },
+    {
+      "direction": 4,
+      "name": "west",
+      "source": "art/masters/spellsword-walk-v01/west-source.png",
+      "sourceSha256": "6fe2064c55bd8f25d0c78ff93dc4d00421e1f81c03a205906a91c59128fa3cfb",
+      "scalePerRow": 0.07202216066481995,
+      "frames": [
+        {
+          "pattern": 0,
+          "source": "art/masters/spellsword-walk-v01/west-source.png",
+          "sourceIndex": 0,
+          "sourceBox": [
+            119,
+            24,
+            661,
+            743
+          ],
+          "bodyHeightSource": 719,
+          "headPivotSource": 262.0,
+          "proportionalScale": 0.07202216066481995,
+          "resizedFigure": [
+            39,
+            52
+          ],
+          "destination": [
+            13,
+            24
+          ],
+          "occupiedBox": [
+            13,
+            24,
+            52,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "c52501601a0b90016e0389b36acb6471b8e9df476cab05c008408bd573806947"
+        },
+        {
+          "pattern": 1,
+          "source": "art/masters/spellsword-walk-v01/west-source.png",
+          "sourceIndex": 1,
+          "sourceBox": [
+            777,
+            25,
+            1188,
+            750
+          ],
+          "bodyHeightSource": 725,
+          "headPivotSource": 243.0,
+          "proportionalScale": 0.07202216066481995,
+          "resizedFigure": [
+            30,
+            52
+          ],
+          "destination": [
+            14,
+            24
+          ],
+          "occupiedBox": [
+            14,
+            24,
+            44,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "5904a1c37cd8e39cdc4b06f5a744e135fddc2934fd5cb99860260396950e408a"
+        },
+        {
+          "pattern": 2,
+          "source": "art/masters/spellsword-walk-v01/west-opposite-source.png",
+          "sourceIndex": 0,
+          "sourceBox": [
+            56,
+            24,
+            1103,
+            1286
+          ],
+          "bodyHeightSource": 1262,
+          "headPivotSource": 502.0,
+          "proportionalScale": 0.04120443740095087,
+          "resizedFigure": [
+            43,
+            52
+          ],
+          "destination": [
+            11,
+            24
+          ],
+          "occupiedBox": [
+            11,
+            24,
+            54,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "acd54aa0414ac93038285369f331e5ed10903eeaa8db235b241fb3cca78da563"
+        }
+      ]
+    },
+    {
+      "direction": 6,
+      "name": "east",
+      "source": "art/masters/spellsword-walk-v01/east-source.png",
+      "sourceSha256": "ca203664a178eebf6cab3c7852ae92c0cdda92bc9b559eb6e5e6bf60462ea477",
+      "scalePerRow": 0.07407407407407407,
+      "frames": [
+        {
+          "pattern": 0,
+          "source": "art/masters/spellsword-walk-v01/east-source.png",
+          "sourceIndex": 0,
+          "sourceBox": [
+            150,
+            6,
+            623,
+            706
+          ],
+          "bodyHeightSource": 700,
+          "headPivotSource": 241.0,
+          "proportionalScale": 0.07407407407407407,
+          "resizedFigure": [
+            35,
+            52
+          ],
+          "destination": [
+            14,
+            24
+          ],
+          "occupiedBox": [
+            14,
+            24,
+            49,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "4899b80a5fbdb197fa440349a95245acd53084faa2166caaaf40834ba13bb2bc"
+        },
+        {
+          "pattern": 1,
+          "source": "art/masters/spellsword-walk-v01/east-source.png",
+          "sourceIndex": 1,
+          "sourceBox": [
+            935,
+            5,
+            1169,
+            709
+          ],
+          "bodyHeightSource": 704,
+          "headPivotSource": 133.0,
+          "proportionalScale": 0.07407407407407407,
+          "resizedFigure": [
+            17,
+            52
+          ],
+          "destination": [
+            22,
+            24
+          ],
+          "occupiedBox": [
+            22,
+            24,
+            39,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "e4c28cfb4ec66358763ac72aebb6a2f702e09996d413bb70bba25e08a5a7b338"
+        },
+        {
+          "pattern": 2,
+          "source": "art/masters/spellsword-walk-v01/east-opposite-source.png",
+          "sourceIndex": 0,
+          "sourceBox": [
+            13,
+            9,
+            983,
+            1484
+          ],
+          "bodyHeightSource": 1475,
+          "headPivotSource": 518.0,
+          "proportionalScale": 0.03525423728813559,
+          "resizedFigure": [
+            34,
+            52
+          ],
+          "destination": [
+            14,
+            24
+          ],
+          "occupiedBox": [
+            14,
+            24,
+            48,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "3994dbe8ff8f73500df21a678ffbf4f694a8c6dbdb3d8e92d344607d2874c3e6"
+        }
+      ]
+    },
+    {
+      "direction": 8,
+      "name": "north",
+      "source": "art/masters/spellsword-walk-v01/north-source.png",
+      "sourceSha256": "f856d882084f9d5ccd3cd99864b91ac0c0705c8f8cbdbe100807f3c2c3ec7351",
+      "scalePerRow": 0.07055630936227951,
+      "frames": [
+        {
+          "pattern": 0,
+          "source": "art/masters/spellsword-walk-v01/north-source.png",
+          "sourceIndex": 0,
+          "sourceBox": [
+            167,
+            27,
+            514,
+            764
+          ],
+          "bodyHeightSource": 737,
+          "headPivotSource": 177.0,
+          "proportionalScale": 0.07055630936227951,
+          "resizedFigure": [
+            24,
+            52
+          ],
+          "destination": [
+            20,
+            24
+          ],
+          "occupiedBox": [
+            20,
+            24,
+            44,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "4f2f9ae2e85a9c68507427c561f0b9db9d872830853cafeb18c07ca319f6d91c"
+        },
+        {
+          "pattern": 1,
+          "source": "art/masters/spellsword-walk-v01/north-source.png",
+          "sourceIndex": 1,
+          "sourceBox": [
+            833,
+            29,
+            1160,
+            752
+          ],
+          "bodyHeightSource": 723,
+          "headPivotSource": 160.0,
+          "proportionalScale": 0.07055630936227951,
+          "resizedFigure": [
+            23,
+            51
+          ],
+          "destination": [
+            21,
+            25
+          ],
+          "occupiedBox": [
+            21,
+            25,
+            44,
+            76
+          ],
+          "occupiedHeight": 51,
+          "rgbaSha256": "114d7e784b25353b2282394ab4190d74002128191e670eaf94e70e8d1bbaa5d6"
+        },
+        {
+          "pattern": 2,
+          "source": "art/masters/spellsword-walk-v01/north-source.png",
+          "sourceIndex": 2,
+          "sourceBox": [
+            1482,
+            27,
+            1815,
+            765
+          ],
+          "bodyHeightSource": 738,
+          "headPivotSource": 159.0,
+          "proportionalScale": 0.07055630936227951,
+          "resizedFigure": [
+            23,
+            52
+          ],
+          "destination": [
+            21,
+            24
+          ],
+          "occupiedBox": [
+            21,
+            24,
+            44,
+            76
+          ],
+          "occupiedHeight": 52,
+          "rgbaSha256": "8b9bebd28f9136d751e0baa09e88ab9bd57d38431b6e1dbb64b5c64b97d1e2ba"
+        }
+      ]
+    }
+  ],
+  "generatedMasters": [
+    {
+      "file": "art/masters/spellsword-walk-v01/east-opposite-source.png",
+      "sha256": "1ed9ec949e2a93d8ba15716e90e6bd1bf040e29b6465758dfadf881707f60eb9"
+    },
+    {
+      "file": "art/masters/spellsword-walk-v01/east-source.png",
+      "sha256": "ca203664a178eebf6cab3c7852ae92c0cdda92bc9b559eb6e5e6bf60462ea477"
+    },
+    {
+      "file": "art/masters/spellsword-walk-v01/north-source.png",
+      "sha256": "f856d882084f9d5ccd3cd99864b91ac0c0705c8f8cbdbe100807f3c2c3ec7351"
+    },
+    {
+      "file": "art/masters/spellsword-walk-v01/south-source.png",
+      "sha256": "d7f1b3f7561904479e228e40b771fe57f652c76a132e3a0c0367f3fea729dead"
+    },
+    {
+      "file": "art/masters/spellsword-walk-v01/west-opposite-source.png",
+      "sha256": "746552daff6fd1a3fec33793f1e11eb98ada23138d9ee6e2cd49934ff5bd0884"
+    },
+    {
+      "file": "art/masters/spellsword-walk-v01/west-source.png",
+      "sha256": "6fe2064c55bd8f25d0c78ff93dc4d00421e1f81c03a205906a91c59128fa3cfb"
+    }
+  ],
+  "board": {
+    "file": "doc/arte/spellsword-walk-v01/prancha-caminhada-1x1-3x.png",
+    "sha256": "0449d921505251f498113ddcc384576903bdf7aa7f9e285e2b62815a401e5a6b",
+    "floorSource": "doc/evidencias/hammerfell-dungeon39/11-encontro-goblin.png",
+    "floorSourceSha256": "76adf626e67c89b60b27dbf382e29bf0bee898e31263010d07837a1fe51434ea",
+    "floorCrop": [
+      440,
+      280,
+      488,
+      328
+    ]
+  },
+  "previews": [
+    {
+      "direction": 2,
+      "file": "doc/arte/spellsword-walk-v01/walk-preview/south.gif",
+      "sha256": "6a6a1ecc7b6ad225bcc15b8a6f9e57b6f8c00b2dd00ea00e5ddb636922d9c4fa",
+      "frameCount": 4,
+      "cycle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "durationsMs": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "loopMs": 800,
+      "timing": "native moveSpeed3 equivalent at60fps; artifact only, not game execution"
+    },
+    {
+      "direction": 4,
+      "file": "doc/arte/spellsword-walk-v01/walk-preview/west.gif",
+      "sha256": "99294321b0625cca2c04db955fa8dcb196b2d37f94b35b38df16344b225e33c3",
+      "frameCount": 4,
+      "cycle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "durationsMs": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "loopMs": 800,
+      "timing": "native moveSpeed3 equivalent at60fps; artifact only, not game execution"
+    },
+    {
+      "direction": 6,
+      "file": "doc/arte/spellsword-walk-v01/walk-preview/east.gif",
+      "sha256": "60e3ba9a694d70e3efed8660b1a843e75f3d5c59db8837f6e0611af003464a46",
+      "frameCount": 4,
+      "cycle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "durationsMs": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "loopMs": 800,
+      "timing": "native moveSpeed3 equivalent at60fps; artifact only, not game execution"
+    },
+    {
+      "direction": 8,
+      "file": "doc/arte/spellsword-walk-v01/walk-preview/north.gif",
+      "sha256": "2eb03cf30f20847f88c03b06ad93f9e2673705948487f2196eb40805359d8112",
+      "frameCount": 4,
+      "cycle": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "durationsMs": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "loopMs": 800,
+      "timing": "native moveSpeed3 equivalent at60fps; artifact only, not game execution"
+    }
+  ]
+}
