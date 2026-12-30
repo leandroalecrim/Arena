@@ -86,5 +86,17 @@
     "js/plugins/MV_MotionTimeline.js",
     "data/ArenaBattleMotion.json"
   ],
-  "precedent": "tools/export-mage-staff-attack.py; cutouts from tools/battle_components.py; no Mage anatomy copied"
+  "precedent": "tools/export-mage-staff-attack.py; cutouts from tools/battle_components.py; no Mage anatomy copied",
+  "approvedMaster": {
+    "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\spellsword-v02\\art\\masters\\spellsword-v02\\battle-source.png",
+    "sha256": "56591ff8c9e3477794fbb52183e65c36bcbafd839f3fb939dd0b8a424077e3cb",
+    "approvedCommit": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e"
+  },
+  "generation": {
+    "tool": "native image_gen",
+    "calls": 1,
+    "outputOriginal": "C:/Users/hplea/.codex/generated_images/01a174c8-fc02-7100-bd7c-ad4775302730/exec-afebbe5e-ebec-4f5d-9e16-7c6380280143.png",
+    "versionedMaster": "art/masters/spellsword-espada-v01/source.png",
+    "sha256": "5cfd1c9f61e1325651a9fe4458fd9ce89b61d9e172f197aa6f0fa7139fb9866a"
+  }
 }

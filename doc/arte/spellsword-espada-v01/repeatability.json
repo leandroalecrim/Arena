@@ -1,0 +1,10 @@
+{
+  "twoExportsIdentical": true,
+  "hashes": {
+    "art/candidates/spellsword-espada-v01/Arena_Combat_spellsword_sword_attack_v01.png": "b19ac5db2ad2b4279c2c0b6be2bbcb2816bf30f821a68af8aaad886d3a3b50c6",
+    "doc/arte/spellsword-espada-v01/exports.json": "6f4662a6e1671d387cf08ae0bcdaad8f327d1db40af3daaf722f143ddc870200",
+    "doc/arte/spellsword-espada-v01/motion.json": "7970088a203a125245e814dfde7897953f93bb9d9c75f1ebe1c7f129e832769d",
+    "doc/arte/spellsword-espada-v01/preview.gif": "a830d0f51e76eae088ff1283bce0e7275080a8082eca063f00445ee203e9cd7b",
+    "doc/arte/spellsword-espada-v01/prancha-ataque-1x1-2x.png": "309c032c098f570c47ec133b3bca754ecc1707c8eb6aac3f92e0e2346b4cf87c"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "status": "candidate awaiting visual approval",
+  "method": "alpha>16 component isolation; one proportional premultiplied Lanczos density for entire atlas; common column pivot and support; no procedural art",
+  "candidate": {
+    "file": "art/candidates/spellsword-espada-v01/Arena_Combat_spellsword_sword_attack_v01.png",
+    "sha256": "b19ac5db2ad2b4279c2c0b6be2bbcb2816bf30f821a68af8aaad886d3a3b50c6",
+    "size": [
+      768,
+      160
+    ],
+    "cell": [
+      192,
+      160
+    ]
+  },
+  "master": {
+    "file": "art/masters/spellsword-espada-v01/source.png",
+    "sha256": "5cfd1c9f61e1325651a9fe4458fd9ce89b61d9e172f197aa6f0fa7139fb9866a",
+    "size": [
+      1197,
+      1314
+    ]
+  },
+  "approvedIdle": {
+    "file": "doc/arte/spellsword-walk-v01/referencias/approved-battle.png",
+    "sha256": "16194359ba0328d8fe3bff298f2e5e2f9486b7730489446a484bffbb06d452ef",
+    "exactReuseBeforeAfter": true
+  },
+  "transforms": [
+    {
+      "index": 0,
+      "phase": "Preparação",
+      "source": "art/masters/spellsword-espada-v01/source.png",
+      "sourceBox": [
+        163,
+        13,
+        525,
+        637
+      ],
+      "bodyCrownSource": 90,
+      "supportSource": 637,
+      "pivotSource": 352,
+      "scale": 0.16029143897996356,
+      "bodyHeightIndicator": 87.68,
+      "approximateBladeEndpointsSource": [
+        [
+          219,
+          107
+        ],
+        [
+          373,
+          13
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 28.92,
+      "resizedFigure": [
+        58,
+        100
+      ],
+      "destination": [
+        66,
+        52
+      ],
+      "occupiedBox": [
+        66,
+        52,
+        124,
+        152
+      ],
+      "rgbaSha256": "3134617f789a12514d7788909edca6433a41b181f5e09f7c516dc68293fec4e0"
+    },
+    {
+      "index": 1,
+      "phase": "Aceleração",
+      "source": "art/masters/spellsword-espada-v01/source.png",
+      "sourceBox": [
+        640,
+        69,
+        1110,
+        637
+      ],
+      "bodyCrownSource": 100,
+      "supportSource": 637,
+      "pivotSource": 933,
+      "scale": 0.16029143897996356,
+      "bodyHeightIndicator": 86.08,
+      "approximateBladeEndpointsSource": [
+        [
+          715,
+          212
+        ],
+        [
+          640,
+          69
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 25.88,
+      "resizedFigure": [
+        75,
+        91
+      ],
+      "destination": [
+        49,
+        61
+      ],
+      "occupiedBox": [
+        49,
+        61,
+        124,
+        152
+      ],
+      "rgbaSha256": "5a6b17b360625fb0f21ad9605c127b6318cccc8b9d108e3bb011cbfc70d9bf35"
+    },
+    {
+      "index": 2,
+      "phase": "Contato",
+      "source": "art/masters/spellsword-espada-v01/source.png",
+      "sourceBox": [
+        12,
+        710,
+        556,
+        1242
+      ],
+      "bodyCrownSource": 710,
+      "supportSource": 1242,
+      "pivotSource": 352,
+      "scale": 0.16029143897996356,
+      "bodyHeightIndicator": 85.28,
+      "approximateBladeEndpointsSource": [
+        [
+          161,
+          919
+        ],
+        [
+          14,
+          969
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 24.89,
+      "resizedFigure": [
+        87,
+        85
+      ],
+      "destination": [
+        42,
+        67
+      ],
+      "occupiedBox": [
+        42,
+        67,
+        129,
+        152
+      ],
+      "rgbaSha256": "20b94bf1ce3a1c15567f0df11eb13ebaea8228d4520d58b9e03010b7f708ddc6"
+    },
+    {
+      "index": 3,
+      "phase": "Recuperação",
+      "source": "art/masters/spellsword-espada-v01/source.png",
+      "sourceBox": [
+        611,
+        693,
+        1102,
+        1242
+      ],
+      "bodyCrownSource": 693,
+      "supportSource": 1242,
+      "pivotSource": 933,
+      "scale": 0.16029143897996356,
+      "bodyHeightIndicator": 88.0,
+      "approximateBladeEndpointsSource": [
+        [
+          778,
+          963
+        ],
+        [
+          611,
+          1031
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 28.9,
+      "resizedFigure": [
+        79,
+        88
+      ],
+      "destination": [
+        44,
+        64
+      ],
+      "occupiedBox": [
+        44,
+        64,
+        123,
+        152
+      ],
+      "rgbaSha256": "4c00d26dba607c825f6650f66b8fde7b2744b7260f1e294409ade3c83d7e1425"
+    }
+  ],
+  "board": {
+    "file": "doc/arte/spellsword-espada-v01/prancha-ataque-1x1-2x.png",
+    "sha256": "309c032c098f570c47ec133b3bca754ecc1707c8eb6aac3f92e0e2346b4cf87c"
+  },
+  "preview": {
+    "file": "doc/arte/spellsword-espada-v01/preview.gif",
+    "sha256": "a830d0f51e76eae088ff1283bce0e7275080a8082eca063f00445ee203e9cd7b",
+    "frames": 6,
+    "durationsMs": [
+      400,
+      200,
+      200,
+      170,
+      230,
+      400
+    ]
+  },
+  "backdrop": {
+    "file": "doc/evidencias/hammerfell-dungeon39/12-combate-goblin.png",
+    "sha256": "0c3733f309f617b28e242637be60bdedbaf3dfaac72edf18292bc0ce9f3ef4b9",
+    "crop": [
+      304,
+      226,
+      496,
+      386
+    ]
+  },
+  "limits": [
+    "Geometric indicators do not certify anatomy, grip or fluidity",
+    "Apparent blade length changes with orientation; endpoints manually estimated, not automatic approval",
+    "No runtime, damage, target or timing registration"
+  ]
+}

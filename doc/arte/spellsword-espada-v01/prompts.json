@@ -1,0 +1,16 @@
+{
+  "tool": "native image_gen",
+  "transparent_background": true,
+  "prompt": "Create a painted dark-fantasy RPG sword attack ANIMATION SOURCE ATLAS of EXACT SAME approved male Spellsword as reference1, preserving identity and anatomy. Reference1 is the approved combat idle master: adult fair clean-shaven man short swept blond hair, thigh-length dark STEEL chainmail shirt and upper legs, burgundy leather wrist bracers and belt, rounded dark metal knee guards, tall dark leather boots. Reference2 is original CHN/LTR body+SWORD frame study, ONLY movement evidence, never copy pixels or original frontal billboard camera. Do not use leather variant. EXACT same straight single-handed sword with simple brass guard, dark grip and round pommel, length invariant, firmly gripped in ANATOMICAL RIGHT HAND throughout, no switch. No shield, helmet, cape, magic, scabbard or other equipment. Match approved slightly elevated SIDE BATTLE camera facing LEFT towards player, not map camera, not frontal view. Make FOUR full-body poses in clear 2x2 grid with WIDE empty gaps, same body height/density and same foot baseline per row, generous margin for raised/horizontal sword. Both soles supported on invisible common floor, keep stance and foot positions nearly fixed as reference, only modest weight shift and torso rotation. Poses in reading order: TOP LEFT preparation: right hand cocks sword back/above right shoulder with bent elbow, blade raised in a controlled diagonal, left free hand balances; TOP RIGHT acceleration: right shoulder rotates forward left, blade starts ONE descending diagonal slash toward LEFT, right hand stays attached to guard; BOTTOM LEFT contact/follow-through: right sword arm extends toward LEFT, sword blade continues forward-LEFT nearly horizontal/descending to waist level, clearly reaching toward player, free left arm balanced and not holding weapon; BOTTOM RIGHT recovery: torso returns upright and right hand lowers sword into same approved idle low-left guard, feet back to original stance. One slash only, no thrust/second attack, no huge lunge or jumping. Sword and hand continuous and plausible through all poses, no detached pieces, no bent blade or length changes. Show complete face, arms, feet and entire sword in every pose, no crop. Painted volume, readable metal rings and worn leather, same restrained palette/lighting as master. True transparent background, no floor, cast shadow, haze/glow, labels, gridlines, text, effects or motion streaks. All four figures separated, same scale, no overlapping cells. No duplicated idle regeneration intended: these are new attack key poses only.",
+  "references": [
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena-worktrees/spellsword-v02/art/masters/spellsword-v02/battle-source.png",
+      "role": "Approved identity and battle camera"
+    },
+    {
+      "path": "tmp/spellsword-espada/original-attack-reference.png",
+      "role": "Original frame sequence study only, ignored, not copied"
+    }
+  ],
+  "output": "art/masters/spellsword-espada-v01/source.png"
+}

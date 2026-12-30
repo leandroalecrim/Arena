@@ -384,6 +384,14 @@
         192,
         320
       ]
+    },
+    {
+      "path": "art/candidates/spellsword-espada-v01/Arena_Combat_spellsword_sword_attack_v01.png",
+      "sha256": "b19ac5db2ad2b4279c2c0b6be2bbcb2816bf30f821a68af8aaad886d3a3b50c6",
+      "size": [
+        768,
+        160
+      ]
     }
   ]
 }
