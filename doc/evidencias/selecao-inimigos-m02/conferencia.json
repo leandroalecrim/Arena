@@ -1,0 +1,935 @@
+{
+  "base": "4a81915f96eac6f88f3a949152117edd51d11475",
+  "scope": "Read-only Git blob/PNG/reference audit; no gameplay, original executable, extraction or image generation",
+  "M02ConfirmedSpecies": 11,
+  "M02AndMageActiveAssets": [
+    {
+      "enemyId": 1,
+      "name": "Rato",
+      "assets": [
+        {
+          "path": "img/enemies/Arena_Combat_rat_r02.png",
+          "size": [
+            768,
+            320
+          ],
+          "sha256": "69b1b1134d2c72ed446a045c9b4203253408af355e5860ca53fe782a9a01ba7b",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "img/characters/$Arena_rat_walk_r02.png",
+          "size": [
+            192,
+            256
+          ],
+          "sha256": "a5f777b894ecf32234f66a848bf76bf3aff60f397770f878b008577b1bf9a3a1",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "motionFrames": {
+        "idle": 6,
+        "bite": 6,
+        "hurt": 6,
+        "defeat": 6
+      },
+      "approval": "Not inferred from files/frames; see per-species matrix and Mage approval history"
+    },
+    {
+      "enemyId": 2,
+      "name": "Goblin",
+      "assets": [
+        {
+          "path": "img/enemies/Arena_Combat_goblin_r03.png",
+          "size": [
+            1152,
+            448
+          ],
+          "sha256": "260415d2e7d19ef47e4fffebcd264febe8fe3221fe24a4d66f89143826c78ac0",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "img/characters/$Arena_goblin_walk_r02.png",
+          "size": [
+            192,
+            256
+          ],
+          "sha256": "ad925a8d469e4f118f3588ddaca744fe6ab78b34dec1be11334a9c7cb562d724",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "motionFrames": {
+        "idle": 6,
+        "strike": 6,
+        "hurt": 6,
+        "defeat": 6
+      },
+      "approval": "Not inferred from files/frames; see per-species matrix and Mage approval history"
+    },
+    {
+      "enemyId": 3,
+      "name": "Homem-lagarto",
+      "assets": [
+        {
+          "path": "img/enemies/Arena_Combat_lizard_man_r03.png",
+          "size": [
+            1152,
+            512
+          ],
+          "sha256": "9649c60aa4be10f1f0da226eae3fd85a4e6422b6443d53dd2ab73071dd00e5cd",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "img/characters/$Arena_lizard_man_walk_v01.png",
+          "size": [
+            288,
+            384
+          ],
+          "sha256": "3bcb0ed40e1362d9252d8d14425ece638e435b58ab74148225ad2cde80105d4e",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "motionFrames": {
+        "idle": 6,
+        "bite": 6,
+        "hurt": 6,
+        "defeat": 6
+      },
+      "approval": "Not inferred from files/frames; see per-species matrix and Mage approval history"
+    },
+    {
+      "enemyId": 4,
+      "name": "Esqueleto",
+      "assets": [
+        {
+          "path": "img/enemies/Arena_Combat_skeleton_v01.png",
+          "size": [
+            1152,
+            512
+          ],
+          "sha256": "04aadc9af05bffe82e5251f8f4a672f29c7eb9724aba1118be18cc835c496dca",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "img/characters/$Arena_skeleton_walk_v01.png",
+          "size": [
+            192,
+            256
+          ],
+          "sha256": "e5aea50aaf77ec52cce5e7b6b00311329acdee4287bbb3f6eafa9558dae531d8",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "motionFrames": {
+        "idle": 6,
+        "strike": 6,
+        "hurt": 6,
+        "defeat": 6
+      },
+      "approval": "Not inferred from files/frames; see per-species matrix and Mage approval history"
+    },
+    {
+      "enemyId": 5,
+      "name": "Ghoul",
+      "assets": [
+        {
+          "path": "img/enemies/Arena_Combat_ghoul_v01.png",
+          "size": [
+            1152,
+            512
+          ],
+          "sha256": "93d099b3c957667bc89dacb58d3c11c661341a33094627b40c7ac92cd6e72c53",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "img/characters/$Arena_ghoul_walk_v01.png",
+          "size": [
+            192,
+            256
+          ],
+          "sha256": "f0ad48a6010a6aab9d13ae6d7a384bc11a1b274b825669a06422df74257cd16b",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "motionFrames": {
+        "idle": 6,
+        "strike": 6,
+        "hurt": 6,
+        "defeat": 6
+      },
+      "approval": "Not inferred from files/frames; see per-species matrix and Mage approval history"
+    },
+    {
+      "enemyId": 6,
+      "name": "Lobo",
+      "assets": [
+        {
+          "path": "img/enemies/Arena_Combat_wolf_v01.png",
+          "size": [
+            1152,
+            512
+          ],
+          "sha256": "fac82d590cadcde7374e0c9617daf554d22e33b6d6813d191c73a6d4532784fb",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "img/characters/$Arena_wolf_walk_v01.png",
+          "size": [
+            192,
+            256
+          ],
+          "sha256": "2fc180d133dc3f5582658587e8f8c5bd192aeaee68c628f22fbfe4d80860fa99",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "motionFrames": {
+        "idle": 5,
+        "strike": 6,
+        "hurt": 6,
+        "defeat": 6
+      },
+      "approval": "Not inferred from files/frames; see per-species matrix and Mage approval history"
+    },
+    {
+      "enemyId": 7,
+      "name": "Orc",
+      "assets": [
+        {
+          "path": "img/enemies/Arena_Combat_orc_v01.png",
+          "size": [
+            1152,
+            512
+          ],
+          "sha256": "4e2031a1cdb931d261994c376dc63d1c0bb16c43e91180e32b18f2193cb99646",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "img/characters/$Arena_orc_walk_v01.png",
+          "size": [
+            192,
+            256
+          ],
+          "sha256": "bcd2c759b409a1cf1f8cc4bd36ffaaeb4b17d77df89d9b82c479d1b9b5e31174",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "motionFrames": {
+        "idle": 6,
+        "strike": 6,
+        "hurt": 6,
+        "defeat": 6
+      },
+      "approval": "Not inferred from files/frames; see per-species matrix and Mage approval history"
+    },
+    {
+      "enemyId": 8,
+      "name": "Minotauro",
+      "assets": [
+        {
+          "path": "img/enemies/Arena_Combat_minotaur_v01.png",
+          "size": [
+            1344,
+            640
+          ],
+          "sha256": "33a837cc5ad42f4710b9de3e3788727e207e4def41b4bdc8337b6cd079deacfc",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "img/characters/$Arena_minotaur_walk_v01.png",
+          "size": [
+            288,
+            384
+          ],
+          "sha256": "42d457f15e7d6d8f883c8298d0af0520501a5cbebd387c86c54ab01746540495",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "motionFrames": {
+        "idle": 6,
+        "strike": 6,
+        "hurt": 6,
+        "defeat": 6
+      },
+      "approval": "Not inferred from files/frames; see per-species matrix and Mage approval history"
+    },
+    {
+      "enemyId": 9,
+      "name": "Aranha",
+      "assets": [
+        {
+          "path": "img/enemies/Arena_Combat_spider_v01.png",
+          "size": [
+            896,
+            640
+          ],
+          "sha256": "8146a4cdec7b81118cc8d1a671d6ee3b16209d1c0989f703888a201982ddae8c",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "img/characters/$Arena_spider_walk_v01.png",
+          "size": [
+            288,
+            384
+          ],
+          "sha256": "a7f68305be9b7a302c746f7a31ae7a743c2c04fdeea2da690eef7071c685b1ff",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "motionFrames": {
+        "idle": 4,
+        "strike": 4,
+        "hurt": 4,
+        "defeat": 4
+      },
+      "approval": "Not inferred from files/frames; see per-species matrix and Mage approval history"
+    },
+    {
+      "enemyId": 10,
+      "name": "Hell Hound",
+      "assets": [
+        {
+          "path": "img/enemies/Arena_Combat_hell_hound_v01.png",
+          "size": [
+            768,
+            512
+          ],
+          "sha256": "3c64165fe49ccf89d4209ae783ef910a0c21989089031e5ca6b17f9191e2acc8",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "img/characters/$Arena_hell_hound_walk_v01.png",
+          "size": [
+            240,
+            320
+          ],
+          "sha256": "1761428ef26bbe7d1cdb6d2dacd700bfcec2af7b65a1bda8e621f183db61ab2a",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "motionFrames": {
+        "idle": 4,
+        "strike": 4,
+        "hurt": 4,
+        "defeat": 4
+      },
+      "approval": "Not inferred from files/frames; see per-species matrix and Mage approval history"
+    },
+    {
+      "enemyId": 11,
+      "name": "Fantasma",
+      "assets": [
+        {
+          "path": "img/enemies/Arena_Combat_ghost_v01.png",
+          "size": [
+            768,
+            640
+          ],
+          "sha256": "1de4712f437483745926dfd2f49ab233039c8dc86bb711d5b49a31cbbc45fe65",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "img/characters/$Arena_ghost_float_v01.png",
+          "size": [
+            288,
+            384
+          ],
+          "sha256": "e9756e33847af09e08fd4e2734d355bd259126bf9d758970cdbb2bd540f52f77",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "motionFrames": {
+        "idle": 4,
+        "strike": 4,
+        "hurt": 4,
+        "defeat": 4
+      },
+      "approval": "Not inferred from files/frames; see per-species matrix and Mage approval history"
+    },
+    {
+      "enemyId": 19,
+      "name": "Mage",
+      "assets": [
+        {
+          "path": "img/enemies/Arena_Combat_mage_v01.png",
+          "size": [
+            1152,
+            800
+          ],
+          "sha256": "40094c46624092773f319c4050f79080cc4e815e32017d748a15266b8d9c502b",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        },
+        {
+          "path": "img/characters/$Arena_mage_walk_v01.png",
+          "size": [
+            192,
+            320
+          ],
+          "sha256": "2879c5e5048cb5c031932a59a14a82516798c62d84219a15ba1260dda6750e58",
+          "alphaExtrema": [
+            0,
+            255
+          ]
+        }
+      ],
+      "motionFrames": {
+        "idle": 1,
+        "strike": 4,
+        "cast": 4,
+        "hurt": 4,
+        "defeat": 6
+      },
+      "approval": "Not inferred from files/frames; see per-species matrix and Mage approval history"
+    }
+  ],
+  "retaliation": {
+    "id": "fang.retaliation",
+    "name": "Servo de Tharn",
+    "troopId": 5,
+    "enemyId": 4
+  },
+  "selectedPending": "Servo definitive visual identity",
+  "block": "Original species/resource not established; current enemy4 reuse is provisional, not authority for new anatomy",
+  "Spellsword": {
+    "ref": "origin/feature/opcional-hammerfell39-spellsword-v02",
+    "commit": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+    "state": "v02 candidate awaiting visual approval",
+    "candidateFiles": [
+      "art/candidates/spellsword-v02/$Arena_spellsword_south_v02.png",
+      "art/candidates/spellsword-v02/Arena_Combat_spellsword_idle_v02.png"
+    ]
+  },
+  "M03ExistingCoverage": {
+    "FortressOfIceRecords": 174,
+    "FortressOfIceTypes": 6,
+    "FortressOfIceVisualSets": 5,
+    "LabyrinthianRecords": 134,
+    "LabyrinthianSpecies": 12,
+    "LabyrinthianPreparedVisualSets": 12,
+    "combinedOriginalTypes": 15,
+    "combinedDistinctVisualSets": 14,
+    "missingFromTheseRecords": []
+  },
+  "Mage": "Approved male set already technically integrated; no concrete missing visual stage selected",
+  "manualTests": "deferred; no approval inferred",
+  "newImages": 0,
+  "M03CurrentFileCheck": [
+    {
+      "alias": "WOLF.DFA",
+      "use": "battle",
+      "path": "img/enemies/Arena_Combat_wolf_v01.png",
+      "size": [
+        1152,
+        512
+      ],
+      "sha256": "fac82d590cadcde7374e0c9617daf554d22e33b6d6813d191c73a6d4532784fb",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "WOLF.DFA",
+      "use": "walk",
+      "path": "img/characters/$Arena_wolf_walk_v01.png",
+      "size": [
+        192,
+        256
+      ],
+      "sha256": "2fc180d133dc3f5582658587e8f8c5bd192aeaee68c628f22fbfe4d80860fa99",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "SNOWWOLF.DFA",
+      "use": "battle",
+      "path": "img/enemies/Arena_Combat_snow_wolf_v01.png",
+      "size": [
+        768,
+        512
+      ],
+      "sha256": "f45cbc0f669aff4e9e53bce789d8a043dff615348c865ac59daf1a9b811d8ac2",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "SNOWWOLF.DFA",
+      "use": "walk",
+      "path": "img/characters/$Arena_snow_wolf_walk_v01.png",
+      "size": [
+        192,
+        256
+      ],
+      "sha256": "54e24d35b348a7ffc2aee5b4386abceead9280d85cfbf7174bf04b5862baed17",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "SKELETON.DFA",
+      "use": "battle",
+      "path": "img/enemies/Arena_Combat_skeleton_v01.png",
+      "size": [
+        1152,
+        512
+      ],
+      "sha256": "04aadc9af05bffe82e5251f8f4a672f29c7eb9724aba1118be18cc835c496dca",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "SKELETON.DFA",
+      "use": "walk",
+      "path": "img/characters/$Arena_skeleton_walk_v01.png",
+      "size": [
+        192,
+        256
+      ],
+      "sha256": "e5aea50aaf77ec52cce5e7b6b00311329acdee4287bbb3f6eafa9558dae531d8",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "SPIDER.DFA",
+      "use": "battle",
+      "path": "img/enemies/Arena_Combat_spider_v01.png",
+      "size": [
+        896,
+        640
+      ],
+      "sha256": "8146a4cdec7b81118cc8d1a671d6ee3b16209d1c0989f703888a201982ddae8c",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "SPIDER.DFA",
+      "use": "walk",
+      "path": "img/characters/$Arena_spider_walk_v01.png",
+      "size": [
+        288,
+        384
+      ],
+      "sha256": "a7f68305be9b7a302c746f7a31ae7a743c2c04fdeea2da690eef7071c685b1ff",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "HELLHOUN.DFA",
+      "use": "battle",
+      "path": "img/enemies/Arena_Combat_hell_hound_v01.png",
+      "size": [
+        768,
+        512
+      ],
+      "sha256": "3c64165fe49ccf89d4209ae783ef910a0c21989089031e5ca6b17f9191e2acc8",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "HELLHOUN.DFA",
+      "use": "walk",
+      "path": "img/characters/$Arena_hell_hound_walk_v01.png",
+      "size": [
+        240,
+        320
+      ],
+      "sha256": "1761428ef26bbe7d1cdb6d2dacd700bfcec2af7b65a1bda8e621f183db61ab2a",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "GHOST.DFA",
+      "use": "battle",
+      "path": "img/enemies/Arena_Combat_ghost_v01.png",
+      "size": [
+        768,
+        640
+      ],
+      "sha256": "1de4712f437483745926dfd2f49ab233039c8dc86bb711d5b49a31cbbc45fe65",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "GHOST.DFA",
+      "use": "walk",
+      "path": "img/characters/$Arena_ghost_float_v01.png",
+      "size": [
+        288,
+        384
+      ],
+      "sha256": "e9756e33847af09e08fd4e2734d355bd259126bf9d758970cdbb2bd540f52f77",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "GOBLIN.DFA",
+      "use": "battle",
+      "path": "img/enemies/Arena_Combat_enemy_2_r01.png",
+      "size": [
+        576,
+        448
+      ],
+      "sha256": "e8f6db65e2fb1fbfa527713454619d326083f1433cee6a369cfc65e10a8cece4",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "GOBLIN.DFA",
+      "use": "walk",
+      "path": "img/characters/$Arena_goblin_walk_r02.png",
+      "size": [
+        192,
+        256
+      ],
+      "sha256": "ad925a8d469e4f118f3588ddaca744fe6ab78b34dec1be11334a9c7cb562d724",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "GHOUL.DFA",
+      "use": "battle",
+      "path": "img/enemies/Arena_Combat_ghoul_v01.png",
+      "size": [
+        1152,
+        512
+      ],
+      "sha256": "93d099b3c957667bc89dacb58d3c11c661341a33094627b40c7ac92cd6e72c53",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "GHOUL.DFA",
+      "use": "walk",
+      "path": "img/characters/$Arena_ghoul_walk_v01.png",
+      "size": [
+        192,
+        256
+      ],
+      "sha256": "f0ad48a6010a6aab9d13ae6d7a384bc11a1b274b825669a06422df74257cd16b",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "ZOMBIE.DFA",
+      "use": "battle",
+      "path": "img/enemies/Arena_Combat_zombie_v01.png",
+      "size": [
+        768,
+        640
+      ],
+      "sha256": "61a6314e3345aa3f1103f853d1875f1cb759f32cfd96812fedc13cc91dc5a793",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "ZOMBIE.DFA",
+      "use": "walk",
+      "path": "img/characters/$Arena_zombie_walk_v01.png",
+      "size": [
+        192,
+        320
+      ],
+      "sha256": "17214af410884c516a7207c47a61c4e934453f7371835c4a6dad497c68f45208",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "TROLL.DFA",
+      "use": "battle",
+      "path": "img/enemies/Arena_Combat_troll_v01.png",
+      "size": [
+        1024,
+        704
+      ],
+      "sha256": "f83206f52f1079a60ba99dcb5f1d86f457b2114559fb00e7aca3195ac8437f2a",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "TROLL.DFA",
+      "use": "walk",
+      "path": "img/characters/$Arena_troll_walk_v01.png",
+      "size": [
+        288,
+        384
+      ],
+      "sha256": "1f856812d69dfabeec9a44633ea276fe702979fb63f1b30c94944eeacc50b63b",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "WRAITH.DFA",
+      "use": "battle",
+      "path": "img/enemies/Arena_Combat_wraith_v01.png",
+      "size": [
+        768,
+        640
+      ],
+      "sha256": "b1ed8fb27c0a2e97f73fa376285185ccb287c35049098618e32c3ae2c177f798",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "WRAITH.DFA",
+      "use": "walk",
+      "path": "img/characters/$Arena_wraith_float_v01.png",
+      "size": [
+        288,
+        384
+      ],
+      "sha256": "1335b9c8f5a4ca4e76b8b95a8011115f3794852df2856535f27f4b9d5a8e06f7",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "IRONGOLE.DFA",
+      "use": "battle",
+      "path": "img/enemies/Arena_Combat_iron_golem_v01.png",
+      "size": [
+        1024,
+        768
+      ],
+      "sha256": "68974372eda7c565f9d869be282553268ada8017ab4ce84f7dba44c3bf8450e8",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "IRONGOLE.DFA",
+      "use": "walk",
+      "path": "img/characters/$Arena_iron_golem_walk_v01.png",
+      "size": [
+        288,
+        384
+      ],
+      "sha256": "c6a10b298ad8d959a0f3bcef97a14582e48633ff38884b01179eec4e358088df",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "ICEGOLEM.DFA",
+      "use": "battle",
+      "path": "img/enemies/Arena_Combat_ice_golem_v01.png",
+      "size": [
+        896,
+        640
+      ],
+      "sha256": "ed925cb882ee77f0e2dbae8240d7fb054a172c01b242d302253f6e65bfbef775",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "ICEGOLEM.DFA",
+      "use": "walk",
+      "path": "img/characters/$Arena_ice_golem_walk_v01.png",
+      "size": [
+        240,
+        384
+      ],
+      "sha256": "9b3c749276a9eae741c5898f59b1abf11385f3bb2a1474d3a293c130bb1de23c",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "WARRIOR",
+      "use": "battle",
+      "path": "img/enemies/Arena_Combat_warrior_v01.png",
+      "size": [
+        768,
+        640
+      ],
+      "sha256": "23f3b8ae660d952cb6440dce1a37b2d7adf91ac98203453627a51f5b8473ac40",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "WARRIOR",
+      "use": "walk",
+      "path": "img/characters/$Arena_warrior_walk_v01.png",
+      "size": [
+        192,
+        320
+      ],
+      "sha256": "fe1e004703b5b4fc77931f9ad20417c796e227dc46480e519613c0c65bae98e2",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "KNIGHT",
+      "use": "battle",
+      "path": "img/enemies/Arena_Combat_warrior_v01.png",
+      "size": [
+        768,
+        640
+      ],
+      "sha256": "23f3b8ae660d952cb6440dce1a37b2d7adf91ac98203453627a51f5b8473ac40",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "alias": "KNIGHT",
+      "use": "walk",
+      "path": "img/characters/$Arena_warrior_walk_v01.png",
+      "size": [
+        192,
+        320
+      ],
+      "sha256": "fe1e004703b5b4fc77931f9ad20417c796e227dc46480e519613c0c65bae98e2",
+      "historicalManifestHashMatches": true,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    }
+  ]
+}

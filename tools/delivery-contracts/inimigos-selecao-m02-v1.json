@@ -77,5 +77,319 @@
       "id": "WARDROBE-niches",
       "status": "pending"
     }
+  ],
+  "assets": [
+    {
+      "path": "img/enemies/Arena_Combat_rat_r02.png",
+      "sha256": "69b1b1134d2c72ed446a045c9b4203253408af355e5860ca53fe782a9a01ba7b",
+      "size": [
+        768,
+        320
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_rat_walk_r02.png",
+      "sha256": "a5f777b894ecf32234f66a848bf76bf3aff60f397770f878b008577b1bf9a3a1",
+      "size": [
+        192,
+        256
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_goblin_r03.png",
+      "sha256": "260415d2e7d19ef47e4fffebcd264febe8fe3221fe24a4d66f89143826c78ac0",
+      "size": [
+        1152,
+        448
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_goblin_walk_r02.png",
+      "sha256": "ad925a8d469e4f118f3588ddaca744fe6ab78b34dec1be11334a9c7cb562d724",
+      "size": [
+        192,
+        256
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_lizard_man_r03.png",
+      "sha256": "9649c60aa4be10f1f0da226eae3fd85a4e6422b6443d53dd2ab73071dd00e5cd",
+      "size": [
+        1152,
+        512
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_lizard_man_walk_v01.png",
+      "sha256": "3bcb0ed40e1362d9252d8d14425ece638e435b58ab74148225ad2cde80105d4e",
+      "size": [
+        288,
+        384
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_skeleton_v01.png",
+      "sha256": "04aadc9af05bffe82e5251f8f4a672f29c7eb9724aba1118be18cc835c496dca",
+      "size": [
+        1152,
+        512
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_skeleton_walk_v01.png",
+      "sha256": "e5aea50aaf77ec52cce5e7b6b00311329acdee4287bbb3f6eafa9558dae531d8",
+      "size": [
+        192,
+        256
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_ghoul_v01.png",
+      "sha256": "93d099b3c957667bc89dacb58d3c11c661341a33094627b40c7ac92cd6e72c53",
+      "size": [
+        1152,
+        512
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_ghoul_walk_v01.png",
+      "sha256": "f0ad48a6010a6aab9d13ae6d7a384bc11a1b274b825669a06422df74257cd16b",
+      "size": [
+        192,
+        256
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_wolf_v01.png",
+      "sha256": "fac82d590cadcde7374e0c9617daf554d22e33b6d6813d191c73a6d4532784fb",
+      "size": [
+        1152,
+        512
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_wolf_walk_v01.png",
+      "sha256": "2fc180d133dc3f5582658587e8f8c5bd192aeaee68c628f22fbfe4d80860fa99",
+      "size": [
+        192,
+        256
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_orc_v01.png",
+      "sha256": "4e2031a1cdb931d261994c376dc63d1c0bb16c43e91180e32b18f2193cb99646",
+      "size": [
+        1152,
+        512
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_orc_walk_v01.png",
+      "sha256": "bcd2c759b409a1cf1f8cc4bd36ffaaeb4b17d77df89d9b82c479d1b9b5e31174",
+      "size": [
+        192,
+        256
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_minotaur_v01.png",
+      "sha256": "33a837cc5ad42f4710b9de3e3788727e207e4def41b4bdc8337b6cd079deacfc",
+      "size": [
+        1344,
+        640
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_minotaur_walk_v01.png",
+      "sha256": "42d457f15e7d6d8f883c8298d0af0520501a5cbebd387c86c54ab01746540495",
+      "size": [
+        288,
+        384
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_spider_v01.png",
+      "sha256": "8146a4cdec7b81118cc8d1a671d6ee3b16209d1c0989f703888a201982ddae8c",
+      "size": [
+        896,
+        640
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_spider_walk_v01.png",
+      "sha256": "a7f68305be9b7a302c746f7a31ae7a743c2c04fdeea2da690eef7071c685b1ff",
+      "size": [
+        288,
+        384
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_hell_hound_v01.png",
+      "sha256": "3c64165fe49ccf89d4209ae783ef910a0c21989089031e5ca6b17f9191e2acc8",
+      "size": [
+        768,
+        512
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_hell_hound_walk_v01.png",
+      "sha256": "1761428ef26bbe7d1cdb6d2dacd700bfcec2af7b65a1bda8e621f183db61ab2a",
+      "size": [
+        240,
+        320
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_ghost_v01.png",
+      "sha256": "1de4712f437483745926dfd2f49ab233039c8dc86bb711d5b49a31cbbc45fe65",
+      "size": [
+        768,
+        640
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_ghost_float_v01.png",
+      "sha256": "e9756e33847af09e08fd4e2734d355bd259126bf9d758970cdbb2bd540f52f77",
+      "size": [
+        288,
+        384
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_mage_v01.png",
+      "sha256": "40094c46624092773f319c4050f79080cc4e815e32017d748a15266b8d9c502b",
+      "size": [
+        1152,
+        800
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_mage_walk_v01.png",
+      "sha256": "2879c5e5048cb5c031932a59a14a82516798c62d84219a15ba1260dda6750e58",
+      "size": [
+        192,
+        320
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_snow_wolf_v01.png",
+      "sha256": "f45cbc0f669aff4e9e53bce789d8a043dff615348c865ac59daf1a9b811d8ac2",
+      "size": [
+        768,
+        512
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_snow_wolf_walk_v01.png",
+      "sha256": "54e24d35b348a7ffc2aee5b4386abceead9280d85cfbf7174bf04b5862baed17",
+      "size": [
+        192,
+        256
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_enemy_2_r01.png",
+      "sha256": "e8f6db65e2fb1fbfa527713454619d326083f1433cee6a369cfc65e10a8cece4",
+      "size": [
+        576,
+        448
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_zombie_v01.png",
+      "sha256": "61a6314e3345aa3f1103f853d1875f1cb759f32cfd96812fedc13cc91dc5a793",
+      "size": [
+        768,
+        640
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_zombie_walk_v01.png",
+      "sha256": "17214af410884c516a7207c47a61c4e934453f7371835c4a6dad497c68f45208",
+      "size": [
+        192,
+        320
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_troll_v01.png",
+      "sha256": "f83206f52f1079a60ba99dcb5f1d86f457b2114559fb00e7aca3195ac8437f2a",
+      "size": [
+        1024,
+        704
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_troll_walk_v01.png",
+      "sha256": "1f856812d69dfabeec9a44633ea276fe702979fb63f1b30c94944eeacc50b63b",
+      "size": [
+        288,
+        384
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_wraith_v01.png",
+      "sha256": "b1ed8fb27c0a2e97f73fa376285185ccb287c35049098618e32c3ae2c177f798",
+      "size": [
+        768,
+        640
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_wraith_float_v01.png",
+      "sha256": "1335b9c8f5a4ca4e76b8b95a8011115f3794852df2856535f27f4b9d5a8e06f7",
+      "size": [
+        288,
+        384
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_iron_golem_v01.png",
+      "sha256": "68974372eda7c565f9d869be282553268ada8017ab4ce84f7dba44c3bf8450e8",
+      "size": [
+        1024,
+        768
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_iron_golem_walk_v01.png",
+      "sha256": "c6a10b298ad8d959a0f3bcef97a14582e48633ff38884b01179eec4e358088df",
+      "size": [
+        288,
+        384
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_ice_golem_v01.png",
+      "sha256": "ed925cb882ee77f0e2dbae8240d7fb054a172c01b242d302253f6e65bfbef775",
+      "size": [
+        896,
+        640
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_ice_golem_walk_v01.png",
+      "sha256": "9b3c749276a9eae741c5898f59b1abf11385f3bb2a1474d3a293c130bb1de23c",
+      "size": [
+        240,
+        384
+      ]
+    },
+    {
+      "path": "img/enemies/Arena_Combat_warrior_v01.png",
+      "sha256": "23f3b8ae660d952cb6440dce1a37b2d7adf91ac98203453627a51f5b8473ac40",
+      "size": [
+        768,
+        640
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_warrior_walk_v01.png",
+      "sha256": "fe1e004703b5b4fc77931f9ad20417c796e227dc46480e519613c0c65bae98e2",
+      "size": [
+        192,
+        320
+      ]
+    }
   ]
 }
