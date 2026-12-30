@@ -1,0 +1,10 @@
+{
+  "decision": "Owner approved NBONES1 image from c5e7ab9 in current prototype request",
+  "approvedCommit": "c5e7ab96f020c08d6bf3bae1bc35b990316c2dde",
+  "approvedFile": "art/candidates/stonekeep-nbones1-v01/nbones1-pile-ew.png",
+  "sha256": "99c46cbf75836ab00a67dfbb6070719bb63e67e3b06c89ddaefd91b5d396f0b2",
+  "imageApproved": true,
+  "physicalContractApproved": false,
+  "distributionAuthorized": false,
+  "priorSampleHistoryUnchanged": true
+}

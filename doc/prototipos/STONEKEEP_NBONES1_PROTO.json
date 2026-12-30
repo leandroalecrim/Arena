@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "kind": "NBONES1",
+  "approvedCommit": "c5e7ab96f020c08d6bf3bae1bc35b990316c2dde",
+  "imageApprovedByOwner": true,
+  "contractApproved": false,
+  "approvedAsset": "art/candidates/stonekeep-nbones1-v01/nbones1-pile-ew.png",
+  "approvedSha256": "99c46cbf75836ab00a67dfbb6070719bb63e67e3b06c89ddaefd91b5d396f0b2",
+  "baseDevelop": "c5e7ab96f020c08d6bf3bae1bc35b990316c2dde",
+  "sourceMapId": 15,
+  "sourceEventSlots": 958,
+  "sourceMapSha256": "dd51b605f918a42d96cf110ebc660d4b6b601006dcdc68a7dcefa9c11e40af5d",
+  "image": {
+    "cell": [
+      96,
+      96
+    ],
+    "canvasAnchor": [
+      48,
+      96
+    ],
+    "visibleSupportY": 94,
+    "alphaBBox": [
+      8,
+      62,
+      88,
+      94
+    ],
+    "renderOffset": [
+      24,
+      0
+    ],
+    "worldAnchor": "(48*(x+1),48*(y+1))",
+    "canvasOrigin": "(48*x,48*(y-1))",
+    "scale": 1
+  },
+  "physical": {
+    "blockedCells": [],
+    "priority": 0,
+    "through": true,
+    "interaction": false,
+    "visualOccupancyRelative": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "status": "Proposed passable ground adaptation, not original physics observation"
+  },
+  "cases": [
+    {
+      "id": "nbones1.technical.55.4",
+      "original": [
+        55,
+        4
+      ],
+      "logical": [
+        105,
+        15
+      ],
+      "reason": "Piso cinza mais claro, parede leste e inimigos próximos",
+      "visualCells": [
+        [
+          105,
+          15
+        ],
+        [
+          106,
+          15
+        ]
+      ],
+      "eventCells": [
+        [
+          105,
+          15
+        ]
+      ],
+      "eventIds": [
+        958
+      ],
+      "visualEventId": 958,
+      "blockedCells": [],
+      "nearbyEvents": [
+        {
+          "id": 6,
+          "name": "Esqueleto / stonekeep.passage.skeleton.04",
+          "position": [
+            102,
+            15
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Esqueleto / stonekeep.passage.skeleton.06",
+          "position": [
+            102,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nbones1.technical.13.8",
+      "original": [
+        13,
+        8
+      ],
+      "logical": [
+        231,
+        27
+      ],
+      "reason": "Piso escuro aberto",
+      "visualCells": [
+        [
+          231,
+          27
+        ],
+        [
+          232,
+          27
+        ]
+      ],
+      "eventCells": [
+        [
+          231,
+          27
+        ]
+      ],
+      "eventIds": [
+        959
+      ],
+      "visualEventId": 959,
+      "blockedCells": [],
+      "nearbyEvents": []
+    },
+    {
+      "id": "nbones1.technical.11.14",
+      "original": [
+        11,
+        14
+      ],
+      "logical": [
+        237,
+        45
+      ],
+      "reason": "Tesouro ao norte e inimigo ao sul, sem interação no adereço",
+      "visualCells": [
+        [
+          237,
+          45
+        ],
+        [
+          238,
+          45
+        ]
+      ],
+      "eventCells": [
+        [
+          237,
+          45
+        ]
+      ],
+      "eventIds": [
+        960
+      ],
+      "visualEventId": 960,
+      "blockedCells": [],
+      "nearbyEvents": [
+        {
+          "id": 804,
+          "name": "aranha",
+          "position": [
+            237,
+            48
+          ]
+        },
+        {
+          "id": 839,
+          "name": "Tesouro de Stonekeep",
+          "position": [
+            237,
+            42
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nbones1.technical.11.29",
+      "original": [
+        11,
+        29
+      ],
+      "logical": [
+        237,
+        90
+      ],
+      "reason": "Parede leste e composição com SKEL03 ativa",
+      "visualCells": [
+        [
+          237,
+          90
+        ],
+        [
+          238,
+          90
+        ]
+      ],
+      "eventCells": [
+        [
+          237,
+          90
+        ]
+      ],
+      "eventIds": [
+        961
+      ],
+      "visualEventId": 961,
+      "blockedCells": [],
+      "nearbyEvents": [
+        {
+          "id": 738,
+          "name": "esqueleto",
+          "position": [
+            234,
+            93
+          ]
+        },
+        {
+          "id": 952,
+          "name": "Objeto de Stonekeep / MQ02.stonekeep.skel03.12.28",
+          "position": [
+            234,
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nbones1.technical.12.20",
+      "original": [
+        12,
+        20
+      ],
+      "logical": [
+        234,
+        63
+      ],
+      "reason": "Piso seco junto à água leste, sem alterar natação",
+      "visualCells": [
+        [
+          234,
+          63
+        ],
+        [
+          235,
+          63
+        ]
+      ],
+      "eventCells": [
+        [
+          234,
+          63
+        ]
+      ],
+      "eventIds": [
+        962
+      ],
+      "visualEventId": 962,
+      "blockedCells": [],
+      "nearbyEvents": []
+    }
+  ],
+  "notBrowserEvaluated": [
+    {
+      "original": [
+        4,
+        17
+      ],
+      "logical": [
+        258,
+        54
+      ]
+    },
+    {
+      "original": [
+        60,
+        20
+      ],
+      "logical": [
+        90,
+        63
+      ]
+    },
+    {
+      "original": [
+        13,
+        33
+      ],
+      "logical": [
+        231,
+        102
+      ]
+    },
+    {
+      "original": [
+        20,
+        38
+      ],
+      "logical": [
+        210,
+        117
+      ]
+    },
+    {
+      "original": [
+        23,
+        41
+      ],
+      "logical": [
+        201,
+        126
+      ]
+    },
+    {
+      "original": [
+        12,
+        44
+      ],
+      "logical": [
+        234,
+        135
+      ]
+    },
+    {
+      "original": [
+        8,
+        45
+      ],
+      "logical": [
+        246,
+        138
+      ]
+    },
+    {
+      "original": [
+        3,
+        55
+      ],
+      "logical": [
+        261,
+        168
+      ]
+    },
+    {
+      "original": [
+        8,
+        59
+      ],
+      "logical": [
+        246,
+        180
+      ]
+    },
+    {
+      "original": [
+        4,
+        60
+      ],
+      "logical": [
+        258,
+        183
+      ]
+    },
+    {
+      "original": [
+        18,
+        61
+      ],
+      "logical": [
+        216,
+        186
+      ]
+    }
+  ],
+  "reuse": {
+    "adapter": "SKEL03 b04f788 tools-only ground/RAM adapter, preserving earlier prototype",
+    "server": "SKEL03 loopback HTML injection; runtime served as fixed Git blobs instead of full duplicate checkout",
+    "scope": "Five temporary events only, no source map rebuild or campaign write"
+  }
+}

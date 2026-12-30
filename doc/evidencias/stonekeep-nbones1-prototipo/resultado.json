@@ -1,0 +1,2422 @@
+{
+  "status": "pass",
+  "base": "c5e7ab96f020c08d6bf3bae1bc35b990316c2dde",
+  "approved": "c5e7ab96f020c08d6bf3bae1bc35b990316c2dde",
+  "approvedSha256": "99c46cbf75836ab00a67dfbb6070719bb63e67e3b06c89ddaefd91b5d396f0b2",
+  "browser": "159.0.8154.113",
+  "compilation": {
+    "sourceSlots": 958,
+    "ramSlots": 963,
+    "stableCompilations": 2,
+    "tilesRegionsAndPreviousEventsUnchanged": true
+  },
+  "results": [
+    {
+      "original": [
+        55,
+        4
+      ],
+      "logical": [
+        105,
+        15
+      ],
+      "reason": "Piso cinza mais claro, parede leste e inimigos próximos",
+      "moves": [
+        {
+          "from": [
+            104,
+            15
+          ],
+          "to": [
+            105,
+            15
+          ],
+          "direction": 6,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 784,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            105,
+            15
+          ],
+          "to": [
+            106,
+            15
+          ],
+          "direction": 6,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 809,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            106,
+            15
+          ],
+          "to": [
+            105,
+            15
+          ],
+          "direction": 4,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 748,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            105,
+            15
+          ],
+          "to": [
+            104,
+            15
+          ],
+          "direction": 4,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 808,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            105,
+            14
+          ],
+          "to": [
+            105,
+            15
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 754,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            105,
+            15
+          ],
+          "to": [
+            105,
+            16
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 760,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            105,
+            16
+          ],
+          "to": [
+            105,
+            15
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 770,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            105,
+            15
+          ],
+          "to": [
+            105,
+            14
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 741,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            106,
+            14
+          ],
+          "to": [
+            106,
+            15
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 762,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            106,
+            15
+          ],
+          "to": [
+            106,
+            16
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 744,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            106,
+            16
+          ],
+          "to": [
+            106,
+            15
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 906,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            106,
+            15
+          ],
+          "to": [
+            106,
+            14
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 910,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        }
+      ],
+      "contract": {
+        "event": 958,
+        "frame": [
+          96,
+          96
+        ],
+        "offset": [
+          24,
+          0
+        ],
+        "anchor": [
+          48,
+          96
+        ],
+        "priority": 0,
+        "through": true,
+        "commands": [
+          {
+            "code": 0,
+            "indent": 0,
+            "parameters": []
+          }
+        ],
+        "nearbyPreserved": [
+          {
+            "id": 6,
+            "position": [
+              102,
+              15
+            ]
+          },
+          {
+            "id": 8,
+            "position": [
+              102,
+              18
+            ]
+          }
+        ]
+      },
+      "ordering": [
+        {
+          "side": "north",
+          "position": [
+            105,
+            14
+          ],
+          "belowPlayer": true
+        },
+        {
+          "side": "west-cell",
+          "position": [
+            105,
+            15
+          ],
+          "belowPlayer": true
+        },
+        {
+          "side": "east-cell",
+          "position": [
+            106,
+            15
+          ],
+          "belowPlayer": true
+        },
+        {
+          "side": "south",
+          "position": [
+            105,
+            16
+          ],
+          "belowPlayer": true
+        }
+      ],
+      "coreRewardQuestAndResourceStateUnchanged": true
+    },
+    {
+      "original": [
+        13,
+        8
+      ],
+      "logical": [
+        231,
+        27
+      ],
+      "reason": "Piso escuro aberto",
+      "moves": [
+        {
+          "from": [
+            230,
+            27
+          ],
+          "to": [
+            231,
+            27
+          ],
+          "direction": 6,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 794,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            231,
+            27
+          ],
+          "to": [
+            232,
+            27
+          ],
+          "direction": 6,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 758,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            232,
+            27
+          ],
+          "to": [
+            231,
+            27
+          ],
+          "direction": 4,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 778,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            231,
+            27
+          ],
+          "to": [
+            230,
+            27
+          ],
+          "direction": 4,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 783,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            231,
+            26
+          ],
+          "to": [
+            231,
+            27
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 853,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            231,
+            27
+          ],
+          "to": [
+            231,
+            28
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 840,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            231,
+            28
+          ],
+          "to": [
+            231,
+            27
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 791,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            231,
+            27
+          ],
+          "to": [
+            231,
+            26
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 765,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            232,
+            26
+          ],
+          "to": [
+            232,
+            27
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 781,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            232,
+            27
+          ],
+          "to": [
+            232,
+            28
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 811,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            232,
+            28
+          ],
+          "to": [
+            232,
+            27
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 774,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            232,
+            27
+          ],
+          "to": [
+            232,
+            26
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 831,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        }
+      ],
+      "contract": {
+        "event": 959,
+        "frame": [
+          96,
+          96
+        ],
+        "offset": [
+          24,
+          0
+        ],
+        "anchor": [
+          48,
+          96
+        ],
+        "priority": 0,
+        "through": true,
+        "commands": [
+          {
+            "code": 0,
+            "indent": 0,
+            "parameters": []
+          }
+        ],
+        "nearbyPreserved": []
+      },
+      "ordering": [
+        {
+          "side": "north",
+          "position": [
+            231,
+            26
+          ],
+          "belowPlayer": true
+        },
+        {
+          "side": "west-cell",
+          "position": [
+            231,
+            27
+          ],
+          "belowPlayer": true
+        },
+        {
+          "side": "east-cell",
+          "position": [
+            232,
+            27
+          ],
+          "belowPlayer": true
+        },
+        {
+          "side": "south",
+          "position": [
+            231,
+            28
+          ],
+          "belowPlayer": true
+        }
+      ],
+      "coreRewardQuestAndResourceStateUnchanged": true
+    },
+    {
+      "original": [
+        11,
+        14
+      ],
+      "logical": [
+        237,
+        45
+      ],
+      "reason": "Tesouro ao norte e inimigo ao sul, sem interação no adereço",
+      "moves": [
+        {
+          "from": [
+            236,
+            45
+          ],
+          "to": [
+            237,
+            45
+          ],
+          "direction": 6,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 775,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            237,
+            45
+          ],
+          "to": [
+            238,
+            45
+          ],
+          "direction": 6,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 819,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            238,
+            45
+          ],
+          "to": [
+            237,
+            45
+          ],
+          "direction": 4,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 813,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            237,
+            45
+          ],
+          "to": [
+            236,
+            45
+          ],
+          "direction": 4,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 788,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            237,
+            44
+          ],
+          "to": [
+            237,
+            45
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 768,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            237,
+            45
+          ],
+          "to": [
+            237,
+            46
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 827,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            237,
+            46
+          ],
+          "to": [
+            237,
+            45
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 743,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            237,
+            45
+          ],
+          "to": [
+            237,
+            44
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 762,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            238,
+            44
+          ],
+          "to": [
+            238,
+            45
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 759,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            238,
+            45
+          ],
+          "to": [
+            238,
+            46
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 816,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            238,
+            46
+          ],
+          "to": [
+            238,
+            45
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 814,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            238,
+            45
+          ],
+          "to": [
+            238,
+            44
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 759,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        }
+      ],
+      "contract": {
+        "event": 960,
+        "frame": [
+          96,
+          96
+        ],
+        "offset": [
+          24,
+          0
+        ],
+        "anchor": [
+          48,
+          96
+        ],
+        "priority": 0,
+        "through": true,
+        "commands": [
+          {
+            "code": 0,
+            "indent": 0,
+            "parameters": []
+          }
+        ],
+        "nearbyPreserved": [
+          {
+            "id": 804,
+            "position": [
+              237,
+              48
+            ]
+          },
+          {
+            "id": 839,
+            "position": [
+              237,
+              42
+            ]
+          }
+        ]
+      },
+      "ordering": [
+        {
+          "side": "north",
+          "position": [
+            237,
+            44
+          ],
+          "belowPlayer": true
+        },
+        {
+          "side": "west-cell",
+          "position": [
+            237,
+            45
+          ],
+          "belowPlayer": true
+        },
+        {
+          "side": "east-cell",
+          "position": [
+            238,
+            45
+          ],
+          "belowPlayer": true
+        },
+        {
+          "side": "south",
+          "position": [
+            237,
+            46
+          ],
+          "belowPlayer": true
+        }
+      ],
+      "coreRewardQuestAndResourceStateUnchanged": true
+    },
+    {
+      "original": [
+        11,
+        29
+      ],
+      "logical": [
+        237,
+        90
+      ],
+      "reason": "Parede leste e composição com SKEL03 ativa",
+      "moves": [
+        {
+          "from": [
+            236,
+            90
+          ],
+          "to": [
+            237,
+            90
+          ],
+          "direction": 6,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 759,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            237,
+            90
+          ],
+          "to": [
+            238,
+            90
+          ],
+          "direction": 6,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 710,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            238,
+            90
+          ],
+          "to": [
+            237,
+            90
+          ],
+          "direction": 4,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 778,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            237,
+            90
+          ],
+          "to": [
+            236,
+            90
+          ],
+          "direction": 4,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 737,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            237,
+            89
+          ],
+          "to": [
+            237,
+            90
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 669,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            237,
+            90
+          ],
+          "to": [
+            237,
+            91
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 887,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            237,
+            91
+          ],
+          "to": [
+            237,
+            90
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 891,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            237,
+            90
+          ],
+          "to": [
+            237,
+            89
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 853,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            238,
+            89
+          ],
+          "to": [
+            238,
+            90
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 820,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            238,
+            90
+          ],
+          "to": [
+            238,
+            91
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 712,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            238,
+            91
+          ],
+          "to": [
+            238,
+            90
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 730,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            238,
+            90
+          ],
+          "to": [
+            238,
+            89
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 688,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        }
+      ],
+      "contract": {
+        "event": 961,
+        "frame": [
+          96,
+          96
+        ],
+        "offset": [
+          24,
+          0
+        ],
+        "anchor": [
+          48,
+          96
+        ],
+        "priority": 0,
+        "through": true,
+        "commands": [
+          {
+            "code": 0,
+            "indent": 0,
+            "parameters": []
+          }
+        ],
+        "nearbyPreserved": [
+          {
+            "id": 738,
+            "position": [
+              234,
+              93
+            ]
+          },
+          {
+            "id": 952,
+            "position": [
+              234,
+              87
+            ]
+          }
+        ]
+      },
+      "ordering": [
+        {
+          "side": "north",
+          "position": [
+            237,
+            89
+          ],
+          "belowPlayer": true
+        },
+        {
+          "side": "west-cell",
+          "position": [
+            237,
+            90
+          ],
+          "belowPlayer": true
+        },
+        {
+          "side": "east-cell",
+          "position": [
+            238,
+            90
+          ],
+          "belowPlayer": true
+        },
+        {
+          "side": "south",
+          "position": [
+            237,
+            91
+          ],
+          "belowPlayer": true
+        }
+      ],
+      "coreRewardQuestAndResourceStateUnchanged": true
+    },
+    {
+      "original": [
+        12,
+        20
+      ],
+      "logical": [
+        234,
+        63
+      ],
+      "reason": "Piso seco junto à água leste, sem alterar natação",
+      "moves": [
+        {
+          "from": [
+            233,
+            63
+          ],
+          "to": [
+            234,
+            63
+          ],
+          "direction": 6,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 738,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            234,
+            63
+          ],
+          "to": [
+            235,
+            63
+          ],
+          "direction": 6,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 822,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            235,
+            63
+          ],
+          "to": [
+            234,
+            63
+          ],
+          "direction": 4,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 705,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            234,
+            63
+          ],
+          "to": [
+            233,
+            63
+          ],
+          "direction": 4,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 733,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            234,
+            62
+          ],
+          "to": [
+            234,
+            63
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 843,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            234,
+            63
+          ],
+          "to": [
+            234,
+            64
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 753,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            234,
+            64
+          ],
+          "to": [
+            234,
+            63
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 797,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            234,
+            63
+          ],
+          "to": [
+            234,
+            62
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 718,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            235,
+            62
+          ],
+          "to": [
+            235,
+            63
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 696,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            235,
+            63
+          ],
+          "to": [
+            235,
+            64
+          ],
+          "direction": 2,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 850,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            235,
+            64
+          ],
+          "to": [
+            235,
+            63
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 838,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        },
+        {
+          "from": [
+            235,
+            63
+          ],
+          "to": [
+            235,
+            62
+          ],
+          "direction": 8,
+          "through": false,
+          "canMove": true,
+          "elapsedMs": 866,
+          "normalFrameLoop": true,
+          "input": "One native moveStraight command; normal engine frames, no updateMove acceleration"
+        }
+      ],
+      "contract": {
+        "event": 962,
+        "frame": [
+          96,
+          96
+        ],
+        "offset": [
+          24,
+          0
+        ],
+        "anchor": [
+          48,
+          96
+        ],
+        "priority": 0,
+        "through": true,
+        "commands": [
+          {
+            "code": 0,
+            "indent": 0,
+            "parameters": []
+          }
+        ],
+        "nearbyPreserved": []
+      },
+      "ordering": [
+        {
+          "side": "north",
+          "position": [
+            234,
+            62
+          ],
+          "belowPlayer": true
+        },
+        {
+          "side": "west-cell",
+          "position": [
+            234,
+            63
+          ],
+          "belowPlayer": true
+        },
+        {
+          "side": "east-cell",
+          "position": [
+            235,
+            63
+          ],
+          "belowPlayer": true
+        },
+        {
+          "side": "south",
+          "position": [
+            234,
+            64
+          ],
+          "belowPlayer": true
+        }
+      ],
+      "coreRewardQuestAndResourceStateUnchanged": true
+    }
+  ],
+  "enemyOrdering": {
+    "controlledVisualOnly": true,
+    "noEncounterOrBattle": true,
+    "belowEnemy": true
+  },
+  "preservation": [
+    {
+      "id": 842,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 843,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 844,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 845,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 846,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 847,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 848,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 849,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 850,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 851,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 852,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 853,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 854,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 855,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 856,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 857,
+      "kind": "baggage",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 858,
+      "kind": "baggage",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 859,
+      "kind": "baggage",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 860,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 862,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 864,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 866,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 868,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 870,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 872,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 874,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 876,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 878,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 880,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 882,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 884,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 886,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 888,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 890,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 892,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 894,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 896,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 898,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 900,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 902,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 904,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 906,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 908,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 910,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 912,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 914,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 916,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 918,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 920,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 922,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 924,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 927,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 930,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 933,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 936,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 939,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 940,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 941,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 942,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 943,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 944,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 945,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 946,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 947,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 948,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 949,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 950,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 951,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 952,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 953,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 954,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 955,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 956,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 957,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    }
+  ],
+  "reloads": [
+    {
+      "original": [
+        55,
+        4
+      ],
+      "position": [
+        105,
+        15
+      ],
+      "repair": null,
+      "count": 5
+    },
+    {
+      "original": [
+        55,
+        4
+      ],
+      "position": [
+        106,
+        15
+      ],
+      "repair": null,
+      "count": 5
+    },
+    {
+      "original": [
+        13,
+        8
+      ],
+      "position": [
+        231,
+        27
+      ],
+      "repair": null,
+      "count": 5
+    },
+    {
+      "original": [
+        13,
+        8
+      ],
+      "position": [
+        232,
+        27
+      ],
+      "repair": null,
+      "count": 5
+    },
+    {
+      "original": [
+        11,
+        14
+      ],
+      "position": [
+        237,
+        45
+      ],
+      "repair": null,
+      "count": 5
+    },
+    {
+      "original": [
+        11,
+        14
+      ],
+      "position": [
+        238,
+        45
+      ],
+      "repair": null,
+      "count": 5
+    },
+    {
+      "original": [
+        11,
+        29
+      ],
+      "position": [
+        237,
+        90
+      ],
+      "repair": null,
+      "count": 5
+    },
+    {
+      "original": [
+        11,
+        29
+      ],
+      "position": [
+        238,
+        90
+      ],
+      "repair": null,
+      "count": 5
+    },
+    {
+      "original": [
+        12,
+        20
+      ],
+      "position": [
+        234,
+        63
+      ],
+      "repair": null,
+      "count": 5
+    },
+    {
+      "original": [
+        12,
+        20
+      ],
+      "position": [
+        235,
+        63
+      ],
+      "repair": null,
+      "count": 5
+    }
+  ],
+  "normalSavingBlocked": true,
+  "ramReentryCount": 5,
+  "persistentStorageHashBefore": "0fdaf471251ab8a3c6cb35e336fbdecf42c0b3a8316c35b07e8d63627ebd6fd5",
+  "persistentStorageHashAfter": "0fdaf471251ab8a3c6cb35e336fbdecf42c0b3a8316c35b07e8d63627ebd6fd5",
+  "noPersistentWriteCallsInLab": true,
+  "normalCampaignFixturePreserved": true,
+  "technicalGoldDiscarded": true,
+  "debugDisabledRefused": true,
+  "errors": [],
+  "missing": [],
+  "captures": {
+    "mif11-14-contexto.png": "6eaa8685768eab8c264797682a7ff793b26bb164086dfc21b48e889bb926a966",
+    "mif11-29-contexto.png": "6310dc06abb2589b17940a2cde27af8e98502c1a8e751642d2a7ab1f2c89b8d2",
+    "mif12-20-contexto.png": "e580830b634ee17d106ab916bb6da80ca6f264e76627553fef06323f2a19dbc5",
+    "mif13-8-contexto.png": "2a7cc5d3571da07db23383b917294ff0cee10f6503c3730cca224e796f9d0f2f",
+    "mif55-4-contexto.png": "e5aa34e7874f0780d5fb6c8c4d544c1d2e55503739c7dd6684a667b09d9c33c3",
+    "ordenacao-inimigo-fixture.png": "cd9b39de52bfca04df195b47079b62ffcbeed2cddedc35781d54c9612b7d5b7f",
+    "piso-escuro-sobre-adereco.png": "794507e4b1743577162b4c1ca659b60a02335fc8ddedb3ca0959d7e4b517e601"
+  },
+  "limits": "Five synthetic RAM positions, single-command native movement followed by normal engine frames; no personal/historical saves, original physics, integrated manual test or distribution approval. Eleven positions statically checked only; no campaign map rebuild."
+}

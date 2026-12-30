@@ -1,0 +1,555 @@
+{
+  "status": "static_pass",
+  "base": "c5e7ab96f020c08d6bf3bae1bc35b990316c2dde",
+  "approved": "c5e7ab96f020c08d6bf3bae1bc35b990316c2dde",
+  "inventory": 16,
+  "selectedCases": 5,
+  "notBrowserEvaluated": 11,
+  "results": [
+    {
+      "original": [
+        55,
+        4
+      ],
+      "logical": [
+        105,
+        15
+      ],
+      "visualCells": [
+        [
+          105,
+          15
+        ],
+        [
+          106,
+          15
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        313,
+        314
+      ],
+      "staticPassability": [
+        true,
+        true
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        13,
+        8
+      ],
+      "logical": [
+        231,
+        27
+      ],
+      "visualCells": [
+        [
+          231,
+          27
+        ],
+        [
+          232,
+          27
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        10,
+        9
+      ],
+      "staticPassability": [
+        true,
+        true
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        11,
+        14
+      ],
+      "logical": [
+        237,
+        45
+      ],
+      "visualCells": [
+        [
+          237,
+          45
+        ],
+        [
+          238,
+          45
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        10,
+        9
+      ],
+      "staticPassability": [
+        true,
+        true
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        4,
+        17
+      ],
+      "logical": [
+        258,
+        54
+      ],
+      "visualCells": [
+        [
+          258,
+          54
+        ],
+        [
+          259,
+          54
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        1,
+        2
+      ],
+      "staticPassability": [
+        true,
+        true
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        12,
+        20
+      ],
+      "logical": [
+        234,
+        63
+      ],
+      "visualCells": [
+        [
+          234,
+          63
+        ],
+        [
+          235,
+          63
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        9,
+        10
+      ],
+      "staticPassability": [
+        true,
+        true
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        60,
+        20
+      ],
+      "logical": [
+        90,
+        63
+      ],
+      "visualCells": [
+        [
+          90,
+          63
+        ],
+        [
+          91,
+          63
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        314,
+        315
+      ],
+      "staticPassability": [
+        true,
+        true
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        11,
+        29
+      ],
+      "logical": [
+        237,
+        90
+      ],
+      "visualCells": [
+        [
+          237,
+          90
+        ],
+        [
+          238,
+          90
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        2,
+        1
+      ],
+      "staticPassability": [
+        true,
+        true
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        13,
+        33
+      ],
+      "logical": [
+        231,
+        102
+      ],
+      "visualCells": [
+        [
+          231,
+          102
+        ],
+        [
+          232,
+          102
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        2,
+        1
+      ],
+      "staticPassability": [
+        true,
+        true
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        20,
+        38
+      ],
+      "logical": [
+        210,
+        117
+      ],
+      "visualCells": [
+        [
+          210,
+          117
+        ],
+        [
+          211,
+          117
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        9,
+        10
+      ],
+      "staticPassability": [
+        true,
+        true
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        23,
+        41
+      ],
+      "logical": [
+        201,
+        126
+      ],
+      "visualCells": [
+        [
+          201,
+          126
+        ],
+        [
+          202,
+          126
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        2,
+        1
+      ],
+      "staticPassability": [
+        true,
+        true
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        12,
+        44
+      ],
+      "logical": [
+        234,
+        135
+      ],
+      "visualCells": [
+        [
+          234,
+          135
+        ],
+        [
+          235,
+          135
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        9,
+        10
+      ],
+      "staticPassability": [
+        true,
+        true
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        8,
+        45
+      ],
+      "logical": [
+        246,
+        138
+      ],
+      "visualCells": [
+        [
+          246,
+          138
+        ],
+        [
+          247,
+          138
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        1,
+        2
+      ],
+      "staticPassability": [
+        true,
+        true
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        3,
+        55
+      ],
+      "logical": [
+        261,
+        168
+      ],
+      "visualCells": [
+        [
+          261,
+          168
+        ],
+        [
+          262,
+          168
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        2,
+        1
+      ],
+      "staticPassability": [
+        true,
+        true
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        8,
+        59
+      ],
+      "logical": [
+        246,
+        180
+      ],
+      "visualCells": [
+        [
+          246,
+          180
+        ],
+        [
+          247,
+          180
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        1,
+        2
+      ],
+      "staticPassability": [
+        true,
+        true
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        4,
+        60
+      ],
+      "logical": [
+        258,
+        183
+      ],
+      "visualCells": [
+        [
+          258,
+          183
+        ],
+        [
+          259,
+          183
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        9,
+        10
+      ],
+      "staticPassability": [
+        true,
+        true
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        18,
+        61
+      ],
+      "logical": [
+        216,
+        186
+      ],
+      "visualCells": [
+        [
+          216,
+          186
+        ],
+        [
+          217,
+          186
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        1,
+        2
+      ],
+      "staticPassability": [
+        true,
+        true
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    }
+  ],
+  "limit": "Static floor/coordinates only; no movement, original physics or distribution approval"
+}

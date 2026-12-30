@@ -1,0 +1,17 @@
+{
+  "preliminaryAttempts": [
+    {
+      "type": "fixture error",
+      "issue": "Initial synthetic character name exceeded existing 20-character limit",
+      "correction": "Only the fixture name shortened; no game rule changed"
+    },
+    {
+      "type": "input-runner timeout",
+      "issue": "Exact post-keyboard-step coordinate wait timed out; no terrain change inferred",
+      "correction": "One native moveStraight command per step with normal engine-frame completion and canMove/through preconditions",
+      "remainingCoverage": "Raw keyboard timing/control not certified by this runner"
+    }
+  ],
+  "sourcePhysics": "No original executable observation; passable decoration is proposed adaptation",
+  "scope": "No game bug or approved geometry change inferred from harness failures"
+}
