@@ -87,6 +87,16 @@
     {
       "id": "WARDROBE-niches",
       "status": "pending"
+    },
+    {
+      "id": "NBONES1-visual",
+      "status": "pending",
+      "note": "One new candidate, no visual approval presumed"
+    },
+    {
+      "id": "NBONES1-fit-transitability",
+      "status": "pending",
+      "note": "Future contract/prototype; no collision or distribution implemented"
     }
   ],
   "counts": [
