@@ -1,0 +1,33 @@
+{
+  "status": "Focal technical art checks passed;owner visual/physical evaluation pending",
+  "candidateCount": 1,
+  "sourcePositionsConfirmed": 9,
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "candidateSize": [
+    96,
+    96
+  ],
+  "occupiedSize": [
+    80,
+    34
+  ],
+  "alphaBBox": [
+    8,
+    60,
+    88,
+    94
+  ],
+  "twoExportsAndBoardsIdentical": true,
+  "manifestHashesVerified": true,
+  "pythonSyntaxValid": true,
+  "runtimeTrackedAndUntrackedChanges": [],
+  "originalReferencePixelsVersioned": false,
+  "originalComparisonOnlyIgnoredTmp": true,
+  "skel01Unchanged": true,
+  "campaignRebuildsAndTests": 0,
+  "base": "d543449085c291de6ef8005e7c9e4397e0b72050",
+  "localDocumentLinksValid": true
+}
