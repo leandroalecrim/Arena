@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "kind": "SKEL03",
+  "approvedCommit": "d7c65bb0bf0e357bb9eaaa6edba87337db81525a",
+  "imageApprovedByOwner": true,
+  "contractApproved": false,
+  "approvedAsset": "art/candidates/stonekeep-skel03-v01/skel03-head-west.png",
+  "approvedSha256": "29daa69c7dd4d638b686796cf127a8efec99c32ab13425efc63e3e2b975c7aa5",
+  "baseDevelop": "d543449085c291de6ef8005e7c9e4397e0b72050",
+  "sourceMapId": 15,
+  "sourceEventSlots": 949,
+  "sourceMapSha256": "d22c2e43aeb02dd3305d66684a46db1a4003e7d919f045eaad3e639800fa068d",
+  "sourceLayersCacheSha256": "066c812ab9ef29401f90374dff7b6b66f6113af73fe2b0ce3ce4db4b6c2cd563",
+  "image": {
+    "cell": [
+      96,
+      96
+    ],
+    "canvasAnchor": [
+      48,
+      96
+    ],
+    "visibleSupportY": 94,
+    "alphaBBox": [
+      8,
+      60,
+      88,
+      94
+    ],
+    "renderOffset": [
+      24,
+      0
+    ],
+    "worldAnchor": "(48*(x+1),48*(y+1))",
+    "canvasOrigin": "(48*x,48*(y-1))",
+    "scale": 1
+  },
+  "physical": {
+    "blockedCells": [],
+    "priority": 0,
+    "through": true,
+    "interaction": false,
+    "visualOccupancyRelative": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "status": "Passable ground prop adaptation under evaluation; not original physics proof"
+  },
+  "notEvaluated": [
+    {
+      "original": [
+        34,
+        12
+      ],
+      "map015": [
+        168,
+        39
+      ],
+      "flat": 45,
+      "eventId": null,
+      "current": "Piso/material genérico; sem evento ou overlay específico"
+    },
+    {
+      "original": [
+        35,
+        18
+      ],
+      "map015": [
+        165,
+        57
+      ],
+      "flat": 45,
+      "eventId": null,
+      "current": "Piso/material genérico; sem evento ou overlay específico"
+    },
+    {
+      "original": [
+        17,
+        43
+      ],
+      "map015": [
+        219,
+        132
+      ],
+      "flat": 45,
+      "eventId": null,
+      "current": "Piso/material genérico; sem evento ou overlay específico"
+    },
+    {
+      "original": [
+        40,
+        54
+      ],
+      "map015": [
+        150,
+        165
+      ],
+      "flat": 45,
+      "eventId": null,
+      "current": "Piso/material genérico; sem evento ou overlay específico"
+    },
+    {
+      "original": [
+        69,
+        79
+      ],
+      "map015": [
+        63,
+        240
+      ],
+      "flat": 45,
+      "eventId": null,
+      "current": "Piso/material genérico; sem evento ou overlay específico"
+    },
+    {
+      "original": [
+        71,
+        87
+      ],
+      "map015": [
+        57,
+        264
+      ],
+      "flat": 45,
+      "eventId": null,
+      "current": "Piso/material genérico; sem evento ou overlay específico"
+    }
+  ],
+  "torch": {
+    "original": [
+      25,
+      58
+    ],
+    "logical": [
+      195,
+      177
+    ],
+    "eventId": 846,
+    "frame": [
+      64,
+      96
+    ],
+    "alphaBBox": [
+      8,
+      38,
+      56,
+      94
+    ]
+  },
+  "reuse": {
+    "infrastructure": "SKEL01 prototyped1bf103 (TABLE3 infrastructure99f23ab): loopback injection, map RAM, native events and existing ArenaContinuation/DebugHub; tools only",
+    "changes": "One below-character through event per prop, full96x96 frame, offset24,0; no physical repair for passable props"
+  },
+  "cases": [
+    {
+      "id": "skel03.technical.38.10",
+      "original": [
+        38,
+        10
+      ],
+      "logical": [
+        156,
+        33
+      ],
+      "reason": "Open floor from original inventory",
+      "visualCells": [
+        [
+          156,
+          33
+        ],
+        [
+          157,
+          33
+        ]
+      ],
+      "eventCells": [
+        [
+          156,
+          33
+        ]
+      ],
+      "eventIds": [
+        949
+      ],
+      "visualEventId": 949,
+      "blockedCells": [],
+      "nearbyEvents": []
+    },
+    {
+      "id": "skel03.technical.12.28",
+      "original": [
+        12,
+        28
+      ],
+      "logical": [
+        234,
+        87
+      ],
+      "reason": "North/west walls",
+      "visualCells": [
+        [
+          234,
+          87
+        ],
+        [
+          235,
+          87
+        ]
+      ],
+      "eventCells": [
+        [
+          234,
+          87
+        ]
+      ],
+      "eventIds": [
+        950
+      ],
+      "visualEventId": 950,
+      "blockedCells": [],
+      "nearbyEvents": []
+    },
+    {
+      "id": "skel03.technical.25.57",
+      "original": [
+        25,
+        57
+      ],
+      "logical": [
+        195,
+        174
+      ],
+      "reason": "Three-tile corridor;torch846 at195,177;doors north",
+      "visualCells": [
+        [
+          195,
+          174
+        ],
+        [
+          196,
+          174
+        ]
+      ],
+      "eventCells": [
+        [
+          195,
+          174
+        ]
+      ],
+      "eventIds": [
+        951
+      ],
+      "visualEventId": 951,
+      "blockedCells": [],
+      "nearbyEvents": [
+        {
+          "id": 723,
+          "name": "stonekeep.b3.door.mif24.56 / 0,1",
+          "position": [
+            197,
+            171
+          ]
+        },
+        {
+          "id": 724,
+          "name": "stonekeep.b3.door.mif24.56 / 1,1",
+          "position": [
+            198,
+            171
+          ]
+        },
+        {
+          "id": 725,
+          "name": "stonekeep.b3.door.mif24.56 / 2,1",
+          "position": [
+            199,
+            171
+          ]
+        },
+        {
+          "id": 726,
+          "name": "stonekeep.b3.door.mif24.56 / 0,2",
+          "position": [
+            197,
+            172
+          ]
+        },
+        {
+          "id": 727,
+          "name": "stonekeep.b3.door.mif24.56 / 1,2",
+          "position": [
+            198,
+            172
+          ]
+        },
+        {
+          "id": 728,
+          "name": "stonekeep.b3.door.mif24.56 / 2,2",
+          "position": [
+            199,
+            172
+          ]
+        },
+        {
+          "id": 732,
+          "name": "stonekeep.b3.door.mif26.56 / 0,1",
+          "position": [
+            191,
+            171
+          ]
+        },
+        {
+          "id": 733,
+          "name": "stonekeep.b3.door.mif26.56 / 1,1",
+          "position": [
+            192,
+            171
+          ]
+        },
+        {
+          "id": 734,
+          "name": "stonekeep.b3.door.mif26.56 / 2,1",
+          "position": [
+            193,
+            171
+          ]
+        },
+        {
+          "id": 735,
+          "name": "stonekeep.b3.door.mif26.56 / 0,2",
+          "position": [
+            191,
+            172
+          ]
+        },
+        {
+          "id": 736,
+          "name": "stonekeep.b3.door.mif26.56 / 1,2",
+          "position": [
+            192,
+            172
+          ]
+        },
+        {
+          "id": 737,
+          "name": "stonekeep.b3.door.mif26.56 / 2,2",
+          "position": [
+            193,
+            172
+          ]
+        },
+        {
+          "id": 846,
+          "name": "Objeto de Stonekeep / stonekeep.prop.torch.mif25.58",
+          "position": [
+            195,
+            177
+          ]
+        }
+      ]
+    }
+  ]
+}

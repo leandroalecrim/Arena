@@ -1,0 +1,10 @@
+{
+  "source": "Explicit owner decision in this task",
+  "approvedCommit": "d7c65bb0bf0e357bb9eaaa6edba87337db81525a",
+  "imageApproved": true,
+  "physicalAndAnchorContractApproved": false,
+  "ninePlacementsApproved": false,
+  "distributionAuthorized": false,
+  "mainDevelopIntegrationAuthorized": false,
+  "manualIntegratedTests": "deferred"
+}

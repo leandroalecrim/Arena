@@ -1,0 +1,25 @@
+{
+  "candidateCount": 1,
+  "canvas": [
+    96,
+    96
+  ],
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "alphaBBox": [
+    8,
+    60,
+    88,
+    94
+  ],
+  "transparentMargins": true,
+  "masterMeaningfulBoundsNotClipped": true,
+  "nineOriginalReferencesConfirmed": true,
+  "skel01ActiveHashUnchanged": "56b43ae4109246a45fb1867d4b9fb8d7b43bf21e6748d835208a12678c4e75bb",
+  "runtimeDiff": [],
+  "campaignTestsAndRebuilds": 0,
+  "approval": "pending",
+  "physicalContractImplemented": false
+}

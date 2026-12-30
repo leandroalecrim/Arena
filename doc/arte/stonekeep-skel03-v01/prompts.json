@@ -1,0 +1,19 @@
+{
+  "tool": "image_gen native",
+  "generations": 1,
+  "status": "candidate awaiting visual evaluation",
+  "prompt": "Use case: stylized-concept. Asset type: one isolated decorative ground prop for an orthogonal 48px-grid dark fantasy RPG, NOT an enemy animation or a scene.\nCreate exactly ONE new painted skeleton prop interpreting the original SKEL03 reference. Image1 is the ORIGINAL POSE/LAYOUT reference, identity only: the low resolution lying skeleton has its skull at the LEFT/upper-left (west), ribcage upper-left of centre, pelvis near centre, long asymmetrically arranged legs extending toward the RIGHT/lower-right (southeast), one leg more extended and the other bent upward at the knee. Arms have the asymmetric bent disposition of image1, including a bent arm/hand below and near the head/shoulder. Follow the actual reference arrangement rather than inventing a new corpse pose. Keep visible limbs, skull, ribcage, spine and pelvis connected plausibly; do not multiply limbs or ribs unnaturally.\nImage2 is the APPROVED SKEL01 painted master, STYLE/MATERIAL CONTINUITY ONLY: weathered gray-ivory dry bone, restrained warm gray shadows, worn surfaces, readable painted volume, dark fantasy finish. Do NOT copy, flip or reuse its folded legs, its opposite skull orientation, or its blue/brown remnants. SKEL03 must be a visibly different pose, not mirrored SKEL01.\nCamera: overhead orthographic compatible with top-down tile maps; a lying flat ground object. The diagonal body arrangement is within the horizontal ground plane, not an isometric camera, not a standing or side-view combat figure. Preserve the original broad silhouette, skull left and feet lower-right. Keep the whole skeleton entirely visible and separated from canvas edges.\nPainted readable materials that survive downsampling to about80px wide, original silhouette aspect about94:42. No elaborate tiny ornament. Dry aged bones only; no clothing, equipment, weapons, gore, blood, magic, extra bones or invented props.\nOutput a single high-resolution master on a genuinely transparent background, with clean alpha and transparent negative spaces between bones. No floor, wall, stones, frame, text, labels, grid, cast shadow, background color or checkerboard. One skeleton only, one orientation, no sheet, comparison, variants or extra views.",
+  "references": [
+    {
+      "file": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-skel01-amostra\\tmp\\stonekeep-skel01\\SKEL03.IMG-5x.png",
+      "role": "Original SKEL03 layout/identity, not pixel copying",
+      "state": "original reference, no project approval implied"
+    },
+    {
+      "file": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-skel01-amostra\\art\\masters\\stonekeep-skel01-v01\\skel01-source.png",
+      "role": "Approved SKEL01 finish only, different pose; no mirroring or pixels transferred",
+      "state": "image and contract approved, integrated SKEL01; manual campaign evaluation deferred"
+    }
+  ],
+  "transparent_background": true
+}

@@ -1,0 +1,214 @@
+{
+  "original": {
+    "resource": "SKEL03.IMG",
+    "record": {
+      "name": "SKEL03.IMG",
+      "offset": 11848531,
+      "size": 3960
+    },
+    "header": [
+      128,
+      88,
+      94,
+      42,
+      0,
+      3948
+    ],
+    "rawSha256": "58f890086d4c6a8b90cd64634d5fbadede956af535b55010946337631c56d874",
+    "headerOffsetsNotMifCoordinates": true,
+    "reusedExtraction": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-skel01-amostra\\tmp\\stonekeep-skel01\\SKEL03.IMG.png",
+    "reusedExtractionSha256": "0628bbf8ccaca479702c565b991c82e315959443b13ead75cdd9a010f49055cd",
+    "originalPixelsOnlyIgnoredTmp": true
+  },
+  "generationReferences": [
+    {
+      "file": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-skel01-amostra\\tmp\\stonekeep-skel01\\SKEL03.IMG-5x.png",
+      "sha256": "8e6318e756d649ea3abc798ac2aa9658562279bdd358b706dae9fa5970b994d9",
+      "role": "Original layout, nearest5x reference only"
+    },
+    {
+      "file": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-skel01-amostra\\art\\masters\\stonekeep-skel01-v01\\skel01-source.png",
+      "sha256": "b28d780a92ebc7a2dbfd1fa2e94ab4a004eb87795fdc9037ef802e53451d57fa",
+      "role": "Approved SKEL01 painting finish only; sample6ec0336"
+    }
+  ],
+  "archiveSha256": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+  "paletteSha256": "e2ac903f3580024ed5a50b03066786a52d48558f2a326d898693803c9044641a",
+  "mifSha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+  "infCacheSha256": "dde24f1c598acf3d3901e8ba5fdd14989c9af54b60a395fc84a35f218ee3d4f1",
+  "layersCacheSha256": "066c812ab9ef29401f90374dff7b6b66f6113af73fe2b0ce3ce4db4b6c2cd563",
+  "indexSha256": "9682578902945240441bfdb891785d5ce7d484a91aaa969a18b09f6b72fd8a1d",
+  "existingDecoder": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\original-review\\decode-consult.py",
+  "existingDecoderSha256": "49108288e05943b07f7304302e82ff882c248a2ffeacc08cecbf8979baca3f67",
+  "positions": [
+    {
+      "original": [
+        38,
+        10
+      ],
+      "map015": [
+        156,
+        33
+      ],
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x300",
+      "status": "inventory confirmation only; no route or placement inspection"
+    },
+    {
+      "original": [
+        34,
+        12
+      ],
+      "map015": [
+        168,
+        39
+      ],
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x200",
+      "status": "inventory confirmation only; no route or placement inspection"
+    },
+    {
+      "original": [
+        35,
+        18
+      ],
+      "map015": [
+        165,
+        57
+      ],
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x200",
+      "status": "inventory confirmation only; no route or placement inspection"
+    },
+    {
+      "original": [
+        12,
+        28
+      ],
+      "map015": [
+        234,
+        87
+      ],
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x600",
+      "status": "inventory confirmation only; no route or placement inspection"
+    },
+    {
+      "original": [
+        17,
+        43
+      ],
+      "map015": [
+        219,
+        132
+      ],
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x600",
+      "status": "inventory confirmation only; no route or placement inspection"
+    },
+    {
+      "original": [
+        40,
+        54
+      ],
+      "map015": [
+        150,
+        165
+      ],
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x200",
+      "status": "inventory confirmation only; no route or placement inspection"
+    },
+    {
+      "original": [
+        25,
+        57
+      ],
+      "map015": [
+        195,
+        174
+      ],
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x200",
+      "status": "inventory confirmation only; no route or placement inspection"
+    },
+    {
+      "original": [
+        69,
+        79
+      ],
+      "map015": [
+        63,
+        240
+      ],
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x600",
+      "status": "inventory confirmation only; no route or placement inspection"
+    },
+    {
+      "original": [
+        71,
+        87
+      ],
+      "map015": [
+        57,
+        264
+      ],
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x600",
+      "status": "inventory confirmation only; no route or placement inspection"
+    }
+  ],
+  "reuse": [
+    {
+      "file": "img\\characters\\!Arena_Stonekeep_Skel01_V01.png",
+      "sha256": "56b43ae4109246a45fb1867d4b9fb8d7b43bf21e6748d835208a12678c4e75bb",
+      "state": "Image/contract approved and ten occurrences integrated; manual campaign evaluation deferred",
+      "decision": "Different folded-leg pose and skull orientation; mirrored reuse rejected; painted finish reference only"
+    },
+    {
+      "file": "img\\enemies\\Arena_Combat_skeleton_v01.png",
+      "sha256": "04aadc9af05bffe82e5251f8f4a672f29c7eb9724aba1118be18cc835c496dca",
+      "frame": [
+        960,
+        384,
+        192,
+        128
+      ],
+      "tightCrop": [
+        52,
+        95,
+        140,
+        120
+      ],
+      "state": "Active combat enemy; no inherited decorative approval",
+      "decision": "Battle camera/flat collapsed silhouette, not SKEL03 layout"
+    },
+    {
+      "file": "img\\pictures\\Arena_M03_Circulation_V01.png",
+      "sha256": "e253fa5a6c1840fee55229f0313c0d932838fe75b064d9279edb260080fd6a7f",
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ],
+      "state": "Active technical M03 samples; visual evaluation deferred",
+      "decision": "Separate bones, not articulated original pose"
+    }
+  ],
+  "limitations": [
+    "Tiny original pixels do not establish all occluded joints/finger details",
+    "Generated anatomical connection details are artistic interpretation, not original gameplay evidence",
+    "Original physics not observed; proposed transitability not inherited from SKEL01"
+  ]
+}

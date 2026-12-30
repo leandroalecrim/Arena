@@ -1,0 +1,124 @@
+{
+  "status": "Focal automatic checks passed;contract/context evaluation pending",
+  "base": "d543449085c291de6ef8005e7c9e4397e0b72050",
+  "approvedImageAndMasterByteIdentical": true,
+  "twoContractCompilationsIdentical": true,
+  "pranchaRecompositionIdentical": true,
+  "threeCasesTested": true,
+  "sixOtherPlacementsNotEvaluated": [
+    {
+      "original": [
+        34,
+        12
+      ],
+      "map015": [
+        168,
+        39
+      ],
+      "flat": 45,
+      "eventId": null,
+      "current": "Piso/material genérico; sem evento ou overlay específico"
+    },
+    {
+      "original": [
+        35,
+        18
+      ],
+      "map015": [
+        165,
+        57
+      ],
+      "flat": 45,
+      "eventId": null,
+      "current": "Piso/material genérico; sem evento ou overlay específico"
+    },
+    {
+      "original": [
+        17,
+        43
+      ],
+      "map015": [
+        219,
+        132
+      ],
+      "flat": 45,
+      "eventId": null,
+      "current": "Piso/material genérico; sem evento ou overlay específico"
+    },
+    {
+      "original": [
+        40,
+        54
+      ],
+      "map015": [
+        150,
+        165
+      ],
+      "flat": 45,
+      "eventId": null,
+      "current": "Piso/material genérico; sem evento ou overlay específico"
+    },
+    {
+      "original": [
+        69,
+        79
+      ],
+      "map015": [
+        63,
+        240
+      ],
+      "flat": 45,
+      "eventId": null,
+      "current": "Piso/material genérico; sem evento ou overlay específico"
+    },
+    {
+      "original": [
+        71,
+        87
+      ],
+      "map015": [
+        57,
+        264
+      ],
+      "flat": 45,
+      "eventId": null,
+      "current": "Piso/material genérico; sem evento ou overlay específico"
+    }
+  ],
+  "torch846SolidFourAccessibleSidesAndNoVisualOverlap": true,
+  "sixNoRepositionRAMFixtures": true,
+  "sixtyFiveActiveObjectsPreserved": true,
+  "protectedRuntimeTrackedAndUntrackedDiff": [],
+  "campaignRebuilds": 0,
+  "localLinksAndJsonValid": true,
+  "hashes": {
+    "doc/evidencias/stonekeep-skel03-prototipo/mif12-28-inimigo-tecnico.png": "3e628b501b13e07f10a443c8aa3c7f8cb31fefbf8ad78ae27db32a3ef4cbe98b",
+    "doc/evidencias/stonekeep-skel03-prototipo/mif12-28-norte.png": "a902440f4944d3a722c70efe845bb2cc9313c148b60a083b74daf141466f6744",
+    "doc/evidencias/stonekeep-skel03-prototipo/mif12-28-sobre-leste.png": "3bb980f150323c41fe6ee6eb9605b8e0fa7f9748faf4591c1388bad526a4b4e4",
+    "doc/evidencias/stonekeep-skel03-prototipo/mif12-28-sobre-oeste.png": "ec0896c8087aa448ffd8ac5c7916df469875c371620a4acf8720fa452586a9af",
+    "doc/evidencias/stonekeep-skel03-prototipo/mif12-28-sul.png": "a8266b7b2ea6b604dba71ce41315d7f7c5519ba28658f7308d9a8a0f5acc3342",
+    "doc/evidencias/stonekeep-skel03-prototipo/mif25-57-composicao-tocha.png": "b9e5a2802936a1c18ef8f0a7d4a31f6bb8e262f88bd38672409ce2fa8442d660",
+    "doc/evidencias/stonekeep-skel03-prototipo/mif25-57-inimigo-tecnico.png": "090aada56659f1a983a1401505505d2b09662425975e96a4a2634b6bf2feded8",
+    "doc/evidencias/stonekeep-skel03-prototipo/mif25-57-norte.png": "69ee508de2a7de7b12e09f20daba35685c820aff6c8405db3092654a3c2cd73e",
+    "doc/evidencias/stonekeep-skel03-prototipo/mif25-57-sobre-leste.png": "9fcd3537423e1a3f744010e24f5c50a033ab34ada41ad1fb2865bb550657cbdd",
+    "doc/evidencias/stonekeep-skel03-prototipo/mif25-57-sobre-oeste.png": "20710d4ab0dc9f7f881be5359f793db900c8d773edb30b079a863ddcef890a2d",
+    "doc/evidencias/stonekeep-skel03-prototipo/mif25-57-sul.png": "e8863259ea3a661e159209ab695848845fd786f9019d3da2c60a8c1e3f754f1d",
+    "doc/evidencias/stonekeep-skel03-prototipo/mif38-10-inimigo-tecnico.png": "334491054e42745872614b3eface63c170fc294b78c813f32b6337d700a67012",
+    "doc/evidencias/stonekeep-skel03-prototipo/mif38-10-norte.png": "2b4016bab6b6b091417f899d1072d70423b3fc7822ee9dc16b95eac732d48498",
+    "doc/evidencias/stonekeep-skel03-prototipo/mif38-10-sobre-leste.png": "f82de127d7ebbd15fdf2a6f09b688df30d0ced76b44b212e3c545715aca26557",
+    "doc/evidencias/stonekeep-skel03-prototipo/mif38-10-sobre-oeste.png": "b792f994d2928ac76d5ad4a3e0aa84a52bde91f5f35eef69d9fb410d4c6844d5",
+    "doc/evidencias/stonekeep-skel03-prototipo/mif38-10-sul.png": "a148b93d4f5de4c451649f19ce2f7d82ea8757f2ef82c2248cd37e863e087f41",
+    "doc/evidencias/stonekeep-skel03-prototipo/prancha-1x.png": "cc7969e3dc712d051be73ee980a079bdf38e66d874245d358ae1bc78f4366871",
+    "doc/evidencias/stonekeep-skel03-prototipo/resultado.json": "bfc50acde5cc97d0499b6d893d9e06f4a9604cc38e5e43977935b4cb6eb54035",
+    "doc/evidencias/stonekeep-skel03-prototipo/aprovacao-imagem.json": "433546752beff4743cc0fc1e0e8e9b48f1705c8b242429a2923b80e8d21aacb0",
+    "doc/prototipos/STONEKEEP_SKEL03_PROTO.json": "690e348a169dd906b984f0cef16696d45fe2d960721c0ef984704fc35a8822d6",
+    "tools/build-skel03-prototype-contract.py": "d80d7bfd153198a5e5a92858fab240d938a7eb846301913b839ecfa734cc959a",
+    "tools/serve-stonekeep-object.cjs": "97ef8099ef1d62e85f6abdfa95a6d5724496fcf94f0b5d914a5d569237feb5b5",
+    "tools/prototypes/stonekeep-object.js": "c3da6c3514b448163a3b5a97111c6cc29d10d8440d8a492d74ce20716c3b034f",
+    "tools/test-stonekeep-skel03-prototype.cjs": "1ee400100ceb0d2cbc49b2ff929ab930e5176378ea67653d773f91c5fd6b373a",
+    "tools/review-skel03-prototype-captures.py": "5c4920f1ebe53bf580a60f35ab624c41a5626c14f93451224e0251fd8196db3b"
+  },
+  "retention": "One proposal worktree retained pending evaluation;ignored tmp checkpoints retained for diagnostics;no duplicated caches;own browser/server contexts disposed",
+  "manualIntegratedApproval": false,
+  "imageOwnerApproval": true
+}

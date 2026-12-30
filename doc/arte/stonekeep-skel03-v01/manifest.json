@@ -1,0 +1,115 @@
+{
+  "baseDevelop": "d543449085c291de6ef8005e7c9e4397e0b72050",
+  "status": "One candidate awaiting visual and physical evaluation",
+  "generation": "Native image_gen, one call; no new variants",
+  "serviceOriginal": "C:/Users/hplea/.codex/generated_images/01a174c8-fc02-7100-bd7c-ad4775302730/exec-b0fc3ccd-ec14-44ae-b11a-e2133648f2a6.png",
+  "master": {
+    "file": "art\\masters\\stonekeep-skel03-v01\\skel03-source.png",
+    "size": [
+      1876,
+      838
+    ],
+    "alphaAbove8BBox": [
+      20,
+      13,
+      1859,
+      800
+    ],
+    "crop": [
+      18,
+      11,
+      1861,
+      802
+    ],
+    "sha256": "a112e5594e36dd7b85783bae9ce7722ad2e41bb3e476ba4ae5579384c0c95d13"
+  },
+  "candidate": {
+    "file": "art\\candidates\\stonekeep-skel03-v01\\skel03-head-west.png",
+    "canvas": [
+      96,
+      96
+    ],
+    "sizeAfterUniformFit": [
+      80,
+      34
+    ],
+    "placement": [
+      8,
+      60
+    ],
+    "alphaBBox": [
+      8,
+      60,
+      88,
+      94
+    ],
+    "occupiedSize": [
+      80,
+      34
+    ],
+    "anchorProposed": [
+      48,
+      96
+    ],
+    "lowerVisibleEdgeY": 94,
+    "orientation": "Skull west/upper-left, legs extending southeast; diagonal body pose within orthogonal horizontal ground plane",
+    "sha256": "29daa69c7dd4d638b686796cf127a8efec99c32ab13425efc63e3e2b975c7aa5",
+    "transform": "Alpha>8 bounds +2px margin, premultiplied-alpha Lanczos uniform scale; no mirroring, rotation, recolouring or procedural bone painting"
+  },
+  "physicalProposal": {
+    "approved": false,
+    "implemented": false,
+    "visualRectLocal": [
+      0,
+      48,
+      96,
+      48
+    ],
+    "blockedCells": [],
+    "type": "Flat/passable ground prop2x1; explicit proposal, not alpha-derived or inherited approval",
+    "mountHypothesis": "West logical tile(x,y), visual offset24,0; no event registered"
+  },
+  "preview": {
+    "type": "Static montage1:1 and2x nearest, not game execution",
+    "floorFile": "doc\\evidencias\\stonekeep-table1-campanha\\mif26-34-sul.png",
+    "floorCrop": [
+      480,
+      288,
+      768,
+      480
+    ],
+    "heroFile": "img\\characters\\$Arena_breton_female_r02.png",
+    "heroFrame": [
+      48,
+      0,
+      48,
+      64
+    ],
+    "heroPlacement": [
+      192,
+      80
+    ],
+    "candidatePlacement": [
+      48,
+      48
+    ]
+  },
+  "retention": {
+    "worktree": "One proposal checkout retained pending evaluation",
+    "reusedReferences": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-skel01-amostra\\tmp\\stonekeep-skel01;protected dependency, no cache duplicated",
+    "localTemporary": "tmp/stonekeep-skel03: original comparison and enemy review crop; ignored, retain for assessment",
+    "master": "Service original retained, selected master copied into art/; no cleanup"
+  },
+  "producer": {
+    "file": "tools/prepare-stonekeep-skel03-sample.py",
+    "sha256": "b443273526892623abc0cef2414937a2019348c8400f1e122f874fe371dba1a1"
+  },
+  "filesSha256": {
+    "art\\masters\\stonekeep-skel03-v01\\skel03-source.png": "a112e5594e36dd7b85783bae9ce7722ad2e41bb3e476ba4ae5579384c0c95d13",
+    "art\\candidates\\stonekeep-skel03-v01\\skel03-head-west.png": "29daa69c7dd4d638b686796cf127a8efec99c32ab13425efc63e3e2b975c7aa5",
+    "doc\\arte\\stonekeep-skel03-v01\\prompts.json": "e2064de1cab614032a10174856764cc9fe988ce2668537b15264d758f5dc90b2",
+    "doc\\arte\\stonekeep-skel03-v01\\sources.json": "8a8c8add8f68b973a394744f9c5b88ab6d3c5f0d0364681d8aa789f7a2d05730",
+    "doc\\arte\\stonekeep-skel03-v01\\comparacao.png": "041d1bb102931addbbb50103728527510902a30a4a65fc5472343531b665bc13",
+    "doc\\arte\\stonekeep-skel03-v01\\preview.png": "df0f474f65a2ffd19cc689a21e2b4943c609a476d675d929e2d8155d491d6782"
+  }
+}
