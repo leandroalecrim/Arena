@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "id": "stonekeep-nbones1-prototype-v1",
+  "allowedChanges": [
+    "tools/serve-stonekeep-nbones1-prototype.cjs",
+    "tools/prototypes/stonekeep-nbones1-object.js",
+    "tools/test-stonekeep-nbones1-prototype.cjs",
+    "tools/check-stonekeep-nbones1-prototype.cjs",
+    "tools/delivery-contracts/stonekeep-nbones1-prototype-v1.json",
+    "doc/prototipos/STONEKEEP_NBONES1_PROTO.json",
+    "doc/STONEKEEP_NBONES1_PROTOTIPO.md",
+    "doc/evidencias/stonekeep-nbones1-prototipo/**"
+  ],
+  "protectedFiles": [
+    "data/**",
+    "js/**",
+    "img/**",
+    ".github/**",
+    "index.html",
+    "doc/mapas/**",
+    "tools/pages-package-policy.json",
+    "tools/check-stonekeep-skel01-source.py",
+    "tools/check-stonekeep-skel03-source.py",
+    "doc/evidencias/mq02-preview-42bd59e/**",
+    "art/candidates/mage-v01/**",
+    "art/masters/mage-v01/**",
+    "art/**",
+    "doc/arte/stonekeep-nbones1-v01/**",
+    "doc/STONEKEEP_NBONES1_AMOSTRA.md",
+    "tools/check-stonekeep-family.cjs",
+    "tools/verify-delivery.cjs",
+    "tools/serve-dev.cjs"
+  ],
+  "pages": {
+    "version": "mq02-test-42bd59e",
+    "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+    "manifestSha256": "9d3d2ce72474c2f2b38e08e4d82c5323de52b1c8cbfcf7e52ffe84971f9d33ec",
+    "manifestUrl": "https://leandroalecrim.github.io/Arena/package-manifest.json",
+    "declarationPath": "doc/evidencias/mq02-preview-42bd59e/publication.json",
+    "onlineRequired": false
+  },
+  "proposals": [
+    {
+      "ref": "refs/remotes/origin/feature/m02-stonekeep-wardrobe-oclusao-v02",
+      "contentPaths": [
+        "art/candidates/stonekeep-wardrobe-v01/**",
+        "tools/prototypes/stonekeep-object.js"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/review/hammerfell39-visuais-combinados",
+      "contentPaths": [
+        "data/Map026.json",
+        "data/ArenaHammerfellDungeon39.json",
+        "data/Tilesets.json",
+        "js/plugins/Arena_HammerfellDungeon39.js",
+        "img/characters/!$Arena_Hammerfell39_Column_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots1_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots2_V01.png",
+        "img/characters/!$Arena_Hammerfell39_StairUp_V01.png",
+        "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/feature/opcional-hammerfell39-spellsword-v02",
+      "contentPaths": [
+        "art/candidates/spellsword-v02/**",
+        "img/characters/!Arena_Spellsword_V02.png"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/feature/qualidade-mapa-mundial-selecao",
+      "contentPaths": [
+        "js/plugins/Arena_WorldMap.js"
+      ]
+    }
+  ],
+  "manualTests": [
+    {
+      "id": "integrated-M02",
+      "status": "deferred",
+      "note": "No presumed owner gameplay/visual/balance approval"
+    },
+    {
+      "id": "M02-BAL",
+      "status": "pending"
+    },
+    {
+      "id": "WARDROBE-niches",
+      "status": "pending"
+    },
+    {
+      "id": "NBONES1-contract",
+      "status": "pending",
+      "note": "Image approved at c5e7ab9; physical contract/distribution not approved"
+    }
+  ],
+  "counts": [
+    {
+      "path": "doc/evidencias/m02-stonekeep-cobertura/inventario.json",
+      "pointer": "/decor",
+      "where": {
+        "field": "resource",
+        "equals": "NBONES1.IMG"
+      },
+      "equals": 16
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/decorations",
+      "where": {
+        "field": "kind",
+        "equals": "nbones1"
+      },
+      "equals": 0
+    }
+  ],
+  "assets": [
+    {
+      "path": "img/characters/!Arena_Stonekeep_Skel01_V01.png",
+      "sha256": "56b43ae4109246a45fb1867d4b9fb8d7b43bf21e6748d835208a12678c4e75bb"
+    },
+    {
+      "path": "img/characters/!Arena_Stonekeep_Skel03_V01.png",
+      "sha256": "29daa69c7dd4d638b686796cf127a8efec99c32ab13425efc63e3e2b975c7aa5"
+    },
+    {
+      "path": "img/characters/!Arena_Stonekeep_Table1_V01.png",
+      "sha256": "e811c812d0adfac498384c3f9f22c96f1916a383d70320318a4a5b7f9cf1b1e7"
+    },
+    {
+      "path": "img/characters/!Arena_Stonekeep_Table3_V01.png",
+      "sha256": "0e585fab732f80e7c857c193c40bfa95532f6570e8b8ab13310cd6c5545e4974"
+    },
+    {
+      "path": "art/candidates/stonekeep-nbones1-v01/nbones1-pile-ew.png",
+      "sha256": "99c46cbf75836ab00a67dfbb6070719bb63e67e3b06c89ddaefd91b5d396f0b2",
+      "size": [
+        96,
+        96
+      ],
+      "approvedFrom": {
+        "ref": "c5e7ab96f020c08d6bf3bae1bc35b990316c2dde",
+        "path": "art/candidates/stonekeep-nbones1-v01/nbones1-pile-ew.png"
+      }
+    }
+  ]
+}
