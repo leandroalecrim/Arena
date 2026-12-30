@@ -1,0 +1,41 @@
+{
+  "base": "03f1d76f55177b61462013dd7ff5a6f8c3683a1d",
+  "approved": {
+    "static": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+    "walking": "03f1d76f55177b61462013dd7ff5a6f8c3683a1d",
+    "decision": "Owner approved walking now; preserve earlier approved idle/map"
+  },
+  "scope": "One sword melee attack facing screen LEFT; no runtime, registration or combat rule changes",
+  "identity": "Same fair clean-shaven adult short blond hair, dark steel chainmail, burgundy bracers/belt, dark boots rounded steel knees; simple brass-guard straight sword RIGHT anatomical hand; no shield/magic",
+  "phases": [
+    "Preparation: weight settles; right sword hand raises blade behind/above shoulder",
+    "Acceleration: torso turns left, sword begins one descending diagonal cut",
+    "Contact: right arm extends to left, blade finishes forward-left, modest weight shift",
+    "Recovery: right hand lowers into approved low guard, torso/feet return to idle"
+  ],
+  "format": {
+    "cell": [
+      192,
+      160
+    ],
+    "sheet": [
+      768,
+      160
+    ],
+    "ground": 152,
+    "bodyHeight": 88,
+    "anchor": [
+      96,
+      160
+    ],
+    "frames": 4,
+    "durationsTicks": [
+      12,
+      12,
+      10,
+      14
+    ],
+    "impactIndex": 2
+  },
+  "limits": "Candidate timings follow existing warrior/Mage precedent only; not original timing, no damage or runtime change. Reference original front3frames adapted into lateral4frames. Body scale based on crown/feet, never weapon bounds."
+}
