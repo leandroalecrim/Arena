@@ -1,0 +1,48 @@
+{
+  "base": "4a81915f96eac6f88f3a949152117edd51d11475",
+  "approvedCommit": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+  "approval": "Owner approved both battle idle and south map pose; no animation/functional approval implied",
+  "identity": "Same adult clean-shaven fair-skinned blond man; no race assigned; thigh-length dark steel chainmail, burgundy belt/bracers, dark knee boots/knee guards, bare hands; no shield/headwear/cape",
+  "equipment": "Approved simple straight sword in anatomical RIGHT hand throughout; sword choice is approved adaptation, not definitive original equipment claim",
+  "reference": "CHN/LTR original extraction/catalog for pose and gait; CHN is approved variant, not exclusive Spellsword appearance; original5views adapted to4orthogonal; no source pixel copying",
+  "camera": "Approved south master sets elevated orthogonal map camera; all views keep same elevation and proportions",
+  "format": {
+    "cell": [
+      64,
+      80
+    ],
+    "sheet": [
+      192,
+      320
+    ],
+    "rows": [
+      "south",
+      "west",
+      "east",
+      "north"
+    ],
+    "patternsPerRow": 3,
+    "supportY": 76,
+    "bodyTargetHeight": 52,
+    "cycle": [
+      0,
+      1,
+      2,
+      1
+    ]
+  },
+  "production": "South two generated step extremes + exact approved centre; three generated phases in each other direction; no reflection, no combat actions",
+  "handedness": {
+    "south": "image left",
+    "north": "image right",
+    "west": "far arm",
+    "east": "near arm"
+  },
+  "evaluation": [
+    "Identity and chainmail continuity",
+    "Articulated alternating steps and restrained sword counter-swing",
+    "Stable support and body scale; bbox changes are indicators, not defects",
+    "No clipping, real alpha, no hovering sword or hand swap"
+  ],
+  "state": "Walking candidate; no runtime, encounters, quest, balance or saves change"
+}
