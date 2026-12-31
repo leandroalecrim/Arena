@@ -402,6 +402,14 @@
         768,
         160
       ]
+    },
+    {
+      "path": "art/candidates/spellsword-conjuracao-v01/Arena_Combat_spellsword_cast_v01.png",
+      "sha256": "9ff5ebfde7a17f14794fa65d7e69ef5fd5e14b7cc397330d5ebdd055add5c921",
+      "size": [
+        768,
+        160
+      ]
     }
   ]
 }

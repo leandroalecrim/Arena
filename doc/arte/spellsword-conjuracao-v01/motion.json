@@ -1,0 +1,65 @@
+{
+  "status": "candidate only, not registered",
+  "file": "art/candidates/spellsword-conjuracao-v01/Arena_Combat_spellsword_cast_v01.png",
+  "cell": [
+    192,
+    160
+  ],
+  "ground": 152,
+  "motion": {
+    "frames": [
+      {
+        "rect": [
+          0,
+          0,
+          192,
+          160
+        ],
+        "duration": 10
+      },
+      {
+        "rect": [
+          192,
+          0,
+          192,
+          160
+        ],
+        "duration": 12
+      },
+      {
+        "rect": [
+          384,
+          0,
+          192,
+          160
+        ],
+        "duration": 10
+      },
+      {
+        "rect": [
+          576,
+          0,
+          192,
+          160
+        ],
+        "duration": 12
+      }
+    ],
+    "loop": false,
+    "impact": null
+  },
+  "visualRelease": {
+    "index": 2,
+    "tick": 22,
+    "sourcePoint": [
+      148,
+      791
+    ],
+    "cellPoint": [
+      65,
+      82
+    ],
+    "meaning": "empty anatomical left palm; proposed visual point only; no functional launch"
+  },
+  "timing": "Mage cast presentation precedent 10/12/10/12; impact null, candidate-only, no original timing or gameplay claim"
+}

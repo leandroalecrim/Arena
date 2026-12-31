@@ -71,6 +71,24 @@
         72,
         61
       ]
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-spellsword-extracao-chn\\Arena\\tmp\\spellsword-chn\\01CHNWLK.CFA-0.png",
+      "sha256": "49e3b7901f6a58cdc7043281e124f55ede767d6625d40046e117538405d2a7d6",
+      "size": [
+        40,
+        102
+      ],
+      "role": "Walk0 visual posture, reported casting frame by static research"
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-spellsword-extracao-ltr\\Arena\\tmp\\spellsword-ltr\\01LTRWLK.CFA-0.png",
+      "sha256": "0afdbcc19feb57b547e42d57bf3f9997c83bfc41312c25011b16e1e43aff48f1",
+      "size": [
+        40,
+        104
+      ],
+      "role": "Walk0 visual posture, reported casting frame by static research"
     }
   ],
   "originalMontage": "tmp/spellsword-espada/original-attack-reference.png",
@@ -99,5 +117,12 @@
     "sha256": "0c94b9f6b05f59222f9aa969b129b131da6d20784ffb57c7336c83f90dfbb9be",
     "role": "MAGSPL gesture study only; no proven original use, no Mage identity/camera/effects transfer, pixels not copied",
     "existingMetadata": "doc/arte/mage-v01/cast-original-check.json"
+  },
+  "generation": {
+    "tool": "native image_gen",
+    "calls": 1,
+    "outputOriginal": "C:/Users/hplea/.codex/generated_images/01a174c8-fc02-7100-bd7c-ad4775302730/exec-8d84a7f6-c3f6-49fb-83a2-14bdc4fb78be.png",
+    "versionedMaster": "art/masters/spellsword-conjuracao-v01/source.png",
+    "sha256": "294a37d301bd3ba71e22eef261866b2f94f97219869e1f6af62763d9eed9515d"
   }
 }

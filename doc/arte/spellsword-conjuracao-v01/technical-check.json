@@ -1,0 +1,33 @@
+{
+  "status": "technical-pass_visual-pending",
+  "frames": 4,
+  "cell": [
+    192,
+    160
+  ],
+  "previews": 1,
+  "support": 152,
+  "singleAtlasScale": true,
+  "originalReferencesVerified": 11,
+  "approvedIdlePinned": true,
+  "approvedWalkingPinned": true,
+  "previousAttackPinned": true,
+  "visualReleaseOnly": true,
+  "bodyHeightIndicators": [
+    87.85,
+    88.0,
+    88.0,
+    88.0
+  ],
+  "apparentBladeIndicators": [
+    28.82,
+    28.86,
+    28.54,
+    28.68
+  ],
+  "limits": [
+    "Manual endpoints/boxes are inspection indicators, not proof of grip/anatomy/length continuity",
+    "GIF is montage, no runtime execution or battle/casting synchronization test",
+    "Visual approval pending"
+  ]
+}

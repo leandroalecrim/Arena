@@ -1,0 +1,16 @@
+{
+  "tool": "native image_gen",
+  "prompt": "Create FOUR painted full-body RPG combat animation key poses in a 2x2 source atlas of EXACT SAME approved male Spellsword as reference1. Reference1 is PRIMARY approved identity/battle camera and sword: adult fair clean-shaven man, short swept blond hair, dark STEEL thigh-length chainmail tunic and upper legs, burgundy bracers and belt, bare hands, rounded steel knee guards, tall dark boots. Same body/face/proportions/palette/painted dark fantasy materials. Reference2 is ORIGINAL 01MAGSPL gesture-study board: gesture reference only, original use unconfirmed; absolutely DO NOT copy Mage face hood robes staff front camera or any of its bright magical effects. This is expressly an ADAPTED Spellsword casting gesture, not literal original animation. Facing player LEFT, same slightly elevated side-battle view as approved reference1, never frontal/map view. Exactly same simple brass-guard straight sword of invariant length in ANATOMICAL RIGHT HAND in every frame; sword held low diagonal forward-left at hip/thigh level, entirely below and spatially separated from raised free LEFT forearm, firm right hand wrapped around grip behind guard. Right sword arm stays down in restrained guard throughout; do not swap hands, put blade through leg/left hand, sheath, vanish, shorten or turn sword into staff. FOUR distinct gestures reading order: top-left PREPARATION free LEFT hand rises to chest with gently curled fingers; top-right CONCENTRATION free left elbow opens and empty palm rises facing screen LEFT, left hand clearly visible in front of chest at shoulder height; bottom-left RELEASE GESTURE only free LEFT arm extends toward LEFT/player, palm OPEN empty facing left with natural fingers, right hand still holds sword LOW separate beneath that gesturing arm; bottom-right RECOVERY left arm lowers toward the approved idle, right sword hand and torso return to approved low-left guard. Body weight/feet nearly fixed; modest torso/shoulder movement only, no lunge, jump, size change, extra limbs or overlapping hands. A single generic casting cycle, no attack slash/thrust. Full bodies and full blades inside each panel, consistent body height/foot baseline, wide empty gutters and generous transparent margins, no overlap between figures. Absolutely NO magic rendered: no glow, particles, beams, rings, colored palms, orb, projectile, elemental effect, runes, motion trails, smoke or ground effect. No shield, helmet, cloak, scabbard, new equipment. Painterly volume, legible worn metal chainmail and leather, not pixel art/vector/glossy3D. Genuine transparent alpha background, NO floor, shadow, haze, vignette, text, labels, grid or frame.",
+  "transparent_background": true,
+  "references": [
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena-worktrees/spellsword-v02/art/masters/spellsword-v02/battle-source.png",
+      "role": "Primary approved identity/camera/sword"
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena-worktrees/mage-conjuracao-v01/tmp/mage-cast-ref/MAGSPL-consulta.png",
+      "role": "Original gesture only; not proven use, no Mage identity/effects transfer"
+    }
+  ],
+  "calls": 1
+}

@@ -1,0 +1,42 @@
+{
+  "previousAttackCheckerOutputIdentical": true,
+  "previousChecker": {
+    "status": "technical-pass_visual-pending",
+    "frames": 4,
+    "cell": [
+      192,
+      160
+    ],
+    "previews": 1,
+    "support": 152,
+    "singleAtlasScale": true,
+    "originalReferencesVerified": 9,
+    "approvedIdlePinned": true,
+    "approvedWalkingPinned": true,
+    "bodyHeightIndicators": [
+      87.68,
+      86.08,
+      85.28,
+      88.0
+    ],
+    "apparentBladeIndicators": [
+      28.92,
+      25.88,
+      24.89,
+      28.9
+    ],
+    "limits": [
+      "Manual endpoints/boxes are inspection indicators, not proof of grip/anatomy/length continuity",
+      "GIF is montage, no runtime execution or battle synchronization test",
+      "Visual approval pending"
+    ]
+  },
+  "status": "pass",
+  "inMemoryValidFixture": true,
+  "rejectedFixtures": [
+    "wrong-support",
+    "wrong-hash",
+    "wrong-image-pin"
+  ],
+  "scope": "Read-only helper extraction only; no PNG/runtime changes"
+}

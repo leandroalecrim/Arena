@@ -1,36 +1,27 @@
 """Read-only technical checks; no export, approval, repair or runtime execution."""
+import sys
+sys.dont_write_bytecode = True
 from pathlib import Path
-import hashlib
 import json
 from PIL import Image
+from sprite_candidate_checks import sha, check_hashed_images, check_atlas_frames
 
 R = Path(__file__).resolve().parents[1]
 D = R / 'doc/arte/spellsword-espada-v01'
 
 
-def sha(p):
-    return hashlib.sha256(p.read_bytes()).hexdigest()
-
 
 def main():
     c=json.loads((R/'tools/delivery-contracts/spellsword-espada-v01.json').read_text(encoding='utf-8'))
     e=json.loads((D/'exports.json').read_text(encoding='utf-8'))
-    for item in c['assets']:
-        p=R/item['path']; assert sha(p)==item['sha256'],p
-        assert list(Image.open(p).size)==item['size'],p
+    check_hashed_images(R, c['assets'])
     for key in ['candidate','master','approvedIdle','board','preview','backdrop']:
         item=e[key]; assert sha(R/item['file'])==item['sha256'],key
     sheet=Image.open(R/e['candidate']['file']).convert('RGBA')
-    assert sheet.size==(768,160) and sheet.getchannel('A').getextrema()==(0,255)
-    frames=[]
-    for i,t in enumerate(e['transforms']):
-        im=sheet.crop((i*192,0,i*192+192,160));b=im.getchannel('A').getbbox()
-        assert list(b)==t['occupiedBox'] and b[0]>0 and b[1]>0 and b[2]<192 and b[3]==152
-        assert hashlib.sha256(im.tobytes()).hexdigest()==t['rgbaSha256']
-        assert t['destination'][1]+t['resizedFigure'][1]==152
+    assert sheet.size==(768,160) and len(e['transforms'])==4
+    frames=check_atlas_frames(sheet,e['transforms'],(192,160),152)
+    for t in e['transforms']:
         assert all(0<=x<1197 and 0<=y<1314 for x,y in t['approximateBladeEndpointsSource'])
-        frames.append(im.tobytes())
-    assert len(set(frames))==4
     assert len({t['scale'] for t in e['transforms']})==1
     m=json.loads((D/'motion.json').read_text(encoding='utf-8'))['motion']
     base=json.loads((R/'data/ArenaBattleMotion.json').read_text(encoding='utf-8'))['enemies']['14']['motions']['strike']

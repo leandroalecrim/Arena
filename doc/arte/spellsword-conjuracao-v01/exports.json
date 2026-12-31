@@ -1,0 +1,231 @@
+{
+  "status": "candidate awaiting visual approval",
+  "method": "alpha>16 component isolation; one proportional premultiplied Lanczos density for entire atlas; common column pivot and support; no procedural art",
+  "candidate": {
+    "file": "art/candidates/spellsword-conjuracao-v01/Arena_Combat_spellsword_cast_v01.png",
+    "sha256": "9ff5ebfde7a17f14794fa65d7e69ef5fd5e14b7cc397330d5ebdd055add5c921",
+    "size": [
+      768,
+      160
+    ],
+    "cell": [
+      192,
+      160
+    ]
+  },
+  "master": {
+    "file": "art/masters/spellsword-conjuracao-v01/source.png",
+    "sha256": "294a37d301bd3ba71e22eef261866b2f94f97219869e1f6af62763d9eed9515d",
+    "size": [
+      1193,
+      1319
+    ]
+  },
+  "approvedIdle": {
+    "file": "doc/arte/spellsword-walk-v01/referencias/approved-battle.png",
+    "sha256": "16194359ba0328d8fe3bff298f2e5e2f9486b7730489446a484bffbb06d452ef",
+    "exactReuseBeforeAfter": true
+  },
+  "transforms": [
+    {
+      "index": 0,
+      "phase": "Preparação",
+      "source": "art/masters/spellsword-conjuracao-v01/source.png",
+      "sourceBox": [
+        14,
+        15,
+        538,
+        607
+      ],
+      "bodyCrownSource": 15,
+      "supportSource": 607,
+      "pivotSource": 361,
+      "scale": 0.14839797639123103,
+      "bodyHeightIndicator": 87.85,
+      "approximateBladeEndpointsSource": [
+        [
+          199,
+          333
+        ],
+        [
+          14,
+          392
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 28.82,
+      "resizedFigure": [
+        78,
+        88
+      ],
+      "destination": [
+        45,
+        64
+      ],
+      "occupiedBox": [
+        45,
+        64,
+        123,
+        152
+      ],
+      "rgbaSha256": "95f8b70c526a4b8aeb7336d50bf7ec69a5f48f0bc1ad4f10436a86c29d616b66"
+    },
+    {
+      "index": 1,
+      "phase": "Concentração",
+      "source": "art/masters/spellsword-conjuracao-v01/source.png",
+      "sourceBox": [
+        600,
+        14,
+        1127,
+        607
+      ],
+      "bodyCrownSource": 14,
+      "supportSource": 607,
+      "pivotSource": 950,
+      "scale": 0.14839797639123103,
+      "bodyHeightIndicator": 88.0,
+      "approximateBladeEndpointsSource": [
+        [
+          786,
+          333
+        ],
+        [
+          601,
+          393
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 28.86,
+      "resizedFigure": [
+        78,
+        88
+      ],
+      "destination": [
+        44,
+        64
+      ],
+      "occupiedBox": [
+        44,
+        64,
+        122,
+        152
+      ],
+      "rgbaSha256": "186b65945134eba6a68598179685dfc45423c352945fb05837d21c05297d7a1d"
+    },
+    {
+      "index": 2,
+      "phase": "Liberação visual",
+      "source": "art/masters/spellsword-conjuracao-v01/source.png",
+      "sourceBox": [
+        15,
+        672,
+        540,
+        1265
+      ],
+      "bodyCrownSource": 672,
+      "supportSource": 1265,
+      "pivotSource": 361,
+      "scale": 0.14839797639123103,
+      "bodyHeightIndicator": 88.0,
+      "approximateBladeEndpointsSource": [
+        [
+          199,
+          994
+        ],
+        [
+          15,
+          1050
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 28.54,
+      "resizedFigure": [
+        78,
+        88
+      ],
+      "destination": [
+        45,
+        64
+      ],
+      "occupiedBox": [
+        45,
+        64,
+        123,
+        152
+      ],
+      "rgbaSha256": "cd81dc96b1ae0f3651bcff6a50fb352561ffc8d082024780c2bb558f627936f1"
+    },
+    {
+      "index": 3,
+      "phase": "Recuperação",
+      "source": "art/masters/spellsword-conjuracao-v01/source.png",
+      "sourceBox": [
+        601,
+        673,
+        1127,
+        1266
+      ],
+      "bodyCrownSource": 673,
+      "supportSource": 1266,
+      "pivotSource": 950,
+      "scale": 0.14839797639123103,
+      "bodyHeightIndicator": 88.0,
+      "approximateBladeEndpointsSource": [
+        [
+          786,
+          994
+        ],
+        [
+          601,
+          1050
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 28.68,
+      "resizedFigure": [
+        78,
+        88
+      ],
+      "destination": [
+        44,
+        64
+      ],
+      "occupiedBox": [
+        44,
+        64,
+        122,
+        152
+      ],
+      "rgbaSha256": "f966f2b5a58823f1242f2133440af4f8a580663ca64cfd2c448f3a6299d29ce2"
+    }
+  ],
+  "board": {
+    "file": "doc/arte/spellsword-conjuracao-v01/prancha-conjuracao-1x1-2x.png",
+    "sha256": "4c69c9078fcdfb8db2b3ae7e22034a7676cffaabe915df7011843251bad94ffd"
+  },
+  "preview": {
+    "file": "doc/arte/spellsword-conjuracao-v01/preview.gif",
+    "sha256": "729892f715372895e2c7d86e70b49e2de48d4be02379b2cc056b00f67fd8c8ce",
+    "frames": 6,
+    "durationsMs": [
+      400,
+      170,
+      200,
+      170,
+      200,
+      400
+    ]
+  },
+  "backdrop": {
+    "file": "doc/evidencias/hammerfell-dungeon39/12-combate-goblin.png",
+    "sha256": "0c3733f309f617b28e242637be60bdedbaf3dfaac72edf18292bc0ce9f3ef4b9",
+    "crop": [
+      304,
+      226,
+      496,
+      386
+    ]
+  },
+  "limits": [
+    "Geometric indicators do not certify anatomy, grip or fluidity",
+    "Apparent blade length changes with orientation; endpoints manually estimated, not automatic approval",
+    "No spell/effect/launch, runtime, damage, target or timing registration"
+  ]
+}

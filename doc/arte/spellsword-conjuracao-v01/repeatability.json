@@ -1,0 +1,10 @@
+{
+  "twoExportsIdentical": true,
+  "hashes": {
+    "art/candidates/spellsword-conjuracao-v01/Arena_Combat_spellsword_cast_v01.png": "9ff5ebfde7a17f14794fa65d7e69ef5fd5e14b7cc397330d5ebdd055add5c921",
+    "doc/arte/spellsword-conjuracao-v01/exports.json": "ac670f541515256b30bb241fd50d5539eb00b89fafd64801491fd489fd1a9ef5",
+    "doc/arte/spellsword-conjuracao-v01/motion.json": "c0d54ea2dcdebe4c53713f012a8ba59d7174364327ff5b99c9f2417ee598156b",
+    "doc/arte/spellsword-conjuracao-v01/preview.gif": "729892f715372895e2c7d86e70b49e2de48d4be02379b2cc056b00f67fd8c8ce",
+    "doc/arte/spellsword-conjuracao-v01/prancha-conjuracao-1x1-2x.png": "4c69c9078fcdfb8db2b3ae7e22034a7676cffaabe915df7011843251bad94ffd"
+  }
+}
