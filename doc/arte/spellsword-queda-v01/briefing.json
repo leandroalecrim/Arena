@@ -1,0 +1,40 @@
+{
+  "base": "56f1d51a2a610f1b9320b8fbf5a6c36877006b5a",
+  "approval": "Owner approved hurt reaction56f1d51; earlier static/walk/sword/cast approvals preserved; no functional approval",
+  "phases": [
+    "Loss of balance from approved LEFT-facing idle, knees begin to buckle",
+    "Controlled descent, left hand reaches down, right hand keeps sword forward-low",
+    "Left palm supports body near floor, knees fold, sword stays outside body",
+    "Left hip/side contacts floor; head stays LEFT of boots",
+    "Body settles onto left side, right sword hand lays blade flat forward-left clear of torso",
+    "Same lying orientation, motionless final pose held; no return to idle"
+  ],
+  "identity": "Same blond clean-shaven male steel chainmail burgundy leather boots steel knees and brass-guard straight sword; anatomical RIGHT grip throughout",
+  "sword": "Never released: right hand lowers blade continuously, final sword flat on floor in front of body pointing LEFT, no duplication/penetration; free LEFT hand supports descent",
+  "format": {
+    "frames": 6,
+    "cellHeight": 160,
+    "initialWidth": 192,
+    "permittedWidths": [
+      192,
+      224,
+      256,
+      288
+    ],
+    "ground": 152,
+    "initialBodyHeight": 88,
+    "durationsTicks": [
+      8,
+      10,
+      10,
+      10,
+      12,
+      36
+    ],
+    "loop": false,
+    "impact": null
+  },
+  "geometry": "One common source density from initial standing body; fixed panel world pivots and measured floor contacts. Prone height decreases naturally, never scaled up to standing height. Widen frame symmetrically only if fixed-anchor envelope requires it; preserve approved idle with padding only.",
+  "preview": "Play once; initial approved idle then6poses, final held3seconds; no resurrection or return phase",
+  "evidence": "Human CHN/LTR lack own fall frames; original static research reports direct generic DEADBODY replacement. This is adapted combat fall, no map body, loot, save or defeat rules."
+}
