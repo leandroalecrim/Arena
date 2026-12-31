@@ -1,0 +1,87 @@
+{
+  "base": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+  "records": [
+    {
+      "family": "snow-wolf",
+      "status": "pass",
+      "checks": 4,
+      "deterministic": true,
+      "approval": "unknown"
+    },
+    {
+      "family": "ice-golem",
+      "status": "pass",
+      "checks": 4,
+      "deterministic": true,
+      "approval": "unknown"
+    },
+    {
+      "family": "warrior",
+      "status": "pass",
+      "checks": 4,
+      "deterministic": true,
+      "approval": "unknown"
+    },
+    {
+      "case": "traversal",
+      "exitCode": 2,
+      "status": "expected_rejection"
+    },
+    {
+      "case": "bad-ref",
+      "exitCode": 2,
+      "status": "expected_rejection"
+    },
+    {
+      "case": "unsupported",
+      "exitCode": 2,
+      "status": "expected_rejection"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "doc/arte/snow-wolf-v01/sources.json",
+      "bytes": 3049,
+      "sha256": "f24598f99e7cadbb55909dff3d3a8be5195b8902e5a763027fc0243867e97469"
+    },
+    {
+      "path": "doc/arte/snow-wolf-v01/generation.json",
+      "bytes": 5332,
+      "sha256": "c6b8a675bfecd07d8e631bac0084bb8aa9a816b7844ca062b9963ed2e64bccd9"
+    },
+    {
+      "path": "doc/arte/snow-wolf-v01/exports.json",
+      "bytes": 11921,
+      "sha256": "e2cb7153aa01399f0c5786ded3f23a0d69c03260a8bb199e99dfb64448fc2f71"
+    },
+    {
+      "path": "doc/arte/snow-wolf-v01/profile.json",
+      "bytes": 2842,
+      "sha256": "bd7b579d15d2526d593d6109fb6eac65eae354238ce147b68dc90e1534422826"
+    },
+    {
+      "path": "doc/arte/snow-wolf-v01/battle-scale.png",
+      "bytes": 217930,
+      "sha256": "9cf8433fdd137f50bfe4628224300c403826d0e63ea904b4a460fcb7e5774afe"
+    },
+    {
+      "path": "doc/arte/snow-wolf-v01/walk-scale.png",
+      "bytes": 32619,
+      "sha256": "5829986aafa4a0afe3ba1170ca468bbe2c2a572c435af68393a99d22a1746478"
+    },
+    {
+      "path": "doc/evidencias/snow-wolf-v01/patrulha-combate-normal.webm",
+      "bytes": 7369968,
+      "sha256": "2aec624a98c02ed05a518082a20732a1b64be34618a02777e7a68d7608d3b677"
+    }
+  ],
+  "candidateMatchesOriginalCommit": true,
+  "notExecuted": [
+    "browser",
+    "campaign",
+    "rebuild",
+    "original-extraction",
+    "manual-visual-approval"
+  ],
+  "scope": "Documentation and read-only query only"
+}

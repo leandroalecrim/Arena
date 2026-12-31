@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "commit": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+  "manifest": "doc/arte/snow-wolf-v01/exports.json",
+  "technicalStatus": "pass",
+  "documentaryApproval": "unknown",
+  "checks": [
+    {
+      "section": "battle",
+      "role": "source",
+      "path": "art/masters/snow-wolf-v01/battle-source.png",
+      "sha256": "ef1496ed29483bed49a0b466d0db0d587e169c2686519c126fd7f9ec1fba7579",
+      "expectedSha256": "ef1496ed29483bed49a0b466d0db0d587e169c2686519c126fd7f9ec1fba7579",
+      "pass": true,
+      "pngSize": [
+        1448,
+        1086
+      ]
+    },
+    {
+      "section": "battle",
+      "role": "output",
+      "path": "img/enemies/Arena_Combat_snow_wolf_v01.png",
+      "sha256": "f45cbc0f669aff4e9e53bce789d8a043dff615348c865ac59daf1a9b811d8ac2",
+      "expectedSha256": "f45cbc0f669aff4e9e53bce789d8a043dff615348c865ac59daf1a9b811d8ac2",
+      "pass": true,
+      "pngSize": [
+        768,
+        512
+      ]
+    },
+    {
+      "section": "walk",
+      "role": "source",
+      "path": "art/masters/snow-wolf-v01/walk-source.png",
+      "sha256": "0b872cbc005fb0be4b1702ad521613a4015d5fad4069560950fe33a68228224d",
+      "expectedSha256": "0b872cbc005fb0be4b1702ad521613a4015d5fad4069560950fe33a68228224d",
+      "pass": true,
+      "pngSize": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "section": "walk",
+      "role": "output",
+      "path": "img/characters/$Arena_snow_wolf_walk_v01.png",
+      "sha256": "54e24d35b348a7ffc2aee5b4386abceead9280d85cfbf7174bf04b5862baed17",
+      "expectedSha256": "54e24d35b348a7ffc2aee5b4386abceead9280d85cfbf7174bf04b5862baed17",
+      "pass": true,
+      "pngSize": [
+        192,
+        256
+      ]
+    }
+  ],
+  "limitations": [
+    "Only committed manifest links, SHA-256 and PNG header dimensions; no alpha, visual quality, movement or gameplay evaluation.",
+    "Approval is not inferred from file availability, folder name or prose; consult the cited decision documents manually."
+  ]
+}
