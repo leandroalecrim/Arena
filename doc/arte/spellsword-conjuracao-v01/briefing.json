@@ -1,0 +1,44 @@
+{
+  "base": "f52b23d29520566a066d75e2b5ba4bb9bc47ae89",
+  "authorization": "Owner authorizes continuing after f52b23d to ONE casting animation; no functional integration/test or implicit visual approval of previous attack",
+  "approved": {
+    "static": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+    "walking": "03f1d76f55177b61462013dd7ff5a6f8c3683a1d"
+  },
+  "evidence": "Spellsword caster flag/shared casting routine reported in static original research; CHN/LTR have no SPL; original would use walk0, not bespoke gesture; no DOS observation",
+  "adaptationAuthorization": "This user request expressly authorizes bodily gesture; not inherited from Mage decision",
+  "identity": "Same adult blond clean-shaven man in dark steel chainmail, burgundy belt/bracers, dark boots/steel knees; anatomical RIGHT sword hand; no new equipment",
+  "phases": [
+    "Preparation: sword stays low in right hand, free left hand lifts toward chest",
+    "Concentration: left elbow opens, left palm rises facing LEFT, shoulders turn modestly",
+    "Release gesture: left free arm reaches toward player LEFT, open empty palm; sword low right grip remains separate",
+    "Recovery: left arm lowers, torso returns to same approved low sword guard"
+  ],
+  "equipment": "Sword remains firmly gripped RIGHT hand, low diagonal left at hip/thigh level, below gesturing left arm; never vanishes, changes hand, intersects forearm/legs or becomes a staff",
+  "format": {
+    "cell": [
+      192,
+      160
+    ],
+    "sheet": [
+      768,
+      160
+    ],
+    "ground": 152,
+    "bodyHeight": 88,
+    "anchor": [
+      96,
+      160
+    ],
+    "frames": 4,
+    "durationsTicks": [
+      10,
+      12,
+      10,
+      12
+    ],
+    "impact": null,
+    "visualReleaseIndex": 2
+  },
+  "limits": "Bodily casting only, no spell choice, effect, glow, projectile, damage, launch, skill or runtime changes; preserve all previous PNGs"
+}
