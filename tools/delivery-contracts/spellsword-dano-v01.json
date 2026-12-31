@@ -417,6 +417,14 @@
         "ref": "0dde53639a09314c501e12a937e2bd6afb179eab",
         "path": "art/candidates/spellsword-conjuracao-v01/Arena_Combat_spellsword_cast_v01.png"
       }
+    },
+    {
+      "path": "art/candidates/spellsword-dano-v01/Arena_Combat_spellsword_hurt_v01.png",
+      "sha256": "ca98303f647bbba649c19e5e676074acd2200336e137b84758f70e34b9b96c96",
+      "size": [
+        768,
+        160
+      ]
     }
   ]
 }

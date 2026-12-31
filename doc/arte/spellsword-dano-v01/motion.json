@@ -1,0 +1,52 @@
+{
+  "status": "candidate only, not registered",
+  "file": "art/candidates/spellsword-dano-v01/Arena_Combat_spellsword_hurt_v01.png",
+  "cell": [
+    192,
+    160
+  ],
+  "ground": 152,
+  "motion": {
+    "frames": [
+      {
+        "rect": [
+          0,
+          0,
+          192,
+          160
+        ],
+        "duration": 5
+      },
+      {
+        "rect": [
+          192,
+          0,
+          192,
+          160
+        ],
+        "duration": 7
+      },
+      {
+        "rect": [
+          384,
+          0,
+          192,
+          160
+        ],
+        "duration": 8
+      },
+      {
+        "rect": [
+          576,
+          0,
+          192,
+          160
+        ],
+        "duration": 10
+      }
+    ],
+    "loop": false,
+    "impact": null
+  },
+  "timing": "Mage hurt presentation precedent 5/7/8/10; impact null; visual-only, no original hurt timing, damage, interruption or gameplay rule"
+}

@@ -99,7 +99,7 @@
     "doc/SPELLSWORD_EXTRACAO_LTR.md",
     "doc/referencias/INVENTARIO_EXTRACOES_ORIGINAIS.md"
   ],
-  "interpretation": "Same index body/weapon and weapon drawn after body from static research, not DOS observation. No original timings established.",
+  "interpretation": "Examined human families have no own hurt/fall frames; static original path reportedly retains current frame with separate blood effect; no DOS observation. Proposed reaction is adaptation without blood.",
   "consumer": [
     "js/plugins/Arena_BattleMotion.js",
     "js/plugins/MV_MotionTimeline.js",
@@ -115,5 +115,12 @@
     "path": "doc/evidencias/humanos-dano-derrota.json",
     "sha256": "4d28bb4bbebe267a64ab91815b982ab3d16297d1d759d7f5ff5ff59de30daf7d",
     "role": "Previously integrated static interpretation; no new executable analysis or gameplay observation"
+  },
+  "generation": {
+    "tool": "native image_gen",
+    "calls": 1,
+    "outputOriginal": "C:/Users/hplea/.codex/generated_images/01a174c8-fc02-7100-bd7c-ad4775302730/exec-4185b55a-51bf-43b2-a589-0ed89ae1a36d.png",
+    "versionedMaster": "art/masters/spellsword-dano-v01/source.png",
+    "sha256": "252c7df91efe4920e6cdd227a93556b5ca59e7c8f4adbb6a4d3535d2c757a9f1"
   }
 }

@@ -1,0 +1,10 @@
+{
+  "twoExportsIdentical": true,
+  "hashes": {
+    "art/candidates/spellsword-dano-v01/Arena_Combat_spellsword_hurt_v01.png": "ca98303f647bbba649c19e5e676074acd2200336e137b84758f70e34b9b96c96",
+    "doc/arte/spellsword-dano-v01/exports.json": "dba2ee39519aeb39afbdbe9603a1fd1e0e254b4cedb61801cf2d6d2a605a2f13",
+    "doc/arte/spellsword-dano-v01/motion.json": "a10594c87f1008d85d0441f8a2fa1cf664738a764b14c9c94093e34044c4af11",
+    "doc/arte/spellsword-dano-v01/preview.gif": "f7f07ddff1ff1642b40cdd2e3f1edb262d6d6ffc89b0c42611ed6164dcf0fda1",
+    "doc/arte/spellsword-dano-v01/prancha-dano-1x1-2x.png": "780d153562c593429f7dc34303cd043c1d9a7429dccf2b06ad4506f3e584ec8b"
+  }
+}

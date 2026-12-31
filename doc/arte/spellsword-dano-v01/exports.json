@@ -1,0 +1,231 @@
+{
+  "status": "candidate awaiting visual approval",
+  "method": "alpha>16 component isolation; one proportional premultiplied Lanczos density for entire atlas; common column pivot and support; no procedural art",
+  "candidate": {
+    "file": "art/candidates/spellsword-dano-v01/Arena_Combat_spellsword_hurt_v01.png",
+    "sha256": "ca98303f647bbba649c19e5e676074acd2200336e137b84758f70e34b9b96c96",
+    "size": [
+      768,
+      160
+    ],
+    "cell": [
+      192,
+      160
+    ]
+  },
+  "master": {
+    "file": "art/masters/spellsword-dano-v01/source.png",
+    "sha256": "252c7df91efe4920e6cdd227a93556b5ca59e7c8f4adbb6a4d3535d2c757a9f1",
+    "size": [
+      1193,
+      1319
+    ]
+  },
+  "approvedIdle": {
+    "file": "doc/arte/spellsword-walk-v01/referencias/approved-battle.png",
+    "sha256": "16194359ba0328d8fe3bff298f2e5e2f9486b7730489446a484bffbb06d452ef",
+    "exactReuseBeforeAfter": true
+  },
+  "transforms": [
+    {
+      "index": 0,
+      "phase": "Impacto inicial",
+      "source": "art/masters/spellsword-dano-v01/source.png",
+      "sourceBox": [
+        30,
+        24,
+        566,
+        628
+      ],
+      "bodyCrownSource": 24,
+      "supportSource": 628,
+      "pivotSource": 380,
+      "scale": 0.14521452145214522,
+      "bodyHeightIndicator": 87.71,
+      "approximateBladeEndpointsSource": [
+        [
+          205,
+          347
+        ],
+        [
+          30,
+          429
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 28.06,
+      "resizedFigure": [
+        78,
+        88
+      ],
+      "destination": [
+        45,
+        64
+      ],
+      "occupiedBox": [
+        45,
+        64,
+        123,
+        152
+      ],
+      "rgbaSha256": "f240a1d05825c7b058a7e8313f99fb8f485decad4346fc507fb8fc71984b9874"
+    },
+    {
+      "index": 1,
+      "phase": "Recuo moderado",
+      "source": "art/masters/spellsword-dano-v01/source.png",
+      "sourceBox": [
+        628,
+        39,
+        1147,
+        628
+      ],
+      "bodyCrownSource": 39,
+      "supportSource": 628,
+      "pivotSource": 960,
+      "scale": 0.14521452145214522,
+      "bodyHeightIndicator": 85.53,
+      "approximateBladeEndpointsSource": [
+        [
+          787,
+          332
+        ],
+        [
+          629,
+          429
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 26.92,
+      "resizedFigure": [
+        75,
+        86
+      ],
+      "destination": [
+        48,
+        66
+      ],
+      "occupiedBox": [
+        48,
+        66,
+        123,
+        152
+      ],
+      "rgbaSha256": "1f63c4003f21660bcf1fc32f29fdc893b54271c65dec32de69df0398a2e7f6da"
+    },
+    {
+      "index": 2,
+      "phase": "Recuperação",
+      "source": "art/masters/spellsword-dano-v01/source.png",
+      "sourceBox": [
+        29,
+        686,
+        563,
+        1288
+      ],
+      "bodyCrownSource": 686,
+      "supportSource": 1288,
+      "pivotSource": 380,
+      "scale": 0.14521452145214522,
+      "bodyHeightIndicator": 87.42,
+      "approximateBladeEndpointsSource": [
+        [
+          196,
+          1013
+        ],
+        [
+          30,
+          1097
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 27.02,
+      "resizedFigure": [
+        78,
+        87
+      ],
+      "destination": [
+        45,
+        65
+      ],
+      "occupiedBox": [
+        45,
+        65,
+        123,
+        152
+      ],
+      "rgbaSha256": "e31dbffb468a445b19cc05e66380a400f56ea30483a517288cabf9be749c3efc"
+    },
+    {
+      "index": 3,
+      "phase": "Retorno",
+      "source": "art/masters/spellsword-dano-v01/source.png",
+      "sourceBox": [
+        601,
+        681,
+        1138,
+        1287
+      ],
+      "bodyCrownSource": 681,
+      "supportSource": 1287,
+      "pivotSource": 960,
+      "scale": 0.14521452145214522,
+      "bodyHeightIndicator": 88.0,
+      "approximateBladeEndpointsSource": [
+        [
+          781,
+          1008
+        ],
+        [
+          601,
+          1094
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 28.97,
+      "resizedFigure": [
+        78,
+        88
+      ],
+      "destination": [
+        44,
+        64
+      ],
+      "occupiedBox": [
+        44,
+        64,
+        122,
+        152
+      ],
+      "rgbaSha256": "6e0fdf2cbe8b4954409b7bef94ef3ebb3e6e90ed79b608fd1910ffe4822099f2"
+    }
+  ],
+  "board": {
+    "file": "doc/arte/spellsword-dano-v01/prancha-dano-1x1-2x.png",
+    "sha256": "780d153562c593429f7dc34303cd043c1d9a7429dccf2b06ad4506f3e584ec8b"
+  },
+  "preview": {
+    "file": "doc/arte/spellsword-dano-v01/preview.gif",
+    "sha256": "f7f07ddff1ff1642b40cdd2e3f1edb262d6d6ffc89b0c42611ed6164dcf0fda1",
+    "frames": 6,
+    "durationsMs": [
+      400,
+      80,
+      120,
+      130,
+      170,
+      400
+    ]
+  },
+  "backdrop": {
+    "file": "doc/evidencias/hammerfell-dungeon39/12-combate-goblin.png",
+    "sha256": "0c3733f309f617b28e242637be60bdedbaf3dfaac72edf18292bc0ce9f3ef4b9",
+    "crop": [
+      304,
+      226,
+      496,
+      386
+    ]
+  },
+  "limits": [
+    "Geometric indicators do not certify anatomy, grip or fluidity",
+    "Apparent blade length changes with orientation; endpoints manually estimated, not automatic approval",
+    "No blood/effect/fall, runtime, damage/interrupt or invulnerability rules"
+  ]
+}
