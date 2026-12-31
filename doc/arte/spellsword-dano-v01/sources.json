@@ -1,0 +1,119 @@
+{
+  "originalFiles": [
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-spellsword-extracao-chn\\Arena\\tmp\\spellsword-chn\\01CHNATT.CFA-0.png",
+      "sha256": "79dedbc5c52f6a69a3ee27f74c6780f1abcb372a75e62507297629d2843d202b",
+      "size": [
+        60,
+        103
+      ]
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-spellsword-extracao-chn\\Arena\\tmp\\spellsword-chn\\01CHNATT.CFA-1.png",
+      "sha256": "95c91f5df2c39c82d92ae6fcea4b1dc851323c2d607ad0d4bc7f19d491676c5d",
+      "size": [
+        60,
+        103
+      ]
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-spellsword-extracao-chn\\Arena\\tmp\\spellsword-chn\\01CHNATT.CFA-2.png",
+      "sha256": "1119eefe0d918c79fa360e0806c922931d188f410d9ee2572ea76b10e917f517",
+      "size": [
+        60,
+        103
+      ]
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-spellsword-extracao-ltr\\Arena\\tmp\\spellsword-ltr\\01LTRATT.CFA-0.png",
+      "sha256": "7a45a1877ba5f5ea6b42b339d5ad1d51ee72b8a462811d8c5ea9a122dbac7536",
+      "size": [
+        60,
+        103
+      ]
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-spellsword-extracao-ltr\\Arena\\tmp\\spellsword-ltr\\01LTRATT.CFA-1.png",
+      "sha256": "674a05790f0acdaccfa02edc9303e7ab4c8e1643856b9d3ab520f2b7b2423e40",
+      "size": [
+        60,
+        103
+      ]
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-spellsword-extracao-ltr\\Arena\\tmp\\spellsword-ltr\\01LTRATT.CFA-2.png",
+      "sha256": "f21618c5b35fb217ae9e282b98e9ffcd117520d46906e07d4743a12aca294bff",
+      "size": [
+        60,
+        103
+      ]
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-humanos-extracao-camadas\\Arena\\tmp\\humanos-camadas\\01SWORD.CFA-0.png",
+      "sha256": "94d5c0156cc79bfe2f55f25f12cd4815e12a1398455463570c8dd1f23c613ff3",
+      "size": [
+        72,
+        61
+      ]
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-humanos-extracao-camadas\\Arena\\tmp\\humanos-camadas\\01SWORD.CFA-1.png",
+      "sha256": "d1e3ebd966b8593e8f86bac08801620bd8a129ea1551e4722981bb8fe7e5b09c",
+      "size": [
+        72,
+        61
+      ]
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-humanos-extracao-camadas\\Arena\\tmp\\humanos-camadas\\01SWORD.CFA-2.png",
+      "sha256": "dde22735ffd12bd19f0c550cc571a7aa131347ba9c220f45f6bf6dcb2788f41b",
+      "size": [
+        72,
+        61
+      ]
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-spellsword-extracao-chn\\Arena\\tmp\\spellsword-chn\\01CHNWLK.CFA-0.png",
+      "sha256": "49e3b7901f6a58cdc7043281e124f55ede767d6625d40046e117538405d2a7d6",
+      "size": [
+        40,
+        102
+      ],
+      "role": "Walk0 visual posture, reported casting frame by static research"
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-spellsword-extracao-ltr\\Arena\\tmp\\spellsword-ltr\\01LTRWLK.CFA-0.png",
+      "sha256": "0afdbcc19feb57b547e42d57bf3f9997c83bfc41312c25011b16e1e43aff48f1",
+      "size": [
+        40,
+        104
+      ],
+      "role": "Walk0 visual posture, reported casting frame by static research"
+    }
+  ],
+  "originalMontage": "tmp/spellsword-espada/original-attack-reference.png",
+  "originalPixelsIgnored": true,
+  "research": [
+    "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md",
+    "doc/SPELLSWORD_EXTRACAO_CHN.md",
+    "doc/SPELLSWORD_EXTRACAO_LTR.md",
+    "doc/referencias/INVENTARIO_EXTRACOES_ORIGINAIS.md"
+  ],
+  "interpretation": "Same index body/weapon and weapon drawn after body from static research, not DOS observation. No original timings established.",
+  "consumer": [
+    "js/plugins/Arena_BattleMotion.js",
+    "js/plugins/MV_MotionTimeline.js",
+    "data/ArenaBattleMotion.json"
+  ],
+  "precedent": "tools/export-mage-hurt.py and doc/arte/mage-v01/hurt-motion.json for presentation only; no Mage anatomy/motion copied",
+  "approvedMaster": {
+    "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\spellsword-v02\\art\\masters\\spellsword-v02\\battle-source.png",
+    "sha256": "56591ff8c9e3477794fbb52183e65c36bcbafd839f3fb939dd0b8a424077e3cb",
+    "approvedCommit": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e"
+  },
+  "staticEvidence": {
+    "path": "doc/evidencias/humanos-dano-derrota.json",
+    "sha256": "4d28bb4bbebe267a64ab91815b982ab3d16297d1d759d7f5ff5ff59de30daf7d",
+    "role": "Previously integrated static interpretation; no new executable analysis or gameplay observation"
+  }
+}

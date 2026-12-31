@@ -1,0 +1,46 @@
+{
+  "base": "0dde53639a09314c501e12a937e2bd6afb179eab",
+  "explicitApprovals": {
+    "swordAttack": "f52b23d29520566a066d75e2b5ba4bb9bc47ae89",
+    "casting": "0dde53639a09314c501e12a937e2bd6afb179eab",
+    "decision": "Owner explicitly approved both; no integration/functional approval"
+  },
+  "previousApprovals": {
+    "static": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+    "walking": "03f1d76f55177b61462013dd7ff5a6f8c3683a1d"
+  },
+  "scope": "ONE generic hurt reaction, facing LEFT, impact from LEFT; no fall, death, blood, persistent wound, magic or rules",
+  "identity": "Same blond clean-shaven adult man, steel chainmail, burgundy leather bracers/belt, dark boots and steel knees; same sword firmly RIGHT anatomical hand",
+  "phases": [
+    "Initial impact: shoulders and head yield modestly RIGHT, feet planted, gaze remains LEFT",
+    "Peak recoil: torso leans back slightly RIGHT, knees flex moderately, right hand follows body with sword low-left, free left arm balances",
+    "Recovery: torso/head recover, knees straighten, right grip brings blade back to low guard",
+    "Return: same upright posture/stance and low right-hand sword as approved idle"
+  ],
+  "format": {
+    "cell": [
+      192,
+      160
+    ],
+    "sheet": [
+      768,
+      160
+    ],
+    "frames": 4,
+    "anchor": [
+      96,
+      160
+    ],
+    "ground": 152,
+    "bodyHeight": 88,
+    "durationsTicks": [
+      5,
+      7,
+      8,
+      10
+    ],
+    "impact": null
+  },
+  "physicalContinuity": "Fixed shoe-pair pivot and support; recoil in torso/head only, no cumulative translation, hand switch, weapon loss or extra body crossing",
+  "evidence": "Original examined CHN/LTR lack hurt frames; original reportedly holds current frame and adds separate blood effect by static research, not DOS observation. Own hurt gesture is deliberate adaptation."
+}
