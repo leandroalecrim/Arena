@@ -433,6 +433,14 @@
         "ref": "56f1d51a2a610f1b9320b8fbf5a6c36877006b5a",
         "path": "art/candidates/spellsword-dano-v01/Arena_Combat_spellsword_hurt_v01.png"
       }
+    },
+    {
+      "path": "art/candidates/spellsword-queda-v01/Arena_Combat_spellsword_fall_v01.png",
+      "sha256": "203e3d2a243722dbdfaf48650a1a5e600efd3447d6a982a724f6aa5a6a4a97ae",
+      "size": [
+        1152,
+        160
+      ]
     }
   ]
 }

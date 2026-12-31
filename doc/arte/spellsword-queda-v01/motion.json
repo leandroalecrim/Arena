@@ -1,0 +1,71 @@
+{
+  "status": "candidate only; no registration",
+  "file": "art/candidates/spellsword-queda-v01/Arena_Combat_spellsword_fall_v01.png",
+  "cell": [
+    192,
+    160
+  ],
+  "ground": 152,
+  "motion": {
+    "frames": [
+      {
+        "rect": [
+          0,
+          0,
+          192,
+          160
+        ],
+        "duration": 8
+      },
+      {
+        "rect": [
+          192,
+          0,
+          192,
+          160
+        ],
+        "duration": 10
+      },
+      {
+        "rect": [
+          384,
+          0,
+          192,
+          160
+        ],
+        "duration": 10
+      },
+      {
+        "rect": [
+          576,
+          0,
+          192,
+          160
+        ],
+        "duration": 10
+      },
+      {
+        "rect": [
+          768,
+          0,
+          192,
+          160
+        ],
+        "duration": 12
+      },
+      {
+        "rect": [
+          960,
+          0,
+          192,
+          160
+        ],
+        "duration": 36
+      }
+    ],
+    "loop": false,
+    "impact": null
+  },
+  "finalPose": "last frame remains; no return to idle",
+  "note": "combat fall only; no defeat rule, map corpse, loot or persistence"
+}

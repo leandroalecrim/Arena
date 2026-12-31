@@ -115,5 +115,12 @@
     "path": "doc/evidencias/humanos-dano-derrota.json",
     "sha256": "4d28bb4bbebe267a64ab91815b982ab3d16297d1d759d7f5ff5ff59de30daf7d",
     "role": "Previously integrated static interpretation; no new executable analysis or gameplay observation"
+  },
+  "generation": {
+    "tool": "native image_gen",
+    "calls": 1,
+    "outputOriginal": "C:/Users/hplea/.codex/generated_images/01a174c8-fc02-7100-bd7c-ad4775302730/exec-cafaac3a-8187-405c-a586-4d4c6426beab.png",
+    "versionedMaster": "art/masters/spellsword-queda-v01/source.png",
+    "sha256": "b185d2645d793ca3b4b31111f9c4dd82ab37910d78121063ea4edf231cf38615"
   }
 }

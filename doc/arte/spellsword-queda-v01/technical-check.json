@@ -1,0 +1,40 @@
+{
+  "status": "technical-pass_visual-pending",
+  "frames": 6,
+  "cell": [
+    192,
+    160
+  ],
+  "playOnce": true,
+  "finalHoldMs": 3000,
+  "noReturnToIdle": true,
+  "originalReferencesVerified": 11,
+  "oneBodyDensity": true,
+  "occupiedHeightIndicators": [
+    88,
+    77,
+    55,
+    45,
+    35,
+    35
+  ],
+  "lastSettlingBoxDelta": [
+    0,
+    0,
+    2,
+    0
+  ],
+  "apparentBladeIndicators": [
+    29.63,
+    30.8,
+    30.36,
+    31.46,
+    30.77,
+    30.96
+  ],
+  "limits": [
+    "Variable height/contact is expected; no standing-body height/support test applied",
+    "Geometry does not certify anatomy, weight, grip, body or sword continuity",
+    "No runtime, corpse, loot or personal-save tests"
+  ]
+}

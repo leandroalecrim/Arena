@@ -1,0 +1,82 @@
+{
+  "method": "Manual source registration after inspecting floor contacts and initial body; no physics inferred from alpha",
+  "initialBodyHeightSource": 510,
+  "worldAxes": [
+    360,
+    950,
+    360,
+    950,
+    360,
+    950
+  ],
+  "floorContactY": [
+    530,
+    530,
+    944,
+    940,
+    1274,
+    1274
+  ],
+  "bladeEndpoints": [
+    [
+      [
+        195,
+        301
+      ],
+      [
+        32,
+        355
+      ]
+    ],
+    [
+      [
+        780,
+        345
+      ],
+      [
+        607,
+        389
+      ]
+    ],
+    [
+      [
+        193,
+        882
+      ],
+      [
+        24,
+        931
+      ]
+    ],
+    [
+      [
+        790,
+        921
+      ],
+      [
+        608,
+        932
+      ]
+    ],
+    [
+      [
+        215,
+        1252
+      ],
+      [
+        37,
+        1263
+      ]
+    ],
+    [
+      [
+        804,
+        1251
+      ],
+      [
+        625,
+        1263
+      ]
+    ]
+  ]
+}
