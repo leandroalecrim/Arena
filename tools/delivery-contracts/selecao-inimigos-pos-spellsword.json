@@ -12,7 +12,6 @@
     "js/**",
     "img/**",
     "art/**",
-    "audio/**",
     ".github/**",
     "index.html",
     "tools/pages-package-policy.json",
