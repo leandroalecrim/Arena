@@ -45,6 +45,8 @@ Automatizados arquivos/dimensões/grade, alfa/margens, quatro quadros distintos,
 
 Resultados: `arte/spellsword-dano-v01/technical-check.json`, `repeatability.json` e `delivery-check.json`. Verificador local certifica escopo e contratos declarados, não todos os bugs ou qualidade visual. Critérios de integração, distribuição, combate funcional e persistência são não aplicáveis. Sem bateria de campanha, alteração/acesso a saves pessoais ou aprovação manual presumida.
 
+Resultado executado: checker `technical-pass_visual-pending`, onze arquivos originais disponíveis conferidos por hash, mestre aprovado e evidência estática conferidos. Duas exportações geraram os mesmos hashes de folha, manifesto, descritor, prancha e GIF. Sintaxe Python, JSON e vínculos documentais passaram. Altura corporal indicada85,53–88px, com flexão/recuo, e eixo aparente estimado da lâmina26,92–28,97px; escala única88/606 e apoio152. São medidas de inspeção, não aprovação de qualidade visual. Verificador `technical_pass`, zero divergências obrigatórias: escopo, arquivos protegidos, imagens fixadas, quatro propostas declaradas e declaração local do Pages preservados. Relatório versionado referente à produção `f9c9b92`; a revisão final após registrar evidências também executa o verificador. Runtime, dados, imagens anteriores e auxiliar compartilhado sem diff. Não houve consulta online do Pages, teste de campanha ou execução funcional.
+
 ## Isolamento e retenção
 
 Todos os PNGs anteriores, runtime, dados, mapas, habilidades, parâmetros e recompensas permanecem intactos. Nenhum cadastro no piloto/campanha ou merge em main/develop. Propostas anteriores e seleção mundial preservadas separadamente. Pages congelado em `mq02-test-42bd59e`, sem deploy, tag ou release.
