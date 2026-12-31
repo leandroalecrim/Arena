@@ -1,0 +1,40 @@
+{
+  "base": "e490b90139e63e296fba3be981844f4f88583b27",
+  "v01Decision": "Owner rejected: deliberate crouch/palm support/hip accommodation and propped final trunk, not involuntary defeat fall",
+  "purpose": "ONE visual revision, no integration, registration or new action",
+  "identity": "Preserve approved male blond clean-shaven face steel chainmail burgundy leather boots steel knees right-hand sword",
+  "phases": [
+    "Balance breaks: knees give way, body weight starts pitching LEFT, no deliberate squat",
+    "Legs collapse sideways under weight; torso diagonally falling, free LEFT hand reacts in air rather than finding stable support",
+    "Unsupported descent: torso approaches horizontal; head/shoulder travel down-left, bent legs trail right; no kneeling tableau or hand-braced pause",
+    "Shoulder/left side and hip contact floor with weight; elbow folds, does not prop torso",
+    "Head/upper torso settle all the way down, free left arm slack on floor, legs asymmetric/relaxed",
+    "Final body entirely relaxed with cheek/head and shoulder low on ground; no raised chest, elbow rest or return"
+  ],
+  "sword": "Right fingers remain around grip; right arm follows fall passively, blade stays outside body and ends flat in front pointing LEFT; no deliberate laying down, release, duplication or penetration",
+  "format": {
+    "frames": 6,
+    "height": 160,
+    "widthChoices": [
+      192,
+      224,
+      256,
+      288
+    ],
+    "initialBodyHeight": 88,
+    "oneBodyScale": true,
+    "ground": 152,
+    "loop": false,
+    "impact": null,
+    "durationsTicks": [
+      8,
+      10,
+      10,
+      10,
+      12,
+      36
+    ]
+  },
+  "comparison": "Keep v01 timing unchanged; compare actual poses: imbalance, lack of palm brace, shoulder/body impact and fully relaxed final position",
+  "limits": "No blood, effects, sound, map corpse, loot, persistence, rules, runtime or approved PNG edits; original families lack own fall frames; adaptation not observed DOS motion"
+}
