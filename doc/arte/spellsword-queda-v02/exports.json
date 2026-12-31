@@ -1,0 +1,371 @@
+{
+  "status": "candidate awaiting visual approval",
+  "candidate": {
+    "file": "art/candidates/spellsword-queda-v02/Arena_Combat_spellsword_fall_v02.png",
+    "sha256": "809e8a1384d2bc6e913d079ab01f53b4366bfad1ee812e830ba1fbf5e8d3e44a",
+    "size": [
+      1152,
+      160
+    ],
+    "cell": [
+      192,
+      160
+    ]
+  },
+  "master": {
+    "file": "art/masters/spellsword-queda-v02/source.png",
+    "sha256": "6f505c36c2e5615993968187381174daf8ec24fd19fa277563cec4bdcd3d960d",
+    "size": [
+      1193,
+      1319
+    ]
+  },
+  "approvedIdle": {
+    "file": "doc/arte/spellsword-walk-v01/referencias/approved-battle.png",
+    "sha256": "16194359ba0328d8fe3bff298f2e5e2f9486b7730489446a484bffbb06d452ef",
+    "exactPixelReuse": true
+  },
+  "framing": {
+    "widthsTried": [
+      192
+    ],
+    "width": 192,
+    "idlePadding": 0,
+    "ground": 152,
+    "nativePivot": 96,
+    "scale": 0.20608899297423888
+  },
+  "transforms": [
+    {
+      "index": 0,
+      "phase": "Equilíbrio rompe",
+      "sourceBox": [
+        9,
+        35,
+        510,
+        462
+      ],
+      "scale": 0.20608899297423888,
+      "sourceWorldAxis": 360,
+      "floorContactSourceY": 462,
+      "nativeDestination": [
+        24,
+        64
+      ],
+      "resizedFigure": [
+        103,
+        88
+      ],
+      "approximateBladeEndpointsSource": [
+        [
+          149,
+          297
+        ],
+        [
+          10,
+          344
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 30.24,
+      "destination": [
+        24,
+        64
+      ],
+      "occupiedBox": [
+        24,
+        64,
+        127,
+        152
+      ],
+      "occupiedHeight": 88,
+      "rgbaSha256": "3f15248dfead900001f182847f8314edea643efe32e0f67c3d9fcaaec4cd4766"
+    },
+    {
+      "index": 1,
+      "phase": "Pernas cedem",
+      "sourceBox": [
+        581,
+        100,
+        1147,
+        450
+      ],
+      "scale": 0.20608899297423888,
+      "sourceWorldAxis": 950,
+      "floorContactSourceY": 462,
+      "nativeDestination": [
+        20,
+        77
+      ],
+      "resizedFigure": [
+        117,
+        72
+      ],
+      "approximateBladeEndpointsSource": [
+        [
+          715,
+          377
+        ],
+        [
+          582,
+          414
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 28.45,
+      "destination": [
+        20,
+        77
+      ],
+      "occupiedBox": [
+        20,
+        77,
+        137,
+        149
+      ],
+      "occupiedHeight": 72,
+      "rgbaSha256": "1a0cbe7fec97f5c1ab042b4c43d0e2e912361307aa7014195c81dd50f34719b6"
+    },
+    {
+      "index": 2,
+      "phase": "Queda sem apoio",
+      "sourceBox": [
+        13,
+        587,
+        556,
+        835
+      ],
+      "scale": 0.20608899297423888,
+      "sourceWorldAxis": 360,
+      "floorContactSourceY": 835,
+      "nativeDestination": [
+        24,
+        101
+      ],
+      "resizedFigure": [
+        112,
+        51
+      ],
+      "approximateBladeEndpointsSource": [
+        [
+          162,
+          809
+        ],
+        [
+          14,
+          834
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 30.93,
+      "destination": [
+        24,
+        101
+      ],
+      "occupiedBox": [
+        24,
+        101,
+        136,
+        152
+      ],
+      "occupiedHeight": 51,
+      "rgbaSha256": "9f020682c1a9316521dafa1923314e23b1722d4416ce3829ac8594dd6ef0b99e"
+    },
+    {
+      "index": 3,
+      "phase": "Contato do ombro",
+      "sourceBox": [
+        576,
+        655,
+        1178,
+        835
+      ],
+      "scale": 0.20608899297423888,
+      "sourceWorldAxis": 950,
+      "floorContactSourceY": 835,
+      "nativeDestination": [
+        19,
+        115
+      ],
+      "resizedFigure": [
+        124,
+        37
+      ],
+      "approximateBladeEndpointsSource": [
+        [
+          731,
+          819
+        ],
+        [
+          576,
+          824
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 31.96,
+      "destination": [
+        19,
+        115
+      ],
+      "occupiedBox": [
+        19,
+        115,
+        143,
+        152
+      ],
+      "occupiedHeight": 37,
+      "rgbaSha256": "8122753a9662e181e5d72585ac831ff7e9fcac84ba9fa18ee7b2abb18bc66bf8"
+    },
+    {
+      "index": 4,
+      "phase": "Corpo cede",
+      "sourceBox": [
+        9,
+        1055,
+        568,
+        1225
+      ],
+      "scale": 0.20608899297423888,
+      "sourceWorldAxis": 360,
+      "floorContactSourceY": 1226,
+      "nativeDestination": [
+        24,
+        117
+      ],
+      "resizedFigure": [
+        115,
+        35
+      ],
+      "approximateBladeEndpointsSource": [
+        [
+          171,
+          1209
+        ],
+        [
+          10,
+          1214
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 33.2,
+      "destination": [
+        24,
+        117
+      ],
+      "occupiedBox": [
+        24,
+        117,
+        139,
+        152
+      ],
+      "occupiedHeight": 35,
+      "rgbaSha256": "5f112d411c3d447caf76e6858ac4690836c6a12112a6442c83a58ca6febcc8cf"
+    },
+    {
+      "index": 5,
+      "phase": "Relaxado no chão",
+      "sourceBox": [
+        597,
+        1053,
+        1183,
+        1226
+      ],
+      "scale": 0.20608899297423888,
+      "sourceWorldAxis": 950,
+      "floorContactSourceY": 1226,
+      "nativeDestination": [
+        23,
+        116
+      ],
+      "resizedFigure": [
+        121,
+        36
+      ],
+      "approximateBladeEndpointsSource": [
+        [
+          768,
+          1209
+        ],
+        [
+          598,
+          1215
+        ]
+      ],
+      "apparentBladeAxisIndicatorPx": 35.06,
+      "destination": [
+        23,
+        116
+      ],
+      "occupiedBox": [
+        23,
+        116,
+        144,
+        152
+      ],
+      "occupiedHeight": 36,
+      "rgbaSha256": "dd6e7089e99cc764dafef16105182c3b8aff3c7c5639836907f35ae75db425b8"
+    }
+  ],
+  "board": {
+    "file": "doc/arte/spellsword-queda-v02/prancha-queda-1x1-2x.png",
+    "sha256": "67da7e9e75547ec10eadcdfe71a1fbb1893ec1d0ab6553fb14a06360d6fbe3c3"
+  },
+  "preview": {
+    "file": "doc/arte/spellsword-queda-v02/preview.gif",
+    "sha256": "5bf6a51a89afdb6c07b49c85f75ad40946efd3c74add0b36db9236e594477984",
+    "frames": 7,
+    "durationsMs": [
+      400,
+      130,
+      170,
+      170,
+      170,
+      200,
+      3000
+    ],
+    "playOnce": true
+  },
+  "backdrop": {
+    "file": "doc/evidencias/hammerfell-dungeon39/12-combate-goblin.png",
+    "sha256": "0c3733f309f617b28e242637be60bdedbaf3dfaac72edf18292bc0ce9f3ef4b9",
+    "crop": [
+      304,
+      226,
+      496,
+      386
+    ]
+  },
+  "limits": [
+    "Decreasing occupied height is expected, not shrinking body scale",
+    "Technical indicators do not approve anatomy, weight or weapon continuity",
+    "No runtime, map corpse or loot rules"
+  ],
+  "headTravelIndicators": [
+    [
+      65,
+      72
+    ],
+    [
+      52,
+      85
+    ],
+    [
+      48,
+      110
+    ],
+    [
+      47,
+      126
+    ],
+    [
+      45,
+      133
+    ],
+    [
+      43,
+      133
+    ]
+  ],
+  "comparison": {
+    "file": "doc/arte/spellsword-queda-v02/comparison-v01-v02.png",
+    "sha256": "3f3c4626d78890aa8643fa689c21b34d8d8a6cd05beb68075b2997db010f1ac4",
+    "v01": "art/candidates/spellsword-queda-v01/Arena_Combat_spellsword_fall_v01.png",
+    "v01Sha256": "203e3d2a243722dbdfaf48650a1a5e600efd3447d6a982a724f6aa5a6a4a97ae",
+    "sameTiming": true
+  }
+}

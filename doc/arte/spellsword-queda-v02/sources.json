@@ -120,5 +120,12 @@
     "commit": "e490b90139e63e296fba3be981844f4f88583b27",
     "status": "rejected visual, retained history; never a positive style/movement reference",
     "path": "art/candidates/spellsword-queda-v01/Arena_Combat_spellsword_fall_v01.png"
+  },
+  "generation": {
+    "tool": "native image_gen",
+    "calls": 1,
+    "outputOriginal": "C:/Users/hplea/.codex/generated_images/01a174c8-fc02-7100-bd7c-ad4775302730/exec-70cd97a6-ea1f-4dac-804e-82d63b005e12.png",
+    "versionedMaster": "art/masters/spellsword-queda-v02/source.png",
+    "sha256": "6f505c36c2e5615993968187381174daf8ec24fd19fa277563cec4bdcd3d960d"
   }
 }

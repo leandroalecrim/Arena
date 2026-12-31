@@ -448,6 +448,14 @@
         1152,
         160
       ]
+    },
+    {
+      "path": "art/candidates/spellsword-queda-v02/Arena_Combat_spellsword_fall_v02.png",
+      "sha256": "809e8a1384d2bc6e913d079ab01f53b4366bfad1ee812e830ba1fbf5e8d3e44a",
+      "size": [
+        1152,
+        160
+      ]
     }
   ]
 }

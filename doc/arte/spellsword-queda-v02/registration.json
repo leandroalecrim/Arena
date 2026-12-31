@@ -1,0 +1,117 @@
+{
+  "method": "Manual inspection of source floor/world axes, not auto-support inferred from alpha; row1 second foot is above shared floor during collapse",
+  "initialBodyHeightSource": 427,
+  "worldAxes": [
+    360,
+    950,
+    360,
+    950,
+    360,
+    950
+  ],
+  "floorContactY": [
+    462,
+    462,
+    835,
+    835,
+    1226,
+    1226
+  ],
+  "bladeEndpoints": [
+    [
+      [
+        149,
+        297
+      ],
+      [
+        10,
+        344
+      ]
+    ],
+    [
+      [
+        715,
+        377
+      ],
+      [
+        582,
+        414
+      ]
+    ],
+    [
+      [
+        162,
+        809
+      ],
+      [
+        14,
+        834
+      ]
+    ],
+    [
+      [
+        731,
+        819
+      ],
+      [
+        576,
+        824
+      ]
+    ],
+    [
+      [
+        171,
+        1209
+      ],
+      [
+        10,
+        1214
+      ]
+    ],
+    [
+      [
+        768,
+        1209
+      ],
+      [
+        598,
+        1215
+      ]
+    ]
+  ],
+  "contactNotes": [
+    "Feet begin yielding; head/torso lean left relative fixed shoe-pair origin",
+    "Free hand off floor; legs fold; foot lifts above source floor",
+    "Torso drops without palm brace; blade stays outside body",
+    "Shoulder/side contacts; elbow is not a load-bearing prop",
+    "Cheek/head low, relaxed trunk; no head pillow arm",
+    "Final pose held; slack arm, no raised chest"
+  ],
+  "headCentersSource": [
+    [
+      210,
+      75
+    ],
+    [
+      735,
+      140
+    ],
+    [
+      130,
+      630
+    ],
+    [
+      710,
+      710
+    ],
+    [
+      110,
+      1135
+    ],
+    [
+      695,
+      1134
+    ]
+  ],
+  "indicatorNote": "Estimated head centers for trajectory inspection only, not anatomy/weight validation; floor152 is a registration line, not constant occupied bottom"
+}

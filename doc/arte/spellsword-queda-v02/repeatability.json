@@ -1,0 +1,11 @@
+{
+  "twoExportsIdentical": true,
+  "hashes": {
+    "art/candidates/spellsword-queda-v02/Arena_Combat_spellsword_fall_v02.png": "809e8a1384d2bc6e913d079ab01f53b4366bfad1ee812e830ba1fbf5e8d3e44a",
+    "doc/arte/spellsword-queda-v02/exports.json": "ae8d027d5548e0225d7b916072273f0ec5c30479e2b7ec9ffeacbd2e2cca772a",
+    "doc/arte/spellsword-queda-v02/motion.json": "f907d0186bcfe3a427dd32b7b530dadaf2a402509c2a121a7dd31babafec02fc",
+    "doc/arte/spellsword-queda-v02/preview.gif": "5bf6a51a89afdb6c07b49c85f75ad40946efd3c74add0b36db9236e594477984",
+    "doc/arte/spellsword-queda-v02/prancha-queda-1x1-2x.png": "67da7e9e75547ec10eadcdfe71a1fbb1893ec1d0ab6553fb14a06360d6fbe3c3",
+    "doc/arte/spellsword-queda-v02/comparison-v01-v02.png": "3f3c4626d78890aa8643fa689c21b34d8d8a6cd05beb68075b2997db010f1ac4"
+  }
+}
