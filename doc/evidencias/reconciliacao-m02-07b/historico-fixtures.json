@@ -1,0 +1,290 @@
+{
+  "base": "717ce608072856463d3597fa5494da1f4b7908fa",
+  "history": [
+    {
+      "ref": "5777986",
+      "commit": "57779864776cef1faf009f6dd3d9c74839473669",
+      "inventory": 19,
+      "configured": 15,
+      "pending": [
+        {
+          "original": [
+            84,
+            61
+          ],
+          "resource": "GHOUL.DFA"
+        },
+        {
+          "original": [
+            87,
+            61
+          ],
+          "resource": "GHOUL.DFA"
+        },
+        {
+          "original": [
+            63,
+            74
+          ],
+          "resource": "HELLHOUN.DFA"
+        },
+        {
+          "original": [
+            65,
+            74
+          ],
+          "resource": "HELLHOUN.DFA"
+        }
+      ],
+      "ghouls": []
+    },
+    {
+      "ref": "be83458",
+      "commit": "be83458db640e1a587cad6141ef5fa7f50f9f933",
+      "inventory": 19,
+      "configured": 17,
+      "pending": [
+        {
+          "original": [
+            84,
+            61
+          ],
+          "resource": "GHOUL.DFA"
+        },
+        {
+          "original": [
+            87,
+            61
+          ],
+          "resource": "GHOUL.DFA"
+        }
+      ],
+      "ghouls": []
+    },
+    {
+      "ref": "edce2e1^",
+      "commit": "fba5518ac451a2bd07a7e267a73a3c836b196597",
+      "inventory": 19,
+      "configured": 17,
+      "pending": [
+        {
+          "original": [
+            84,
+            61
+          ],
+          "resource": "GHOUL.DFA"
+        },
+        {
+          "original": [
+            87,
+            61
+          ],
+          "resource": "GHOUL.DFA"
+        }
+      ],
+      "ghouls": []
+    },
+    {
+      "ref": "edce2e1",
+      "commit": "edce2e1a12f704774b7dc374d6c033881b7c999c",
+      "inventory": 19,
+      "configured": 19,
+      "pending": [],
+      "ghouls": [
+        {
+          "id": "fang.2.enemy.mif84.61",
+          "eventId": 56,
+          "origin": [
+            27,
+            27
+          ],
+          "sourceOriginal": [
+            84,
+            61
+          ],
+          "sourceFlat": "FANG2 flat56 GHOUL.DFA / ITEM41",
+          "enemyId": 5,
+          "troopId": 6,
+          "questSpecific": true,
+          "radius": 2,
+          "interval": 90,
+          "regions": [
+            4
+          ],
+          "scale": 1
+        },
+        {
+          "id": "fang.2.enemy.mif87.61",
+          "eventId": 57,
+          "origin": [
+            18,
+            27
+          ],
+          "sourceOriginal": [
+            87,
+            61
+          ],
+          "sourceFlat": "FANG2 flat56 GHOUL.DFA / ITEM41",
+          "enemyId": 5,
+          "troopId": 6,
+          "questSpecific": true,
+          "radius": 2,
+          "interval": 90,
+          "regions": [
+            4
+          ],
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "ref": "717ce608072856463d3597fa5494da1f4b7908fa",
+      "commit": "717ce608072856463d3597fa5494da1f4b7908fa",
+      "inventory": 19,
+      "configured": 19,
+      "pending": [],
+      "ghouls": [
+        {
+          "id": "fang.2.enemy.mif84.61",
+          "eventId": 56,
+          "origin": [
+            27,
+            27
+          ],
+          "sourceOriginal": [
+            84,
+            61
+          ],
+          "sourceFlat": "FANG2 flat56 GHOUL.DFA / ITEM41",
+          "enemyId": 5,
+          "troopId": 6,
+          "questSpecific": true,
+          "radius": 2,
+          "interval": 90,
+          "regions": [
+            4
+          ],
+          "scale": 1
+        },
+        {
+          "id": "fang.2.enemy.mif87.61",
+          "eventId": 57,
+          "origin": [
+            18,
+            27
+          ],
+          "sourceOriginal": [
+            87,
+            61
+          ],
+          "sourceFlat": "FANG2 flat56 GHOUL.DFA / ITEM41",
+          "enemyId": 5,
+          "troopId": 6,
+          "questSpecific": true,
+          "radius": 2,
+          "interval": 90,
+          "regions": [
+            4
+          ],
+          "scale": 1
+        }
+      ]
+    }
+  ],
+  "addedByIslandCommit": [
+    {
+      "id": "fang.2.enemy.mif84.61",
+      "eventId": 56,
+      "origin": [
+        27,
+        27
+      ],
+      "sourceOriginal": [
+        84,
+        61
+      ],
+      "sourceFlat": "FANG2 flat56 GHOUL.DFA / ITEM41",
+      "enemyId": 5,
+      "troopId": 6,
+      "questSpecific": true,
+      "radius": 2,
+      "interval": 90,
+      "regions": [
+        4
+      ],
+      "scale": 1
+    },
+    {
+      "id": "fang.2.enemy.mif87.61",
+      "eventId": 57,
+      "origin": [
+        18,
+        27
+      ],
+      "sourceOriginal": [
+        87,
+        61
+      ],
+      "sourceFlat": "FANG2 flat56 GHOUL.DFA / ITEM41",
+      "enemyId": 5,
+      "troopId": 6,
+      "questSpecific": true,
+      "radius": 2,
+      "interval": 90,
+      "regions": [
+        4
+      ],
+      "scale": 1
+    }
+  ],
+  "previous17Preserved": true,
+  "fixtures": [
+    {
+      "name": "missing",
+      "status": "expected_failure",
+      "findings": [
+        "config absent/duplicated 84,61",
+        "unexpected/absent generated encounter events",
+        "unexpected generated encounter 56",
+        "19-source-record scope mismatch"
+      ]
+    },
+    {
+      "name": "duplicate",
+      "status": "expected_failure",
+      "findings": [
+        "duplicate config-position",
+        "duplicate config-id",
+        "duplicate config-event",
+        "config absent/duplicated 84,61",
+        "unexpected/absent generated encounter events",
+        "19-source-record scope mismatch"
+      ]
+    },
+    {
+      "name": "coordinate",
+      "status": "expected_failure",
+      "findings": [
+        "projection mismatch 84,61"
+      ]
+    },
+    {
+      "name": "species",
+      "status": "expected_failure",
+      "findings": [
+        "species/troop substituted 84,61"
+      ]
+    },
+    {
+      "name": "generated-event",
+      "status": "expected_failure",
+      "findings": [
+        "generated note mismatch 84,61",
+        "unexpected generated encounter 56"
+      ]
+    }
+  ],
+  "fixtureScope": "In-memory mutations only; no data or map written",
+  "browserExecuted": false,
+  "originalExecuted": false
+}

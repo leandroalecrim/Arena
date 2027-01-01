@@ -8699,5 +8699,47 @@
     "sourceOfTruth": "levels[].geometryTriage; levels[0].passages.geometryCompletion",
     "manualEvaluation": "postponed, not approval",
     "scope": "No M03, Stonekeep, Rihad, lower-level rules or encounter/loot-table change."
+  },
+  "encounterReconciliation": {
+    "base": "717ce608072856463d3597fa5494da1f4b7908fa",
+    "record": "../FANG_CELAS_M02_06A.md#reconciliação-vigente-de-m02-07b--inventário-cadastro-e-mapa",
+    "evidence": "../evidencias/reconciliacao-m02-07b/cruzamento.json",
+    "historyEvidence": "../evidencias/reconciliacao-m02-07b/historico-fixtures.json",
+    "scope": "Level2 original placed-creature records only; excludes scripted retaliation, treasures, random encounters, geometry completeness and manual approval",
+    "counts": {
+      "source": 19,
+      "matrix": 19,
+      "configured": 19,
+      "generated": 19
+    },
+    "composition": {
+      "SKELETON": 11,
+      "LIZRDMAN": 4,
+      "HELLHOUN": 2,
+      "GHOUL": 2
+    },
+    "result": "19 individual links match; no missing/duplicate/unexpected/substituted/misprojected occurrence detected",
+    "historicalTransition": {
+      "before": 17,
+      "after": 19,
+      "commit": "edce2e1a12f704774b7dc374d6c033881b7c999c",
+      "sameIslandGhouls": [
+        [
+          84,
+          61
+        ],
+        [
+          87,
+          61
+        ]
+      ]
+    },
+    "technicalEvidence": "Static cross-check now; historic disposable-browser native contacts and protected round trip in fang-ilha-protecao/resultado.json; no browser execution repeated",
+    "notResolved": [
+      "34 dry source cells in two branches; access evidence insufficient",
+      "82 raised-volume source cells; no generalized traversal conclusion",
+      "manual campaign evaluation and M02-BAL deferred"
+    ],
+    "closure": "M02-07B and M02 remain open; no functional modification"
   }
 }

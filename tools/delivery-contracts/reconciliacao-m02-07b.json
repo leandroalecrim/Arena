@@ -79,5 +79,63 @@
       "id": "WARDROBE-niches",
       "status": "pending"
     }
+  ],
+  "protectedFields": [
+    {
+      "path": "doc/mapas/FANG_COBERTURA_M02.json",
+      "pointer": "/source"
+    },
+    {
+      "path": "doc/mapas/FANG_COBERTURA_M02.json",
+      "pointer": "/sha256"
+    },
+    {
+      "path": "doc/mapas/FANG_COBERTURA_M02.json",
+      "pointer": "/levels"
+    },
+    {
+      "path": "doc/mapas/FANG_COBERTURA_M02.json",
+      "pointer": "/coordinates"
+    },
+    {
+      "path": "doc/mapas/FANG_COBERTURA_M02.json",
+      "pointer": "/method"
+    },
+    {
+      "path": "doc/mapas/FANG_COBERTURA_M02.json",
+      "pointer": "/materialAreas"
+    },
+    {
+      "path": "doc/mapas/FANG_COBERTURA_M02.json",
+      "pointer": "/integratedTotals"
+    },
+    {
+      "path": "doc/mapas/FANG_COBERTURA_M02.json",
+      "pointer": "/publication"
+    },
+    {
+      "path": "doc/mapas/FANG_COBERTURA_M02.json",
+      "pointer": "/closingReview"
+    },
+    {
+      "path": "doc/mapas/FANG_COBERTURA_M02.json",
+      "pointer": "/assetUpdate"
+    },
+    {
+      "path": "doc/mapas/FANG_COBERTURA_M02.json",
+      "pointer": "/geometryDelivery"
+    }
+  ],
+  "counts": [
+    {
+      "path": "data/ArenaCampaign.json",
+      "pointer": "/areas/6/encounters/entries",
+      "equals": 19
+    },
+    {
+      "path": "doc/mapas/FANG_COBERTURA_M02.json",
+      "pointer": "/levels/1/encounters",
+      "equals": 19
+    }
   ]
 }

@@ -1,5 +1,73 @@
 # Fang Lair — cobertura funcional e histórico do M02
 
+## Reconciliação vigente de M02-07B — inventário, cadastro e mapa
+
+Base develop **717ce608072856463d3597fa5494da1f4b7908fa**, feature `feature/reconciliacao-m02-07b`; contrato prévio `c60c5e9`. Esta conclusão prevalece sobre a linha antiga do backlog e sobre recomendações anteriores para reconciliá-la. Nenhum jogo, navegador, save, gerador ou executável original foi executado nesta entrega.
+
+### O que significa 19/19
+
+São **19 referências de criaturas colocadas no MAP1 do segundo LEVL** de `42068779.MIF`/`FANG2.INF`, com correspondência individual no cadastro de `fang-lair.lower` e nos eventos de `Map017`: **11 SKELETON + 4 LIZRDMAN + 2 HELLHOUN + 2 GHOUL**. Não é contagem de células transitáveis, áreas completas, batalhas aleatórias/respawn, avaliações manuais, tesouros ou exigência de derrotar todos. **O Servo de Tharn é o encontro roteirizado separado de M02-08 e não integra os 19.** As seis fontes da ilha e o fragmento têm contratos próprios; não aumentam essa contagem.
+
+Os dois ghouls antigos são os **mesmos** da ilha no nível2, MIF(84,61)/(87,61), não ghouls do primeiro nível nem novos registros ausentes. O recorte inicial de `FANG_NIVEL2_M02.json` abrangia X62–89/Y70–98 e não continha Y61; a planta ampliada vigente cobre X53–92/Y53–98. Não usar a projeção antiga desse recorte como coordenada do Map017 atual. Projeção vigente: **x=3+3×(92−MIF.X), y=3+3×(MIF.Y−53)**.
+
+### Por que os registros divergiam
+
+| Referência Git | Inventário original representado na matriz | Cadastrados no nível2 | Situação na versão |
+| --- | --- | --- | --- |
+| `57779864776cef1faf009f6dd3d9c74839473669` | 19 | 15 | Dois Hell Hounds e dois ghouls pendentes |
+| `be83458db640e1a587cad6141ef5fa7f50f9f933` | 19 | 17 | Hell Hounds integrados; ghouls da ilha ainda pendentes. Origem da redação conservada na linha M02-07B |
+| `fba5518ac451a2bd07a7e267a73a3c836b196597` (pai da integração da ilha) | 19 | 17 | Rota demonstrada somente no protótipo RAM Map021; não equivale a integração |
+| `edce2e1a12f704774b7dc374d6c033881b7c999c` | 19 | 19 | Integração da ilha por item de proteção, ghouls56/57 e seis fontes60–65; os17 registros anteriores preservados |
+| Base vigente `717ce60` | 19 | 19 | Mesmos dois ghouls, mesmas posições/vínculos; nenhuma ausência ou substituição detectada |
+
+Assim, **17/19 e 19/19 são estados de integração de versões diferentes do mesmo inventário**, não contagens incompatíveis de espécies ou níveis. Os 76 registros do nível1 somam 95 com os19 do nível2; a implantação da ilha mudou93/95 para95/95. A redação antiga era correta para a versão de17 e ficou desatualizada na tabela. [Histórico mecânico e cinco fixtures de defeitos](evidencias/reconciliacao-m02-07b/historico-fixtures.json). Os registros datados abaixo permanecem históricos, inclusive `FANG_LAVA_PROPOSTA_M02.json.encounters[].status=pending`: o próprio documento da proposta conserva a fase anterior e aponta a implementação em outro campo. O estado vigente vem da matriz/cadastro/mapa, não da proposta isolada.
+
+### Conferência individual vigente
+
+Leitura do inventário já extraído de MAP1 e INF, confrontada com a matriz, `ArenaCampaign.areas[fang-lair.lower].encounters`, Map017, Enemies/Troops/Skills e referências de combate/caminhada. Cache local reutilizado, com SHA-256 das camadas e INF conferidos contra a evidência anterior; nenhuma extração nova. [Hashes,19 correspondências, ações e limites](evidencias/reconciliacao-m02-07b/cruzamento.json). Fonte MIF SHA-256 `582f039f79a5c428d94a838a8c8ffc0124b35c742dacd41d911d6400e16b02e7`. Essa proveniência reutiliza a decodificação já verificada; não é observação DOS nova.
+
+| Recurso original | MIF → Map017 | Evento | Vínculo de encontro | Enemy/Troop | Resultado estático |
+| --- | --- | --- | --- | --- | --- |
+| SKELETON.DFA / flat53 / ITEM38 | (55,58) → (114,18) | 40 | `fang.2.enemy.mif55.58` | 4/5 | Correspondente |
+| SKELETON.DFA / flat53 / ITEM38 | (55,59) → (114,21) | 41 | `fang.2.enemy.mif55.59` | 4/5 | Correspondente |
+| GHOUL.DFA / flat56 / ITEM41 | (84,61) → (27,27) | 56 | `fang.2.enemy.mif84.61` | 5/6 | Correspondente |
+| GHOUL.DFA / flat56 / ITEM41 | (87,61) → (18,27) | 57 | `fang.2.enemy.mif87.61` | 5/6 | Correspondente |
+| LIZRDMAN.DFA / flat49 / ITEM34 | (55,64) → (114,36) | 42 | `fang.2.enemy.mif55.64` | 3/3 | Correspondente |
+| LIZRDMAN.DFA / flat49 / ITEM34 | (55,65) → (114,39) | 43 | `fang.2.enemy.mif55.65` | 3/3 | Correspondente |
+| SKELETON.DFA / flat53 / ITEM38 | (55,73) → (114,63) | 44 | `fang.2.enemy.mif55.73` | 4/5 | Correspondente |
+| SKELETON.DFA / flat53 / ITEM38 | (55,74) → (114,66) | 45 | `fang.2.enemy.mif55.74` | 4/5 | Correspondente |
+| HELLHOUN.DFA / flat57 / ITEM42 | (63,74) → (90,66) | 54 | `fang.2.enemy.mif63.74` | 10/11 | Correspondente |
+| HELLHOUN.DFA / flat57 / ITEM42 | (65,74) → (84,66) | 55 | `fang.2.enemy.mif65.74` | 10/11 | Correspondente |
+| SKELETON.DFA / flat53 / ITEM38 | (85,74) → (24,66) | 46 | `fang.2.enemy.mif85.74` | 4/5 | Correspondente |
+| SKELETON.DFA / flat53 / ITEM38 | (88,74) → (15,66) | 47 | `fang.2.enemy.mif88.74` | 4/5 | Correspondente |
+| SKELETON.DFA / flat53 / ITEM38 | (55,75) → (114,69) | 48 | `fang.2.enemy.mif55.75` | 4/5 | Correspondente |
+| SKELETON.DFA / flat53 / ITEM38 | (86,75) → (21,69) | 3 | `fang.lower.approach.skeleton.01` | 4/5 | Correspondente |
+| SKELETON.DFA / flat53 / ITEM38 | (55,76) → (114,72) | 49 | `fang.2.enemy.mif55.76` | 4/5 | Correspondente |
+| LIZRDMAN.DFA / flat49 / ITEM34 | (55,83) → (114,93) | 50 | `fang.2.enemy.mif55.83` | 3/3 | Correspondente |
+| LIZRDMAN.DFA / flat49 / ITEM34 | (55,84) → (114,96) | 51 | `fang.2.enemy.mif55.84` | 3/3 | Correspondente |
+| SKELETON.DFA / flat53 / ITEM38 | (55,90) → (114,114) | 52 | `fang.2.enemy.mif55.90` | 4/5 | Correspondente |
+| SKELETON.DFA / flat53 / ITEM38 | (55,91) → (114,117) | 53 | `fang.2.enemy.mif55.91` | 4/5 | Correspondente |
+
+O evento legado do esqueleto em MIF(86,75) mantém sua identidade anterior; não se exige renomeação para o padrão dos eventos posteriores. A imagem serializada do template de encontro não define a espécie: `Arena_Encounters.js` aplica `mapVisuals[enemyId]` por `setImage` na hidratação. Nos ghouls, Enemy5/Troop6 e `$Arena_ghoul_walk_v01` estão vinculados; a imagem de rato do template não indica substituição funcional. Este consumidor foi inspecionado como texto Git, não executado.
+
+### Pendências reais e alcance da verificação
+
+| Categoria | Conclusão / pendência | Evidência e limite |
+| --- | --- | --- |
+| Implementado e conferido tecnicamente | 19 posições no inventário, matriz, cadastro e mapa; IDs, scripts, espécies, tropas, ações e referências coerentes. Não foi encontrado defeito de vínculo ou implementação ausente nesses19. | Cruzamento estático atual e comparação histórica por posição/identidade, não apenas soma. Não prova navegação/comportamento dinâmico de cada encontro. |
+| Ilha: evidência técnica existente | Dois contatos/combates, vitória/recompensa única, ida/volta protegida, provisão/item, seis fontes, save/load e retorno foram registrados na integração. | [Resultado histórico](evidencias/fang-ilha-protecao/resultado.json): fixture sintética, rota acelerada/patrulhas estacionárias e vida letal controlada para recompensas; não é fluidez normal, balanceamento, gameplay DOS ou novo teste desta entrega. [Protótipo anterior](evidencias/fang-lava-proposta/resultado.json) tinha apenas marcadores e não comprova combates. |
+| Evidência geométrica insuficiente | Dois ramos secos,17 células norte +17 sul; inventário residual de82 células elevadas. Não converter em passagens nem declarar dispensáveis. | `levels[1].geometryTriage` e diagnósticos norte/sul. Altura/folga, entrada e retorno originais continuam indeterminados. Os19 encontros não certificam a geometria integral. Não reabertos aqui. |
+| Implementação ainda ausente | Nenhuma ausência comprovada nos19 encontros. Outros volumes/objetos não são automaticamente uma correção funcional autorizada; dependem das classificações existentes. | Matriz continua com `geometryComplete=false`; não criar tarefas por aparência ou total. Sem levantamento novo de adereços ou do primeiro nível. |
+| Avaliação adiada | Percurso integrado, ilha de lava e M02-BAL permanecem pendentes; não são falhas de implementação nem aprovação presumida. M02-07B permanece aberto. | Decisão do responsável e registros vigentes; esta entrega não antecipa seu teste nem exige retomá-lo. |
+| M02-08 separado | Fragmento, visão e Servo não mudam o inventário de19; identidade definitiva do Servo continua bloqueada. | Cadastro próprio de retaliação e pesquisas existentes. Não reabrir investigação nem trocar espécie. |
+
+**Próximo recorte recomendado:** manter a prioridade do backlog principal na avaliação integrada de MQ02/ilha e em M02-BAL **quando retomados**, com referência fixa e as evidências acima disponíveis. Objetivo: avaliar o percurso real e recursos, não implementar novamente os ghouls. Áreas/arquivos de referência: Map017 e os contratos `ArenaFangLava`/`ArenaCampaign`, sem propor alterações agora. Dependência: retomada dessa avaliação hoje adiada; critério: resultados registrados por caso e separados de balanceamento. Não há correção funcional de encontros desbloqueada demonstrada por esta reconciliação. Enquanto a avaliação estiver adiada, não inventar conteúdo, reabrir ramos bloqueados ou iniciar M03 para preencher a agenda. Nenhum próximo passo foi iniciado.
+
+**Consulta reutilizável somente leitura:** `node tools/check-fang-level2-coverage.cjs --ref 717ce608072856463d3597fa5494da1f4b7908fa --cache-root "D:/RPG Maker MV/Projects/Arena/tmp" --json`. Omitir `--json` para resumo compacto. Usa GitReader existente e caches originais existentes, nunca importa geradores ou executa código do commit avaliado. Detectou em memória ausência, duplicação, coordenada divergente, troca de espécie/tropa e vínculo de evento errado; fixture-base preservada. Não grava saída por padrão nem acessa saves/rede. [Contrato prévio](../tools/delivery-contracts/reconciliacao-m02-07b.json) e [verificador](evidencias/reconciliacao-m02-07b/verifier.json). Critérios exclusivos de reconstrução, navegador, fluidez e save/load não foram executados nesta entrega documental.
+
+Pages congelado em `mq02-test-42bd59e`; propostas/seleção mundial separadas, WARDROBE sem distribuição/nichos pendentes, Claude pausado e testes manuais/M02-BAL adiados. Nenhum marco encerrado.
+
+
 ## Aprovações visuais explícitas — sete conjuntos
 
 Base develop **8abb19240582cc93599bbf31e4e1c89d7a17c71c**; feature `feature/aprovacoes-visuais-sete-inimigos`. Decisão explícita do responsável nesta entrega: aprovados **combate e movimentação das pranchas existentes** dos sete conjuntos abaixo. Este é o registro documental vigente, reutilizando o inventário por dungeon; não foi criado outro cadastro de aprovações.
@@ -29,7 +97,7 @@ As pranchas e os arquivos vinculados foram comparados pelos bytes, não pelo nom
 | Regras e ações | Ice Bolt do Lobo da Neve, magias do Wraith, resistências/requisitos de armas dos golems, doença do Zumbi e regeneração/subjugação do Troll seguem pendentes. Nenhuma regra é implementada pela aprovação de arte. |
 | Avaliação funcional | Fluidez em execução, testes manuais integrados e M02-BAL continuam adiados; não concedidos por hashes ou pranchas. |
 
-**Próximo recorte recomendado, não iniciado:** retornar ao backlog principal M02 com uma reconciliação documental focal da linha **M02-07B**. O [backlog](BACKLOG_M02.md) ainda menciona ghouls da ilha por integrar; o estado vigente deste documento registra Map017 **19/19** e inclui os dois ghouls. Objetivo: distinguir esse texto histórico das dependências geométricas realmente pendentes. Arquivos/área: somente linha M02-07B em `doc/BACKLOG_M02.md`, estado vigente de `doc/FANG_CELAS_M02_06A.md` e consulta de `doc/mapas/FANG_COBERTURA_M02.json`; reaproveitar evidências de integração existentes, sem nova auditoria, emulador ou execução da campanha. Dependências: conferir registros/IDs já integrados e preservar os ramos indeterminados. Conclusão: uma linha coerente, com ligações às evidências e separação entre implementado, bloqueio de evidência e avaliação adiada, sem declarar cobertura geométrica integral. Não corrigir essa linha nesta entrega de aprovações. M02-FIM depende da cobertura e de BAL; aprovação antecipada de assets não autoriza MQ03.
+**Recomendação anterior — atendida pela reconciliação vigente acima:** retornar ao backlog principal M02 com uma reconciliação documental focal da linha **M02-07B**. O [backlog](BACKLOG_M02.md) ainda menciona ghouls da ilha por integrar; o estado vigente deste documento registra Map017 **19/19** e inclui os dois ghouls. Objetivo: distinguir esse texto histórico das dependências geométricas realmente pendentes. Arquivos/área: somente linha M02-07B em `doc/BACKLOG_M02.md`, estado vigente de `doc/FANG_CELAS_M02_06A.md` e consulta de `doc/mapas/FANG_COBERTURA_M02.json`; reaproveitar evidências de integração existentes, sem nova auditoria, emulador ou execução da campanha. Dependências: conferir registros/IDs já integrados e preservar os ramos indeterminados. Conclusão: uma linha coerente, com ligações às evidências e separação entre implementado, bloqueio de evidência e avaliação adiada, sem declarar cobertura geométrica integral. Esse limite se aplicava à entrega anterior de aprovações; a reconciliação documental posterior está registrada acima. M02-FIM depende da cobertura e de BAL; aprovação antecipada de assets não autoriza MQ03.
 
 **Automação:** o checker recuperado da seleção `38e7356` foi reutilizado com os sete manifestos existentes e recebeu somente leitura por `GitReader` já exportado pelo verificador. Os resultados anteriores e posteriores são idênticos nos sete casos, com 28 vínculos mestre/atlas e hashes conferidos; continuam retornando `documentaryApproval=unknown`. Não lê prosa para decidir aprovações e não cria inventário concorrente. [Baseline anterior](evidencias/aprovacoes-sete-inimigos/checker-before.json), [comparação e entradas negativas](evidencias/aprovacoes-sete-inimigos/integridade.json), [verificação local](evidencias/aprovacoes-sete-inimigos/verifier.json). Comando reutilizável: `node tools/check-enemy-art-manifest.cjs --ref 8abb19240582cc93599bbf31e4e1c89d7a17c71c --manifest doc/arte/snow-wolf-v01/exports.json --json`; substituir somente a família para os outros seis manifestos.
 

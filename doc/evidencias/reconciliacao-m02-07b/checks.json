@@ -1,0 +1,16 @@
+{
+  "sourceBase": "717ce608072856463d3597fa5494da1f4b7908fa",
+  "deterministic": true,
+  "newSectionLinks": 8,
+  "fixtureResults": "historico-fixtures.json",
+  "notExecuted": [
+    "browser",
+    "map rebuild",
+    "original extraction or execution",
+    "save/load",
+    "campaign",
+    "manual",
+    "balance"
+  ],
+  "limitations": "Technical static coverage and historical evidence; no new dynamic acceptance"
+}

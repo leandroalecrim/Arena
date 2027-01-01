@@ -1,0 +1,475 @@
+{
+  "status": "technical_pass",
+  "counts": {
+    "source": 19,
+    "matrix": 19,
+    "configuration": 19,
+    "generated": 19
+  },
+  "bySpecies": {
+    "SKELETON.DFA": 11,
+    "GHOUL.DFA": 2,
+    "LIZRDMAN.DFA": 4,
+    "HELLHOUN.DFA": 2
+  },
+  "issues": [],
+  "rows": [
+    {
+      "original": [
+        55,
+        58
+      ],
+      "flat": 53,
+      "resource": "SKELETON.DFA",
+      "item": 38,
+      "projected": [
+        114,
+        18
+      ],
+      "eventId": 40,
+      "id": "fang.2.enemy.mif55.58",
+      "enemyId": 4,
+      "troopId": 5,
+      "actions": [
+        1
+      ],
+      "walk": "$Arena_skeleton_walk_v01",
+      "battle": "Arena_Combat_skeleton_v01",
+      "status": "matched"
+    },
+    {
+      "original": [
+        55,
+        59
+      ],
+      "flat": 53,
+      "resource": "SKELETON.DFA",
+      "item": 38,
+      "projected": [
+        114,
+        21
+      ],
+      "eventId": 41,
+      "id": "fang.2.enemy.mif55.59",
+      "enemyId": 4,
+      "troopId": 5,
+      "actions": [
+        1
+      ],
+      "walk": "$Arena_skeleton_walk_v01",
+      "battle": "Arena_Combat_skeleton_v01",
+      "status": "matched"
+    },
+    {
+      "original": [
+        84,
+        61
+      ],
+      "flat": 56,
+      "resource": "GHOUL.DFA",
+      "item": 41,
+      "projected": [
+        27,
+        27
+      ],
+      "eventId": 56,
+      "id": "fang.2.enemy.mif84.61",
+      "enemyId": 5,
+      "troopId": 6,
+      "actions": [
+        1
+      ],
+      "walk": "$Arena_ghoul_walk_v01",
+      "battle": "Arena_Combat_ghoul_v01",
+      "status": "matched"
+    },
+    {
+      "original": [
+        87,
+        61
+      ],
+      "flat": 56,
+      "resource": "GHOUL.DFA",
+      "item": 41,
+      "projected": [
+        18,
+        27
+      ],
+      "eventId": 57,
+      "id": "fang.2.enemy.mif87.61",
+      "enemyId": 5,
+      "troopId": 6,
+      "actions": [
+        1
+      ],
+      "walk": "$Arena_ghoul_walk_v01",
+      "battle": "Arena_Combat_ghoul_v01",
+      "status": "matched"
+    },
+    {
+      "original": [
+        55,
+        64
+      ],
+      "flat": 49,
+      "resource": "LIZRDMAN.DFA",
+      "item": 34,
+      "projected": [
+        114,
+        36
+      ],
+      "eventId": 42,
+      "id": "fang.2.enemy.mif55.64",
+      "enemyId": 3,
+      "troopId": 3,
+      "actions": [
+        11
+      ],
+      "walk": "$Arena_lizard_man_walk_v01",
+      "battle": "Arena_Combat_lizard_man_r03",
+      "status": "matched"
+    },
+    {
+      "original": [
+        55,
+        65
+      ],
+      "flat": 49,
+      "resource": "LIZRDMAN.DFA",
+      "item": 34,
+      "projected": [
+        114,
+        39
+      ],
+      "eventId": 43,
+      "id": "fang.2.enemy.mif55.65",
+      "enemyId": 3,
+      "troopId": 3,
+      "actions": [
+        11
+      ],
+      "walk": "$Arena_lizard_man_walk_v01",
+      "battle": "Arena_Combat_lizard_man_r03",
+      "status": "matched"
+    },
+    {
+      "original": [
+        55,
+        73
+      ],
+      "flat": 53,
+      "resource": "SKELETON.DFA",
+      "item": 38,
+      "projected": [
+        114,
+        63
+      ],
+      "eventId": 44,
+      "id": "fang.2.enemy.mif55.73",
+      "enemyId": 4,
+      "troopId": 5,
+      "actions": [
+        1
+      ],
+      "walk": "$Arena_skeleton_walk_v01",
+      "battle": "Arena_Combat_skeleton_v01",
+      "status": "matched"
+    },
+    {
+      "original": [
+        55,
+        74
+      ],
+      "flat": 53,
+      "resource": "SKELETON.DFA",
+      "item": 38,
+      "projected": [
+        114,
+        66
+      ],
+      "eventId": 45,
+      "id": "fang.2.enemy.mif55.74",
+      "enemyId": 4,
+      "troopId": 5,
+      "actions": [
+        1
+      ],
+      "walk": "$Arena_skeleton_walk_v01",
+      "battle": "Arena_Combat_skeleton_v01",
+      "status": "matched"
+    },
+    {
+      "original": [
+        63,
+        74
+      ],
+      "flat": 57,
+      "resource": "HELLHOUN.DFA",
+      "item": 42,
+      "projected": [
+        90,
+        66
+      ],
+      "eventId": 54,
+      "id": "fang.2.enemy.mif63.74",
+      "enemyId": 10,
+      "troopId": 11,
+      "actions": [
+        1
+      ],
+      "walk": "$Arena_hell_hound_walk_v01",
+      "battle": "Arena_Combat_hell_hound_v01",
+      "status": "matched"
+    },
+    {
+      "original": [
+        65,
+        74
+      ],
+      "flat": 57,
+      "resource": "HELLHOUN.DFA",
+      "item": 42,
+      "projected": [
+        84,
+        66
+      ],
+      "eventId": 55,
+      "id": "fang.2.enemy.mif65.74",
+      "enemyId": 10,
+      "troopId": 11,
+      "actions": [
+        1
+      ],
+      "walk": "$Arena_hell_hound_walk_v01",
+      "battle": "Arena_Combat_hell_hound_v01",
+      "status": "matched"
+    },
+    {
+      "original": [
+        85,
+        74
+      ],
+      "flat": 53,
+      "resource": "SKELETON.DFA",
+      "item": 38,
+      "projected": [
+        24,
+        66
+      ],
+      "eventId": 46,
+      "id": "fang.2.enemy.mif85.74",
+      "enemyId": 4,
+      "troopId": 5,
+      "actions": [
+        1
+      ],
+      "walk": "$Arena_skeleton_walk_v01",
+      "battle": "Arena_Combat_skeleton_v01",
+      "status": "matched"
+    },
+    {
+      "original": [
+        88,
+        74
+      ],
+      "flat": 53,
+      "resource": "SKELETON.DFA",
+      "item": 38,
+      "projected": [
+        15,
+        66
+      ],
+      "eventId": 47,
+      "id": "fang.2.enemy.mif88.74",
+      "enemyId": 4,
+      "troopId": 5,
+      "actions": [
+        1
+      ],
+      "walk": "$Arena_skeleton_walk_v01",
+      "battle": "Arena_Combat_skeleton_v01",
+      "status": "matched"
+    },
+    {
+      "original": [
+        55,
+        75
+      ],
+      "flat": 53,
+      "resource": "SKELETON.DFA",
+      "item": 38,
+      "projected": [
+        114,
+        69
+      ],
+      "eventId": 48,
+      "id": "fang.2.enemy.mif55.75",
+      "enemyId": 4,
+      "troopId": 5,
+      "actions": [
+        1
+      ],
+      "walk": "$Arena_skeleton_walk_v01",
+      "battle": "Arena_Combat_skeleton_v01",
+      "status": "matched"
+    },
+    {
+      "original": [
+        86,
+        75
+      ],
+      "flat": 53,
+      "resource": "SKELETON.DFA",
+      "item": 38,
+      "projected": [
+        21,
+        69
+      ],
+      "eventId": 3,
+      "id": "fang.lower.approach.skeleton.01",
+      "enemyId": 4,
+      "troopId": 5,
+      "actions": [
+        1
+      ],
+      "walk": "$Arena_skeleton_walk_v01",
+      "battle": "Arena_Combat_skeleton_v01",
+      "status": "matched"
+    },
+    {
+      "original": [
+        55,
+        76
+      ],
+      "flat": 53,
+      "resource": "SKELETON.DFA",
+      "item": 38,
+      "projected": [
+        114,
+        72
+      ],
+      "eventId": 49,
+      "id": "fang.2.enemy.mif55.76",
+      "enemyId": 4,
+      "troopId": 5,
+      "actions": [
+        1
+      ],
+      "walk": "$Arena_skeleton_walk_v01",
+      "battle": "Arena_Combat_skeleton_v01",
+      "status": "matched"
+    },
+    {
+      "original": [
+        55,
+        83
+      ],
+      "flat": 49,
+      "resource": "LIZRDMAN.DFA",
+      "item": 34,
+      "projected": [
+        114,
+        93
+      ],
+      "eventId": 50,
+      "id": "fang.2.enemy.mif55.83",
+      "enemyId": 3,
+      "troopId": 3,
+      "actions": [
+        11
+      ],
+      "walk": "$Arena_lizard_man_walk_v01",
+      "battle": "Arena_Combat_lizard_man_r03",
+      "status": "matched"
+    },
+    {
+      "original": [
+        55,
+        84
+      ],
+      "flat": 49,
+      "resource": "LIZRDMAN.DFA",
+      "item": 34,
+      "projected": [
+        114,
+        96
+      ],
+      "eventId": 51,
+      "id": "fang.2.enemy.mif55.84",
+      "enemyId": 3,
+      "troopId": 3,
+      "actions": [
+        11
+      ],
+      "walk": "$Arena_lizard_man_walk_v01",
+      "battle": "Arena_Combat_lizard_man_r03",
+      "status": "matched"
+    },
+    {
+      "original": [
+        55,
+        90
+      ],
+      "flat": 53,
+      "resource": "SKELETON.DFA",
+      "item": 38,
+      "projected": [
+        114,
+        114
+      ],
+      "eventId": 52,
+      "id": "fang.2.enemy.mif55.90",
+      "enemyId": 4,
+      "troopId": 5,
+      "actions": [
+        1
+      ],
+      "walk": "$Arena_skeleton_walk_v01",
+      "battle": "Arena_Combat_skeleton_v01",
+      "status": "matched"
+    },
+    {
+      "original": [
+        55,
+        91
+      ],
+      "flat": 53,
+      "resource": "SKELETON.DFA",
+      "item": 38,
+      "projected": [
+        114,
+        117
+      ],
+      "eventId": 53,
+      "id": "fang.2.enemy.mif55.91",
+      "enemyId": 4,
+      "troopId": 5,
+      "actions": [
+        1
+      ],
+      "walk": "$Arena_skeleton_walk_v01",
+      "battle": "Arena_Combat_skeleton_v01",
+      "status": "matched"
+    }
+  ],
+  "provenance": {
+    "commit": "717ce608072856463d3597fa5494da1f4b7908fa",
+    "originalFile": "42068779.MIF",
+    "originalSha256": "582f039f79a5c428d94a838a8c8ffc0124b35c742dacd41d911d6400e16b02e7",
+    "cachePath": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\m02-objects\\42068779.MIF-2.json",
+    "cacheSha256": "7fc52366f1f35593716f90b57f5eb9fb67b9535844775724d7e894786e4638b8",
+    "infPath": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\m02-objects\\FANG2.INF",
+    "infSha256": "d3e583df3e0c53875fc441e6dd650a74b295e466ac0a494e3e28b352dadf506d",
+    "layers": {
+      "MAP1": "563d8cd7730815776d54b511882036623adb4600d34971a8fac4e3caa4752f5b",
+      "FLOR": "fea2b2c8260469c946919d1c98b13b116803a7bb4d51be8eb1e5106ecbfb8a7f"
+    },
+    "priorLayerVerification": "doc/evidencias/fang-ramo-seco-norte/fonte.json",
+    "scope": "Reused source cache; no new original extraction or DOS execution"
+  },
+  "limits": [
+    "Static links and cached original records only; no movement, access graph, combat, hydration, save or manual test executed.",
+    "Generated event image is a template; runtime visual is selected from mapVisuals by enemyId.",
+    "19 excludes scripted retaliation, treasures, random encounters and full geometry coverage."
+  ]
+}
