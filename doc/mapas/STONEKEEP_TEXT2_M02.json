@@ -1,0 +1,16 @@
+{
+  "id": "stonekeep.ambient.text2.mif63.70",
+  "mapId": 15,
+  "eventId": 976,
+  "original": [63, 70],
+  "position": [81, 213],
+  "originalResource": "39699021.MIF / STKEEP1.INF / TRIG TEXT2, sound255",
+  "originalMifSha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+  "cacheSha256": "1e8a4501963e8060e4ec770b5f3f35b878c2a5290f94de99cd2eece9e2c32c74",
+  "decodedInfSha256": "22650b76e46bf5b9381d99a2c8ca79e52a5dba11014ee70cf3db510bb4606b29",
+  "originalText": "The chest is moldy, as if it had been submerged in water before being brought here.",
+  "text": ["O baú está mofado, como se tivesse sido", "submerso antes de ser trazido para cá."],
+  "activation": "Native player-touch after movement, repeat only after exit/reentry; no persistence. Load/hydration/direct transfer are not entries.",
+  "approval": "Owner explicitly approved this reference and presentation independently of treasures 829/830, including after collection. Trigger/frequency are approved adaptations, not observed original behavior.",
+  "scope": "Only MIF(63,70), no exclusive chest binding. No image, collision, sound, action-button interaction, reward or quest effect. The other three TEXT2 references remain unported."
+}

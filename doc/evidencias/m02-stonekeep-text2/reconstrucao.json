@@ -1,0 +1,106 @@
+{
+  "base": "a6c3102b38fd8a0154da890ad44309e1017daf01",
+  "baselineAll10OutputsByteIdentical": true,
+  "baselineNote": "First audit included four non-output inputs; their apparent byte differences were CRLF checkout conversion only, independently confirmed LF/JSON equal. This list is the ten actual official generator outputs.",
+  "before": [
+    {
+      "path": "data/Map015.json",
+      "equalBase": true,
+      "sha256": "ec39cb167771dd4f0dee6982af502d4646121ffcd89f6a75b34d3320045903d9"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "equalBase": true,
+      "sha256": "6ab1e95c96727cea0743288e47b4ae108df8b2f9d0fb61f536abe1c110f00a4f"
+    },
+    {
+      "path": "data/ArenaInventory.json",
+      "equalBase": true,
+      "sha256": "1b9c2d54d3d1b204d3f782a148c93800fb248ccea0f5979d79cbe60f616c78e7"
+    },
+    {
+      "path": "data/ArenaM02DungeonObjects.json",
+      "equalBase": true,
+      "sha256": "3b66f311b908c746b756d14b5903f827cb227629a4813be7737ac299dc01e451"
+    },
+    {
+      "path": "data/ArenaRecovery.json",
+      "equalBase": true,
+      "sha256": "09fb7255907f10d82428f46546598225c71a387e84596642d1cf2cc0dd36c496"
+    },
+    {
+      "path": "data/ArenaScenery.json",
+      "equalBase": true,
+      "sha256": "139bf646e90520ca699d0bbd4ddc5604c298606d8d502441a333b9c5ba6eac87"
+    },
+    {
+      "path": "data/Items.json",
+      "equalBase": true,
+      "sha256": "40de7c8f29ba1bd2e82919b30d3aace5bd1bbab2abb279f219e25eb6813200b2"
+    },
+    {
+      "path": "data/MapInfos.json",
+      "equalBase": true,
+      "sha256": "e91eee0e9e2b23ebad8d67123ea67c5043d6f6a0b37628d720ccbd4cc7c2bbb6"
+    },
+    {
+      "path": "data/Tilesets.json",
+      "equalBase": true,
+      "sha256": "09c534ab06b0c5a09936eae49f083c321f2ac127099bcc71472f1164a8b711ec"
+    },
+    {
+      "path": "doc/arte/m02-scenery-v01/application.json",
+      "equalBase": true,
+      "sha256": "48eb1d15d9c90c376ee09cf1a42c98693b04aae7d2a27c03af6facf5995ecdb6"
+    }
+  ],
+  "rebuilds": 2,
+  "deterministic": true,
+  "prefix976EventsPreserved": true,
+  "allLayersAndMetadataPreserved": true,
+  "priorEnvironmentTextsPreserved": true,
+  "otherEightOutputsByteIdenticalToBase": true,
+  "outputs": [
+    {
+      "path": "data/Map015.json",
+      "sha256": "2b86bd5b37f108731a8f7abb53522c638a0007c9f5ae9ecc528ba02c2f08cae2"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "sha256": "556dec9d3069d50acfe0d84992a20638a01b7f9d13ca41b7212dadd00f196e1e"
+    },
+    {
+      "path": "data/ArenaInventory.json",
+      "sha256": "1b9c2d54d3d1b204d3f782a148c93800fb248ccea0f5979d79cbe60f616c78e7"
+    },
+    {
+      "path": "data/ArenaM02DungeonObjects.json",
+      "sha256": "3b66f311b908c746b756d14b5903f827cb227629a4813be7737ac299dc01e451"
+    },
+    {
+      "path": "data/ArenaRecovery.json",
+      "sha256": "09fb7255907f10d82428f46546598225c71a387e84596642d1cf2cc0dd36c496"
+    },
+    {
+      "path": "data/ArenaScenery.json",
+      "sha256": "139bf646e90520ca699d0bbd4ddc5604c298606d8d502441a333b9c5ba6eac87"
+    },
+    {
+      "path": "data/Items.json",
+      "sha256": "40de7c8f29ba1bd2e82919b30d3aace5bd1bbab2abb279f219e25eb6813200b2"
+    },
+    {
+      "path": "data/MapInfos.json",
+      "sha256": "e91eee0e9e2b23ebad8d67123ea67c5043d6f6a0b37628d720ccbd4cc7c2bbb6"
+    },
+    {
+      "path": "data/Tilesets.json",
+      "sha256": "09c534ab06b0c5a09936eae49f083c321f2ac127099bcc71472f1164a8b711ec"
+    },
+    {
+      "path": "doc/arte/m02-scenery-v01/application.json",
+      "sha256": "48eb1d15d9c90c376ee09cf1a42c98693b04aae7d2a27c03af6facf5995ecdb6"
+    }
+  ],
+  "newEvent": 976
+}
