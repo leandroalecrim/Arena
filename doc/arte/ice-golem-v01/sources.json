@@ -102,7 +102,7 @@
   },
   "appearance": "Original gray/silver cloudy ice humanoid, broad low flattened shoulder ledges, sunk rounded head, blue eye band/face ridge, long arms and tapered icy fingers, broad feet; not the generic cyan crystal/armored robot interpretation.",
   "artisticInterpretation": "Dark fantasy figurative ice facets/frost, clearer internal planes and contour on light terrain, overhead projection, articulated phases interpolated from original views. The original gray highlights are treated as ice, not evidence of metal clothing.",
-  "auxiliaryResource": "ICE.CFA (without digit) contains separate ground/effect frames. Creature pattern ice@.cfa identifies ICE1–6; no unverified flame/projectile imported.",
+  "auxiliaryResource": "ICE.CFA (without digit): loaded by the examined player cold-cast branch, not Snow Wolf projectile/impact and not the ICE@ creature pattern. Prior ground/effect description retained in history; ground use unsupported by this path. See doc/ICE_BOLT_EFEITO_VISUAL_ORIGINAL.md. No pixels or resource hashes changed.",
   "originalCharacteristics": {
     "hitPoints": [
       150,
@@ -130,5 +130,6 @@
     "loot": "Wiki:9percent chance of14–140gold",
     "pendingAdaptation": "Weapon materials/availability, unarmed exception, cold/fire multipliers, accuracy/evasion, resource pacing and campaign rewards assessed with MQ03; all excluded from the visual pilot."
   },
-  "limits": "Read-only original archive/palette/executable using existing readers. No DOS gameplay or census of M03 encounter positions. Extracted original imagery stays ignored, never packaged."
+  "limits": "Read-only original archive/palette/executable using existing readers. No DOS gameplay or census of M03 encounter positions. Extracted original imagery stays ignored, never packaged.",
+  "auxiliaryResourceHistory": "ICE.CFA (without digit) contains separate ground/effect frames. Creature pattern ice@.cfa identifies ICE1–6; no unverified flame/projectile imported."
 }

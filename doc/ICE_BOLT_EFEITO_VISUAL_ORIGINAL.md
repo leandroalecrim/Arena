@@ -1,5 +1,16 @@
 # Ice Bolt do Lobo da Neve — efeito visual no original
 
+## Revisão de integração — caminho examinado, sem implementação
+
+Base develop `0d6956ed3d63ff888218a0d75677634bbba5a138`; origem fixada exclusivamente em `34d215efaeb629682a39220961ab9504c1081de9`. Os três arquivos da entrega foram incorporados por cherry-pick, sem outras pesquisas. Auxiliar reproduzido em modo somente leitura: **25trechos,3recursos,5buscas,0divergências**. [Resultado e limites](evidencias/m02-ice-bolt-fx-text0/revisao-pesquisa.json), [stdout](evidencias/m02-ice-bolt-fx-text0/reproducao.txt). O padrão da criatura, índice16 na lista em0x3E7FF, foi relido como `ice@.cfa`.
+
+Preservam-se os vínculos do caminho examinado: **FX_ID.CFA → projétil; EXP_ID.CFA → impacto; ICE.CFA → carregamento no ramo de lançamento do jogador, não no do Lobo da Neve; ICE@.CFA → família do Golem de Gelo**. Esses dois últimos nomes não são equivalentes. Os recursos/hashes/cabeçalhos e nomes são dados; classificar seus papéis no fluxo depende da interpretação estática dos trechos. Não foram observados em execução, extraídos ou gerados novos efeitos.
+
+A busca linear de padrões de opcode reproduz as posições registradas, mas não é um disassembler nem prova exaustiva de alinhamento de instruções ou grafo de chamadas. Endereços calculados e outros caminhos não examinados não são excluídos. Igualdade de bytes/cálculos **não valida integralmente a interpretação**. Não há conclusão nova sobre velocidade, escala, posição na tela, cadência, custo, dano ou efeito efetivamente percebido.
+
+A antiga lacuna4 da [pesquisa cadastral](ICE_BOLT_M03_ORIGINAL.md#lacunas) foi atualizada preservando seu texto histórico; a qualificação anterior “ground/effect” do recurso auxiliar do Golem foi corrigida documentalmente, sem modificar recursos. As adaptações continuam backlog futuro. Nenhuma habilidade, animação, IA, atributo ou cadastro foi alterado por esta etapa.
+
+
 01/01/2027. Branch `claude/project-thread-6nn52g`, base `74a6bbf68ea7cd98d4d70aea96e107ae627d83d0` (origin/develop). Entrega somente documental: nenhum dado, mapa, plugin ou imagem do jogo foi alterado.
 
 **Conclusão**
