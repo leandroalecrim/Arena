@@ -1,5 +1,14 @@
 # Stonekeep — revisão residual de objetos e interações
 
+## Implementação vigente — TEXT3 aprovado em MIF(36,51)
+
+Evento977, Map015(162,156): descrição ambiental por entrada, repetível após sair/voltar, sem persistência, independente de porta/coleta/progressão por aprovação explícita. Somente esta referência portada; outras cinco pendentes. TEXT0/TEXT2 e TEXT1 preservados. Restam26textos +24sons sem port nominal; contagens de encontros/portas/tesouros/adereços inalteradas. [Contrato, automação e limites](STONEKEEP_TEXT3_PLANEJAMENTO.md#implementação-vigente--text3-aprovado). Testes manuais e M02-BAL adiados, Pages congelado, propostas separadas e WARDROBE pendente. Próximo recorte: selecionar uma pendência residual antes de autorizar novo port, sem iniciar agora.
+
+## Histórico anterior à aprovação deste contrato
+
+Os registros abaixo preservam a delimitação e as propostas de sua base anterior; a situação vigente desta referência é a descrita acima.
+
+
 ## Delimitação vigente — TEXT3 sem port, MIF(36,51)
 
 [TEXT3: origem, contexto, equivalência e proposta](STONEKEEP_TEXT3_PLANEJAMENTO.md), base develop `c248b89`: descrição dos antigos escritórios, Map015(162,156), sem evento no ponto. Porta207–215/MIF(37,51) e encontro253/Goblin são conteúdos existentes próximos, não equivalentes ao texto nem gatilhos comprovados. A corte descreve Stonekeep arruinada em outro contexto; não identifica a antiga função local. Não foram encontrados equivalentes nos consumidores conferidos; busca textual não prova inexistência universal.
