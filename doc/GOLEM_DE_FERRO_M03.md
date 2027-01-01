@@ -1,5 +1,10 @@
 # M03 — Golem de Ferro: assets e consolidação de criaturas
 
+## Estado vigente — aprovação visual explícita
+
+O responsável aprovou **iron-golem-v01, combate e movimentação das pranchas existentes**, sem aprovação funcional, fluidez em execução, balanceamento, distribuição ou habilidades ausentes. Registro único com commits e hashes: [aprovações dos sete conjuntos](FANG_CELAS_M02_06A.md#aprovações-visuais-explícitas--sete-conjuntos). Arquivos atuais idênticos ao commit de origem `a3241444d159b0b450ece2b89e734de5a5b53abd`, conforme [integridade](evidencias/aprovacoes-sete-inimigos/integridade.json). Aprovação não autoriza iniciar MQ03. As ressalvas funcionais abaixo permanecem; menções cronológicas a avaliação visual adiada descrevem o estado anterior a esta decisão.
+
+
 01/12/2026. Base main `a537884`, feature `feature/m03-golem-ferro-assets`. Um exemplar de combate/deslocamento; **avaliação visual adiada para prévia agrupada**, sem aprovação presumida. M02 continua aberto; MQ03, mapas, distribuição e configuração definitiva permanecem pendentes.
 
 ## Identidade e dois registros

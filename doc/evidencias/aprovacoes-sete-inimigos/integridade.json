@@ -1,0 +1,531 @@
+{
+  "base": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+  "checkerSource": "38e73566039f4881ffb68822a61857b8d296ff91",
+  "scope": "Technical evidence only; approvals recorded in existing FANG inventory from explicit owner decision, not inferred here",
+  "records": [
+    {
+      "family": "snow-wolf",
+      "origin": "33024af77a57a4f7da4fd1825527845adda9d772",
+      "base": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+      "manifest": "doc/arte/snow-wolf-v01/exports.json",
+      "checkerStatus": "pass",
+      "documentaryApprovalFromChecker": "unknown",
+      "compatibility": true,
+      "files": [
+        {
+          "path": "doc/arte/snow-wolf-v01/exports.json",
+          "sha256": "e2cb7153aa01399f0c5786ded3f23a0d69c03260a8bb199e99dfb64448fc2f71",
+          "bytes": 11921,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/snow-wolf-v01/sources.json",
+          "sha256": "f24598f99e7cadbb55909dff3d3a8be5195b8902e5a763027fc0243867e97469",
+          "bytes": 3049,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/snow-wolf-v01/generation.json",
+          "sha256": "c6b8a675bfecd07d8e631bac0084bb8aa9a816b7844ca062b9963ed2e64bccd9",
+          "bytes": 5332,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/snow-wolf-v01/battle-scale.png",
+          "sha256": "9cf8433fdd137f50bfe4628224300c403826d0e63ea904b4a460fcb7e5774afe",
+          "bytes": 217930,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/snow-wolf-v01/walk-scale.png",
+          "sha256": "5829986aafa4a0afe3ba1170ca468bbe2c2a572c435af68393a99d22a1746478",
+          "bytes": 32619,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "art/masters/snow-wolf-v01/battle-source.png",
+          "sha256": "ef1496ed29483bed49a0b466d0db0d587e169c2686519c126fd7f9ec1fba7579",
+          "bytes": 1851386,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "img/enemies/Arena_Combat_snow_wolf_v01.png",
+          "sha256": "f45cbc0f669aff4e9e53bce789d8a043dff615348c865ac59daf1a9b811d8ac2",
+          "bytes": 272528,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "art/masters/snow-wolf-v01/walk-source.png",
+          "sha256": "0b872cbc005fb0be4b1702ad521613a4015d5fad4069560950fe33a68228224d",
+          "bytes": 1451269,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "img/characters/$Arena_snow_wolf_walk_v01.png",
+          "sha256": "54e24d35b348a7ffc2aee5b4386abceead9280d85cfbf7174bf04b5862baed17",
+          "bytes": 43017,
+          "identicalToOrigin": true
+        }
+      ]
+    },
+    {
+      "family": "ice-golem",
+      "origin": "2b67f74f9781b1ca993bf6a60c3c411f8dfd37b9",
+      "base": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+      "manifest": "doc/arte/ice-golem-v01/exports.json",
+      "checkerStatus": "pass",
+      "documentaryApprovalFromChecker": "unknown",
+      "compatibility": true,
+      "files": [
+        {
+          "path": "doc/arte/ice-golem-v01/exports.json",
+          "sha256": "69ab47264e0fe4f19c49f032ae6f7b628cba5f5c1b0384ccc208611b536da0ce",
+          "bytes": 14982,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/ice-golem-v01/sources.json",
+          "sha256": "37a26b1fb5f11710c4613a2b8a76da317b7e95c97b762857d89210130f7b101a",
+          "bytes": 4573,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/ice-golem-v01/generation.json",
+          "sha256": "3c8e8d1932cdc2c70f619dbd0d77c83d9a2d9ad8f02106cfbfc8ce87a0c21200",
+          "bytes": 6097,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/ice-golem-v01/battle-scale.png",
+          "sha256": "4aa0bbb6867d7553241f7a2cea752890c66c649e15fb46b4eb575452a7818ce8",
+          "bytes": 201503,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/ice-golem-v01/walk-scale.png",
+          "sha256": "0575be47ce7365bc523bd5743e3e4860e7a0f7aaf865c183dd3a2095eb984cec",
+          "bytes": 82661,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "art/masters/ice-golem-v01/battle-source.png",
+          "sha256": "75310f5d734adf0c5ace01b9e3667cac938d10e32eb165dfd04790668585cd37",
+          "bytes": 1466454,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "img/enemies/Arena_Combat_ice_golem_v01.png",
+          "sha256": "ed925cb882ee77f0e2dbae8240d7fb054a172c01b242d302253f6e65bfbef775",
+          "bytes": 267157,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "art/masters/ice-golem-v01/walk-source.png",
+          "sha256": "0cc3d396dcf0967fc9c8f87bd31f4696248e9f57613e2252132c8b39020ec030",
+          "bytes": 1616568,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "img/characters/$Arena_ice_golem_walk_v01.png",
+          "sha256": "9b3c749276a9eae741c5898f59b1abf11385f3bb2a1474d3a293c130bb1de23c",
+          "bytes": 111318,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/ice-golem-v01/orientations-contrast.png",
+          "sha256": "3f174a046ce46dfef4f40c3d020f84499c4513b2b6d9327e22ffb888fac85229",
+          "bytes": 95429,
+          "identicalToOrigin": true
+        }
+      ]
+    },
+    {
+      "family": "warrior",
+      "origin": "972d4630025feac454d283e584c1dce6c4c9aee8",
+      "base": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+      "manifest": "doc/arte/warrior-v01/exports.json",
+      "checkerStatus": "pass",
+      "documentaryApprovalFromChecker": "unknown",
+      "compatibility": true,
+      "files": [
+        {
+          "path": "doc/arte/warrior-v01/exports.json",
+          "sha256": "5339fc580ea8e6006a3af3ec4731dbfb3c9a1ee8f80925f39fea44b7d8482fad",
+          "bytes": 14930,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/warrior-v01/sources.json",
+          "sha256": "a00d36ecb73c6afe996918e0e2c8e766e573708175087b745777df6ad7f61ab1",
+          "bytes": 8000,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/warrior-v01/generation.json",
+          "sha256": "ef1e8a5dd4d4054c065fc19f5c6eea678b05afd0c54494ff7618f88be18c6bea",
+          "bytes": 6141,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/warrior-v01/battle-scale.png",
+          "sha256": "9fd8b7f7c6af81905bb65f157d2e8f83191fa9db1cfa41c88c14cd8851e48af4",
+          "bytes": 108911,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/warrior-v01/walk-scale.png",
+          "sha256": "ad2b9e2bc775b297b6673b6295079a7dd6866d2da4e4d7e38aee6bb6ecb1a26a",
+          "bytes": 38754,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "art/masters/warrior-v01/battle-source.png",
+          "sha256": "5ab5365854571af1f17af7dcefd527bb9600d723147113d1b2755532fb6e320d",
+          "bytes": 1226157,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "img/enemies/Arena_Combat_warrior_v01.png",
+          "sha256": "23f3b8ae660d952cb6440dce1a37b2d7adf91ac98203453627a51f5b8473ac40",
+          "bytes": 148080,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "art/masters/warrior-v01/walk-source.png",
+          "sha256": "29683e1e2f2fad31a8fb88edf10f144e89e9220d90d079fbf52da8c682d7e391",
+          "bytes": 1123241,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "img/characters/$Arena_warrior_walk_v01.png",
+          "sha256": "fe1e004703b5b4fc77931f9ad20417c796e227dc46480e519613c0c65bae98e2",
+          "bytes": 53673,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/warrior-v01/orientations-contrast.png",
+          "sha256": "3b3895396f2bcf204e884ea0bf83dd8359b562f1a39da78d7b54315f40bbeb86",
+          "bytes": 45935,
+          "identicalToOrigin": true
+        }
+      ]
+    },
+    {
+      "family": "wraith",
+      "origin": "a4fdb26600871b26a5508c78df4ac7a6caeaf6b3",
+      "base": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+      "manifest": "doc/arte/wraith-v01/exports.json",
+      "checkerStatus": "pass",
+      "documentaryApprovalFromChecker": "unknown",
+      "compatibility": true,
+      "files": [
+        {
+          "path": "doc/arte/wraith-v01/exports.json",
+          "sha256": "3964686b5a640a464a6fec6481e7a1638bc852b36dcf0ca49b6088f61502aa55",
+          "bytes": 15103,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/wraith-v01/sources.json",
+          "sha256": "b694bbc51843f7b31a434e4732d95ced8969665b4603a69e4ee305167a4b120d",
+          "bytes": 19234,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/wraith-v01/generation.json",
+          "sha256": "281ad9afde4a8ec2a58b5147e6c824bd1815a3aed7d65ef55b607ae5c2304a31",
+          "bytes": 7675,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/wraith-v01/battle-scale.png",
+          "sha256": "1a492107e99e181bb299c6b1f1d9462473d3720fc7fa094402669a753a19cb89",
+          "bytes": 91340,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/wraith-v01/walk-scale.png",
+          "sha256": "126a73ab12d1b229ec2f77c4a3f84ebff95e1a601b9290732d34ef92f3df66f4",
+          "bytes": 40709,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "art/masters/wraith-v01/battle-source.png",
+          "sha256": "a6eb792dcdc1efaab16fb6bda486aa2efcce00cf2a29c56ee77bbf8947f49b65",
+          "bytes": 1094915,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "img/enemies/Arena_Combat_wraith_v01.png",
+          "sha256": "b1ed8fb27c0a2e97f73fa376285185ccb287c35049098618e32c3ae2c177f798",
+          "bytes": 132470,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "art/masters/wraith-v01/walk-source.png",
+          "sha256": "90d6a70b25001f25e22c6a20f5c2f7292e613223ccf0cae9043f6ecd48cff49a",
+          "bytes": 1169174,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "img/characters/$Arena_wraith_float_v01.png",
+          "sha256": "1335b9c8f5a4ca4e76b8b95a8011115f3794852df2856535f27f4b9d5a8e06f7",
+          "bytes": 58237,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/wraith-v01/orientations-contrast.png",
+          "sha256": "50ab523fcbe472d75744bfff3c71bea2c6fa3f3134202e7d3278c6e4d86e5444",
+          "bytes": 45363,
+          "identicalToOrigin": true
+        }
+      ]
+    },
+    {
+      "family": "zombie",
+      "origin": "ca19a31249c045a45d8e0e4da4ca4619002467b9",
+      "base": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+      "manifest": "doc/arte/zombie-v01/exports.json",
+      "checkerStatus": "pass",
+      "documentaryApprovalFromChecker": "unknown",
+      "compatibility": true,
+      "files": [
+        {
+          "path": "doc/arte/zombie-v01/exports.json",
+          "sha256": "0b35dcf3648aa464c902e743f70e4a3bd0d301f8ee8da872479e07e819f264e2",
+          "bytes": 15146,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/zombie-v01/sources.json",
+          "sha256": "ad0ae295d28420019997d2e3c1801e30364046b9ebf031284b00f755d1fd31a2",
+          "bytes": 6340,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/zombie-v01/generation.json",
+          "sha256": "368b732dfc4bf0c6370d711e3b00aee17cce1664def4e618d5e9874a277c2cc0",
+          "bytes": 6975,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/zombie-v01/battle-scale.png",
+          "sha256": "0c943b6850c7398bcb08f0e6c62e558dac9e3fdd051edc15c2fcdd8f2551262f",
+          "bytes": 82710,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/zombie-v01/walk-scale.png",
+          "sha256": "5f8ba9255868951f7585e474b82f1476b0793140a1d3446805adecaf3bcd1b2f",
+          "bytes": 35972,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "art/masters/zombie-v01/battle-source.png",
+          "sha256": "89084d118410f05b477d25dd53ae6a4ea434ff319450f583b17321f25cc6ec81",
+          "bytes": 1128267,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "img/enemies/Arena_Combat_zombie_v01.png",
+          "sha256": "61a6314e3345aa3f1103f853d1875f1cb759f32cfd96812fedc13cc91dc5a793",
+          "bytes": 117986,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "art/masters/zombie-v01/walk-source.png",
+          "sha256": "d4dbc6126e81a9311ed48d5b0e568151869d70219a7e8154cf04472d54ea556d",
+          "bytes": 1343643,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "img/characters/$Arena_zombie_walk_v01.png",
+          "sha256": "17214af410884c516a7207c47a61c4e934453f7371835c4a6dad497c68f45208",
+          "bytes": 51203,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/zombie-v01/orientations-contrast.png",
+          "sha256": "7ed7930d5e9091470c9cbf47115066551252187f4f258a143b182fbeabb48cb7",
+          "bytes": 41438,
+          "identicalToOrigin": true
+        }
+      ]
+    },
+    {
+      "family": "troll",
+      "origin": "c038b6058456ff7e58ed96abc63510aa45d73b66",
+      "base": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+      "manifest": "doc/arte/troll-v01/exports.json",
+      "checkerStatus": "pass",
+      "documentaryApprovalFromChecker": "unknown",
+      "compatibility": true,
+      "files": [
+        {
+          "path": "doc/arte/troll-v01/exports.json",
+          "sha256": "8110d40a8b7729f4648c2fc3867fd5a9d108946836b4b52dde7e41a13ff96d42",
+          "bytes": 15137,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/troll-v01/sources.json",
+          "sha256": "78853ab25eec18b2c1adccc56cdfa034c96a67cade9da3d3093b2d9d14714b4d",
+          "bytes": 4334,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/troll-v01/generation.json",
+          "sha256": "547edd8bcee463b0e09a8537448341b5a0e2cbb9fc02d2142b5f35d8e6afead3",
+          "bytes": 7708,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/troll-v01/battle-scale.png",
+          "sha256": "9c99fdf73256f7564e66c918d966b780ef1b76c3f386150deeae85a2767914e9",
+          "bytes": 222872,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/troll-v01/walk-scale.png",
+          "sha256": "2dc1a65664420d8cad8458d9043ee0d993906616d21c0763c110aec0610f3762",
+          "bytes": 85366,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "art/masters/troll-v01/battle-source.png",
+          "sha256": "81770dd98bd8cb792ee6f3a22d433366aacecdc94d75088bf02b6b37c2424172",
+          "bytes": 1752571,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "img/enemies/Arena_Combat_troll_v01.png",
+          "sha256": "f83206f52f1079a60ba99dcb5f1d86f457b2114559fb00e7aca3195ac8437f2a",
+          "bytes": 300296,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "art/masters/troll-v01/walk-source.png",
+          "sha256": "ac0f7e2d5fdcfda462486195246f96b5005605a607d878ca7763a41fca1b10ba",
+          "bytes": 1538879,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "img/characters/$Arena_troll_walk_v01.png",
+          "sha256": "1f856812d69dfabeec9a44633ea276fe702979fb63f1b30c94944eeacc50b63b",
+          "bytes": 116929,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/troll-v01/orientations-contrast.png",
+          "sha256": "670c9a9e448e1c357a29d23bec901bbf8ae30bccc7ff657fd012a7132b918143",
+          "bytes": 89132,
+          "identicalToOrigin": true
+        }
+      ]
+    },
+    {
+      "family": "iron-golem",
+      "origin": "a3241444d159b0b450ece2b89e734de5a5b53abd",
+      "base": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+      "manifest": "doc/arte/iron-golem-v01/exports.json",
+      "checkerStatus": "pass",
+      "documentaryApprovalFromChecker": "unknown",
+      "compatibility": true,
+      "files": [
+        {
+          "path": "doc/arte/iron-golem-v01/exports.json",
+          "sha256": "7b987190c2cbac3dc26c21b07c68cfb6f9c1aaf2ae6c6fadc3cc7591e8176c3f",
+          "bytes": 15637,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/iron-golem-v01/sources.json",
+          "sha256": "b211d018b2f98c2d9d0894fa0a2225464596d113d64778e9b80b99a3735599b3",
+          "bytes": 6327,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/iron-golem-v01/generation.json",
+          "sha256": "fcc96eff481902fd75ae5f734b8fc661b1a5c3b12afda547df47c47f15683cd9",
+          "bytes": 8110,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/iron-golem-v01/battle-scale.png",
+          "sha256": "54d23a3ca80bf28c8ceb4ca88b403ac033c359e9d1d9a8a69f5a899048691826",
+          "bytes": 258066,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/iron-golem-v01/walk-scale.png",
+          "sha256": "f659d89de5fcb51aa2e013c3b5aded8637b90da60e747688246b341e78ee72a3",
+          "bytes": 83326,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "art/masters/iron-golem-v01/battle-source.png",
+          "sha256": "4d267d63118ba4abc8bc2521cccbab54823934d81c895d83f0c087bb80ce5bcb",
+          "bytes": 2066090,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "img/enemies/Arena_Combat_iron_golem_v01.png",
+          "sha256": "68974372eda7c565f9d869be282553268ada8017ab4ce84f7dba44c3bf8450e8",
+          "bytes": 349911,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "art/masters/iron-golem-v01/walk-source.png",
+          "sha256": "f4a83e21db6719ecb1e2f44489c11152afe86992c0bbf9251e26aceee0ea3e0d",
+          "bytes": 1789919,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "img/characters/$Arena_iron_golem_walk_v01.png",
+          "sha256": "c6a10b298ad8d959a0f3bcef97a14582e48633ff38884b01179eec4e358088df",
+          "bytes": 113800,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/iron-golem-v01/orientations-contrast.png",
+          "sha256": "5e23716bf0528dc6c385b08ad06dca936c95e8aa517b0a716396e8a994b8be8f",
+          "bytes": 88183,
+          "identicalToOrigin": true
+        }
+      ]
+    }
+  ],
+  "negativeChecks": [
+    {
+      "args": [
+        "--manifest",
+        "../outside.json"
+      ],
+      "status": 2
+    },
+    {
+      "args": [
+        "--ref",
+        "nonexistent-ref",
+        "--manifest",
+        "doc/arte/snow-wolf-v01/exports.json"
+      ],
+      "status": 2
+    },
+    {
+      "args": [
+        "--manifest",
+        "doc/arte/snow-wolf-v01/config.json"
+      ],
+      "status": 2
+    }
+  ],
+  "notExecuted": [
+    "game",
+    "browser",
+    "reexport",
+    "manual",
+    "balance"
+  ],
+  "additionalBoards": "All PNG boards under the seven existing art-documentation directories compared to origin; no differences"
+}

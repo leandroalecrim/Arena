@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "id": "aprovacoes-sete-inimigos",
+  "allowedChanges": [
+    "doc/FANG_CELAS_M02_06A.md",
+    "doc/BACKLOG_M02.md",
+    "doc/evidencias/aprovacoes-sete-inimigos/**",
+    "tools/check-enemy-art-manifest.cjs",
+    "tools/delivery-contracts/aprovacoes-sete-inimigos.json",
+    "doc/LOBO_DA_NEVE_M03.md",
+    "doc/GOLEM_DE_GELO_M03.md",
+    "doc/WARRIOR_M03.md",
+    "doc/WRAITH_M03.md",
+    "doc/ZUMBI_M03.md",
+    "doc/TROLL_M03.md",
+    "doc/GOLEM_DE_FERRO_M03.md"
+  ],
+  "protectedFiles": [
+    "data/**",
+    "js/**",
+    "img/**",
+    "art/**",
+    ".github/**",
+    "index.html",
+    "tools/pages-package-policy.json",
+    "doc/referencias/**"
+  ],
+  "assets": [
+    {
+      "path": "img/enemies/Arena_Combat_snow_wolf_v01.png",
+      "sha256": "f45cbc0f669aff4e9e53bce789d8a043dff615348c865ac59daf1a9b811d8ac2",
+      "approvedFrom": {
+        "ref": "33024af77a57a4f7da4fd1825527845adda9d772",
+        "path": "img/enemies/Arena_Combat_snow_wolf_v01.png"
+      }
+    },
+    {
+      "path": "img/characters/$Arena_snow_wolf_walk_v01.png",
+      "sha256": "54e24d35b348a7ffc2aee5b4386abceead9280d85cfbf7174bf04b5862baed17",
+      "approvedFrom": {
+        "ref": "33024af77a57a4f7da4fd1825527845adda9d772",
+        "path": "img/characters/$Arena_snow_wolf_walk_v01.png"
+      }
+    },
+    {
+      "path": "img/enemies/Arena_Combat_ice_golem_v01.png",
+      "sha256": "ed925cb882ee77f0e2dbae8240d7fb054a172c01b242d302253f6e65bfbef775",
+      "approvedFrom": {
+        "ref": "2b67f74f9781b1ca993bf6a60c3c411f8dfd37b9",
+        "path": "img/enemies/Arena_Combat_ice_golem_v01.png"
+      }
+    },
+    {
+      "path": "img/characters/$Arena_ice_golem_walk_v01.png",
+      "sha256": "9b3c749276a9eae741c5898f59b1abf11385f3bb2a1474d3a293c130bb1de23c",
+      "approvedFrom": {
+        "ref": "2b67f74f9781b1ca993bf6a60c3c411f8dfd37b9",
+        "path": "img/characters/$Arena_ice_golem_walk_v01.png"
+      }
+    },
+    {
+      "path": "img/enemies/Arena_Combat_warrior_v01.png",
+      "sha256": "23f3b8ae660d952cb6440dce1a37b2d7adf91ac98203453627a51f5b8473ac40",
+      "approvedFrom": {
+        "ref": "972d4630025feac454d283e584c1dce6c4c9aee8",
+        "path": "img/enemies/Arena_Combat_warrior_v01.png"
+      }
+    },
+    {
+      "path": "img/characters/$Arena_warrior_walk_v01.png",
+      "sha256": "fe1e004703b5b4fc77931f9ad20417c796e227dc46480e519613c0c65bae98e2",
+      "approvedFrom": {
+        "ref": "972d4630025feac454d283e584c1dce6c4c9aee8",
+        "path": "img/characters/$Arena_warrior_walk_v01.png"
+      }
+    },
+    {
+      "path": "img/enemies/Arena_Combat_wraith_v01.png",
+      "sha256": "b1ed8fb27c0a2e97f73fa376285185ccb287c35049098618e32c3ae2c177f798",
+      "approvedFrom": {
+        "ref": "a4fdb26600871b26a5508c78df4ac7a6caeaf6b3",
+        "path": "img/enemies/Arena_Combat_wraith_v01.png"
+      }
+    },
+    {
+      "path": "img/characters/$Arena_wraith_float_v01.png",
+      "sha256": "1335b9c8f5a4ca4e76b8b95a8011115f3794852df2856535f27f4b9d5a8e06f7",
+      "approvedFrom": {
+        "ref": "a4fdb26600871b26a5508c78df4ac7a6caeaf6b3",
+        "path": "img/characters/$Arena_wraith_float_v01.png"
+      }
+    },
+    {
+      "path": "img/enemies/Arena_Combat_zombie_v01.png",
+      "sha256": "61a6314e3345aa3f1103f853d1875f1cb759f32cfd96812fedc13cc91dc5a793",
+      "approvedFrom": {
+        "ref": "ca19a31249c045a45d8e0e4da4ca4619002467b9",
+        "path": "img/enemies/Arena_Combat_zombie_v01.png"
+      }
+    },
+    {
+      "path": "img/characters/$Arena_zombie_walk_v01.png",
+      "sha256": "17214af410884c516a7207c47a61c4e934453f7371835c4a6dad497c68f45208",
+      "approvedFrom": {
+        "ref": "ca19a31249c045a45d8e0e4da4ca4619002467b9",
+        "path": "img/characters/$Arena_zombie_walk_v01.png"
+      }
+    },
+    {
+      "path": "img/enemies/Arena_Combat_troll_v01.png",
+      "sha256": "f83206f52f1079a60ba99dcb5f1d86f457b2114559fb00e7aca3195ac8437f2a",
+      "approvedFrom": {
+        "ref": "c038b6058456ff7e58ed96abc63510aa45d73b66",
+        "path": "img/enemies/Arena_Combat_troll_v01.png"
+      }
+    },
+    {
+      "path": "img/characters/$Arena_troll_walk_v01.png",
+      "sha256": "1f856812d69dfabeec9a44633ea276fe702979fb63f1b30c94944eeacc50b63b",
+      "approvedFrom": {
+        "ref": "c038b6058456ff7e58ed96abc63510aa45d73b66",
+        "path": "img/characters/$Arena_troll_walk_v01.png"
+      }
+    },
+    {
+      "path": "img/enemies/Arena_Combat_iron_golem_v01.png",
+      "sha256": "68974372eda7c565f9d869be282553268ada8017ab4ce84f7dba44c3bf8450e8",
+      "approvedFrom": {
+        "ref": "a3241444d159b0b450ece2b89e734de5a5b53abd",
+        "path": "img/enemies/Arena_Combat_iron_golem_v01.png"
+      }
+    },
+    {
+      "path": "img/characters/$Arena_iron_golem_walk_v01.png",
+      "sha256": "c6a10b298ad8d959a0f3bcef97a14582e48633ff38884b01179eec4e358088df",
+      "approvedFrom": {
+        "ref": "a3241444d159b0b450ece2b89e734de5a5b53abd",
+        "path": "img/characters/$Arena_iron_golem_walk_v01.png"
+      }
+    }
+  ],
+  "proposals": [
+    {
+      "ref": "refs/remotes/origin/feature/m02-stonekeep-wardrobe-oclusao-v02",
+      "contentPaths": [
+        "art/candidates/stonekeep-wardrobe-v01/**",
+        "tools/prototypes/stonekeep-object.js"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/review/hammerfell39-visuais-combinados",
+      "contentPaths": [
+        "data/Tilesets.json",
+        "js/plugins/Arena_HammerfellDungeon39.js",
+        "img/characters/!$Arena_Hammerfell39_Column_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots1_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots2_V01.png",
+        "img/characters/!$Arena_Hammerfell39_StairUp_V01.png",
+        "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/feature/qualidade-mapa-mundial-selecao",
+      "contentPaths": [
+        "js/plugins/Arena_WorldMap.js"
+      ]
+    },
+    {
+      "ref": "origin/feature/qualidade-aranha-geracoes",
+      "contentPaths": [
+        "img/enemies/Arena_Combat_spider_v01.png",
+        "art/candidates/aranha-geracoes/**"
+      ]
+    }
+  ],
+  "pages": {
+    "version": "mq02-test-42bd59e",
+    "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+    "manifestSha256": "9d3d2ce72474c2f2b38e08e4d82c5323de52b1c8cbfcf7e52ffe84971f9d33ec",
+    "manifestUrl": "https://leandroalecrim.github.io/Arena/package-manifest.json",
+    "declarationPath": "doc/evidencias/mq02-preview-42bd59e/publication.json",
+    "onlineRequired": false
+  },
+  "manualTests": [
+    {
+      "id": "integrated-M02",
+      "status": "deferred"
+    },
+    {
+      "id": "M02-BAL",
+      "status": "pending"
+    },
+    {
+      "id": "pilot-manual-balance",
+      "status": "pending"
+    },
+    {
+      "id": "WARDROBE-niches",
+      "status": "pending"
+    }
+  ]
+}
