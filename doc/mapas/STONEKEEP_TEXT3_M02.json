@@ -1,0 +1,26 @@
+{
+  "id": "stonekeep.ambient.text3.mif36.51",
+  "mapId": 15,
+  "eventId": 977,
+  "original": [
+    36,
+    51
+  ],
+  "position": [
+    162,
+    156
+  ],
+  "originalResource": "39699021.MIF / STKEEP1.INF / TEXT3 sound255",
+  "originalMifSha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+  "cacheSha256": "1e8a4501963e8060e4ec770b5f3f35b878c2a5290f94de99cd2eece9e2c32c74",
+  "decodedInfSha256": "22650b76e46bf5b9381d99a2c8ca79e52a5dba11014ee70cf3db510bb4606b29",
+  "originalText": "This room, and others nearby, were offices at one time, but looting and decay have left them mere shells...",
+  "text": [
+    "Esta sala e outras próximas já foram",
+    "escritórios, mas os saques e a deterioração",
+    "deixaram apenas suas estruturas..."
+  ],
+  "activation": "Native player-touch after movement, repeat only after exit/reentry; no persistence. Load/hydration/direct transfer are not entries.",
+  "approval": "Owner approved translation and movement entry/reentry without persistence, independently of door, collection and progression; adapted behavior, not observed DOS.",
+  "scope": "Only TEXT3 MIF(36,51); no other references, physical object, interaction, sound, reward or quest effect."
+}

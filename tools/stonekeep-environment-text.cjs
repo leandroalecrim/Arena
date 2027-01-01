@@ -26,4 +26,11 @@ module.exports=function(map,config){
  description.list=[{code:101,indent:0,parameters:['',0,0,2]},...u.text.map(line=>({code:401,indent:0,parameters:[line]})),{code:0,indent:0,parameters:[]}];
  map.events.push({id:u.eventId,name:'Stonekeep · TEXT2 · baú mofado',note:'StonekeepAmbient:'+u.id,x:u.position[0],y:u.position[1],pages:[description]});
  config.environmentTexts.push({id:u.id,eventId:u.eventId,original:u.original,position:u.position,textIndex:2,soundIndex:255,activation:'playerTouchEveryEntry'});
+ const v=JSON.parse(fs.readFileSync(path.join(__dirname,'../doc/mapas/STONEKEEP_TEXT3_M02.json'),'utf8'));
+ const target3=[3+3*(89-v.original[0]),3+3*v.original[1]];
+ if(v.mapId!==15||map.events.length!==v.eventId||v.position.join()!==target3.join()||map.data[(5*map.height+v.position[1])*map.width+v.position[0]]!==4||map.events.some(e=>e&&e.x===v.position[0]&&e.y===v.position[1]))throw Error('Stonekeep TEXT3 source projection/event/piso conflict');
+ const room=JSON.parse(JSON.stringify(label));
+ room.list=[{code:101,indent:0,parameters:['',0,0,2]},...v.text.map(line=>({code:401,indent:0,parameters:[line]})),{code:0,indent:0,parameters:[]}];
+ map.events.push({id:v.eventId,name:'Stonekeep · TEXT3 · antigos escritórios',note:'StonekeepAmbient:'+v.id,x:v.position[0],y:v.position[1],pages:[room]});
+ config.environmentTexts.push({id:v.id,eventId:v.eventId,original:v.original,position:v.position,textIndex:3,soundIndex:255,activation:'playerTouchEveryEntry'});
 };

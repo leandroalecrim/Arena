@@ -1,5 +1,20 @@
 # Stonekeep — delimitação de TEXT3 em MIF(36,51)
 
+## Implementação vigente — TEXT3 aprovado
+
+Base develop `b4341bf5f1e54b6ff62a1516a7f71710aaa14bb4`, feature `feature/m02-stonekeep-text3`. O responsável aprovou tradução e contrato, inclusive independência de porta, coleta e progressão. Evento977 em Map015(162,156), MIF(36,51), mensagem invisível por movimento; repete somente após sair/voltar, sem persistência/self-switch/quest/recibo. Load/hidratação/transferência direta e ação sobre o chão não são entradas. Tradução: “Esta sala e outras próximas já foram escritórios, mas os saques e a deterioração deixaram apenas suas estruturas...” em três linhas no sistema existente. Gatilho/frequência são adaptações aprovadas, não observação original.
+
+As outras cinco referências não foram portadas. Nenhuma mudança em portas207–215, goblin253, loot, progressão, geometria ou runtime JavaScript. TEXT0/TEXT2 conservam repetição por entrada e TEXT1 permanece uma vez/save. Totais:180encontros,70portas,22tesouros,seis refúgios,90adereços; restam26textos +24sons sem port nominal. [Cadastro](mapas/STONEKEEP_TEXT3_M02.json), [reconstruções](evidencias/m02-stonekeep-text3/reconstrucao.json), [runner](evidencias/m02-stonekeep-text3/text3/resultado.json), [verificador](evidencias/m02-stonekeep-text3/verifier.json).
+
+Automação: `ARENA_TEXT_INDEX=3 node tools/test-stonekeep-text0.cjs` reutiliza o runner; posicionamento/estados são fixtures, entradas são teclado/movimento nativo. Porta fechada/MQ02=40/sem coleta versus aberta/MQ02=100/recibos829–830 preparados pela API existente, snapshots comparados **após** a preparação; não é percurso legítimo completo nem prova de todos os estados possíveis. Regressões focais TEXT0/TEXT2 e leitura única TEXT1 no mesmo runner; não executados os runners históricos completos, emulador, saves pessoais ou bateria da campanha. A digitação visual é acelerada somente no runner, sem mudar conteúdo ou critérios de entrada/permanência. Contrato prévio `tools/delivery-contracts/m02-stonekeep-text3-implementacao.json`, base explícita acima; o runner/reconstrução comparam integralmente o prefixo977 e demais campos do mapa/configuração.
+
+Próximo recorte recomendado, não iniciado: selecionar uma única pendência residual de M02-04 antes de autorizar novo texto; não portar as cinco referências por associação. Pages `mq02-test-42bd59e` congelado; propostas/seleção mundial separadas, WARDROBE sem distribuição/nichos pendentes. Testes manuais integrados e M02-BAL adiados; sem tag/release/deploy ou fechamento de marco.
+
+## Histórico anterior à aprovação deste contrato
+
+Os registros abaixo preservam a delimitação e as propostas de sua base anterior; a situação vigente desta referência é a descrita acima.
+
+
 Base develop **`c248b89cc951eaf3a5470d0dd13a7c2eb7627b0a`**, branch `feature/m02-stonekeep-text3-delimitacao`. Somente documentação/consulta: sem evento ou ID reservado, reconstrução, execução do jogo ou alteração funcional. O contrato de escopo foi fixado antes das alterações em `2bac6cc`.
 
 ## Origem e natureza
