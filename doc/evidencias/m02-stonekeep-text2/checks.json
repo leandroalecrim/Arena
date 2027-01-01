@@ -60,5 +60,15 @@
     "historical/personal saves"
   ],
   "scope": "Only source TEXT2(63,70), official generator, data Map015/ArenaStonekeepWhole, source checker, existing native runner and documentation. No runtime JavaScript, image, treasure/loot-rule or progression changes.",
-  "retention": "One worktree and ephemeral localhost/incognito context; no new caches or project copies. All runners exited and browser/server closed. Commit selected evidence, then remove integrated clean worktree after retention audit."
+  "retention": "One worktree and ephemeral localhost/incognito context; no new caches or project copies. All runners exited and browser/server closed. Commit selected evidence, then remove integrated clean worktree after retention audit.",
+  "relativeFileLinks": {
+    "checked": 270,
+    "missing": []
+  },
+  "verifier": {
+    "primary": "technical_pass",
+    "prefix976": "technical_pass",
+    "delivery": "35af82fe5173634008091503eaaaa374a8417474",
+    "limits": "Declared static scope/contracts; native execution is separate in text2/resultado.json. Pages online not requested."
+  }
 }
