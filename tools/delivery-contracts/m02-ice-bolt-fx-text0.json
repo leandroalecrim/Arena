@@ -208,7 +208,24 @@
     "js/rpg_sprites.js",
     "js/rpg_windows.js"
   ],
-  "assets": [],
+  "assets": [
+    {
+      "path": "tools/check-ice-bolt-efeito-visual.cjs",
+      "sha256": "ad74258f9abe050883800c212bb9089f8846a4b6837cf96d364a1924834f2719",
+      "approvedFrom": {
+        "ref": "34d215efaeb629682a39220961ab9504c1081de9",
+        "path": "tools/check-ice-bolt-efeito-visual.cjs"
+      }
+    },
+    {
+      "path": "doc/evidencias/ice-bolt-efeito-visual/evidencias.json",
+      "sha256": "b77cfef21c0347b31e3d0bbf033f74d7d7ceeeee95b5b8affad073e1ba042029",
+      "approvedFrom": {
+        "ref": "34d215efaeb629682a39220961ab9504c1081de9",
+        "path": "doc/evidencias/ice-bolt-efeito-visual/evidencias.json"
+      }
+    }
+  ],
   "proposals": [
     {
       "ref": "refs/remotes/origin/feature/m02-stonekeep-wardrobe-oclusao-v02",
