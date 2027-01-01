@@ -1,0 +1,50 @@
+{
+  "base": "b4341bf",
+  "baselineTenOutputsReproduced": true,
+  "twoBuildsIdentical": true,
+  "prior977SlotsAndAllLayersPreserved": true,
+  "priorConfigurationPreserved": true,
+  "hashes": [
+    [
+      "data/Map015.json",
+      "18bc4df8a27d9d08f0c10d42e656cf759f692b91a8c5a628d0b5cb27a00d6658"
+    ],
+    [
+      "data/ArenaStonekeepWhole.json",
+      "be393204bd6a9faffbbb8f3c5a381edbf37af4c63651ea871af3165259a98405"
+    ],
+    [
+      "data/ArenaInventory.json",
+      "1b9c2d54d3d1b204d3f782a148c93800fb248ccea0f5979d79cbe60f616c78e7"
+    ],
+    [
+      "data/ArenaM02DungeonObjects.json",
+      "3b66f311b908c746b756d14b5903f827cb227629a4813be7737ac299dc01e451"
+    ],
+    [
+      "data/ArenaRecovery.json",
+      "09fb7255907f10d82428f46546598225c71a387e84596642d1cf2cc0dd36c496"
+    ],
+    [
+      "data/ArenaScenery.json",
+      "139bf646e90520ca699d0bbd4ddc5604c298606d8d502441a333b9c5ba6eac87"
+    ],
+    [
+      "data/Items.json",
+      "40de7c8f29ba1bd2e82919b30d3aace5bd1bbab2abb279f219e25eb6813200b2"
+    ],
+    [
+      "data/MapInfos.json",
+      "e91eee0e9e2b23ebad8d67123ea67c5043d6f6a0b37628d720ccbd4cc7c2bbb6"
+    ],
+    [
+      "data/Tilesets.json",
+      "09c534ab06b0c5a09936eae49f083c321f2ac127099bcc71472f1164a8b711ec"
+    ],
+    [
+      "doc/arte/m02-scenery-v01/application.json",
+      "48eb1d15d9c90c376ee09cf1a42c98693b04aae7d2a27c03af6facf5995ecdb6"
+    ]
+  ],
+  "finalEventName": "Stonekeep · TEXT3 · antigos escritórios"
+}
