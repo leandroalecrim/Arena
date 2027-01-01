@@ -1,5 +1,10 @@
 # M03 — Wraith de Labyrinthian: assets e exemplar RAM
 
+## Estado vigente — aprovação visual explícita
+
+O responsável aprovou **wraith-v01, combate e movimentação das pranchas existentes**, sem aprovação funcional, fluidez em execução, balanceamento, distribuição ou habilidades ausentes. Registro único com commits e hashes: [aprovações dos sete conjuntos](FANG_CELAS_M02_06A.md#aprovações-visuais-explícitas--sete-conjuntos). Arquivos atuais idênticos ao commit de origem `a4fdb26600871b26a5508c78df4ac7a6caeaf6b3`, conforme [integridade](evidencias/aprovacoes-sete-inimigos/integridade.json). Aprovação não autoriza iniciar MQ03. As ressalvas funcionais abaixo permanecem; menções cronológicas a avaliação visual adiada descrevem o estado anterior a esta decisão.
+
+
 01/12/2026. Base main `0bdecc6`, feature `feature/m03-wraith-assets`. Um exemplar com combate e deslocamento; **avaliação visual adiada para prévia agrupada**, sem aprovação presumida. M02 continua aberto. Não implementa MQ03, Labyrinthian, enigmas ou distribuição de encontros.
 
 ## Identificação e comparação

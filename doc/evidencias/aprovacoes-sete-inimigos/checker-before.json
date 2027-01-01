@@ -1,0 +1,429 @@
+{
+  "snow-wolf": {
+    "schemaVersion": 1,
+    "commit": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+    "manifest": "doc/arte/snow-wolf-v01/exports.json",
+    "technicalStatus": "pass",
+    "documentaryApproval": "unknown",
+    "checks": [
+      {
+        "section": "battle",
+        "role": "source",
+        "path": "art/masters/snow-wolf-v01/battle-source.png",
+        "sha256": "ef1496ed29483bed49a0b466d0db0d587e169c2686519c126fd7f9ec1fba7579",
+        "expectedSha256": "ef1496ed29483bed49a0b466d0db0d587e169c2686519c126fd7f9ec1fba7579",
+        "pass": true,
+        "pngSize": [
+          1448,
+          1086
+        ]
+      },
+      {
+        "section": "battle",
+        "role": "output",
+        "path": "img/enemies/Arena_Combat_snow_wolf_v01.png",
+        "sha256": "f45cbc0f669aff4e9e53bce789d8a043dff615348c865ac59daf1a9b811d8ac2",
+        "expectedSha256": "f45cbc0f669aff4e9e53bce789d8a043dff615348c865ac59daf1a9b811d8ac2",
+        "pass": true,
+        "pngSize": [
+          768,
+          512
+        ]
+      },
+      {
+        "section": "walk",
+        "role": "source",
+        "path": "art/masters/snow-wolf-v01/walk-source.png",
+        "sha256": "0b872cbc005fb0be4b1702ad521613a4015d5fad4069560950fe33a68228224d",
+        "expectedSha256": "0b872cbc005fb0be4b1702ad521613a4015d5fad4069560950fe33a68228224d",
+        "pass": true,
+        "pngSize": [
+          1086,
+          1448
+        ]
+      },
+      {
+        "section": "walk",
+        "role": "output",
+        "path": "img/characters/$Arena_snow_wolf_walk_v01.png",
+        "sha256": "54e24d35b348a7ffc2aee5b4386abceead9280d85cfbf7174bf04b5862baed17",
+        "expectedSha256": "54e24d35b348a7ffc2aee5b4386abceead9280d85cfbf7174bf04b5862baed17",
+        "pass": true,
+        "pngSize": [
+          192,
+          256
+        ]
+      }
+    ],
+    "limitations": [
+      "Only committed manifest links, SHA-256 and PNG header dimensions; no alpha, visual quality, movement or gameplay evaluation.",
+      "Approval is not inferred from file availability, folder name or prose; consult the cited decision documents manually."
+    ]
+  },
+  "ice-golem": {
+    "schemaVersion": 1,
+    "commit": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+    "manifest": "doc/arte/ice-golem-v01/exports.json",
+    "technicalStatus": "pass",
+    "documentaryApproval": "unknown",
+    "checks": [
+      {
+        "section": "battle",
+        "role": "source",
+        "path": "art/masters/ice-golem-v01/battle-source.png",
+        "sha256": "75310f5d734adf0c5ace01b9e3667cac938d10e32eb165dfd04790668585cd37",
+        "expectedSha256": "75310f5d734adf0c5ace01b9e3667cac938d10e32eb165dfd04790668585cd37",
+        "pass": true,
+        "pngSize": [
+          1261,
+          1247
+        ]
+      },
+      {
+        "section": "battle",
+        "role": "output",
+        "path": "img/enemies/Arena_Combat_ice_golem_v01.png",
+        "sha256": "ed925cb882ee77f0e2dbae8240d7fb054a172c01b242d302253f6e65bfbef775",
+        "expectedSha256": "ed925cb882ee77f0e2dbae8240d7fb054a172c01b242d302253f6e65bfbef775",
+        "pass": true,
+        "pngSize": [
+          896,
+          640
+        ]
+      },
+      {
+        "section": "walk",
+        "role": "source",
+        "path": "art/masters/ice-golem-v01/walk-source.png",
+        "sha256": "0cc3d396dcf0967fc9c8f87bd31f4696248e9f57613e2252132c8b39020ec030",
+        "expectedSha256": "0cc3d396dcf0967fc9c8f87bd31f4696248e9f57613e2252132c8b39020ec030",
+        "pass": true,
+        "pngSize": [
+          1086,
+          1448
+        ]
+      },
+      {
+        "section": "walk",
+        "role": "output",
+        "path": "img/characters/$Arena_ice_golem_walk_v01.png",
+        "sha256": "9b3c749276a9eae741c5898f59b1abf11385f3bb2a1474d3a293c130bb1de23c",
+        "expectedSha256": "9b3c749276a9eae741c5898f59b1abf11385f3bb2a1474d3a293c130bb1de23c",
+        "pass": true,
+        "pngSize": [
+          240,
+          384
+        ]
+      }
+    ],
+    "limitations": [
+      "Only committed manifest links, SHA-256 and PNG header dimensions; no alpha, visual quality, movement or gameplay evaluation.",
+      "Approval is not inferred from file availability, folder name or prose; consult the cited decision documents manually."
+    ]
+  },
+  "warrior": {
+    "schemaVersion": 1,
+    "commit": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+    "manifest": "doc/arte/warrior-v01/exports.json",
+    "technicalStatus": "pass",
+    "documentaryApproval": "unknown",
+    "checks": [
+      {
+        "section": "battle",
+        "role": "source",
+        "path": "art/masters/warrior-v01/battle-source.png",
+        "sha256": "5ab5365854571af1f17af7dcefd527bb9600d723147113d1b2755532fb6e320d",
+        "expectedSha256": "5ab5365854571af1f17af7dcefd527bb9600d723147113d1b2755532fb6e320d",
+        "pass": true,
+        "pngSize": [
+          1262,
+          1246
+        ]
+      },
+      {
+        "section": "battle",
+        "role": "output",
+        "path": "img/enemies/Arena_Combat_warrior_v01.png",
+        "sha256": "23f3b8ae660d952cb6440dce1a37b2d7adf91ac98203453627a51f5b8473ac40",
+        "expectedSha256": "23f3b8ae660d952cb6440dce1a37b2d7adf91ac98203453627a51f5b8473ac40",
+        "pass": true,
+        "pngSize": [
+          768,
+          640
+        ]
+      },
+      {
+        "section": "walk",
+        "role": "source",
+        "path": "art/masters/warrior-v01/walk-source.png",
+        "sha256": "29683e1e2f2fad31a8fb88edf10f144e89e9220d90d079fbf52da8c682d7e391",
+        "expectedSha256": "29683e1e2f2fad31a8fb88edf10f144e89e9220d90d079fbf52da8c682d7e391",
+        "pass": true,
+        "pngSize": [
+          1086,
+          1448
+        ]
+      },
+      {
+        "section": "walk",
+        "role": "output",
+        "path": "img/characters/$Arena_warrior_walk_v01.png",
+        "sha256": "fe1e004703b5b4fc77931f9ad20417c796e227dc46480e519613c0c65bae98e2",
+        "expectedSha256": "fe1e004703b5b4fc77931f9ad20417c796e227dc46480e519613c0c65bae98e2",
+        "pass": true,
+        "pngSize": [
+          192,
+          320
+        ]
+      }
+    ],
+    "limitations": [
+      "Only committed manifest links, SHA-256 and PNG header dimensions; no alpha, visual quality, movement or gameplay evaluation.",
+      "Approval is not inferred from file availability, folder name or prose; consult the cited decision documents manually."
+    ]
+  },
+  "wraith": {
+    "schemaVersion": 1,
+    "commit": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+    "manifest": "doc/arte/wraith-v01/exports.json",
+    "technicalStatus": "pass",
+    "documentaryApproval": "unknown",
+    "checks": [
+      {
+        "section": "battle",
+        "role": "source",
+        "path": "art/masters/wraith-v01/battle-source.png",
+        "sha256": "a6eb792dcdc1efaab16fb6bda486aa2efcce00cf2a29c56ee77bbf8947f49b65",
+        "expectedSha256": "a6eb792dcdc1efaab16fb6bda486aa2efcce00cf2a29c56ee77bbf8947f49b65",
+        "pass": true,
+        "pngSize": [
+          1199,
+          1312
+        ]
+      },
+      {
+        "section": "battle",
+        "role": "output",
+        "path": "img/enemies/Arena_Combat_wraith_v01.png",
+        "sha256": "b1ed8fb27c0a2e97f73fa376285185ccb287c35049098618e32c3ae2c177f798",
+        "expectedSha256": "b1ed8fb27c0a2e97f73fa376285185ccb287c35049098618e32c3ae2c177f798",
+        "pass": true,
+        "pngSize": [
+          768,
+          640
+        ]
+      },
+      {
+        "section": "walk",
+        "role": "source",
+        "path": "art/masters/wraith-v01/walk-source.png",
+        "sha256": "90d6a70b25001f25e22c6a20f5c2f7292e613223ccf0cae9043f6ecd48cff49a",
+        "expectedSha256": "90d6a70b25001f25e22c6a20f5c2f7292e613223ccf0cae9043f6ecd48cff49a",
+        "pass": true,
+        "pngSize": [
+          1086,
+          1448
+        ]
+      },
+      {
+        "section": "walk",
+        "role": "output",
+        "path": "img/characters/$Arena_wraith_float_v01.png",
+        "sha256": "1335b9c8f5a4ca4e76b8b95a8011115f3794852df2856535f27f4b9d5a8e06f7",
+        "expectedSha256": "1335b9c8f5a4ca4e76b8b95a8011115f3794852df2856535f27f4b9d5a8e06f7",
+        "pass": true,
+        "pngSize": [
+          288,
+          384
+        ]
+      }
+    ],
+    "limitations": [
+      "Only committed manifest links, SHA-256 and PNG header dimensions; no alpha, visual quality, movement or gameplay evaluation.",
+      "Approval is not inferred from file availability, folder name or prose; consult the cited decision documents manually."
+    ]
+  },
+  "zombie": {
+    "schemaVersion": 1,
+    "commit": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+    "manifest": "doc/arte/zombie-v01/exports.json",
+    "technicalStatus": "pass",
+    "documentaryApproval": "unknown",
+    "checks": [
+      {
+        "section": "battle",
+        "role": "source",
+        "path": "art/masters/zombie-v01/battle-source.png",
+        "sha256": "89084d118410f05b477d25dd53ae6a4ea434ff319450f583b17321f25cc6ec81",
+        "expectedSha256": "89084d118410f05b477d25dd53ae6a4ea434ff319450f583b17321f25cc6ec81",
+        "pass": true,
+        "pngSize": [
+          1199,
+          1312
+        ]
+      },
+      {
+        "section": "battle",
+        "role": "output",
+        "path": "img/enemies/Arena_Combat_zombie_v01.png",
+        "sha256": "61a6314e3345aa3f1103f853d1875f1cb759f32cfd96812fedc13cc91dc5a793",
+        "expectedSha256": "61a6314e3345aa3f1103f853d1875f1cb759f32cfd96812fedc13cc91dc5a793",
+        "pass": true,
+        "pngSize": [
+          768,
+          640
+        ]
+      },
+      {
+        "section": "walk",
+        "role": "source",
+        "path": "art/masters/zombie-v01/walk-source.png",
+        "sha256": "d4dbc6126e81a9311ed48d5b0e568151869d70219a7e8154cf04472d54ea556d",
+        "expectedSha256": "d4dbc6126e81a9311ed48d5b0e568151869d70219a7e8154cf04472d54ea556d",
+        "pass": true,
+        "pngSize": [
+          1086,
+          1448
+        ]
+      },
+      {
+        "section": "walk",
+        "role": "output",
+        "path": "img/characters/$Arena_zombie_walk_v01.png",
+        "sha256": "17214af410884c516a7207c47a61c4e934453f7371835c4a6dad497c68f45208",
+        "expectedSha256": "17214af410884c516a7207c47a61c4e934453f7371835c4a6dad497c68f45208",
+        "pass": true,
+        "pngSize": [
+          192,
+          320
+        ]
+      }
+    ],
+    "limitations": [
+      "Only committed manifest links, SHA-256 and PNG header dimensions; no alpha, visual quality, movement or gameplay evaluation.",
+      "Approval is not inferred from file availability, folder name or prose; consult the cited decision documents manually."
+    ]
+  },
+  "troll": {
+    "schemaVersion": 1,
+    "commit": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+    "manifest": "doc/arte/troll-v01/exports.json",
+    "technicalStatus": "pass",
+    "documentaryApproval": "unknown",
+    "checks": [
+      {
+        "section": "battle",
+        "role": "source",
+        "path": "art/masters/troll-v01/battle-source.png",
+        "sha256": "81770dd98bd8cb792ee6f3a22d433366aacecdc94d75088bf02b6b37c2424172",
+        "expectedSha256": "81770dd98bd8cb792ee6f3a22d433366aacecdc94d75088bf02b6b37c2424172",
+        "pass": true,
+        "pngSize": [
+          1285,
+          1224
+        ]
+      },
+      {
+        "section": "battle",
+        "role": "output",
+        "path": "img/enemies/Arena_Combat_troll_v01.png",
+        "sha256": "f83206f52f1079a60ba99dcb5f1d86f457b2114559fb00e7aca3195ac8437f2a",
+        "expectedSha256": "f83206f52f1079a60ba99dcb5f1d86f457b2114559fb00e7aca3195ac8437f2a",
+        "pass": true,
+        "pngSize": [
+          1024,
+          704
+        ]
+      },
+      {
+        "section": "walk",
+        "role": "source",
+        "path": "art/masters/troll-v01/walk-source.png",
+        "sha256": "ac0f7e2d5fdcfda462486195246f96b5005605a607d878ca7763a41fca1b10ba",
+        "expectedSha256": "ac0f7e2d5fdcfda462486195246f96b5005605a607d878ca7763a41fca1b10ba",
+        "pass": true,
+        "pngSize": [
+          1086,
+          1448
+        ]
+      },
+      {
+        "section": "walk",
+        "role": "output",
+        "path": "img/characters/$Arena_troll_walk_v01.png",
+        "sha256": "1f856812d69dfabeec9a44633ea276fe702979fb63f1b30c94944eeacc50b63b",
+        "expectedSha256": "1f856812d69dfabeec9a44633ea276fe702979fb63f1b30c94944eeacc50b63b",
+        "pass": true,
+        "pngSize": [
+          288,
+          384
+        ]
+      }
+    ],
+    "limitations": [
+      "Only committed manifest links, SHA-256 and PNG header dimensions; no alpha, visual quality, movement or gameplay evaluation.",
+      "Approval is not inferred from file availability, folder name or prose; consult the cited decision documents manually."
+    ]
+  },
+  "iron-golem": {
+    "schemaVersion": 1,
+    "commit": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+    "manifest": "doc/arte/iron-golem-v01/exports.json",
+    "technicalStatus": "pass",
+    "documentaryApproval": "unknown",
+    "checks": [
+      {
+        "section": "battle",
+        "role": "source",
+        "path": "art/masters/iron-golem-v01/battle-source.png",
+        "sha256": "4d267d63118ba4abc8bc2521cccbab54823934d81c895d83f0c087bb80ce5bcb",
+        "expectedSha256": "4d267d63118ba4abc8bc2521cccbab54823934d81c895d83f0c087bb80ce5bcb",
+        "pass": true,
+        "pngSize": [
+          1199,
+          1312
+        ]
+      },
+      {
+        "section": "battle",
+        "role": "output",
+        "path": "img/enemies/Arena_Combat_iron_golem_v01.png",
+        "sha256": "68974372eda7c565f9d869be282553268ada8017ab4ce84f7dba44c3bf8450e8",
+        "expectedSha256": "68974372eda7c565f9d869be282553268ada8017ab4ce84f7dba44c3bf8450e8",
+        "pass": true,
+        "pngSize": [
+          1024,
+          768
+        ]
+      },
+      {
+        "section": "walk",
+        "role": "source",
+        "path": "art/masters/iron-golem-v01/walk-source.png",
+        "sha256": "f4a83e21db6719ecb1e2f44489c11152afe86992c0bbf9251e26aceee0ea3e0d",
+        "expectedSha256": "f4a83e21db6719ecb1e2f44489c11152afe86992c0bbf9251e26aceee0ea3e0d",
+        "pass": true,
+        "pngSize": [
+          1086,
+          1448
+        ]
+      },
+      {
+        "section": "walk",
+        "role": "output",
+        "path": "img/characters/$Arena_iron_golem_walk_v01.png",
+        "sha256": "c6a10b298ad8d959a0f3bcef97a14582e48633ff38884b01179eec4e358088df",
+        "expectedSha256": "c6a10b298ad8d959a0f3bcef97a14582e48633ff38884b01179eec4e358088df",
+        "pass": true,
+        "pngSize": [
+          288,
+          384
+        ]
+      }
+    ],
+    "limitations": [
+      "Only committed manifest links, SHA-256 and PNG header dimensions; no alpha, visual quality, movement or gameplay evaluation.",
+      "Approval is not inferred from file availability, folder name or prose; consult the cited decision documents manually."
+    ]
+  }
+}

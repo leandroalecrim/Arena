@@ -1,5 +1,12 @@
 # M02 — revisão de fechamento (01/12/2026)
 
+## Estado vigente — sete conjuntos M03 visualmente aprovados
+
+[Registro único no inventário de criaturas](FANG_CELAS_M02_06A.md#aprovações-visuais-explícitas--sete-conjuntos): Lobo da Neve, Golem de Gelo, Warrior, Wraith, Zumbi, Troll e Golem de Ferro, combate e movimentação das pranchas existentes. Base develop `8abb19240582cc93599bbf31e4e1c89d7a17c71c`; commits/manifestações/hashes e igualdade com os arquivos apresentados registrados no vínculo. Aprovação não abrange Knight, regras, fluidez em execução, testes funcionais, distribuição, balanceamento ou habilidades ausentes. Não inicia MQ03 nem exige nova geração.
+
+Não há produção necessária e desbloqueada de inimigos identificada no M02: preservar Aranha em avaliação, Servo indefinido, Mage/Spellsword completos tecnicamente e WARDROBE sem distribuição/nichos pendentes. Próxima recomendação: reconciliação documental focal da linha M02-07B com a cobertura atual de Fang Lair (19/19 no nível2, incluindo ghouls da ilha), sem reabrir geometria bloqueada ou executar o próximo passo agora. Critério/arquivos/dependências no registro vinculado. Testes manuais e M02-BAL permanecem adiados; M02-FIM mantém suas dependências, Pages congelado, propostas/seleção mundial separadas e Claude pausado.
+
+
 ## Estado vigente — 16 NBONES1 de cenário
 
 [Distribuição das16 posições, IDs958–973 e verificações](STONEKEEP_NBONES1_CAMPANHA.md). Imagem `c5e7ab9` e contrato `720a5cc` aprovados pelo responsável; um evento transitável abaixo dos personagens por ocorrência, sem interação ou recompensa. Cobertura de adereços **90/194;104 sem representação específica**, após74/194. Preservados os74 adereços anteriores,180 encontros,70 portas,22 tesouros,seis refúgios, chave/cinco fechaduras/Forçar, pergaminho, MQ02 e Fang Lair.
