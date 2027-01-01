@@ -94,5 +94,14 @@
     "campaign tests",
     "online Pages"
   ],
-  "retention": "One selective checkout; reused original caches and shared Node; no source copies/temp environments created. Only committed JSON evidence retained. Remove clean integrated checkout after publication/reference/consumer audit."
+  "retention": "One selective checkout; reused original caches and shared Node; no source copies/temp environments created. Only committed JSON evidence retained. Remove clean integrated checkout after publication/reference/consumer audit.",
+  "relativeFileLinks": {
+    "checked": 267,
+    "missing": []
+  },
+  "verifier": {
+    "status": "technical_pass",
+    "delivery": "700b94a6cfee447363e30f7872aa28e524e2a268",
+    "scope": "Static contract; no gameplay/manual/Pages online validation"
+  }
 }
