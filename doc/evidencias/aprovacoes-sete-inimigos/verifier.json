@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "verifierSha256": "1521ac7e458d850e010e35ed708241f10c5b52caf48c5d591d0866d9738f57b8",
+  "contract": "aprovacoes-sete-inimigos",
+  "contractSha256": "aa9d0fde27d35203cc7639d72d1a507e12b0b7059e340d64e8c080c2f1bc89a2",
+  "base": {
+    "ref": "8abb19240582cc93599bbf31e4e1c89d7a17c71c",
+    "commit": "8abb19240582cc93599bbf31e4e1c89d7a17c71c"
+  },
+  "delivery": {
+    "ref": "HEAD",
+    "commit": "8b3e908682d9de6feb4ba040ff2a32862af52e4c"
+  },
+  "status": "technical_pass",
+  "checks": [
+    {
+      "id": "scope",
+      "required": true,
+      "observed": {
+        "changed": {
+          "count": 13,
+          "shown": [
+            "doc/BACKLOG_M02.md",
+            "doc/FANG_CELAS_M02_06A.md",
+            "doc/GOLEM_DE_FERRO_M03.md",
+            "doc/GOLEM_DE_GELO_M03.md",
+            "doc/LOBO_DA_NEVE_M03.md",
+            "doc/TROLL_M03.md",
+            "doc/WARRIOR_M03.md",
+            "doc/WRAITH_M03.md",
+            "doc/ZUMBI_M03.md",
+            "doc/evidencias/aprovacoes-sete-inimigos/checker-before.json",
+            "doc/evidencias/aprovacoes-sete-inimigos/integridade.json",
+            "tools/check-enemy-art-manifest.cjs"
+          ],
+          "omitted": 1,
+          "sha256": "969009e036ab6d810805b73c11e035cb42efaff83a784a8ff91567ca0018dc97"
+        },
+        "outsideScope": 0
+      },
+      "status": "pass"
+    },
+    {
+      "id": "protected.files",
+      "required": true,
+      "observed": {
+        "filesCompared": 804,
+        "method": "Raw Git tree diff for unchanged blobs; byte comparison for changed protected files"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "protected.fields",
+      "required": false,
+      "status": "not_declared"
+    },
+    {
+      "id": "assets",
+      "required": true,
+      "observed": {
+        "assetsCompared": 14
+      },
+      "status": "pass"
+    },
+    {
+      "id": "counts",
+      "required": false,
+      "status": "not_declared"
+    },
+    {
+      "id": "proposal.0",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/feature/m02-stonekeep-wardrobe-oclusao-v02",
+        "commit": "d6cd4369bfb8e5bf19213b59db097a71d4b5166c",
+        "ancestor": false,
+        "contentPaths": [
+          "art/candidates/stonekeep-wardrobe-v01/**",
+          "tools/prototypes/stonekeep-object.js"
+        ],
+        "filesCompared": 0,
+        "emptyPathsVerifiedAbsent": true,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.1",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/review/hammerfell39-visuais-combinados",
+        "commit": "84c7507d817b5296eb579270bf4b4d42fee86aca",
+        "ancestor": false,
+        "contentPaths": [
+          "data/Tilesets.json",
+          "js/plugins/Arena_HammerfellDungeon39.js",
+          "img/characters/!$Arena_Hammerfell39_Column_V01.png",
+          "img/characters/!$Arena_Hammerfell39_Roots1_V01.png",
+          "img/characters/!$Arena_Hammerfell39_Roots2_V01.png",
+          "img/characters/!$Arena_Hammerfell39_StairUp_V01.png",
+          "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png"
+        ],
+        "filesCompared": 2,
+        "emptyPathsVerifiedAbsent": false,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.2",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/feature/qualidade-mapa-mundial-selecao",
+        "commit": "b32de9eb5ec68d6d954798f2f899488b27b5898e",
+        "ancestor": false,
+        "contentPaths": [
+          "js/plugins/Arena_WorldMap.js"
+        ],
+        "filesCompared": 1,
+        "emptyPathsVerifiedAbsent": false,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.3",
+      "required": true,
+      "observed": {
+        "ref": "origin/feature/qualidade-aranha-geracoes",
+        "commit": "899b71a77cdd940ae0baa44f8945f84d47a30c97",
+        "ancestor": false,
+        "contentPaths": [
+          "img/enemies/Arena_Combat_spider_v01.png",
+          "art/candidates/aranha-geracoes/**"
+        ],
+        "filesCompared": 1,
+        "emptyPathsVerifiedAbsent": false,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "pages.local-declaration",
+      "required": true,
+      "observed": {
+        "version": "mq02-test-42bd59e",
+        "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+        "manifestSha256": "9d3d2ce72474c2f2b38e08e4d82c5323de52b1c8cbfcf7e52ffe84971f9d33ec",
+        "publicationVerified": false
+      },
+      "status": "pass"
+    },
+    {
+      "id": "pages.online",
+      "required": false,
+      "status": "not_executed",
+      "issue": "Local declaration only; publication not queried"
+    }
+  ],
+  "manualTests": [
+    {
+      "id": "integrated-M02",
+      "status": "deferred"
+    },
+    {
+      "id": "M02-BAL",
+      "status": "pending"
+    },
+    {
+      "id": "pilot-manual-balance",
+      "status": "pending"
+    },
+    {
+      "id": "WARDROBE-niches",
+      "status": "pending"
+    }
+  ],
+  "notExecuted": [
+    "Browser/gameplay/sprite ordering",
+    "Reconstruction/determinism of generators",
+    "Save/load and personal/browser storage",
+    "Original-source fidelity and balance",
+    "Public Pages publication",
+    "Remote freshness: no fetch performed"
+  ],
+  "limits": [
+    "Contract-scoped static verification only; not milestone or manual approval",
+    "Proposal ancestry and declared-path equality do not rule out copies elsewhere"
+  ]
+}

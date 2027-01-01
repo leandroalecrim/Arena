@@ -130,6 +130,12 @@
           "sha256": "9b3c749276a9eae741c5898f59b1abf11385f3bb2a1474d3a293c130bb1de23c",
           "bytes": 111318,
           "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/ice-golem-v01/orientations-contrast.png",
+          "sha256": "3f174a046ce46dfef4f40c3d020f84499c4513b2b6d9327e22ffb888fac85229",
+          "bytes": 95429,
+          "identicalToOrigin": true
         }
       ]
     },
@@ -194,6 +200,12 @@
           "path": "img/characters/$Arena_warrior_walk_v01.png",
           "sha256": "fe1e004703b5b4fc77931f9ad20417c796e227dc46480e519613c0c65bae98e2",
           "bytes": 53673,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/warrior-v01/orientations-contrast.png",
+          "sha256": "3b3895396f2bcf204e884ea0bf83dd8359b562f1a39da78d7b54315f40bbeb86",
+          "bytes": 45935,
           "identicalToOrigin": true
         }
       ]
@@ -260,6 +272,12 @@
           "sha256": "1335b9c8f5a4ca4e76b8b95a8011115f3794852df2856535f27f4b9d5a8e06f7",
           "bytes": 58237,
           "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/wraith-v01/orientations-contrast.png",
+          "sha256": "50ab523fcbe472d75744bfff3c71bea2c6fa3f3134202e7d3278c6e4d86e5444",
+          "bytes": 45363,
+          "identicalToOrigin": true
         }
       ]
     },
@@ -324,6 +342,12 @@
           "path": "img/characters/$Arena_zombie_walk_v01.png",
           "sha256": "17214af410884c516a7207c47a61c4e934453f7371835c4a6dad497c68f45208",
           "bytes": 51203,
+          "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/zombie-v01/orientations-contrast.png",
+          "sha256": "7ed7930d5e9091470c9cbf47115066551252187f4f258a143b182fbeabb48cb7",
+          "bytes": 41438,
           "identicalToOrigin": true
         }
       ]
@@ -390,6 +414,12 @@
           "sha256": "1f856812d69dfabeec9a44633ea276fe702979fb63f1b30c94944eeacc50b63b",
           "bytes": 116929,
           "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/troll-v01/orientations-contrast.png",
+          "sha256": "670c9a9e448e1c357a29d23bec901bbf8ae30bccc7ff657fd012a7132b918143",
+          "bytes": 89132,
+          "identicalToOrigin": true
         }
       ]
     },
@@ -455,6 +485,12 @@
           "sha256": "c6a10b298ad8d959a0f3bcef97a14582e48633ff38884b01179eec4e358088df",
           "bytes": 113800,
           "identicalToOrigin": true
+        },
+        {
+          "path": "doc/arte/iron-golem-v01/orientations-contrast.png",
+          "sha256": "5e23716bf0528dc6c385b08ad06dca936c95e8aa517b0a716396e8a994b8be8f",
+          "bytes": 88183,
+          "identicalToOrigin": true
         }
       ]
     }
@@ -490,5 +526,6 @@
     "reexport",
     "manual",
     "balance"
-  ]
+  ],
+  "additionalBoards": "All PNG boards under the seven existing art-documentation directories compared to origin; no differences"
 }
