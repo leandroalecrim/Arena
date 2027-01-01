@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 1,
+  "id": "m02-stonekeep-text2-implementacao-a6c3102",
+  "allowedChanges": [
+    "doc/mapas/STONEKEEP_TEXT2_M02.json",
+    "tools/stonekeep-environment-text.cjs",
+    "tools/check-stonekeep-text2-plan.cjs",
+    "tools/test-stonekeep-text0.cjs",
+    "tools/delivery-contracts/m02-stonekeep-text2-implementacao.json",
+    "data/Map015.json",
+    "data/ArenaStonekeepWhole.json",
+    "doc/STONEKEEP_TEXT2_PLANEJAMENTO.md",
+    "doc/STONEKEEP_OBJETOS_RESIDUAIS_M02.md",
+    "doc/BACKLOG_M02.md",
+    "doc/evidencias/m02-stonekeep-text2/**",
+    "tools/delivery-contracts/m02-stonekeep-text2-preservacao.json"
+  ],
+  "protectedFiles": [
+    "img/**",
+    "art/**",
+    "fonts/**",
+    ".github/**",
+    "index.html",
+    "tools/pages-package-policy.json",
+    "doc/mapas/STONEKEEP_TEXT1_M02.json",
+    "tools/build-stonekeep-whole.cjs",
+    "data/Actors.json",
+    "data/Animations.json",
+    "data/ArenaAbilities.json",
+    "data/ArenaArchitectureLab.json",
+    "data/ArenaArtSamples.json",
+    "data/ArenaAttributes.json",
+    "data/ArenaBattle.json",
+    "data/ArenaBattleMotion.json",
+    "data/ArenaBattleUI.json",
+    "data/ArenaCampaign.json",
+    "data/ArenaCatalog.json",
+    "data/ArenaCharacterVisuals.json",
+    "data/ArenaCourt.json",
+    "data/ArenaDebugHub.json",
+    "data/ArenaDungeon.json",
+    "data/ArenaEncounters.json",
+    "data/ArenaFangCells.json",
+    "data/ArenaFangLava.json",
+    "data/ArenaFangLavaStudy.json",
+    "data/ArenaGhost.json",
+    "data/ArenaGhoul.json",
+    "data/ArenaHammerfellDungeon39.json",
+    "data/ArenaIceGolem.json",
+    "data/ArenaInventory.json",
+    "data/ArenaIronGolem.json",
+    "data/ArenaLizardPatrol.json",
+    "data/ArenaLoot.json",
+    "data/ArenaM02DungeonObjects.json",
+    "data/ArenaM03Objects.json",
+    "data/ArenaMinotaur.json",
+    "data/ArenaNPCDialogues.json",
+    "data/ArenaNarrative.json",
+    "data/ArenaOrc.json",
+    "data/ArenaProgression.json",
+    "data/ArenaPursuit.json",
+    "data/ArenaQuestJournal.json",
+    "data/ArenaQuests.json",
+    "data/ArenaRecovery.json",
+    "data/ArenaRiaVision.json",
+    "data/ArenaRihad.json",
+    "data/ArenaRihadDirections.json",
+    "data/ArenaScenery.json",
+    "data/ArenaSkeleton.json",
+    "data/ArenaSnowWolf.json",
+    "data/ArenaSpider.json",
+    "data/ArenaStonekeep.json",
+    "data/ArenaStonekeepRuntimeProof.json",
+    "data/ArenaTroll.json",
+    "data/ArenaWarrior.json",
+    "data/ArenaWolf.json",
+    "data/ArenaWorldMap.json",
+    "data/ArenaWraith.json",
+    "data/ArenaZombie.json",
+    "data/Armors.json",
+    "data/Classes.json",
+    "data/CommonEvents.json",
+    "data/Enemies.json",
+    "data/Items.json",
+    "data/Map001.json",
+    "data/Map002.json",
+    "data/Map003.json",
+    "data/Map004.json",
+    "data/Map005.json",
+    "data/Map006.json",
+    "data/Map007.json",
+    "data/Map008.json",
+    "data/Map009.json",
+    "data/Map010.json",
+    "data/Map011.json",
+    "data/Map012.json",
+    "data/Map013.json",
+    "data/Map014.json",
+    "data/Map016.json",
+    "data/Map017.json",
+    "data/Map018.json",
+    "data/Map019.json",
+    "data/Map020.json",
+    "data/Map021.json",
+    "data/Map022.json",
+    "data/Map023.json",
+    "data/Map024.json",
+    "data/Map025.json",
+    "data/Map026.json",
+    "data/MapInfos.json",
+    "data/Skills.json",
+    "data/States.json",
+    "data/System.json",
+    "data/Tilesets.json",
+    "data/Troops.json",
+    "data/Weapons.json",
+    "js/**",
+    "doc/mapas/STONEKEEP_TEXT0_M02.json",
+    "tools/check-stonekeep-text0-plan.cjs",
+    "tools/test-stonekeep-text1.cjs",
+    "doc/STONEKEEP_TEXT0_PLANEJAMENTO.md",
+    "doc/evidencias/stonekeep-text2-delimitacao/**"
+  ],
+  "proposals": [
+    {
+      "ref": "refs/remotes/origin/feature/m02-stonekeep-wardrobe-oclusao-v02",
+      "contentPaths": [
+        "art/candidates/stonekeep-wardrobe-v01/**",
+        "tools/prototypes/stonekeep-object.js"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/review/hammerfell39-visuais-combinados",
+      "contentPaths": [
+        "data/Tilesets.json",
+        "js/plugins/Arena_HammerfellDungeon39.js",
+        "img/characters/!$Arena_Hammerfell39_Column_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots1_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots2_V01.png",
+        "img/characters/!$Arena_Hammerfell39_StairUp_V01.png",
+        "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/feature/qualidade-mapa-mundial-selecao",
+      "contentPaths": [
+        "js/plugins/Arena_WorldMap.js"
+      ]
+    },
+    {
+      "ref": "origin/feature/qualidade-aranha-geracoes",
+      "contentPaths": [
+        "img/enemies/Arena_Combat_spider_v01.png",
+        "art/candidates/aranha-geracoes/**"
+      ]
+    }
+  ],
+  "pages": {
+    "version": "mq02-test-42bd59e",
+    "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+    "manifestSha256": "9d3d2ce72474c2f2b38e08e4d82c5323de52b1c8cbfcf7e52ffe84971f9d33ec",
+    "manifestUrl": "https://leandroalecrim.github.io/Arena/package-manifest.json",
+    "declarationPath": "doc/evidencias/mq02-preview-42bd59e/publication.json",
+    "onlineRequired": false
+  },
+  "manualTests": [
+    {
+      "id": "integrated-M02",
+      "status": "deferred"
+    },
+    {
+      "id": "M02-BAL",
+      "status": "pending"
+    },
+    {
+      "id": "pilot-manual-balance",
+      "status": "pending"
+    },
+    {
+      "id": "WARDROBE-niches",
+      "status": "pending"
+    }
+  ],
+  "protectedFields": [
+    {
+      "path": "data/Map015.json",
+      "pointer": "/autoplayBgm"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/autoplayBgs"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/battleback1Name"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/battleback2Name"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/bgm"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/bgs"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/disableDashing"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/displayName"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/encounterList"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/encounterStep"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/height"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/width"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/note"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/parallaxLoopX"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/parallaxLoopY"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/parallaxName"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/parallaxShow"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/parallaxSx"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/parallaxSy"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/scrollType"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/specifyBattleback"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/tilesetId"
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/data"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/version"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/mapId"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/areaId"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/context"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/encounters"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/coordinates"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/mapping"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/geometry"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/coverage"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/points"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/doors"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/doorAnimationFrames"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/sector"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/legacyCropOmissions"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/a1West"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/a2CentralDoors"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/a2b2"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/access"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/b1"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/doorReferences"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/c1North"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/c1Central"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/c1South"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/c2North"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/c2Central"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/c2CentralSouth"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/c2South"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/easternWings"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/treasures"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/provisionsPending"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/optionalKey"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/environmentTexts/0"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/environmentTexts/1"
+    }
+  ],
+  "counts": [
+    {
+      "path": "data/Map015.json",
+      "pointer": "/events",
+      "equals": 977
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/environmentTexts",
+      "equals": 3
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/encounters/entries",
+      "equals": 180
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/doors",
+      "equals": 70
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/treasures",
+      "equals": 22
+    }
+  ],
+  "assets": [
+    {
+      "path": "tools/delivery-contracts/m02-stonekeep-text2-preservacao.json",
+      "sha256": "f6559fc851c89de77645e2c9c1d4386c1adf3500aa00b5c475ef54ac2f111676"
+    }
+  ]
+}

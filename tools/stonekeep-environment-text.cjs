@@ -1,4 +1,4 @@
-// Two source-confirmed messages, preserving TEXT1 once/save and TEXT0 every entry.
+// Source-confirmed messages; TEXT1 once/save, TEXT0/TEXT2 every movement entry.
 'use strict';
 const fs=require('fs'),path=require('path');
 module.exports=function(map,config){
@@ -18,4 +18,12 @@ module.exports=function(map,config){
  label.list=[{code:101,indent:0,parameters:['',0,0,2]},...t.text.map(line=>({code:401,indent:0,parameters:[line]})),{code:0,indent:0,parameters:[]}];
  map.events.push({id:t.eventId,name:'Stonekeep · TEXT0 · As prisões',note:'StonekeepAmbient:'+t.id,x:t.position[0],y:t.position[1],pages:[label]});
  config.environmentTexts.push({id:t.id,eventId:t.eventId,original:t.original,position:t.position,textIndex:0,soundIndex:255,activation:'playerTouchEveryEntry'});
+ // Only this approved TEXT2 reference; independent of nearby treasure receipts.
+ const u=JSON.parse(fs.readFileSync(path.join(__dirname,'../doc/mapas/STONEKEEP_TEXT2_M02.json'),'utf8'));
+ const projected=[3+3*(89-u.original[0]),3+3*u.original[1]];
+ if(u.mapId!==15||map.events.length!==u.eventId||u.position.join()!==projected.join()||map.data[(5*map.height+u.position[1])*map.width+u.position[0]]!==4||map.events.some(e=>e&&e.x===u.position[0]&&e.y===u.position[1]))throw Error('Stonekeep TEXT2 source projection/event/piso conflict');
+ const description=JSON.parse(JSON.stringify(label));
+ description.list=[{code:101,indent:0,parameters:['',0,0,2]},...u.text.map(line=>({code:401,indent:0,parameters:[line]})),{code:0,indent:0,parameters:[]}];
+ map.events.push({id:u.eventId,name:'Stonekeep · TEXT2 · baú mofado',note:'StonekeepAmbient:'+u.id,x:u.position[0],y:u.position[1],pages:[description]});
+ config.environmentTexts.push({id:u.id,eventId:u.eventId,original:u.original,position:u.position,textIndex:2,soundIndex:255,activation:'playerTouchEveryEntry'});
 };

@@ -1,5 +1,41 @@
 # Stonekeep — delimitação de TEXT2 em MIF(63,70)
 
+## Estado vigente — contrato aprovado e implementação localizada
+
+O responsável aprovou explicitamente o contrato de TEXT2 em MIF(63,70), **inclusive sua apresentação após a coleta dos baús829/830**. A aprovação não se estende às outras três referências. Base develop `a6c3102b38fd8a0154da890ad44309e1017daf01`, feature `feature/m02-stonekeep-text2`; escopo prévio em `tools/delivery-contracts/m02-stonekeep-text2-implementacao.json`, fixado antes das alterações no commit `865ea35`.
+
+[Cadastro aprovado](mapas/STONEKEEP_TEXT2_M02.json): evento **976**, Map015 **(81,213)**, nota `StonekeepAmbient:stonekeep.ambient.text2.mif63.70`. Tradução autorizada: **“O baú está mofado, como se tivesse sido submerso antes de ser trazido para cá.”** A hipótese continua expressa por “como se”; não afirma submersão passada como fato. A mensagem foi dividida em duas linhas apenas para apresentação, preservando integralmente o texto aprovado.
+
+Uma página nativa invisível, prioridade0/through=true, gatilho1 por entrada legítima; apenas comandos101/401/401/0. Sem self-switch válido, flag, recibo, imagem, colisão, som, ação por botão, recompensa ou mudança de quest. Reutiliza a página de TEXT0 e a hidratação ambiental existente, sem mudar runtime JavaScript. Frequência e independência da coleta são **adaptações aprovadas**, não comportamento DOS observado. TEXT1/evento974 continua uma vez por save; TEXT0/evento975 continua repetível por entrada. Não há ligação exclusiva da frase com um baú.
+
+[Reconstruções e preservação](evidencias/m02-stonekeep-text2/reconstrucao.json): o gerador oficial reproduziu os dez outputs da base antes da alteração; duas reconstruções posteriores idênticas, com somente evento976 e uma entrada `environmentTexts` novos. Os976slots anteriores e todos os campos/camadas do mapa foram preservados. Os outros oito outputs do gerador permanecem idênticos à base. Uma comparação inicial incluiu quatro inputs em CRLF do checkout; sua igualdade semântica/LF foi conferida antes de separar a lista correta de outputs, sem sobrescrever fontes para ajustar números.
+
+[Resultado no navegador](evidencias/m02-stonekeep-text2/text2/resultado.json), [regressão de TEXT0/TEXT1 na mesma execução](evidencias/m02-stonekeep-text2/text2/resultado.json), [conferências e limites](evidencias/m02-stonekeep-text2/checks.json), [origem/vínculo integrado](evidencias/m02-stonekeep-text2/origem-integrada.json) e [verificador local](evidencias/m02-stonekeep-text2/verifier.json). Entradas e ações dos baús são executadas por teclado no motor nativo; posicionamento, preparação de quest e arrays de save antigos são fixtures técnicas, sem saves pessoais. Execução concluída:4direções por teclado,8exibições legítimas de TEXT2 e20observações de permanência (mínimo45atualizações nativas por observação). Os dois tesouros foram coletados por ação nativa; repetição de ação não mudou recursos/recibos e a chamada técnica duplicada foi recusada. TEXT2 voltou a aparecer antes/depois da coleta e depois da carga, sem afetar os recibos. TEXT0 repetiu na reentrada; TEXT1 preservou leitura única e self-switch A após save/load. Nenhum erro de página ou recurso ausente. Janela lógica816×624, viewports1080×850 e820×650, linhas546/532px para780px disponíveis, sem corte. Métricas de largura/altura da mensagem não equivalem a aprovação manual de apresentação. Não há execução do original nem percurso integral de campanha.
+
+Automação reaproveitada: `tools/test-stonekeep-text0.cjs` agora aceita `ARENA_TEXT_INDEX=0|2`, com TEXT0 como padrão; o mesmo runner verifica movimento/permanência/load/hidratação/transferência, e o modo2 acrescenta coleta real dos dois baús, ausência de concessão duplicada, estado pós-coleta e regressão focal de TEXT0/TEXT1. O modo0 completo não foi repetido: sua preservação funcional foi coberta pela regressão nativa no mesmo modo2, além da igualdade de evento/cadastro. Nenhum runner completo foi duplicado; o runner anterior de TEXT1 permanece intacto. `check-stonekeep-text2-plan.cjs` recebeu `--state integrated`; o padrão `planned` sobre a base da delimitação continua reproduzindo os resultados antigos. Nada no verificador aprova automaticamente gameplay ou a interpretação do original.
+
+```powershell
+# Node e Playwright instalados devem estar disponíveis no ambiente; usar dependências existentes.
+$env:ARENA_TEXT_INDEX='2'
+node tools/test-stonekeep-text0.cjs
+# Modo0 continua disponível; não foi reexecutado integralmente nesta entrega.
+# TEXT0 recebeu entradas/reentrada reais na regressão do modo2 acima.
+node tools/check-stonekeep-text2-plan.cjs --state integrated --ref HEAD --cache-root "D:/RPG Maker MV/Projects/Arena/tmp" --json
+node tools/verify-delivery.cjs --root . --base a6c3102b38fd8a0154da890ad44309e1017daf01 --delivery HEAD --contract tools/delivery-contracts/m02-stonekeep-text2-implementacao.json --format text
+node tools/verify-delivery.cjs --root . --base a6c3102b38fd8a0154da890ad44309e1017daf01 --delivery HEAD --contract tools/delivery-contracts/m02-stonekeep-text2-preservacao.json --format text
+```
+
+O schema do verificador limita cada array a1000entradas. A lista inicial de1032proteções de campos foi rejeitada como entrada inválida, antes de qualquer aprovação. As mesmas proteções foram separadas em contrato principal (56campos) e complemento `tools/delivery-contracts/m02-stonekeep-text2-preservacao.json` (976slots anteriores); o principal fixa o hash do complemento. Ambos precisam passar. Não foi removido critério ou alterado o limite da ferramenta. A allowlist foi ampliada apenas com o caminho explícito desse complemento, antes de criá-lo, sem derivação do diff final.
+
+Os runners usam servidor localhost efêmero e Chrome/contexto descartável, slots31–34 apenas nessa origem isolada; saídas em `doc/evidencias/m02-stonekeep-text2/text0|text2`. Fecham navegador/servidor ao terminar. Sem duplicar caches, instalação ou dependências; caches originais reutilizados somente para leitura. As tentativas iniciais estão identificadas em [tentativas](evidencias/m02-stonekeep-text2/tentativas.json): uma asserção ainda fixa em TEXT0 e uma espera interrompida/inconclusiva. A execução final usou logs/timeouts explícitos e passou sem alterar o jogo ou os critérios. Relatórios/capturas necessários ficam versionados; a worktree integrada pode ser retirada após auditoria de retenção/publicação/consumidores. Não iniciar limpeza geral.
+
+Cobertura ambiental:4referências portadas nominalmente (TEXT8/chave, TEXT1, TEXT0 e somente esta TEXT2); restam **27textos +24sons**,51referências. Não é novo tesouro ou adereço: mantidos180encontros,70portas,22tesouros,seis refúgios,90adereços,chave/cincofechaduras/Forçar,pergaminho/MQ02. Pages congelado em `mq02-test-42bd59e`, propostas/seleção mundial separadas, WARDROBE sem distribuição/nichos pendentes; testes manuais integrados e M02-BAL adiados. Nenhuma habilidade/pesquisa incorporada ou marco encerrado.
+
+## Histórico — delimitação anterior à aprovação
+
+As seções seguintes registram a etapa documental integrada em develop `a6c3102`/main `5e8fdf0`. “Proposto”, “ausente”, “sem evento” e ausência de testes referem-se àquela base; decisões e implementação vigentes estão acima. O texto inicialmente sugerido incluía “em água”; a tradução expressamente aprovada e aplicada nesta entrega é a registrada acima.
+
+
 Base explícita: develop `98b73f5efe3ff30450520634836edf96ba125279`; branch `feature/m02-stonekeep-text2-delimitacao`. Entrega somente documental e de consulta. Nenhum evento/ID reservado, mapa reconstruído, consumidor alterado ou teste de campanha executado.
 
 ## Origem e conteúdo integral
