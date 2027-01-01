@@ -50,5 +50,16 @@
     "Human semantic review documented separately; no universal lexical absence inference",
     "technical_pass does not implement or approve proposed behavior",
     "Cache/MIF provenance reused; only cache and decoded INF bytes rehashed"
-  ]
+  ],
+  "links": {
+    "checkedTargets": 256,
+    "missing": [],
+    "scope": "Relative file targets in three reviewed documents; fragments of relevant existing links inspected manually"
+  },
+  "verifier": {
+    "status": "technical_pass",
+    "delivery": "bd158a3adb1b5a8ea462cd935d6571bcaf21d19f",
+    "requiredDivergences": 0
+  },
+  "evidenceRetention": "Only committed JSON reports in this task; no new source caches, runtime copies, browser profiles or temporary test folders"
 }
