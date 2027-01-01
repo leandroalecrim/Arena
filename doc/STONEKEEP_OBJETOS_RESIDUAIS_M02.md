@@ -1,5 +1,12 @@
 # Stonekeep — revisão residual de objetos e interações
 
+## Estado vigente — um texto ambiental portado, sem novo adereço
+
+TEXT1/som255 em MIF(20,42) → Map015(210,129), evento974: cheiro de mofo/decomposição vindo da masmorra alagada. [Origem e tradução](mapas/STONEKEEP_TEXT1_M02.json), [seleção/escopo/verificações](BACKLOG_M02.md#estado-vigente--port-localizado-de-stonekeep-text1). Mensagem nativa invisível e transitável, exibida uma vez por save por adaptação explícita. Não concede nada nem muda portas/quest; não é adereço, tesouro ou nova fonte de loot.
+
+Dos55TRIGs inventariados, TEXT8 permanece adaptado pela chave e TEXT1 agora tem port nominal. Restam **29 referências TEXT0–7 e24sons**,53referências sem port nominal. A ausência não comprova inexistência de ambientação genérica nem autoriza lote. Cobertura visual permanece90/194, sem acréscimo de adereços. Texto/frequência originais não observados no DOS; sem alteração da arte ou dos diagnósticos bloqueados.
+
+
 Base da revisão documental original: develop `5c6051656b08127bd0176eed94a5035f0eb981d6`, main `22f322c`; feature `feature/m02-stonekeep-revisao-residual`. Na revisão original, cruzamento documental do inventário existente com contratos/consumidores ativos, sem nova auditoria geométrica, extração, emulador, reconstrução ou teste de campanha. [Índice completo e evidências por coordenada](evidencias/stonekeep-revisao-residual/revisao.json).
 
 ## Estado vigente — 16 NBONES1 de cenário
@@ -89,7 +96,7 @@ A recomendação anterior de BARREL foi atendida neste recorte, sem iniciar outr
 | Reuso específico confirmado ainda não colocado | Nenhuma outra família confirmada neste recorte | As três BAGAGE1, 32 TABLE1 e cinco TABLE3 foram colocadas; não presumir adequação de outros assets ou iniciar produção por associação |
 | Reuso condicional | NFOUNT1D(1) | Há imagem correspondente ativa em Rihad; escala/montagem/base de Stonekeep não validadas. Confirmação manual da fonte de Rihad segue pendente, sem reabertura |
 | Arte específica ou reuso ainda a validar | 138 ocorrências nas demais famílias abaixo | Não há vínculo específico de Stonekeep. Mesas, vasos, livros e bandeiras genéricos ativos são candidatos, não compatibilidade comprovada nem obrigação automática de gerar tudo de novo |
-| Textos/ambientação sem port nominal | TEXT0–7: 30 referências; sons 18/19: 24 | Falta vincular/traduzir/configurar por origem e verificar equivalente adaptado. Não são 54 novas fontes/recompensas. TEXT8 já está adaptado pela chave |
+| Textos/ambientação sem port nominal | TEXT0–7: 29 referências sem port; sons 18/19: 24 | Falta vincular/traduzir/configurar por origem e verificar equivalente adaptado. Não são 54 novas fontes/recompensas. TEXT8 já está adaptado pela chave; TEXT1 portado isoladamente, sem som |
 | Evidência de função/acesso bloqueada | A1,15,79,67,26,refúgio50,60 e porta sem localização | Manter os diagnósticos existentes; nenhum reaberto. Altares, livros, fontes, caixões e roupas não autorizam efeitos pelo nome |
 | Avaliação adiada | Campanha integrada, artes/representações provisórias, M02-BAL | Não inferir aprovação manual/visual a partir da automação. Stonekeep/M02 permanecem abertos |
 
@@ -148,7 +155,7 @@ PARCHFLT em MIF(72,23)→(54,72), evento2: pergaminho/MQ02 existentes. KEY em MI
 
 O índice lista as 55 referências TRIG existentes, todas as coordenadas e eventual fonte atual coincidente. T0:prisão(1),T1:umidade(1),T2:estado de baú(4),T3:escritórios(6),T4:sobreviventes rumo sul(9),T5:rumo norte(7),T6:boas-vindas(1),T7:aposento real(1); T8(1) é a chave adaptada. Sons18/19:12referências cada. Resumos identificam os textos da consulta existente STKEEP1.INF, sem produzir tradução final ou novo diálogo.
 
-Não foi encontrado vínculo nominal TRIG→bloco/áudio nos contratos ativos para os 54 casos restantes. Isso é pendência de port/identificação, **não prova de ausência de toda ambientação genérica**, nem demanda automática de novos sons. Quando coincide com tesouro, a coleta já funciona e falta no máximo identificar/portar a frase específica. Mensagem genérica de quest/BGM global não prova tradução fiel de cada origem. Ativação, frequência e repetição requerem escopo em tarefa própria; não converter texto de boas-vindas em retirar armas ou legenda de prisão em abrir portas. Nenhum novo serviço/quest é inferido.
+Na revisão inicial não foi encontrado vínculo nominal TRIG→bloco/áudio nos contratos ativos para54casos. Após o port de TEXT1, o número vigente é53, conforme seção acima. Isso é pendência de port/identificação, **não prova de ausência de toda ambientação genérica**, nem demanda automática de novos sons. Quando coincide com tesouro, a coleta já funciona e falta no máximo identificar/portar a frase específica. Mensagem genérica de quest/BGM global não prova tradução fiel de cada origem. Ativação, frequência e repetição requerem escopo em tarefa própria; não converter texto de boas-vindas em retirar armas ou legenda de prisão em abrir portas. Nenhum novo serviço/quest é inferido.
 
 ## Bloqueios e avaliações herdados, sem nova investigação
 

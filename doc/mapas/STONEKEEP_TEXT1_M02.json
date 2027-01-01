@@ -1,0 +1,15 @@
+{
+  "id": "stonekeep.ambient.text1.mif20.42",
+  "mapId": 15,
+  "eventId": 974,
+  "original": [20, 42],
+  "position": [210, 129],
+  "originalResource": "39699021.MIF / STKEEP1.INF / TRIG TEXT1, sound255",
+  "originalMifSha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+  "cacheSha256": "1e8a4501963e8060e4ec770b5f3f35b878c2a5290f94de99cd2eece9e2c32c74",
+  "decodedInfSha256": "22650b76e46bf5b9381d99a2c8ca79e52a5dba11014ee70cf3db510bb4606b29",
+  "originalText": "The dank smell of mold and decay rise from the flooded dungeon ...",
+  "text": ["O cheiro de mofo e decomposição", "vem da masmorra alagada..."],
+  "activation": "Native player-touch message, once per save using self-switch A; frequency is a project adaptation, not observed DOS behavior",
+  "scope": "Only TEXT1. No sound, image, collision, interaction, reward, quest or progression change"
+}
