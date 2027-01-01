@@ -32,5 +32,14 @@
     "spell implementation",
     "manual and balance"
   ],
-  "limits": "Technical evidence and planning only; no automatic semantic validation, visual approval or game acceptance"
+  "limits": "Technical evidence and planning only; no automatic semantic validation, visual approval or game acceptance",
+  "activeConsumersReviewed": [
+    "data/ArenaStonekeep.json",
+    "data/ArenaStonekeepWhole.json",
+    "data/Map015.json",
+    "js/plugins/Arena_Stonekeep.js",
+    "js/plugins/Arena_StonekeepWhole.js",
+    "js/plugins/Arena_StonekeepAccess.js"
+  ],
+  "duplicationReview": "No exact active nominal TEXT0 label or source binding found; architecture/general Stonekeep title do not certify an equivalent room-label port"
 }
