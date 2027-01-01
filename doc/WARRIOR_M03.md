@@ -1,5 +1,10 @@
 # M03 — Warrior da Fortress of Ice: combate e caminhada
 
+## Estado vigente — aprovação visual explícita
+
+O responsável aprovou **warrior-v01, combate e movimentação das pranchas existentes**, sem aprovação funcional, fluidez em execução, balanceamento, distribuição ou habilidades ausentes. Registro único com commits e hashes: [aprovações dos sete conjuntos](FANG_CELAS_M02_06A.md#aprovações-visuais-explícitas--sete-conjuntos). Arquivos atuais idênticos ao commit de origem `972d4630025feac454d283e584c1dce6c4c9aee8`, conforme [integridade](evidencias/aprovacoes-sete-inimigos/integridade.json). Aprovação não autoriza iniciar MQ03. As ressalvas funcionais abaixo permanecem; menções cronológicas a avaliação visual adiada descrevem o estado anterior a esta decisão.
+
+
 01/12/2026. Base `main`4cb8b62 / develop944209e, feature **feature/m03-warrior-assets**. A conferência de branches locais/remotas, histórico e arquivos não encontrou uma entrega anterior de Warrior nem mestres parciais dessa criatura. O conjunto foi produzido nesta entrega, aproveitando os leitores, exportadores e a sala RAM existentes. **Avaliação visual adiada**, sem aprovação presumida. M02 continua aberto; MQ03 e a distribuição dos encontros não foram iniciadas.
 
 ## Identidade e fontes

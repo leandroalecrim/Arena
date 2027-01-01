@@ -1,5 +1,10 @@
 # M03 — Zumbi de Labyrinthian: assets e exemplar RAM
 
+## Estado vigente — aprovação visual explícita
+
+O responsável aprovou **zombie-v01, combate e movimentação das pranchas existentes**, sem aprovação funcional, fluidez em execução, balanceamento, distribuição ou habilidades ausentes. Registro único com commits e hashes: [aprovações dos sete conjuntos](FANG_CELAS_M02_06A.md#aprovações-visuais-explícitas--sete-conjuntos). Arquivos atuais idênticos ao commit de origem `ca19a31249c045a45d8e0e4da4ca4619002467b9`, conforme [integridade](evidencias/aprovacoes-sete-inimigos/integridade.json). Aprovação não autoriza iniciar MQ03. As ressalvas funcionais abaixo permanecem; menções cronológicas a avaliação visual adiada descrevem o estado anterior a esta decisão.
+
+
 01/12/2026. Base main `27a5011`, feature `feature/m03-zumbi-assets`. Um exemplar com combate e caminhada; **avaliação visual adiada para prévia agrupada**, sem aprovação presumida. M02 permanece aberto. MQ03, configuração definitiva e distribuição dos encontros continuam pendentes.
 
 ## Identidade e referências
