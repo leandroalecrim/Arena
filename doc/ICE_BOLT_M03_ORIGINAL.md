@@ -1,5 +1,20 @@
 # Ice Bolt no Lobo da Neve e no Golem de Gelo — original e adaptação
 
+## Revisão de integração — escopo e reprodução
+
+Base da integração: develop `74a6bbf68ea7cd98d4d70aea96e107ae627d83d0`. Origem fixada: `claude/project-thread-0exszr`, **6e3e25b7d3ef59a35f5e849a19b9b2281046cf70**; apenas seus três arquivos foram incorporados por cherry-pick, sem outras pesquisas da branch. O texto datado abaixo é o registro autoral preservado.
+
+Reprodução independente do auxiliar: **28trechos/0divergências**, hashes do ACD.EXE instalado, binário já descompactado e SPELLSG.65 conferidos. Registro12/85bytes/offset0x3FC também comparado por hash e hex; alvo2/elemento1/custo367 relidos. Os quatro PDFs locais têm os hashes registrados pelo autor; foram consultadas somente as páginas indicadas de Monsters, Known Spellbook e Labyrinthian. [Conferência e limites](evidencias/ice-bolt-text0-integracao/revisao.json), [stdout do auxiliar](evidencias/ice-bolt-text0-integracao/reproducao.txt). Não houve extração nova, descompactação, execução do original ou navegador.
+
+**O que foi confirmado diretamente:** os bytes/associações cadastrais do Lobo da Neve (1magia/ID12 Ice Bolt) e do Golem de Gelo (0magias/valorFF na tabela), aplicáveis ao ACD.EXE1.07 dos hashes abaixo. **O que continua leitura estática:** caminho de criação/uso, nível bruto+1=5, ausência de desconto de Mana encontrado nesse ramo, condições de lançamento e cálculo de dano. Igualdade dos bytes não valida integralmente essas interpretações nem exclui todos os caminhos/escritas possíveis do executável. Concordância com a wiki também não é observação independente de gameplay. Offsets de campos como `[+366]`, `[+367]` e `[+41A]` na pesquisa são hexadecimais.
+
+**O que permanece atribuição secundária ou hipótese:** wiki descreve o Lobo como nível6; a divergência com5 pela interpretação do lançamento permanece aberta. Identificações dos sinais como invisibilidade/Silence e o uso exato de ICE.CFA continuam hipóteses. A cadência, alcance prático, reação do jogador e comportamento em execução não foram observados. `rand%22` não determina chance por turno. Zero no cadastro do Golem não é uma auditoria universal de qualquer efeito/mecanismo possível em outras versões.
+
+**Correção dos resumos:** Ice Bolt pertence ao cadastro do **Lobo da Neve**, não ao Golem de Gelo desta versão. Guias que mencionam poderes dos golems genericamente e a presença de ICE.CFA não demonstram essa habilidade no Golem de Gelo. O documento antigo do Golem já citava ausência de ataque à distância; os resumos que agrupavam “Ice Bolt e regras do Golem” foram desambiguados, sem inventar uma atribuição categórica anterior inexistente. Hipóteses e registros históricos abaixo são preservados, com esta ressalva vigente.
+
+ICE-F01/02 continuam **backlog futuro**, sem autorização de implementação ou início de MQ03. Não foram alterados o exemplar técnico físico do Lobo/Golem, magias, efeitos, custos, Mana, ações, animações, drops ou IA.
+
+
 01/01/2027. Branch `claude/project-thread-0exszr`, base `1cf977bdd20606cbafc0553613ac3503f9f3c957` (origin/develop). Entrega somente documental: nenhum dado, mapa, plugin ou imagem do jogo foi alterado.
 
 **Conclusão**
