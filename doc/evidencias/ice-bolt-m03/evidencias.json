@@ -1,0 +1,445 @@
+{
+ "date": "2027-01-01",
+ "method": "Leitura estática do ACD.EXE 1.07 descompactado e leitura direta de SPELLSG.65. Endereço = posição no arquivo descompactado; dados DS começam em 0x3BA00. Nenhuma execução do jogo e nenhuma extração nova.",
+ "files": {
+  "ACD.EXE": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+  "ACD.EXE descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "SPELLSG.65": "25f50131451eb406ef7222a1839da9e1ba3326db17370a1ea2cfabd7052db364"
+ },
+ "secondary": {
+  "wiki UESP local, não versionada": {
+   "Arena_Monsters": "e28a20a2fc5ad9616ea9c81401770ebfd9622c5cc239972a45b80fee6d425cef",
+   "Arena_The Known Spellbook": "7c31840e048478bcb75b744c8dc29a3f2d46b24a8198ee756b5fd8cb172d6f8c",
+   "Arena_Fortress of Ice": "1067d9d012e72f279b60d66e3383d1f35bd81eef0bed946406fa1196b1d913e7",
+   "Arena_Labyrinthian": "bf3944aebf79abee9f6a400f84f2f8ba3f7bc3a64bfaee7e44b789b0237c8ea7"
+  }
+ },
+ "iceBolt": {
+  "id": 12,
+  "fileOffset": "0x3FC",
+  "recordSha256": "1350085dd30c8b64500a604e1e19d7acbb215340a19a33a1216863e05e747e75",
+  "recordHex": "050000000000230000000000010000000000050000000000010000000000000000000000020001000004ffff0000000000006f0149636520426f6c7400000000000000000000000000000000000000000000000000",
+  "target": 2,
+  "element": 1,
+  "rawCost": 367,
+  "baseDamage": [
+   5,
+   35
+  ],
+  "perLevel": [
+   1,
+   5
+  ],
+  "grossDamageAtLevel5": [
+   10,
+   60
+  ],
+  "grossDamageAtLevel6": [
+   11,
+   65
+  ],
+  "note": "Dano bruto aritmético, antes de Shield e reduções. Não é dano observado."
+ },
+ "creatures": [
+  {
+   "index": 0,
+   "id": 1,
+   "name": "Rat",
+   "spellCount": 0,
+   "spellId": null,
+   "spell": null,
+   "levelByte": 1,
+   "field5": null
+  },
+  {
+   "index": 1,
+   "id": 2,
+   "name": "Goblin",
+   "spellCount": 0,
+   "spellId": null,
+   "spell": null,
+   "levelByte": 2,
+   "field5": null
+  },
+  {
+   "index": 2,
+   "id": 3,
+   "name": "Lizard Man",
+   "spellCount": 0,
+   "spellId": null,
+   "spell": null,
+   "levelByte": 2,
+   "field5": null
+  },
+  {
+   "index": 3,
+   "id": 4,
+   "name": "Wolf",
+   "spellCount": 0,
+   "spellId": null,
+   "spell": null,
+   "levelByte": 3,
+   "field5": null
+  },
+  {
+   "index": 4,
+   "id": 5,
+   "name": "Snow Wolf",
+   "spellCount": 1,
+   "spellId": 12,
+   "spell": "Ice Bolt",
+   "levelByte": 4,
+   "field5": 6
+  },
+  {
+   "index": 5,
+   "id": 6,
+   "name": "Orc",
+   "spellCount": 0,
+   "spellId": null,
+   "spell": null,
+   "levelByte": 4,
+   "field5": null
+  },
+  {
+   "index": 6,
+   "id": 7,
+   "name": "Skeleton",
+   "spellCount": 0,
+   "spellId": null,
+   "spell": null,
+   "levelByte": 5,
+   "field5": null
+  },
+  {
+   "index": 7,
+   "id": 8,
+   "name": "Minotaur",
+   "spellCount": 0,
+   "spellId": null,
+   "spell": null,
+   "levelByte": 6,
+   "field5": null
+  },
+  {
+   "index": 8,
+   "id": 9,
+   "name": "Spider",
+   "spellCount": 0,
+   "spellId": null,
+   "spell": null,
+   "levelByte": 6,
+   "field5": null
+  },
+  {
+   "index": 9,
+   "id": 10,
+   "name": "Ghoul",
+   "spellCount": 0,
+   "spellId": null,
+   "spell": null,
+   "levelByte": 7,
+   "field5": null
+  },
+  {
+   "index": 10,
+   "id": 11,
+   "name": "Hell Hound",
+   "spellCount": 1,
+   "spellId": 16,
+   "spell": "Fireball",
+   "levelByte": 8,
+   "field5": 6
+  },
+  {
+   "index": 11,
+   "id": 12,
+   "name": "Ghost",
+   "spellCount": 1,
+   "spellId": 63,
+   "spell": "Spell Drain",
+   "levelByte": 9,
+   "field5": 5
+  },
+  {
+   "index": 12,
+   "id": 13,
+   "name": "Zombie",
+   "spellCount": 0,
+   "spellId": null,
+   "spell": null,
+   "levelByte": 9,
+   "field5": null
+  },
+  {
+   "index": 13,
+   "id": 14,
+   "name": "Troll",
+   "spellCount": 0,
+   "spellId": null,
+   "spell": null,
+   "levelByte": 11,
+   "field5": null
+  },
+  {
+   "index": 14,
+   "id": 15,
+   "name": "Wraith",
+   "spellCount": 1,
+   "spellId": 16,
+   "spell": "Fireball",
+   "levelByte": 12,
+   "field5": 11
+  },
+  {
+   "index": 15,
+   "id": 16,
+   "name": "Homonculus",
+   "spellCount": 1,
+   "spellId": 28,
+   "spell": "Lightning",
+   "levelByte": 13,
+   "field5": 12
+  },
+  {
+   "index": 16,
+   "id": 17,
+   "name": "Ice Golem",
+   "spellCount": 0,
+   "spellId": null,
+   "spell": null,
+   "levelByte": 14,
+   "field5": 0
+  },
+  {
+   "index": 17,
+   "id": 18,
+   "name": "Stone Golem",
+   "spellCount": 1,
+   "spellId": 28,
+   "spell": "Lightning",
+   "levelByte": 15,
+   "field5": 14
+  },
+  {
+   "index": 18,
+   "id": 19,
+   "name": "Iron Golem",
+   "spellCount": 0,
+   "spellId": null,
+   "spell": null,
+   "levelByte": 16,
+   "field5": 0
+  },
+  {
+   "index": 19,
+   "id": 20,
+   "name": "Fire Daemon",
+   "spellCount": 1,
+   "spellId": 35,
+   "spell": "Fire Storm",
+   "levelByte": 17,
+   "field5": 16
+  },
+  {
+   "index": 20,
+   "id": 21,
+   "name": "Medusa",
+   "spellCount": 1,
+   "spellId": 42,
+   "spell": "Medusa's Gaze",
+   "levelByte": 18,
+   "field5": 17
+  },
+  {
+   "index": 21,
+   "id": 22,
+   "name": "Vampire",
+   "spellCount": 1,
+   "spellId": 16,
+   "spell": "Fireball",
+   "levelByte": 19,
+   "field5": 18
+  },
+  {
+   "index": 22,
+   "id": 23,
+   "name": "Lich",
+   "spellCount": 1,
+   "spellId": 28,
+   "spell": "Lightning",
+   "levelByte": 20,
+   "field5": 19
+  }
+ ],
+ "executable": [
+  {
+   "at": "0x3E66A",
+   "kind": "dado",
+   "reading": "Nível bruto por criatura; índice 4 (Snow Wolf) = 4, índice 16 (Ice Golem) = 14",
+   "hex": "010202030404050606070809090b0c0d0e0f1011121314"
+  },
+  {
+   "at": "0x3E7BA",
+   "kind": "dado",
+   "reading": "Quantidade de magias, índices 14 a 22; Ice Golem = 0",
+   "hex": "010100010001010101"
+  },
+  {
+   "at": "0x3E7C4",
+   "kind": "dado",
+   "reading": "Identificador da magia, índices 14 a 22; Ice Golem = FF",
+   "hex": "101cff1cff232a101c"
+  },
+  {
+   "at": "0x3E7D3",
+   "kind": "dado",
+   "reading": "Valor gravado em [+5], índices 14 a 22",
+   "hex": "0b0c000e0010111213"
+  },
+  {
+   "at": "0x3E682",
+   "kind": "dado",
+   "reading": "Sinais por criatura somados a [+41A], 2 bytes cada; índices 4 e 16 = 0x0008",
+   "hex": "00000000000000000800000000000000000000000400000000000000000000000800000000000400000000000000"
+  },
+  {
+   "at": "0x1A62E",
+   "kind": "código, leitura estática",
+   "reading": "Início da criação da criatura; compara o id com 12 e 15",
+   "hex": "c606740f00c606750f003d0c00750ac606740f9ec606750f9e3d0f00750ac606740f9ec606750f9f"
+  },
+  {
+   "at": "0x1A656",
+   "kind": "código, leitura estática",
+   "reading": "Zera o registro; grava o id contado de 1 em [+4]; liga 0x1000 (criatura) em [+40D]",
+   "hex": "068e0642105057b91e0432c09ac87700005f5b26885d0480fb2a7505e89f01b3184b26818d0d040010"
+  },
+  {
+   "at": "0x1A67F",
+   "kind": "código, leitura estática",
+   "reading": "Lê o nível bruto em DS:2C6A e grava em [+6]",
+   "hex": "8a876a2c53c1e30226884506"
+  },
+  {
+   "at": "0x1A766",
+   "kind": "código, leitura estática",
+   "reading": "Quantidade de magias [+366] = 0 para toda criatura",
+   "hex": "26c685660300"
+  },
+  {
+   "at": "0x1A76C",
+   "kind": "código, leitura estática",
+   "reading": "Índice 4: [+366]=1, [+367]=0x0C (Ice Bolt), [+8]=FF, [+5]=6",
+   "hex": "83fb04751626c68566030126c68567030c26c64508ff26c6450506"
+  },
+  {
+   "at": "0x1A787",
+   "kind": "código, leitura estática",
+   "reading": "Índice 11, Ghost: uma magia, 0x3F; [+5]=5",
+   "hex": "83fb0b751626c68566030126c68567033f26c64508ff26c6450505"
+  },
+  {
+   "at": "0x1A7A2",
+   "kind": "código, leitura estática",
+   "reading": "Índice 10, Hell Hound: uma magia, 0x10; [+5]=6",
+   "hex": "83fb0a751626c68566030126c68567031026c64508ff26c6450506"
+  },
+  {
+   "at": "0x1A7BD",
+   "kind": "código, leitura estática",
+   "reading": "Índices 14 ou maiores: quantidade, magia, [+8] e [+5] vêm das tabelas",
+   "hex": "83fb0e722583eb0e8a87ba2d26888566038a87c42d26888567038a87dd2d268845088a87d32d2688450507c3"
+  },
+  {
+   "at": "0x1CEE",
+   "kind": "código, leitura estática",
+   "reading": "Porta anterior ao lançamento: se dois sinais do jogador exigirem, só passam os ids 20, 12, 15, 23, 22 e 42",
+   "hex": "f706be0501007444f7063e65ffff753c8b5c128e26421064f7870d040010742a64807f0414742564807f040c741e64807f040f741764807f0417741064807f0416740964807f042a7402f9c3f8c3"
+  },
+  {
+   "at": "0x1E13",
+   "kind": "código, leitura estática",
+   "reading": "Distância aproximada até o jogador e limite 0xAA que separa golpe e distância",
+   "hex": "89440a23ed0f85b8008b048b5c048b0ed0c38b16d4c32bc17902f7d82bda7902f7db3bc3720193c1e80203c33daa000f878e00833ed2c3007d1706538e0606d88b1e90cb268b1f23db7e045b07eb72"
+  },
+  {
+   "at": "0x1ECD",
+   "kind": "código, leitura estática",
+   "reading": "Golpe da criatura: começa no quadro 8",
+   "hex": "c6440d08e9cd00"
+  },
+  {
+   "at": "0x1ED4",
+   "kind": "código, leitura estática",
+   "reading": "Ramo à distância: movimento, porta 0x1CEE, sinal 0x200; separa criatura de humano",
+   "hex": "e84e0183640ffee810fe0f82bf008b5c128e26421064f7871a0400020f85ad0064f7870d0400107546"
+  },
+  {
+   "at": "0x1F43",
+   "kind": "código, leitura estática",
+   "reading": "Lançamento da criatura: exige [+366] diferente de 0 e linha de visada; rand % 22 = 0; sorteia na lista própria; não lê nem desconta pontos [+66]",
+   "hex": "64f7871a040002755564f6876603ff744d0fa05356e8f0035e5b0fa1724064807f04157508f706b10540007531834c0f01e8314f33d2b91600f7f123d2751f8bfe568bf333c0640fb69c6603900ee8564f8bd8648a8067039a4501cf295ec3"
+  },
+  {
+   "at": "0x2137",
+   "kind": "código, leitura estática",
+   "reading": "Quadro da criatura: com o sinal de conjuração (bit 1) retorna sem trocar o quadro",
+   "hex": "807c0cc57447f7440f01000f85e600"
+  },
+  {
+   "at": "0x6EEA",
+   "kind": "código, leitura estática",
+   "reading": "Sorteio em intervalo: rand % (limite - início)",
+   "hex": "e80100cb51528bc8e8b3ff2bd933d2f7f38bc203c15a59c3"
+  },
+  {
+   "at": "0x29E35",
+   "kind": "código, leitura estática",
+   "reading": "Lançamento: nível do conjurador = [+6] + 1",
+   "hex": "64f7841a040002757557e87200640fb64c0641894f08e8b70b8977048c6706e8120589378c6f0265"
+  },
+  {
+   "at": "0x2CDDC",
+   "kind": "código, leitura estática",
+   "reading": "Aplica os efeitos; guarda o nível do conjurador em DS:1292",
+   "hex": "891e9212b9030033db510fa85653650fb6682f650fb6482c650fb6782903db03f3d1eb83ff197d1281ffff00740c03ff0fa052ff95e2835a0fa15b5e0fa95943e2c7cb"
+  },
+  {
+   "at": "0x2D058",
+   "kind": "código, leitura estática",
+   "reading": "Dano à vida: calcula o valor em 0x2D99A",
+   "hex": "650fb64426500fa052e83609"
+  },
+  {
+   "at": "0x2D66A",
+   "kind": "código, leitura estática",
+   "reading": "Nível do conjurador / intervalo de níveis do registro",
+   "hex": "52a1921233d265f774185ac3"
+  },
+  {
+   "at": "0x2D976",
+   "kind": "código, leitura estática",
+   "reading": "Dano = sorteio base + sorteio por nível x níveis; um único sorteio por nível",
+   "hex": "658b04658b5c06439aea6e0000c3658b440c658b5c12439aea6e000050e8d4fc5bf7e3c3e8d9ff50e8e3ff5b03c3f7d8c3"
+  },
+  {
+   "at": "0x2A93F",
+   "kind": "código, leitura estática",
+   "reading": "Shield absorve antes da redução",
+   "hex": "33c923c0790349f7d88bd8f7840d0400107516f7841c04ffff740e33db29841c047906879c1c04f7db8bc323c97902f7d8cb"
+  },
+  {
+   "at": "0x2A825",
+   "kind": "código, leitura estática",
+   "reading": "Redução por atributo do alvo e, adiante, por sinais de resistência",
+   "hex": "5253500fb6442bbb1a0033d2f7f38bd85823c0780b2bc35b5a7f1033c0e9f90003c35b5a7c0533c0e9ee0083fb050f83e700535152551e561e0fa168a03b1f50539a6e5594115b643a406058733c64f7"
+  },
+  {
+   "at": "0x43749",
+   "kind": "dado",
+   "reading": "Lista fire.cfa, ice.cfa, acid.cfa, shock.cfa, magic.cfa; separada do padrão ice@.cfa da criatura",
+   "hex": "666972652e636661006963652e63666100616369642e6366610073686f636b2e636661006d616769632e636661"
+  }
+ ]
+}
