@@ -1,5 +1,12 @@
 # Stonekeep — revisão residual de objetos e interações
 
+## Delimitação vigente — TEXT3 sem port, MIF(36,51)
+
+[TEXT3: origem, contexto, equivalência e proposta](STONEKEEP_TEXT3_PLANEJAMENTO.md), base develop `c248b89`: descrição dos antigos escritórios, Map015(162,156), sem evento no ponto. Porta207–215/MIF(37,51) e encontro253/Goblin são conteúdos existentes próximos, não equivalentes ao texto nem gatilhos comprovados. A corte descreve Stonekeep arruinada em outro contexto; não identifica a antiga função local. Não foram encontrados equivalentes nos consumidores conferidos; busca textual não prova inexistência universal.
+
+Descrição classificada como ausente e implementável; contrato proposto requer aprovação própria de tradução, entrada/repetição/ausência de persistência e independência de porta/coleta/quest. Nenhuma das seis referências TEXT3 foi implementada ou teve ID reservado. A conferência não altera a cobertura:27textos +24sons ainda sem port nominal;90/194adereços e fontes existentes preservados. Próximo passo é avaliar o contrato localizado, sem iniciar o port. [Consulta/evidências](evidencias/stonekeep-text3-delimitacao/consulta.json).
+
+
 ## Estado vigente — uma referência TEXT2 portada
 
 [TEXT2 aprovado e aplicado](STONEKEEP_TEXT2_PLANEJAMENTO.md#estado-vigente--contrato-aprovado-e-implementação-localizada): MIF(63,70) → Map015(81,213), evento976. Mensagem ambiental invisível por movimento, repetível após saída/reentrada, sem persistência e independente da coleta dos baús829/830, inclusive após ela por aprovação explícita. Não é fonte de loot, objeto físico ou vínculo exclusivo com baú. Outras três referências TEXT2 não portadas; TEXT0/975 e TEXT1/974 preservados.

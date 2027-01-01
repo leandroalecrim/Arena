@@ -1,12 +1,23 @@
 # M02 — revisão de fechamento (01/12/2026)
 
-## Estado vigente — TEXT2 aprovado em MIF(63,70)
+## Estado vigente — TEXT3 delimitado em MIF(36,51), sem implementação
+
+Base develop `c248b89cc951eaf3a5470d0dd13a7c2eb7627b0a`, feature `feature/m02-stonekeep-text3-delimitacao`. [Origem, equivalência e proposta](STONEKEEP_TEXT3_PLANEJAMENTO.md): TEXT3/som255 descreve esta sala e outras próximas como antigos escritórios arruinados por saques/deterioração. Único recorte delimitado: MIF(36,51) → Map015(162,156). As outras cinco referências foram identificadas somente para contexto.
+
+Classificação: **descrição ausente e implementável sob aprovação de contrato**, sem ausência de porta/encontro/tesouro. A oferta da corte em Rihad menciona Stonekeep arruinada, mas não os escritórios deste ponto; diário/objetivos e rótulos técnicos de salas têm outras finalidades/locais. Porta sem LOCK MIF(37,51), eventos207–215, e goblin próximo/evento253 não demonstram vínculo de ativação. Não há evento no ponto ou TEXT3 no cadastro ambiental. Busca de178blobs e revisão contextual não são prova semântica universal. [Consulta](evidencias/stonekeep-text3-delimitacao/consulta.json).
+
+Proposta ainda não aprovada: um evento ambiental invisível por entrada no ponto original, repetível somente após sair/voltar, sem persistência/som/quest/loot e independente de porta/coleta/encontro/progressão. Cada escolha é adaptação proposta própria, não herança de TEXT0/TEXT1/TEXT2. Próximo passo recomendado, **não iniciado**: avaliar tradução e contrato antes de autorizar implementação desta referência. Sem ID reservado ou port em lote.
+
+[Checks e limites](evidencias/stonekeep-text3-delimitacao/checks.json): auxiliar existente parametrizado, resultados anteriores de TEXT2 preservados, dados/runtime/assets/geradores sem alteração. Mantidos27textos +24sons sem port nominal,90/194adereços e demais contagens/conteúdos. Pages `mq02-test-42bd59e`, propostas/seleção mundial separadas, WARDROBE sem distribuição/nichos pendentes. Testes manuais integrados e M02-BAL adiados; sem fechamento de marco.
+
+
+## Registro integrado — TEXT2 aprovado em MIF(63,70)
 
 Base develop `a6c3102b38fd8a0154da890ad44309e1017daf01`, feature `feature/m02-stonekeep-text2`. O responsável aprovou o contrato localizado, inclusive apresentação depois da coleta dos baús829/830. [Evento976, Map015(81,213)](STONEKEEP_TEXT2_PLANEJAMENTO.md#estado-vigente--contrato-aprovado-e-implementação-localizada): descrição hipotética de baú mofado, por entrada real no tile, repetível após sair/voltar, sem persistência/colisão/quest/loot ou ação por botão. Load/hidratação/transferência direta não são entradas. Independente dos recibos e sem alvo de baú exclusivo. Frequência/independência são adaptações aprovadas, não observação do DOS.
 
 Somente esta referência TEXT2 foi portada; as outras três permanecem sem implementação. TEXT0/975 e TEXT1/974 mantêm contratos distintos. [Reconstruções](evidencias/m02-stonekeep-text2/reconstrucao.json), [checks focais](evidencias/m02-stonekeep-text2/checks.json) e [verificador](evidencias/m02-stonekeep-text2/verifier.json). Restam27textos +24sons sem port nominal;180encontros,70portas,22tesouros,seis refúgios e90adereços preservados. Sem alteração de runtime JavaScript, recursos, recibos ou progressão. Testes de fixtures não equivalem a testes manuais ou balanceamento.
 
-Próximo recorte recomendado, **não iniciado**: delimitar somente TEXT3 em MIF(36,51), já presente no inventário, confrontando a descrição dos antigos escritórios com representações existentes antes de propor gatilho/frequência. Não portar suas seis referências em lote nem reabrir bloqueios. Pages continua `mq02-test-42bd59e`; propostas/seleção mundial separadas; WARDROBE sem distribuição/nichos pendentes; testes manuais integrados e M02-BAL adiados. Sem deploy/tag/release ou fechamento de Stonekeep/M02.
+Recomendação histórica atendida documentalmente no registro acima: delimitar somente TEXT3 em MIF(36,51), já presente no inventário, confrontando a descrição dos antigos escritórios com representações existentes antes de propor gatilho/frequência. Não portar suas seis referências em lote nem reabrir bloqueios. Pages continua `mq02-test-42bd59e`; propostas/seleção mundial separadas; WARDROBE sem distribuição/nichos pendentes; testes manuais integrados e M02-BAL adiados. Sem deploy/tag/release ou fechamento de Stonekeep/M02.
 
 
 ## Histórico integrado — TEXT2 delimitado antes da aprovação
