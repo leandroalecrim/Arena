@@ -1,0 +1,65 @@
+{
+  "base": "74a6bbf68ea7cd98d4d70aea96e107ae627d83d0",
+  "reviewedSourceCommit": "6e3e25b7d3ef59a35f5e849a19b9b2281046cf70",
+  "remoteAtReview": "6e3e25b7d3ef59a35f5e849a19b9b2281046cf70",
+  "originalExeSha256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+  "unpackedSha256": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "spellsSha256": "25f50131451eb406ef7222a1839da9e1ba3326db17370a1ea2cfabd7052db364",
+  "iceBoltRecordSha256": "1350085dd30c8b64500a604e1e19d7acbb215340a19a33a1216863e05e747e75",
+  "rawFields": {
+    "target": 2,
+    "element": 1,
+    "cost": 367
+  },
+  "secondaryHashes": [
+    {
+      "name": "Arena_Monsters - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+      "sha256": "e28a20a2fc5ad9616ea9c81401770ebfd9622c5cc239972a45b80fee6d425cef",
+      "expected": "e28a20a2fc5ad9616ea9c81401770ebfd9622c5cc239972a45b80fee6d425cef",
+      "match": true
+    },
+    {
+      "name": "Arena_The Known Spellbook - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+      "sha256": "7c31840e048478bcb75b744c8dc29a3f2d46b24a8198ee756b5fd8cb172d6f8c",
+      "expected": "7c31840e048478bcb75b744c8dc29a3f2d46b24a8198ee756b5fd8cb172d6f8c",
+      "match": true
+    },
+    {
+      "name": "Arena_Fortress of Ice - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+      "sha256": "1067d9d012e72f279b60d66e3383d1f35bd81eef0bed946406fa1196b1d913e7",
+      "expected": "1067d9d012e72f279b60d66e3383d1f35bd81eef0bed946406fa1196b1d913e7",
+      "match": true
+    },
+    {
+      "name": "Arena_Labyrinthian - UESP Wiki - The Unofficial Elder Scrolls Pages.pdf",
+      "sha256": "bf3944aebf79abee9f6a400f84f2f8ba3f7bc3a64bfaee7e44b789b0237c8ea7",
+      "expected": "bf3944aebf79abee9f6a400f84f2f8ba3f7bc3a64bfaee7e44b789b0237c8ea7",
+      "match": true
+    }
+  ],
+  "byteChecker": {
+    "segments": 28,
+    "divergences": 0
+  },
+  "limits": [
+    "Byte equality does not validate x86/control-flow interpretation or game cadence",
+    "No original execution, decompression, extraction or browser",
+    "No direct observation of player flags, Silence, range, resistances or real damage; hypotheses remain hypotheses"
+  ],
+  "decompressionReproduced": false,
+  "guideAndOpenTESArenaClaims": "Preserved author claims; not independently reproduced in this review and not treated as gameplay evidence",
+  "secondaryPagesReviewed": {
+    "Arena_Monsters": [
+      8,
+      9,
+      18,
+      19
+    ],
+    "Arena_TheKnownSpellbook": [
+      2
+    ],
+    "Arena_Labyrinthian": [
+      2
+    ]
+  }
+}

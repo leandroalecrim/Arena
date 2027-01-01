@@ -1,0 +1,18 @@
+┌─────────┬───────┬────┬───────────────┬────────────┬─────────┬─────────────────┬───────────┬────────┐
+│ (index) │ index │ id │ name          │ spellCount │ spellId │ spell           │ levelByte │ field5 │
+├─────────┼───────┼────┼───────────────┼────────────┼─────────┼─────────────────┼───────────┼────────┤
+│ 0       │ 4     │ 5  │ 'Snow Wolf'   │ 1          │ 12      │ 'Ice Bolt'      │ 4         │ 6      │
+│ 1       │ 10    │ 11 │ 'Hell Hound'  │ 1          │ 16      │ 'Fireball'      │ 8         │ 6      │
+│ 2       │ 11    │ 12 │ 'Ghost'       │ 1          │ 63      │ 'Spell Drain'   │ 9         │ 5      │
+│ 3       │ 14    │ 15 │ 'Wraith'      │ 1          │ 16      │ 'Fireball'      │ 12        │ 11     │
+│ 4       │ 15    │ 16 │ 'Homonculus'  │ 1          │ 28      │ 'Lightning'     │ 13        │ 12     │
+│ 5       │ 16    │ 17 │ 'Ice Golem'   │ 0          │ null    │ null            │ 14        │ 0      │
+│ 6       │ 17    │ 18 │ 'Stone Golem' │ 1          │ 28      │ 'Lightning'     │ 15        │ 14     │
+│ 7       │ 19    │ 20 │ 'Fire Daemon' │ 1          │ 35      │ 'Fire Storm'    │ 17        │ 16     │
+│ 8       │ 20    │ 21 │ 'Medusa'      │ 1          │ 42      │ "Medusa's Gaze" │ 18        │ 17     │
+│ 9       │ 21    │ 22 │ 'Vampire'     │ 1          │ 16      │ 'Fireball'      │ 19        │ 18     │
+│ 10      │ 22    │ 23 │ 'Lich'        │ 1          │ 28      │ 'Lightning'     │ 20        │ 19     │
+└─────────┴───────┴────┴───────────────┴────────────┴─────────┴─────────────────┴───────────┴────────┘
+Ice Bolt: id 12, alvo 2, elemento 1, custo do registro 367
+Dano bruto, antes de Shield e reduções: nível 5 = 10 a 60; nível 6 (wiki) = 11 a 65
+28 trechos conferidos, 0 divergentes

@@ -1,0 +1,186 @@
+{
+  "status": "technical_pass",
+  "commit": "74a6bbf68ea7cd98d4d70aea96e107ae627d83d0",
+  "source": {
+    "mif": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+    "cachePath": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\m02-objects\\39699021.MIF-1.json",
+    "cacheSha256": "1e8a4501963e8060e4ec770b5f3f35b878c2a5290f94de99cd2eece9e2c32c74",
+    "infPath": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\m02-objects\\STKEEP1.INF",
+    "infSha256": "22650b76e46bf5b9381d99a2c8ca79e52a5dba11014ee70cf3db510bb4606b29",
+    "trigger": [
+      30,
+      42,
+      0,
+      255
+    ],
+    "text": "The Prisons",
+    "map1": 0,
+    "flor": 512
+  },
+  "projected": [
+    180,
+    129
+  ],
+  "eventsAtSource": [],
+  "exactEquivalentLabels": [],
+  "alreadyRegistered": [],
+  "neighborhood": [
+    {
+      "position": [
+        179,
+        128
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        180,
+        128
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        181,
+        128
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        179,
+        129
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        180,
+        129
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        181,
+        129
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        179,
+        130
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        180,
+        130
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        181,
+        130
+      ],
+      "region": 4
+    }
+  ],
+  "staticApproaches": [
+    {
+      "direction": 2,
+      "from": [
+        180,
+        128
+      ],
+      "to": [
+        180,
+        129
+      ],
+      "flagsAllow": true
+    },
+    {
+      "direction": 4,
+      "from": [
+        181,
+        129
+      ],
+      "to": [
+        180,
+        129
+      ],
+      "flagsAllow": true
+    },
+    {
+      "direction": 6,
+      "from": [
+        179,
+        129
+      ],
+      "to": [
+        180,
+        129
+      ],
+      "flagsAllow": true
+    },
+    {
+      "direction": 8,
+      "from": [
+        180,
+        130
+      ],
+      "to": [
+        180,
+        129
+      ],
+      "flagsAllow": true
+    }
+  ],
+  "nearbyDoors": [
+    {
+      "id": "stonekeep.b3.door.mif29.42",
+      "sourceOriginal": [
+        29,
+        42
+      ],
+      "center": [
+        183,
+        129
+      ],
+      "footprint": [
+        182,
+        128,
+        3,
+        3
+      ],
+      "lockValue": 2
+    }
+  ],
+  "currentTexts": [
+    {
+      "id": "stonekeep.ambient.text1.mif20.42",
+      "eventId": 974,
+      "original": [
+        20,
+        42
+      ],
+      "position": [
+        210,
+        129
+      ],
+      "textIndex": 1,
+      "soundIndex": 255,
+      "activation": "playerTouchOnceSelfSwitchA"
+    }
+  ],
+  "limits": [
+    "Static cache/inventory/config/map cross-check only; no original or browser execution",
+    "No exact nominal equivalent found among Map015 message commands and environmentTexts; this is not a universal semantic-duplication proof",
+    "Flag inspection is not executed movement, pathfinding or dynamic-door validation",
+    "No trigger, frequency, persistence or interaction inferred from TEXT1 or from the alpha/appearance of any asset",
+    "No event ID reserved and no content generated"
+  ]
+}

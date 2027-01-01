@@ -1,0 +1,45 @@
+{
+  "base": "74a6bbf68ea7cd98d4d70aea96e107ae627d83d0",
+  "sourceCommit": "6e3e25b7d3ef59a35f5e849a19b9b2281046cf70",
+  "sourceHelperAndManifestUnchanged": true,
+  "authorHistoryPreserved": true,
+  "negativeChecks": [
+    {
+      "case": "bad-exe",
+      "result": "expected_refusal",
+      "exitCode": 1
+    },
+    {
+      "case": "bad-spells",
+      "result": "expected_refusal",
+      "exitCode": 1
+    },
+    {
+      "case": "missing-cache",
+      "result": "expected_refusal",
+      "exitCode": 1
+    }
+  ],
+  "text0QueryDeterministic": true,
+  "localLinks": 13,
+  "originalInstallModified": false,
+  "notExecuted": [
+    "game original",
+    "browser",
+    "campaign",
+    "map generation",
+    "TEXT0 implementation",
+    "spell implementation",
+    "manual and balance"
+  ],
+  "limits": "Technical evidence and planning only; no automatic semantic validation, visual approval or game acceptance",
+  "activeConsumersReviewed": [
+    "data/ArenaStonekeep.json",
+    "data/ArenaStonekeepWhole.json",
+    "data/Map015.json",
+    "js/plugins/Arena_Stonekeep.js",
+    "js/plugins/Arena_StonekeepWhole.js",
+    "js/plugins/Arena_StonekeepAccess.js"
+  ],
+  "duplicationReview": "No exact active nominal TEXT0 label or source binding found; architecture/general Stonekeep title do not certify an equivalent room-label port"
+}

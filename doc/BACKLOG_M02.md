@@ -1,5 +1,14 @@
 # M02 — revisão de fechamento (01/12/2026)
 
+## Estado vigente — pesquisa Ice Bolt integrada e TEXT0 delimitado
+
+Base develop `74a6bbf68ea7cd98d4d70aea96e107ae627d83d0`, feature `feature/m02-ice-bolt-text0-documentacao`; entrega em duas etapas, sem mudança funcional. **1)** Pesquisa de `claude/project-thread-0exszr` fixada em `6e3e25b7d3ef59a35f5e849a19b9b2281046cf70`, somente documento/evidência/auxiliar: [revisão, hashes e limites](ICE_BOLT_M03_ORIGINAL.md#revisão-de-integração--escopo-e-reprodução). Na versão1.07 examinada, Lobo da Neve tem Ice Bolt cadastrado e Golem de Gelo tem0magias cadastradas; não atribuir magia ao Golem por guia genérico ou nome de arquivo. Nível5 pela leitura estática versus6na wiki permanece divergente; cadência/comportamento não observados. As hipóteses e interpretações não foram validadas integralmente pela conferência dos28trechos. Adaptações ICE-F01/02 continuam backlog futuro; nenhuma habilidade, custo, parâmetro ou IA implementada.
+
+**2)** [TEXT0 — As prisões, contrato somente proposto](STONEKEEP_TEXT0_PLANEJAMENTO.md): ocorrência única MIF(30,42) → Map015(180,129), fonte/cache/inventário/projeção conferidos. Identificação de área sem prova de placa/interação física. Proposta mínima: mensagem nativa ao entrar no tile, repetível apenas após sair/voltar, sem persistência, self-switch ou condição de chave/quest; não herda a frequência de TEXT1. Sem evento/ID reservado, cadastro ou reconstrução. A proposta depende de tarefa posterior para implementação e validação. O port de TEXT1/evento974 permanece intacto.
+
+Atualizados resumos operacionais de Lobo/Golem, inventário de criaturas e contrato documental do laboratório; fonte autoral/histórico preservados. [Reprodução e conferências](evidencias/ice-bolt-text0-integracao/checks.json), [verificador](evidencias/ice-bolt-text0-integracao/verifier.json). Runtime/dados/assets e outras propostas protegidos; nenhuma pesquisa posterior do Claude incorporada. Pages continua `mq02-test-42bd59e`, sem deploy/tag/release; WARDROBE/nichos e seleção mundial separados, testes manuais integrados e M02-BAL adiados. Não inicia MQ03 nem encerra M02. **Próximo passo, não executado:** eventual tarefa exclusiva de implementação do contrato TEXT0, sujeita à autorização própria, sem habilidades ou outros textos por associação.
+
+
 ## Estado vigente — port localizado de Stonekeep TEXT1
 
 **Seleção e objetivo antes da implementação:** base develop `1cf977bdd20606cbafc0553613ac3503f9f3c957`, feature `feature/m02-stonekeep-text1`, uma worktree. Portar somente o texto ambiental inventariado em MIF(20,42) → Map015(210,129), TRIG TEXT1/som255, sem criar nova mecânica. Critério: mensagem correta na passagem, uma vez por save, sem colisão/recompensa/progressão, hidratação segura de fixture anterior e reentrada sem duplicação. Contrato de seleção `d07de06`, escopo de implementação delimitado previamente em `57174cb`.
