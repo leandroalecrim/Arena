@@ -1,6 +1,15 @@
 # M02 — revisão de fechamento (01/12/2026)
 
-## Estado vigente — pesquisa Ice Bolt integrada e TEXT0 delimitado
+## Estado vigente — pesquisa FX de Ice Bolt e TEXT0 aprovado
+
+Base develop `0d6956ed3d63ff888218a0d75677634bbba5a138`, feature `feature/m02-ice-bolt-fx-text0`; duas etapas em commits distintos. **Pesquisa:** somente `34d215efaeb629682a39220961ab9504c1081de9` de `claude/project-thread-6nn52g`, incorporado por cherry-pick `55715c7` e revisado em `207baad`. [Cadeia/hashes/limites](ICE_BOLT_EFEITO_VISUAL_ORIGINAL.md): FX_ID=projétil, EXP_ID=impacto; ICE.CFA no ramo examinado do jogador, não no do Lobo; ICE@ é recurso do Golem. Igualdade de25trechos/3recursos/5buscas não é observação nem validação integral da interpretação. Lacuna4 da pesquisa inicial e descrição histórica “ground/effect” foram atualizadas preservando proveniência. Nenhum efeito, habilidade, ação ou parâmetro foi implementado.
+
+**TEXT0:** contrato aprovado, [evento975 em Map015(180,129)](STONEKEEP_TEXT0_PLANEJAMENTO.md#estado-vigente--contrato-aprovado-e-implementação-delimitada), fonte MIF(30,42)/TEXT0/som255. Uma página de mensagem nativa sem self-switch; por movimento, não load/hidratação/transferência direta ou permanência. Mantidos TEXT1/evento974, leitura única por save, e todos os eventos/camadas anteriores. [Reconstruções](evidencias/m02-ice-bolt-fx-text0/reconstrucao.json), [runner TEXT0](evidencias/m02-ice-bolt-fx-text0/text0/resultado.json), [regressão TEXT1](evidencias/m02-ice-bolt-fx-text0/text1/resultado.json), [verificador](evidencias/m02-ice-bolt-fx-text0/verifier.json). Critérios técnicos não equivalem a testes manuais ou balanceamento.
+
+Nenhuma outra pesquisa do Claude ou proposta visual incorporada. Próximo recorte recomendado, **não iniciado**: delimitar somente a ocorrência TEXT2 em MIF(63,70), conferindo se a frase sobre o baú coincide com tesouro/recipiente já representado antes de escolher gatilho ou vincular coleta. Não portar suas quatro referências em lote nem criar loot. Pages continua `mq02-test-42bd59e`; WARDROBE sem distribuição/nichos pendentes, seleção mundial separada, testes manuais integrados e M02-BAL adiados. Sem M03 funcional, deploy, tag/release ou fechamento de marco.
+
+
+## Histórico — pesquisa cadastral Ice Bolt e delimitação anterior de TEXT0
 
 Base develop `74a6bbf68ea7cd98d4d70aea96e107ae627d83d0`, feature `feature/m02-ice-bolt-text0-documentacao`; entrega em duas etapas, sem mudança funcional. **1)** Pesquisa de `claude/project-thread-0exszr` fixada em `6e3e25b7d3ef59a35f5e849a19b9b2281046cf70`, somente documento/evidência/auxiliar: [revisão, hashes e limites](ICE_BOLT_M03_ORIGINAL.md#revisão-de-integração--escopo-e-reprodução). Na versão1.07 examinada, Lobo da Neve tem Ice Bolt cadastrado e Golem de Gelo tem0magias cadastradas; não atribuir magia ao Golem por guia genérico ou nome de arquivo. Nível5 pela leitura estática versus6na wiki permanece divergente; cadência/comportamento não observados. As hipóteses e interpretações não foram validadas integralmente pela conferência dos28trechos. Adaptações ICE-F01/02 continuam backlog futuro; nenhuma habilidade, custo, parâmetro ou IA implementada.
 

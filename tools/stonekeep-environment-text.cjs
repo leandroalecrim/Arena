@@ -1,4 +1,4 @@
-// One source-confirmed ambient message; native event/self-switch contracts only.
+// Two source-confirmed messages, preserving TEXT1 once/save and TEXT0 every entry.
 'use strict';
 const fs=require('fs'),path=require('path');
 module.exports=function(map,config){
@@ -10,4 +10,12 @@ module.exports=function(map,config){
  const done=JSON.parse(JSON.stringify(page));done.conditions.selfSwitchValid=true;done.trigger=0;done.list=[{code:0,indent:0,parameters:[]}];
  map.events.push({id:s.eventId,name:'Stonekeep · TEXT1 · umidade',note:'StonekeepAmbient:'+s.id,x:s.position[0],y:s.position[1],pages:[page,done]});
  config.environmentTexts=[{id:s.id,eventId:s.eventId,original:s.original,position:s.position,textIndex:1,soundIndex:255,activation:'playerTouchOnceSelfSwitchA'}];
+ // TEXT0 is intentionally a separate native page: no persistent read switch.
+ const t=JSON.parse(fs.readFileSync(path.join(__dirname,'../doc/mapas/STONEKEEP_TEXT0_M02.json'),'utf8'));
+ const target=[3+3*(89-t.original[0]),3+3*t.original[1]];
+ if(t.mapId!==15||map.events.length!==t.eventId||t.position.join()!==target.join()||map.data[(5*map.height+t.position[1])*map.width+t.position[0]]!==4||map.events.some(e=>e&&e.x===t.position[0]&&e.y===t.position[1]))throw Error('Stonekeep TEXT0 source projection/event/piso conflict');
+ const label=JSON.parse(JSON.stringify(page));
+ label.list=[{code:101,indent:0,parameters:['',0,0,2]},...t.text.map(line=>({code:401,indent:0,parameters:[line]})),{code:0,indent:0,parameters:[]}];
+ map.events.push({id:t.eventId,name:'Stonekeep · TEXT0 · As prisões',note:'StonekeepAmbient:'+t.id,x:t.position[0],y:t.position[1],pages:[label]});
+ config.environmentTexts.push({id:t.id,eventId:t.eventId,original:t.original,position:t.position,textIndex:0,soundIndex:255,activation:'playerTouchEveryEntry'});
 };

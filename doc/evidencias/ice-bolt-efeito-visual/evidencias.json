@@ -1,0 +1,233 @@
+{
+ "date": "2027-01-01",
+ "method": "Leitura estática do ACD.EXE 1.07 descompactado e leitura direta de GLOBAL.BSA e SPELLSG.65. Endereço = posição no arquivo descompactado; dados DS começam em 0x3BA00. Nenhuma execução do jogo, nenhuma imagem extraída.",
+ "files": {
+  "ACD.EXE descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "GLOBAL.BSA": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+  "SPELLSG.65": "25f50131451eb406ef7222a1839da9e1ba3326db17370a1ea2cfabd7052db364"
+ },
+ "previousResearch": {
+  "cadastro e lançamento": "6e3e25b:doc/ICE_BOLT_M03_ORIGINAL.md",
+  "efeitos por elemento": "doc/MAGE_DANO_MAGICO_ORIGINAL.md",
+  "ICE.CFA e ICE1 a ICE6": "doc/arte/ice-golem-v01/sources.json"
+ },
+ "result": {
+  "spellId": 12,
+  "target": 2,
+  "element": 1,
+  "projectile": "fx_id.cfa",
+  "impact": "exp_id.cfa",
+  "playerCastAnimation": "ice.cfa"
+ },
+ "callers": {
+  "escolha do efeito 0x2A5CA": [
+   "0x29D2D",
+   "0x2A00B"
+  ],
+  "criação do projétil 0x29FD2": [
+   "0x29D5C",
+   "0x29E8B"
+  ],
+  "lançamento do inimigo 0x29E35 (far)": [
+   "0x1F37",
+   "0x1F9B"
+  ],
+  "desenho 0x2A718 (far)": [
+   "0x38D9"
+  ],
+  "gravações imediatas em DS:7F80": [
+   "0x2A613",
+   "0x2A81F"
+  ]
+ },
+ "resources": [
+  {
+   "file": "FX_ID.CFA",
+   "role": "projétil",
+   "offset": 5139053,
+   "size": 1134,
+   "frames": 5,
+   "dimensions": [
+    20,
+    20
+   ],
+   "sha256": "83439e83275ce998f1529ed46663faa9164c2133ff6fdbf41113a33bc7ace6ae"
+  },
+  {
+   "file": "EXP_ID.CFA",
+   "role": "impacto",
+   "offset": 4126825,
+   "size": 1365,
+   "frames": 9,
+   "dimensions": [
+    47,
+    39
+   ],
+   "sha256": "08204c8be3020b85f956aa764fd2df084a3d9b9b883ded72bd89c0bed80a9344"
+  },
+  {
+   "file": "ICE.CFA",
+   "role": "animação de lançamento do jogador, elemento 1",
+   "offset": 6364280,
+   "size": 13570,
+   "frames": 9,
+   "dimensions": [
+    103,
+    60
+   ],
+   "sha256": "5f3270d172f52ea1c9e5c8f7c8bb7bb6713156cf0df8d2a0407b1c8e2f1f0714"
+  }
+ ],
+ "executable": [
+  {
+   "at": "0x1A013",
+   "kind": "código, leitura estática",
+   "reading": "Tabela de inimigos: 8 vagas a partir de DS:0C57, 0x1C bytes cada; termina em DS:0D37",
+   "hex": "0800be570cf7440f0040740c83c61ce2"
+  },
+  {
+   "at": "0x1F82",
+   "kind": "código, leitura estática",
+   "reading": "Lançamento da criatura: guarda a vaga em di, sorteia na lista própria e chama 29CF:0145 (0x29E35)",
+   "hex": "8bfe568bf333c0640fb69c6603900ee8564f8bd8648a8067039a4501cf295ec3"
+  },
+  {
+   "at": "0x29E35",
+   "kind": "código, leitura estática",
+   "reading": "Lançamento do inimigo: carrega o registro da magia; alvo maior que 0 segue para o projétil em 0x29FD2, com bx = vaga do inimigo",
+   "hex": "64f7841a040002757557e87200640fb64c0641894f08e8b70b8977048c6706e8120589378c6f0265807c24007e30834f0a20c74714feff8bf35f8b058b5d048b0ed0c38b16d4c39a26120000ff750a5789450a8bdf0ee844015f8f450acb"
+  },
+  {
+   "at": "0x2A369",
+   "kind": "código, leitura estática",
+   "reading": "Localiza o registro da magia: número x 0x55 (85 bytes)",
+   "hex": "be000022c07905be802a247fb155f6e103f0"
+  },
+  {
+   "at": "0x29FD2",
+   "kind": "código, leitura estática",
+   "reading": "Criação do projétil: ax=1 se bx está na tabela de inimigos, senão 0; grava posição do efeito = retorno + 12 e espera = quadros - 1",
+   "hex": "8bfebebc7df64411ff740583c61cebf5c7440f0002a1d2c389440233c081fb570c721181fb370d730b40814c0f0008c744023c0056570fb535e8bc055f5e040c88440c897c12c7441600004a89541af7"
+  },
+  {
+   "at": "0x2A5CA",
+   "kind": "código, leitura estática",
+   "reading": "Escolha do efeito: elemento em [registro+26h]. Só com ax=0 carrega o nome de número igual ao elemento em DS:7D49 (fire, ice, acid, shock, magic) e zera DS:7F80. Nos dois casos lê a posição do efeito em DS:7F21",
+   "hex": "53650fb65c2683fb057504b0055bc3bd010023c07539538bcbbe497d9a9f5594110fb61ef4c89a865c0000c43e2e909a28740000c43e2e90260fb66d0ba10ca9050300c1e802a33880c606807f005bc1e3029aa46e000025010003c04003d88a87217f5b8bd5c3"
+  },
+  {
+   "at": "0x16EC5",
+   "kind": "código, leitura estática",
+   "reading": "Avança N nomes em uma lista separada por zeros",
+   "hex": "e3175057061e078bfe32c051b9b80bf2ae59e2f78bf7075f58c3e8e3ffcb"
+  },
+  {
+   "at": "0x43749",
+   "kind": "dado",
+   "reading": "Lista DS:7D49: fire.cfa, ice.cfa, acid.cfa, shock.cfa, magic.cfa",
+   "hex": "666972652e636661006963652e63666100616369642e6366610073686f636b2e636661006d616769632e636661"
+  },
+  {
+   "at": "0x43921",
+   "kind": "dado",
+   "reading": "Tabela DS:7F21: quatro posições de efeito por elemento; elemento 1 = 08 09 08 09",
+   "hex": "050405040809080906070001020302030a0b0a0b"
+  },
+  {
+   "at": "0x3F508",
+   "kind": "dado",
+   "reading": "Lista DS:3B08: nomes dos efeitos; posição 9 = exp_id.cfa, 21 = fx_id.cfa",
+   "hex": "6578705f61622e636661006578705f61642e636661006578705f65622e636661006578705f65642e636661006578705f66622e636661006578705f66642e636661006578705f67622e636661006578705f67642e636661006578705f69622e636661006578705f69642e636661006578705f6d622e636661006578705f6d642e6366610066785f61622e6366610066785f61642e6366610066785f65622e6366610066785f65642e6366610066785f66622e6366610066785f66642e6366610066785f67622e6366610066785f67642e6366610066785f69622e6366610066785f69642e6366610066785f6d622e6366610066785f6d642e63666100626c6f6f646578702e63666100737061726b6c652e63666100647573742e636661006172726f7730322e63666100"
+  },
+  {
+   "at": "0x22026",
+   "kind": "código, leitura estática",
+   "reading": "Zera o contador de posições e carrega a lista DS:3B08",
+   "hex": "9aa5bf0000be083b9ad4be0000"
+  },
+  {
+   "at": "0xBF0E",
+   "kind": "código, leitura estática",
+   "reading": "Carregador da lista: usa o contador como posição na tabela de recursos",
+   "hex": "568b3e32d4c1e7028dbdb8d057"
+  },
+  {
+   "at": "0xBF83",
+   "kind": "código, leitura estática",
+   "reading": "Carregador da lista: soma 1 ao contador a cada nome",
+   "hex": "ff06c0ccff0632d4"
+  },
+  {
+   "at": "0xBFA5",
+   "kind": "código, leitura estática",
+   "reading": "Zera o contador de posições",
+   "hex": "e80100cbc70632d40000"
+  },
+  {
+   "at": "0x29D0A",
+   "kind": "código, leitura estática",
+   "reading": "Área centrada no jogador: também chama a escolha do efeito com ax=0",
+   "hex": "80f903753f8bf38b5c1423db780d8b078b5f04e88809e87900f9cb5657530fb53433c0e89a088b0e90cbb808009a2a00ba235b5f5ea1d0c38b1ed4c3e85f09e85000f9cb"
+  },
+  {
+   "at": "0x29D4E",
+   "kind": "código, leitura estática",
+   "reading": "Lançamento do jogador à distância: prepara bx=DS:929E e chama a criação do projétil",
+   "hex": "65f745278000750e8bf3e867000ee87302e83a00f9"
+  },
+  {
+   "at": "0x29DC2",
+   "kind": "código, leitura estática",
+   "reading": "Posição e ângulo do jogador gravados em DS:929E, fora da tabela de inimigos",
+   "hex": "bb9e92a1d0c38907a1d2c3894702a1d4c3894704a1928f2b06d6c3d1f80306dac325ff0189470a"
+  },
+  {
+   "at": "0x38DE",
+   "kind": "código, leitura estática",
+   "reading": "Ciclo de desenho: após a chamada a 0x2A718, consulta DS:7F80",
+   "hex": "f606807fff0f89ec"
+  },
+  {
+   "at": "0x38D9",
+   "kind": "código, leitura estática",
+   "reading": "Chamada ao desenho da animação, 29CF:0A28 (0x2A718)",
+   "hex": "9a280acf29"
+  },
+  {
+   "at": "0x2A718",
+   "kind": "código, leitura estática",
+   "reading": "Desenha o quadro DS:7F80 do recurso carregado em DS:902E, duas vezes; avança o quadro e grava FF no fim",
+   "hex": "f606807fff0f8803010fb61ef4c89a865c00000fb606807f0fb4362e90643a440b0f83e2000fb61e807f03dbc43e54bac5362e90b94c01f3a433f68b4404f7640203700c8bc883c103c1e902f366a5b9a03b8ed98ec18b1e30109a865c0000c43e2e90c53654ba8b4c048b540281c64c019a3c5b0000b8a03b8ed88ec00fb43654ba0fa08bde83c64c5666ff362e906a01640fb6470a5064ff770264ff376a006a0064ff770264ff3764ff770864ff7706b8a03b8ed88ec09aa878000083c41c0fb43654ba0fa08bde83c64c5666ff362e906a03640fb6470a5064ff770264ff376a006a0064ff770264ff3764ff7708689f00b8a03b8ed88ec09aa878000083c41cfe06807fcbc606807fffcb"
+  },
+  {
+   "at": "0x43980",
+   "kind": "dado",
+   "reading": "Valor inicial de DS:7F80 = FF, sem animação",
+   "hex": "ff"
+  },
+  {
+   "at": "0x2A141",
+   "kind": "código, leitura estática",
+   "reading": "O projétil espera o contador [+1A] chegar a zero antes de andar",
+   "hex": "f7441affff7406ff4c1ae9fd"
+  },
+  {
+   "at": "0x2A279",
+   "kind": "código, leitura estática",
+   "reading": "Teste de impacto: o projétil marcado com 0x0800 (inimigo) testa a célula do jogador",
+   "hex": "8b048b5c04c1e807c1eb07c1e30802c08ae750f7440f000875059a870a26285bb801007307833e447a0f732c8b048b4c028b5c049a46a90000b80000721bb80100f7440f00087411c706447aa40133c03b1e90cb7402f8c3f9c3"
+  },
+  {
+   "at": "0x2A1FB",
+   "kind": "código, leitura estática",
+   "reading": "Impacto de magia: posição do efeito - 12 (projétil vira explosão) e depois aplica a magia",
+   "hex": "56e81fffb808009a2a00ba235e812480ff81640480ff83044083440440836c020aff06b87d806c0c0c8a5c0c32ff8a8797ca247ffec8884411c6440d0088440ec7440affff8b048b5c048b7412e85d04"
+  },
+  {
+   "at": "0x3E8AD",
+   "kind": "dado",
+   "reading": "Padrão da criatura Ice Golem: ice@.cfa",
+   "hex": "696365402e63666100"
+  }
+ ]
+}

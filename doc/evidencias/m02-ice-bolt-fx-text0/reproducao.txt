@@ -1,0 +1,3 @@
+Ice Bolt, elemento 1: projétil fx_id.cfa, impacto exp_id.cfa (posição 21 e 9)
+Animação carregada só no ramo do jogador: ice.cfa
+25 trechos, 3 recursos e 5 buscas conferidos, 0 divergentes

@@ -1,0 +1,228 @@
+{
+  "status": "technical_pass",
+  "state": "integrated",
+  "commit": "2c1e6fdb800277847fad6dff4b368481ee54bb08",
+  "source": {
+    "mif": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+    "cachePath": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\m02-objects\\39699021.MIF-1.json",
+    "cacheSha256": "1e8a4501963e8060e4ec770b5f3f35b878c2a5290f94de99cd2eece9e2c32c74",
+    "infPath": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\m02-objects\\STKEEP1.INF",
+    "infSha256": "22650b76e46bf5b9381d99a2c8ca79e52a5dba11014ee70cf3db510bb4606b29",
+    "trigger": [
+      30,
+      42,
+      0,
+      255
+    ],
+    "text": "The Prisons",
+    "map1": 0,
+    "flor": 512
+  },
+  "projected": [
+    180,
+    129
+  ],
+  "eventsAtSource": [
+    {
+      "id": 975,
+      "note": "StonekeepAmbient:stonekeep.ambient.text0.mif30.42"
+    }
+  ],
+  "exactEquivalentLabels": [
+    {
+      "eventId": 975,
+      "text": "As prisões"
+    }
+  ],
+  "alreadyRegistered": [
+    {
+      "id": "stonekeep.ambient.text0.mif30.42",
+      "eventId": 975,
+      "original": [
+        30,
+        42
+      ],
+      "position": [
+        180,
+        129
+      ],
+      "textIndex": 0,
+      "soundIndex": 255,
+      "activation": "playerTouchEveryEntry"
+    }
+  ],
+  "neighborhood": [
+    {
+      "position": [
+        179,
+        128
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        180,
+        128
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        181,
+        128
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        179,
+        129
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        180,
+        129
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        181,
+        129
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        179,
+        130
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        180,
+        130
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        181,
+        130
+      ],
+      "region": 4
+    }
+  ],
+  "staticApproaches": [
+    {
+      "direction": 2,
+      "from": [
+        180,
+        128
+      ],
+      "to": [
+        180,
+        129
+      ],
+      "flagsAllow": true
+    },
+    {
+      "direction": 4,
+      "from": [
+        181,
+        129
+      ],
+      "to": [
+        180,
+        129
+      ],
+      "flagsAllow": true
+    },
+    {
+      "direction": 6,
+      "from": [
+        179,
+        129
+      ],
+      "to": [
+        180,
+        129
+      ],
+      "flagsAllow": true
+    },
+    {
+      "direction": 8,
+      "from": [
+        180,
+        130
+      ],
+      "to": [
+        180,
+        129
+      ],
+      "flagsAllow": true
+    }
+  ],
+  "nearbyDoors": [
+    {
+      "id": "stonekeep.b3.door.mif29.42",
+      "sourceOriginal": [
+        29,
+        42
+      ],
+      "center": [
+        183,
+        129
+      ],
+      "footprint": [
+        182,
+        128,
+        3,
+        3
+      ],
+      "lockValue": 2
+    }
+  ],
+  "currentTexts": [
+    {
+      "id": "stonekeep.ambient.text1.mif20.42",
+      "eventId": 974,
+      "original": [
+        20,
+        42
+      ],
+      "position": [
+        210,
+        129
+      ],
+      "textIndex": 1,
+      "soundIndex": 255,
+      "activation": "playerTouchOnceSelfSwitchA"
+    },
+    {
+      "id": "stonekeep.ambient.text0.mif30.42",
+      "eventId": 975,
+      "original": [
+        30,
+        42
+      ],
+      "position": [
+        180,
+        129
+      ],
+      "textIndex": 0,
+      "soundIndex": 255,
+      "activation": "playerTouchEveryEntry"
+    }
+  ],
+  "limits": [
+    "Static cache/inventory/config/map cross-check only; no original or browser execution",
+    "Exactly one registered/native-page binding; dynamic entry/load behavior must be tested in browser",
+    "Flag inspection is not executed movement, pathfinding or dynamic-door validation",
+    "No behavior inferred from TEXT1 or image appearance; integrated mode checks the explicit TEXT0 contract",
+    "Read-only query: no content generated"
+  ]
+}

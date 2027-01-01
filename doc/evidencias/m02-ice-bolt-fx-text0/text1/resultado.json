@@ -1,0 +1,40 @@
+{
+  "base": "1cf977bdd20606cbafc0553613ac3503f9f3c957",
+  "browser": "159.0.8154.113",
+  "source": {
+    "original": [
+      20,
+      42
+    ],
+    "position": [
+      210,
+      129
+    ],
+    "eventId": 974,
+    "cacheSha256": "1e8a4501963e8060e4ec770b5f3f35b878c2a5290f94de99cd2eece9e2c32c74",
+    "infSha256": "22650b76e46bf5b9381d99a2c8ca79e52a5dba11014ee70cf3db510bb4606b29"
+  },
+  "checks": [
+    "Synthetic earlier save: new event hydrated once; no automatic message/state grant",
+    "Real keyboard crossing displays exact translation once; only native self-switch changes; no quest/resource/reward delta",
+    "After save/load: four-direction native crossings and return stay passable, no repetition",
+    "Reentry has one event; crossing/action do not repeat or grant anything",
+    "Save before reading restores unread state; one legitimate display after crossing"
+  ],
+  "directions": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "errors": [],
+  "missing": [],
+  "counts": {
+    "encounters": 180,
+    "doors": 70,
+    "treasures": 22,
+    "oldEventSlots": 974,
+    "newEventSlots": 976
+  },
+  "limits": "Disposable incognito campaign fixtures/slots27-29, patrols paused locally. Earlier event array is synthetic, not a historical/personal save. Local native moves only; no full campaign/manual/balance or DOS activation claim."
+}

@@ -1,5 +1,10 @@
 # M03 — Lobo da Neve: assets e exemplar RAM
 
+## Referências visuais de Ice Bolt — pesquisa, não ação implementada
+
+[Pesquisa fixada em34d215e](ICE_BOLT_EFEITO_VISUAL_ORIGINAL.md): FX_ID.CFA é o projétil e EXP_ID.CFA o impacto pelo caminho estático examinado. ICE.CFA é carregado no ramo do jogador, não no do Lobo; ICE@ pertence ao Golem de Gelo. A descrição visual inicial de quadros na boca não demonstra uma animação de conjuração efetivamente usada por esse caminho. Sem observação DOS de apresentação/cadência e sem autorização para gerar efeitos ou alterar o piloto.
+
+
 ## Pesquisa original de Ice Bolt — atualização documental
 
 Na versão ACD.EXE1.07 examinada, o Lobo da Neve tem1magia cadastrada, ID12/Ice Bolt. A interpretação estática do lançamento usa nível bruto4+1=5; a wiki registra nível6. Divergência preservada, sem escolher um valor de balanceamento do projeto. Cadência/comportamento não observados. Ice Bolt continua não implementado no piloto e permanece backlog futuro. [Pesquisa revisada, versão/hashes e distinção de evidências](ICE_BOLT_M03_ORIGINAL.md#revisão-de-integração--escopo-e-reprodução). A aprovação visual existente continua válida e não aprova regras/efeitos; os registros cronológicos abaixo preservam o estado da época.

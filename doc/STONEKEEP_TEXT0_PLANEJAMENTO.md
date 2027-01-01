@@ -1,4 +1,22 @@
-# Stonekeep TEXT0 — delimitação, sem implementação
+# Stonekeep TEXT0 — contrato aprovado e implementação
+
+
+## Estado vigente — contrato aprovado e implementação delimitada
+
+O responsável aprovou explicitamente o contrato desta delimitação: **As prisões**, MIF(30,42) → Map015(180,129), identificação de área, mensagem por entrada legítima após movimento, repetível somente após sair/voltar, sem persistência/self-switch e sem efeito de quest. Frequência é adaptação aprovada, não comportamento original confirmado. Base develop `0d6956ed3d63ff888218a0d75677634bbba5a138`, feature `feature/m02-ice-bolt-fx-text0`.
+
+Fonte/cadastro agora em [STONEKEEP_TEXT0_M02.json](mapas/STONEKEEP_TEXT0_M02.json): **evento975**, uma página nativa player-touch, invisível/transitável/prioridade0; somente comandos101/401/0. Nenhuma placa, som, flag ou recompensa. O gerador oficial foi estendido localmente; TEXT1/evento974 mantém seu contrato/duas páginas, self-switch A e leitura única por save. A hidratação existente atende ambos sem importar adaptadores de protótipo ou criar sistema de persistência.
+
+Condições de load/hidratação/transferência direta: não contam como entrada por movimento; após sair e voltar a mensagem deve funcionar. Esses casos, permanência/fechamento sem repetição e quatro direções passaram no [runner focal](../tools/test-stonekeep-text0.cjs). [Resultados atuais](evidencias/m02-ice-bolt-fx-text0/text0/resultado.json), [preservação de TEXT1](evidencias/m02-ice-bolt-fx-text0/text1/resultado.json), [reconstrução](evidencias/m02-ice-bolt-fx-text0/reconstrucao.json) e [verificador](evidencias/m02-ice-bolt-fx-text0/verifier.json). Posicionamento e saves são fixtures técnicas descartáveis; as entradas são movimento nativo por teclado, não chamadas de mensagem. Foram6exibições legítimas,12verificações de permanência e no mínimo45atualizações nativas observadas por verificação, sem erros/recursos faltantes. O observador inicial de quadros de render teve timeout; foi substituído por contagem transparente das chamadas nativas Scene_Map.update, sem forçar atualizações ou mudar as asserções de mensagem/estado. [Tentativas](evidencias/m02-ice-bolt-fx-text0/tentativas.json). O runner TEXT1 conserva1cf977b apenas como comparador histórico e executa o runtime atual; [síntese de fontes/execuções](evidencias/m02-ice-bolt-fx-text0/checks.json). Critérios de fluidez/avaliação manual e M02-BAL continuam adiados.
+
+Consulta estática no commit da implementação: `node tools/check-stonekeep-text0-plan.cjs --state integrated --ref HEAD --cache-root "D:/RPG Maker MV/Projects/Arena/tmp" --json`. O modo `planned` permanece disponível sobre a base anterior para reproduzir a seleção sem evento. `technical_pass` estático não prova movimento ou aceitação manual.
+
+Os975slots anteriores, geometria/flags/regiões,180encontros,70portas,22tesouros,seis refúgios,90adereços,chave/cincofechaduras/Forçar,pergaminho/MQ02 e Fang Lair permanecem preservados. Restam **28textos +24sons sem port nominal**,52referências; TEXT0 não é adereço/tesouro. Sem habilidades ou efeitos novos.
+
+## Histórico — delimitação anterior à aprovação/implementação
+
+As seções abaixo preservam o plano original e seus critérios. Frases como “sem implementação” e “não reservado” descrevem essa etapa histórica, não o estado vigente acima.
+
 
 Base develop **74a6bbf68ea7cd98d4d70aea96e107ae627d83d0**, feature `feature/m02-ice-bolt-text0-documentacao`. Segunda etapa, posterior à revisão fixada de Ice Bolt. Este documento propõe um contrato; não cadastra evento, reserva ID, altera mapa ou autoriza executá-lo por associação.
 
