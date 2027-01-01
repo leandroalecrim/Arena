@@ -32,7 +32,24 @@
     "doc/mapas/FANG_COBERTURA_M02.json",
     "doc/referencias/**"
   ],
-  "assets": [],
+  "assets": [
+    {
+      "path": "tools/check-ice-bolt-m03-original.cjs",
+      "sha256": "afb7e075b20eaef4e19518b7c51f02d5a5fc59c58571ff23299dc957319a6fcb",
+      "approvedFrom": {
+        "ref": "6e3e25b7d3ef59a35f5e849a19b9b2281046cf70",
+        "path": "tools/check-ice-bolt-m03-original.cjs"
+      }
+    },
+    {
+      "path": "doc/evidencias/ice-bolt-m03/evidencias.json",
+      "sha256": "b4a49e9a083ca8ec78f6592cdbf1533827322d013d64e3ec632abc0849c6ea9f",
+      "approvedFrom": {
+        "ref": "6e3e25b7d3ef59a35f5e849a19b9b2281046cf70",
+        "path": "doc/evidencias/ice-bolt-m03/evidencias.json"
+      }
+    }
+  ],
   "proposals": [
     {
       "ref": "refs/remotes/origin/feature/m02-stonekeep-wardrobe-oclusao-v02",

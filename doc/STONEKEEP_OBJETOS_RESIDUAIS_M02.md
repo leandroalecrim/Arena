@@ -1,5 +1,10 @@
 # Stonekeep — revisão residual de objetos e interações
 
+## Delimitação posterior — TEXT0 ainda não implementado
+
+[Planejamento de “As prisões”](STONEKEEP_TEXT0_PLANEJAMENTO.md): TRIG TEXT0/som255 confirmado em MIF(30,42) → Map015(180,129). O ponto está livre de evento na base `74a6bbf68ea7cd98d4d70aea96e107ae627d83d0`; porta MIF(29,42) próxima não demonstra vínculo de uso. Propõe-se identificação textual por entrada no tile, sem memória persistente, sem copiar a frequência/self-switch de TEXT1. Isso é proposta de adaptação, não comportamento DOS observado nem aprovação do contrato. Nenhum evento foi acrescentado e **os totais permanecem29textos +24sons sem port nominal**,53referências. TEXT1/evento974,90adereços e demais conteúdos ativos permanecem inalterados.
+
+
 ## Estado vigente — um texto ambiental portado, sem novo adereço
 
 TEXT1/som255 em MIF(20,42) → Map015(210,129), evento974: cheiro de mofo/decomposição vindo da masmorra alagada. [Origem e tradução](mapas/STONEKEEP_TEXT1_M02.json), [seleção/escopo/verificações](BACKLOG_M02.md#estado-vigente--port-localizado-de-stonekeep-text1). Mensagem nativa invisível e transitável, exibida uma vez por save por adaptação explícita. Não concede nada nem muda portas/quest; não é adereço, tesouro ou nova fonte de loot.

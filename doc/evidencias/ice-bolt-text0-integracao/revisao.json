@@ -45,5 +45,21 @@
     "Byte equality does not validate x86/control-flow interpretation or game cadence",
     "No original execution, decompression, extraction or browser",
     "No direct observation of player flags, Silence, range, resistances or real damage; hypotheses remain hypotheses"
-  ]
+  ],
+  "decompressionReproduced": false,
+  "guideAndOpenTESArenaClaims": "Preserved author claims; not independently reproduced in this review and not treated as gameplay evidence",
+  "secondaryPagesReviewed": {
+    "Arena_Monsters": [
+      8,
+      9,
+      18,
+      19
+    ],
+    "Arena_TheKnownSpellbook": [
+      2
+    ],
+    "Arena_Labyrinthian": [
+      2
+    ]
+  }
 }
