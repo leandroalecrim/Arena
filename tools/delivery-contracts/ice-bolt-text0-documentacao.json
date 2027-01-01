@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "ice-bolt-text0-documentacao",
+  "allowedChanges": [
+    "doc/ICE_BOLT_M03_ORIGINAL.md",
+    "doc/evidencias/ice-bolt-m03/evidencias.json",
+    "tools/check-ice-bolt-m03-original.cjs",
+    "doc/LOBO_DA_NEVE_M03.md",
+    "doc/GOLEM_DE_GELO_M03.md",
+    "doc/FANG_CELAS_M02_06A.md",
+    "doc/plugins/Arena_Ghost.md",
+    "doc/BACKLOG_M02.md",
+    "doc/STONEKEEP_OBJETOS_RESIDUAIS_M02.md",
+    "doc/STONEKEEP_TEXT0_PLANEJAMENTO.md",
+    "doc/evidencias/ice-bolt-text0-integracao/**",
+    "tools/check-stonekeep-text0-plan.cjs",
+    "tools/delivery-contracts/ice-bolt-text0-documentacao.json"
+  ],
+  "protectedFiles": [
+    "data/**",
+    "js/**",
+    "img/**",
+    "art/**",
+    ".github/**",
+    "index.html",
+    "tools/pages-package-policy.json",
+    "doc/referencias/**",
+    "doc/mapas/STONEKEEP_TEXT1_M02.json",
+    "tools/stonekeep-environment-text.cjs",
+    "tools/test-stonekeep-text1.cjs",
+    "tools/build-stonekeep-whole.cjs",
+    "doc/mapas/FANG_COBERTURA_M02.json",
+    "doc/referencias/**"
+  ],
+  "assets": [
+    {
+      "path": "tools/check-ice-bolt-m03-original.cjs",
+      "sha256": "afb7e075b20eaef4e19518b7c51f02d5a5fc59c58571ff23299dc957319a6fcb",
+      "approvedFrom": {
+        "ref": "6e3e25b7d3ef59a35f5e849a19b9b2281046cf70",
+        "path": "tools/check-ice-bolt-m03-original.cjs"
+      }
+    },
+    {
+      "path": "doc/evidencias/ice-bolt-m03/evidencias.json",
+      "sha256": "b4a49e9a083ca8ec78f6592cdbf1533827322d013d64e3ec632abc0849c6ea9f",
+      "approvedFrom": {
+        "ref": "6e3e25b7d3ef59a35f5e849a19b9b2281046cf70",
+        "path": "doc/evidencias/ice-bolt-m03/evidencias.json"
+      }
+    }
+  ],
+  "proposals": [
+    {
+      "ref": "refs/remotes/origin/feature/m02-stonekeep-wardrobe-oclusao-v02",
+      "contentPaths": [
+        "art/candidates/stonekeep-wardrobe-v01/**",
+        "tools/prototypes/stonekeep-object.js"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/review/hammerfell39-visuais-combinados",
+      "contentPaths": [
+        "data/Tilesets.json",
+        "js/plugins/Arena_HammerfellDungeon39.js",
+        "img/characters/!$Arena_Hammerfell39_Column_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots1_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots2_V01.png",
+        "img/characters/!$Arena_Hammerfell39_StairUp_V01.png",
+        "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/feature/qualidade-mapa-mundial-selecao",
+      "contentPaths": [
+        "js/plugins/Arena_WorldMap.js"
+      ]
+    },
+    {
+      "ref": "origin/feature/qualidade-aranha-geracoes",
+      "contentPaths": [
+        "img/enemies/Arena_Combat_spider_v01.png",
+        "art/candidates/aranha-geracoes/**"
+      ]
+    }
+  ],
+  "pages": {
+    "version": "mq02-test-42bd59e",
+    "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+    "manifestSha256": "9d3d2ce72474c2f2b38e08e4d82c5323de52b1c8cbfcf7e52ffe84971f9d33ec",
+    "manifestUrl": "https://leandroalecrim.github.io/Arena/package-manifest.json",
+    "declarationPath": "doc/evidencias/mq02-preview-42bd59e/publication.json",
+    "onlineRequired": false
+  },
+  "manualTests": [
+    {
+      "id": "integrated-M02",
+      "status": "deferred"
+    },
+    {
+      "id": "M02-BAL",
+      "status": "pending"
+    },
+    {
+      "id": "pilot-manual-balance",
+      "status": "pending"
+    },
+    {
+      "id": "WARDROBE-niches",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,5 +1,10 @@
 # M03 — Golem de Gelo: assets e exemplar RAM
 
+## Pesquisa original — zero magias cadastradas
+
+Na versão ACD.EXE1.07 examinada, o Golem de Gelo tem0magias cadastradas; Ice Bolt é do Lobo da Neve. O retorno antecipado da rotina é interpretação estática, não observação DOS. A menção genérica do Player’s Guide a poderes dos golems e ICE.CFA não comprova magia desta criatura. O piloto físico permanece intacto; qualquer magia futura seria uma adaptação explícita, não fidelidade automaticamente confirmada. [Pesquisa revisada, versão/hashes e distinção de evidências](ICE_BOLT_M03_ORIGINAL.md#revisão-de-integração--escopo-e-reprodução). A aprovação visual existente continua válida e não aprova regras/efeitos; os registros cronológicos abaixo preservam o estado da época.
+
+
 ## Estado vigente — aprovação visual explícita
 
 O responsável aprovou **ice-golem-v01, combate e movimentação das pranchas existentes**, sem aprovação funcional, fluidez em execução, balanceamento, distribuição ou habilidades ausentes. Registro único com commits e hashes: [aprovações dos sete conjuntos](FANG_CELAS_M02_06A.md#aprovações-visuais-explícitas--sete-conjuntos). Arquivos atuais idênticos ao commit de origem `2b67f74f9781b1ca993bf6a60c3c411f8dfd37b9`, conforme [integridade](evidencias/aprovacoes-sete-inimigos/integridade.json). Aprovação não autoriza iniciar MQ03. As ressalvas funcionais abaixo permanecem; menções cronológicas a avaliação visual adiada descrevem o estado anterior a esta decisão.

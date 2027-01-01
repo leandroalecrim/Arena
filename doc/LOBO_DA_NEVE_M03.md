@@ -1,5 +1,10 @@
 # M03 — Lobo da Neve: assets e exemplar RAM
 
+## Pesquisa original de Ice Bolt — atualização documental
+
+Na versão ACD.EXE1.07 examinada, o Lobo da Neve tem1magia cadastrada, ID12/Ice Bolt. A interpretação estática do lançamento usa nível bruto4+1=5; a wiki registra nível6. Divergência preservada, sem escolher um valor de balanceamento do projeto. Cadência/comportamento não observados. Ice Bolt continua não implementado no piloto e permanece backlog futuro. [Pesquisa revisada, versão/hashes e distinção de evidências](ICE_BOLT_M03_ORIGINAL.md#revisão-de-integração--escopo-e-reprodução). A aprovação visual existente continua válida e não aprova regras/efeitos; os registros cronológicos abaixo preservam o estado da época.
+
+
 ## Estado vigente — aprovação visual explícita
 
 O responsável aprovou **snow-wolf-v01, combate e movimentação das pranchas existentes**, sem aprovação funcional, fluidez em execução, balanceamento, distribuição ou habilidades ausentes. Registro único com commits e hashes: [aprovações dos sete conjuntos](FANG_CELAS_M02_06A.md#aprovações-visuais-explícitas--sete-conjuntos). Arquivos atuais idênticos ao commit de origem `33024af77a57a4f7da4fd1825527845adda9d772`, conforme [integridade](evidencias/aprovacoes-sete-inimigos/integridade.json). Aprovação não autoriza iniciar MQ03. As ressalvas funcionais abaixo permanecem; menções cronológicas a avaliação visual adiada descrevem o estado anterior a esta decisão.
