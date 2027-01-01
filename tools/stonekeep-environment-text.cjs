@@ -1,0 +1,13 @@
+// One source-confirmed ambient message; native event/self-switch contracts only.
+'use strict';
+const fs=require('fs'),path=require('path');
+module.exports=function(map,config){
+ const s=JSON.parse(fs.readFileSync(path.join(__dirname,'../doc/mapas/STONEKEEP_TEXT1_M02.json'),'utf8'));
+ const expected=[3+3*(89-s.original[0]),3+3*s.original[1]];
+ if(s.mapId!==15||map.events.length!==s.eventId||s.position.join()!==expected.join()||map.data[(5*map.height+s.position[1])*map.width+s.position[0]]!==4||map.events.some(e=>e&&e.x===s.position[0]&&e.y===s.position[1]))throw Error('Stonekeep TEXT1 source projection/event/piso conflict');
+ const conditions={actorId:1,actorValid:false,itemId:1,itemValid:false,selfSwitchCh:'A',selfSwitchValid:false,switch1Id:1,switch1Valid:false,switch2Id:1,switch2Valid:false,variableId:1,variableValid:false,variableValue:0};
+ const page={conditions,image:{tileId:0,characterName:'',characterIndex:0,direction:2,pattern:1},moveType:0,moveRoute:{list:[{code:0,parameters:[]}],repeat:false,skippable:false,wait:false},moveSpeed:3,moveFrequency:3,walkAnime:false,stepAnime:false,directionFix:true,through:true,priorityType:0,trigger:1,list:[{code:123,indent:0,parameters:['A',0]},{code:101,indent:0,parameters:['',0,0,2]},...s.text.map(line=>({code:401,indent:0,parameters:[line]})),{code:0,indent:0,parameters:[]}]};
+ const done=JSON.parse(JSON.stringify(page));done.conditions.selfSwitchValid=true;done.trigger=0;done.list=[{code:0,indent:0,parameters:[]}];
+ map.events.push({id:s.eventId,name:'Stonekeep · TEXT1 · umidade',note:'StonekeepAmbient:'+s.id,x:s.position[0],y:s.position[1],pages:[page,done]});
+ config.environmentTexts=[{id:s.id,eventId:s.eventId,original:s.original,position:s.position,textIndex:1,soundIndex:255,activation:'playerTouchOnceSelfSwitchA'}];
+};

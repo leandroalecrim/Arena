@@ -492,6 +492,16 @@
       "path": "data/ArenaStonekeepWhole.json",
       "pointer": "/treasures",
       "equals": 22
+    },
+    {
+      "path": "data/Map015.json",
+      "pointer": "/events",
+      "equals": 975
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/environmentTexts",
+      "equals": 1
     }
   ]
 }
