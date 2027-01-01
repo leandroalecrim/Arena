@@ -1,0 +1,17 @@
+{
+  "id": "stonekeep.ambient.text0.mif30.42",
+  "mapId": 15,
+  "eventId": 975,
+  "original": [30, 42],
+  "position": [180, 129],
+  "originalResource": "39699021.MIF / STKEEP1.INF / TRIG TEXT0, sound255",
+  "originalMifSha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+  "cacheSha256": "1e8a4501963e8060e4ec770b5f3f35b878c2a5290f94de99cd2eece9e2c32c74",
+  "decodedInfSha256": "22650b76e46bf5b9381d99a2c8ca79e52a5dba11014ee70cf3db510bb4606b29",
+  "originalText": "The Prisons",
+  "text": ["As prisões"],
+  "activation": "Player touch after legitimate movement into the tile; repeat after leaving/reentering, never merely on load/hydration/transfer or while stationary",
+  "persistence": "None; no self-switch, quest flag or read receipt",
+  "approval": "Owner explicitly approved TEXT0 planning contract before this implementation. Frequency is an approved project adaptation, not observed DOS behavior.",
+  "scope": "Area identification only. No object/image, sound, collision, reward, quest condition or gameplay rule"
+}
