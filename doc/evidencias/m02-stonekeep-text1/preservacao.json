@@ -1,0 +1,15 @@
+{
+  "base": "1cf977bdd20606cbafc0553613ac3503f9f3c957",
+  "changedDataOnly": [
+    "data/ArenaStonekeepWhole.json",
+    "data/Map015.json"
+  ],
+  "old974EventSlotsPreserved": true,
+  "allMapLayersPreserved": true,
+  "oldStonekeepContractFieldsPreserved": true,
+  "newEvent": 974,
+  "newLogicalSource": "stonekeep.ambient.text1.mif20.42",
+  "noArtChanged": true,
+  "sourceReading": "Existing local caches only; original installation not changed",
+  "automations": "Official builder plus focused source/native-message/save runner; no framework or broad campaign tests"
+}

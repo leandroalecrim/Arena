@@ -1,0 +1,15 @@
+{
+  "status": "failed_capture",
+  "passedBeforeFailure": [
+    "source/static assertions",
+    "campaign fixture boot",
+    "save-before",
+    "earlier event hydration",
+    "native keyboard triggers exact TEXT1"
+  ],
+  "failure": "Playwright element screenshot timeout; no functional assertion failure",
+  "correction": "Use native GameCanvas PNG readback after message pause; unchanged gameplay assertions",
+  "notClaimed": "Remaining checks not completed in initial attempt",
+  "captureFollowup": "Direct WebGL canvas readback outside the render call produced a black image; replace with explicit native scene render immediately before readback. Black capture is not evidence.",
+  "secondAttempt": "Interrupted own runner after prolonged silence following capture; no complete functional result claimed. Added the bounded evaluate watchdog already used by the existing baggage runner and phase logs."
+}
