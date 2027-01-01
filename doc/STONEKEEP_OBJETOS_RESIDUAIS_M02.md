@@ -1,5 +1,12 @@
 # Stonekeep — revisão residual de objetos e interações
 
+## Delimitação vigente — TEXT2 em MIF(63,70), ainda sem port
+
+[Origem, equivalência e contrato proposto](STONEKEEP_TEXT2_PLANEJAMENTO.md), base develop `98b73f5`: TRIG TEXT2/som255 em Map015(81,213), descrição de baú mofado que **parece** ter sido submerso. Fontes CHESTC/CHESTO próximas já representadas pelos eventos829/830 e recibos de coleta; não são ausências funcionais de tesouro nem equivalentes à descrição. TEXT1 usa mofo em outro contexto/local. Nenhum vínculo exclusivo com baú demonstrado por proximidade.
+
+Descrição classificada como ausente e implementável; gatilho/frequência/persistência e apresentação depois de coletar os baús são adaptações propostas para decisão, sem implementação. Não reservar ID ou contar esta delimitação como cobertura entregue. Mantidos28textos +24sons sem port nominal,90/194adereços e todos os objetos/fontes existentes. Próximo passo: avaliação do contrato localizado, não port em lote. [Consulta somente leitura](evidencias/stonekeep-text2-delimitacao/consulta.json).
+
+
 ## Estado vigente — TEXT0 e TEXT1 portados, sem novo adereço
 
 TEXT0 “As prisões”, MIF(30,42) → Map015(180,129), evento975: identificação de área por entrada legítima no tile, repetível após sair/voltar, sem persistência ou self-switch. Contrato aprovado pelo responsável; frequência adaptada, não observada no DOS. [Contrato/implementação e evidências](STONEKEEP_TEXT0_PLANEJAMENTO.md#estado-vigente--contrato-aprovado-e-implementação-delimitada). TEXT1/evento974 continua uma vez por save e TEXT8 continua adaptado pela chave.
@@ -12,7 +19,7 @@ Dos55TRIGs inventariados,3referências têm port nominal; restam **28textos TEXT
 [Planejamento de “As prisões”](STONEKEEP_TEXT0_PLANEJAMENTO.md): TRIG TEXT0/som255 confirmado em MIF(30,42) → Map015(180,129). O ponto está livre de evento na base `74a6bbf68ea7cd98d4d70aea96e107ae627d83d0`; porta MIF(29,42) próxima não demonstra vínculo de uso. Propõe-se identificação textual por entrada no tile, sem memória persistente, sem copiar a frequência/self-switch de TEXT1. Isso é proposta de adaptação, não comportamento DOS observado nem aprovação do contrato. Nenhum evento foi acrescentado e **os totais permanecem29textos +24sons sem port nominal**,53referências. TEXT1/evento974,90adereços e demais conteúdos ativos permanecem inalterados.
 
 
-## Estado vigente — um texto ambiental portado, sem novo adereço
+## Histórico — port de TEXT1 anterior a TEXT0
 
 TEXT1/som255 em MIF(20,42) → Map015(210,129), evento974: cheiro de mofo/decomposição vindo da masmorra alagada. [Origem e tradução](mapas/STONEKEEP_TEXT1_M02.json), [seleção/escopo/verificações](BACKLOG_M02.md#estado-vigente--port-localizado-de-stonekeep-text1). Mensagem nativa invisível e transitável, exibida uma vez por save por adaptação explícita. Não concede nada nem muda portas/quest; não é adereço, tesouro ou nova fonte de loot.
 

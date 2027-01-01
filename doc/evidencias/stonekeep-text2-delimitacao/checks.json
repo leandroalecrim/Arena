@@ -1,0 +1,54 @@
+{
+  "base": "98b73f5efe3ff30450520634836edf96ba125279",
+  "status": "technical_pass",
+  "method": "Trusted read-only helper; no evaluated code execution",
+  "deterministicQuery": true,
+  "source": {
+    "trigger": [
+      63,
+      70,
+      2,
+      255
+    ],
+    "triggerOrdinalZeroBased": 2,
+    "projection": [
+      81,
+      213
+    ],
+    "cacheSha256": "1e8a4501963e8060e4ec770b5f3f35b878c2a5290f94de99cd2eece9e2c32c74",
+    "infSha256": "22650b76e46bf5b9381d99a2c8ca79e52a5dba11014ee70cf3db510bb4606b29"
+  },
+  "static": {
+    "fourText2ReferencesConfirmed": true,
+    "selectedReferenceMissingExpected": true,
+    "treasureBindings": [
+      829,
+      830
+    ],
+    "environmentBindingsPreserved": [
+      974,
+      975
+    ],
+    "scannedFiles": 178,
+    "stringsOrLines": 110097,
+    "exactHits": 0
+  },
+  "negative": {
+    "nonText2CoordinateRefused": true
+  },
+  "toolSha256": "f57e323223dc3f7df7812fb6a926ef010293f7fb9bf69a49f2ba7070f56c839e",
+  "notExecuted": [
+    "browser/movement",
+    "save/load",
+    "emulator/original execution",
+    "extraction",
+    "reconstruction",
+    "campaign battery",
+    "online Pages"
+  ],
+  "limits": [
+    "Human semantic review documented separately; no universal lexical absence inference",
+    "technical_pass does not implement or approve proposed behavior",
+    "Cache/MIF provenance reused; only cache and decoded INF bytes rehashed"
+  ]
+}

@@ -1,12 +1,21 @@
 # M02 — revisão de fechamento (01/12/2026)
 
-## Estado vigente — pesquisa FX de Ice Bolt e TEXT0 aprovado
+## Estado vigente — TEXT2 delimitado, sem implementação
+
+Base develop `98b73f5efe3ff30450520634836edf96ba125279`, feature `feature/m02-stonekeep-text2-delimitacao`. [TEXT2 em MIF(63,70) → Map015(81,213)](STONEKEEP_TEXT2_PLANEJAMENTO.md): descrição integral de baú mofado, comparação hipotética com submersão; TRIG(63,70,2,255), sem flat no ponto. Eventos829/CHESTC e830/CHESTO já coletam tesouros próximos; não exibem essa descrição e não demonstram alvo exclusivo do texto. TEXT1/mofo da masmorra alagada e TEXT0/identificação de prisões não são equivalentes contextuais.
+
+Classificação: **descrição ausente e implementável como mensagem ambiental, contrato proposto ainda dependente de aprovação**, sem nova fonte de loot. A consulta reutiliza caches/inventários e lê178blobs Git em data/js; ausência lexical não é prova universal de inexistência semântica. [Evidências e limites](evidencias/stonekeep-text2-delimitacao/consulta.json). Proposta restrita: um evento invisível por movimento no ponto original, repetível apenas após sair/voltar, sem persistência/som/quest. Gatilho/frequência são adaptações propostas próprias; não aprovadas por associação a TEXT0/TEXT1. A consequência de continuar mostrando a descrição após coletar os baús precisa de decisão explícita; não vincular recibos a um alvo presumido.
+
+Próximo recorte recomendado, **não iniciado**: avaliar esse contrato, especialmente frequência e estado pós-coleta, antes de autorizar implementação. Não portar as outras três referências, acrescentar tesouro ou reabrir bloqueios. Nenhum mapa, runtime, asset ou gerador alterado/reconstruído. Continuam28textos +24sons sem port nominal,90/194adereços, testes manuais e M02-BAL adiados. Pages congelado em `mq02-test-42bd59e`; propostas/seleção mundial separadas; WARDROBE sem distribuição/nichos pendentes. Sem fechamento de marco.
+
+
+## Registro integrado — pesquisa FX de Ice Bolt e TEXT0 aprovado
 
 Base develop `0d6956ed3d63ff888218a0d75677634bbba5a138`, feature `feature/m02-ice-bolt-fx-text0`; duas etapas em commits distintos. **Pesquisa:** somente `34d215efaeb629682a39220961ab9504c1081de9` de `claude/project-thread-6nn52g`, incorporado por cherry-pick `55715c7` e revisado em `207baad`. [Cadeia/hashes/limites](ICE_BOLT_EFEITO_VISUAL_ORIGINAL.md): FX_ID=projétil, EXP_ID=impacto; ICE.CFA no ramo examinado do jogador, não no do Lobo; ICE@ é recurso do Golem. Igualdade de25trechos/3recursos/5buscas não é observação nem validação integral da interpretação. Lacuna4 da pesquisa inicial e descrição histórica “ground/effect” foram atualizadas preservando proveniência. Nenhum efeito, habilidade, ação ou parâmetro foi implementado.
 
 **TEXT0:** contrato aprovado, [evento975 em Map015(180,129)](STONEKEEP_TEXT0_PLANEJAMENTO.md#estado-vigente--contrato-aprovado-e-implementação-delimitada), fonte MIF(30,42)/TEXT0/som255. Uma página de mensagem nativa sem self-switch; por movimento, não load/hidratação/transferência direta ou permanência. Mantidos TEXT1/evento974, leitura única por save, e todos os eventos/camadas anteriores. [Reconstruções](evidencias/m02-ice-bolt-fx-text0/reconstrucao.json), [runner TEXT0](evidencias/m02-ice-bolt-fx-text0/text0/resultado.json), [regressão TEXT1](evidencias/m02-ice-bolt-fx-text0/text1/resultado.json), [verificador](evidencias/m02-ice-bolt-fx-text0/verifier.json). Critérios técnicos não equivalem a testes manuais ou balanceamento.
 
-Nenhuma outra pesquisa do Claude ou proposta visual incorporada. Próximo recorte recomendado, **não iniciado**: delimitar somente a ocorrência TEXT2 em MIF(63,70), conferindo se a frase sobre o baú coincide com tesouro/recipiente já representado antes de escolher gatilho ou vincular coleta. Não portar suas quatro referências em lote nem criar loot. Pages continua `mq02-test-42bd59e`; WARDROBE sem distribuição/nichos pendentes, seleção mundial separada, testes manuais integrados e M02-BAL adiados. Sem M03 funcional, deploy, tag/release ou fechamento de marco.
+Nenhuma outra pesquisa do Claude ou proposta visual incorporada. Recomendação histórica desta entrega, atendida documentalmente no registro acima: delimitar somente a ocorrência TEXT2 em MIF(63,70), conferindo se a frase sobre o baú coincide com tesouro/recipiente já representado antes de escolher gatilho ou vincular coleta. Não portar suas quatro referências em lote nem criar loot. Pages continua `mq02-test-42bd59e`; WARDROBE sem distribuição/nichos pendentes, seleção mundial separada, testes manuais integrados e M02-BAL adiados. Sem M03 funcional, deploy, tag/release ou fechamento de marco.
 
 
 ## Histórico — pesquisa cadastral Ice Bolt e delimitação anterior de TEXT0
