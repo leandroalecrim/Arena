@@ -1,0 +1,8 @@
+{
+  "status": "technical_pass",
+  "text2Planned": "Equal to historical report, commit/state metadata excluded as before",
+  "text2Integrated": "Exactly equal to recorded report on 95c58e3",
+  "invalidText3CoordinateRefused": true,
+  "unapprovedText3IntegratedModeRefused": true,
+  "limits": "Static queries only; no browser/generator/source execution"
+}

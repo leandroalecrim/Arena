@@ -1,0 +1,107 @@
+{
+  "base": "c248b89cc951eaf3a5470d0dd13a7c2eb7627b0a",
+  "status": "technical_pass",
+  "query": {
+    "source": "consulta.json",
+    "deterministicRepeatedQuery": true,
+    "textIndex": 3,
+    "references": 6,
+    "selected": [
+      36,
+      51
+    ],
+    "projected": [
+      162,
+      156
+    ],
+    "eventsAtSource": 0,
+    "registeredText3": 0,
+    "files": 178,
+    "stringsOrLines": 110106,
+    "exactOriginalTextHits": 0,
+    "topicCandidates": 1,
+    "staticCardinalFlagApproaches": [
+      {
+        "direction": 2,
+        "from": [
+          162,
+          155
+        ],
+        "to": [
+          162,
+          156
+        ],
+        "flagsAllow": true
+      },
+      {
+        "direction": 4,
+        "from": [
+          163,
+          156
+        ],
+        "to": [
+          162,
+          156
+        ],
+        "flagsAllow": true
+      },
+      {
+        "direction": 6,
+        "from": [
+          161,
+          156
+        ],
+        "to": [
+          162,
+          156
+        ],
+        "flagsAllow": true
+      },
+      {
+        "direction": 8,
+        "from": [
+          162,
+          157
+        ],
+        "to": [
+          162,
+          156
+        ],
+        "flagsAllow": true
+      }
+    ]
+  },
+  "compatibility": "compatibilidade.json",
+  "negative": {
+    "wrongCoordinate": "Coordinate is not a confirmed TEXT3 reference",
+    "unapprovedIntegratedState": "TEXT3 has no approved integrated contract"
+  },
+  "toolSha256": "983d8b47578431a798a13971015389f8d412cdb25805f47ff8c679c15657538a",
+  "review": {
+    "door": "207-215, toggleDoor only; no TEXT3",
+    "goblin": "253, encounter only",
+    "court": "Map011/event2, MQ02 stage30; ruined fortress context is not former-office description",
+    "journal": "fang-staff-piece, reveal90/done100, Fang Lair; unrelated room",
+    "technicalLabels": "Other points, no former-office meaning",
+    "decision": "Absent local description, proposed contract pending approval; lexical absence alone is not proof"
+  },
+  "notExecuted": [
+    "browser/movement",
+    "saves",
+    "emulator/original",
+    "extraction",
+    "reconstruction",
+    "campaign tests",
+    "online Pages"
+  ],
+  "retention": "One selective checkout; reused original caches and shared Node; no source copies/temp environments created. Only committed JSON evidence retained. Remove clean integrated checkout after publication/reference/consumer audit.",
+  "relativeFileLinks": {
+    "checked": 267,
+    "missing": []
+  },
+  "verifier": {
+    "status": "technical_pass",
+    "delivery": "700b94a6cfee447363e30f7872aa28e524e2a268",
+    "scope": "Static contract; no gameplay/manual/Pages online validation"
+  }
+}
