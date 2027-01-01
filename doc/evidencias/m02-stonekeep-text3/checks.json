@@ -1,0 +1,31 @@
+{
+  "base": "b4341bf5f1e54b6ff62a1516a7f71710aaa14bb4",
+  "status": "technical_pass",
+  "entries": 4,
+  "displays": 8,
+  "idle": 15,
+  "regressions": [
+    {
+      "fixture": {
+        "open": false,
+        "stage": 40,
+        "collected": false
+      },
+      "method": "Technical door/quest/receipt preparation; actual keyboard entry; snapshot compared after preparation"
+    },
+    {
+      "fixture": {
+        "open": true,
+        "stage": 100,
+        "collected": true
+      },
+      "method": "Technical door/quest/receipt preparation; actual keyboard entry; snapshot compared after preparation"
+    },
+    "TEXT0 native entry/reentry preserved",
+    "TEXT2 native entry/reentry preserved",
+    "TEXT1 once/save self-switch preserved"
+  ],
+  "errors": [],
+  "missing": [],
+  "limits": "Native keyboard entry; adjacent positioning, door switches, quest stages40/100 and container receipts are technical fixtures, compared after preparation. Not full campaign/manual/balance or personal/historical save testing. Source query is static; no original observation. TEXT0/TEXT2 reentry and TEXT1 once/save tested focally; historical full runners not repeated."
+}

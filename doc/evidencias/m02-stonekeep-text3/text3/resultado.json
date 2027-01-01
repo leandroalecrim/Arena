@@ -1,0 +1,679 @@
+{
+  "base": "b4341bf5f1e54b6ff62a1516a7f71710aaa14bb4",
+  "browser": "159.0.8154.113",
+  "index": 3,
+  "event": 977,
+  "original": [
+    36,
+    51
+  ],
+  "position": [
+    162,
+    156
+  ],
+  "entries": [
+    {
+      "direction": 2,
+      "from": [
+        162,
+        155
+      ],
+      "target": [
+        162,
+        156
+      ],
+      "positioning": "technical fixture at adjacent cell",
+      "entry": "real keyboard/native move and message interpreter",
+      "idleNativeUpdates": 12
+    },
+    {
+      "direction": 4,
+      "from": [
+        163,
+        156
+      ],
+      "target": [
+        162,
+        156
+      ],
+      "positioning": "technical fixture at adjacent cell",
+      "entry": "real keyboard/native move and message interpreter",
+      "idleNativeUpdates": 12
+    },
+    {
+      "direction": 6,
+      "from": [
+        161,
+        156
+      ],
+      "target": [
+        162,
+        156
+      ],
+      "positioning": "technical fixture at adjacent cell",
+      "entry": "real keyboard/native move and message interpreter",
+      "idleNativeUpdates": 12
+    },
+    {
+      "direction": 8,
+      "from": [
+        162,
+        157
+      ],
+      "target": [
+        162,
+        156
+      ],
+      "positioning": "technical fixture at adjacent cell",
+      "entry": "real keyboard/native move and message interpreter",
+      "idleNativeUpdates": 12
+    }
+  ],
+  "idleObservations": [
+    {
+      "start": {
+        "updates": 46,
+        "frame": 4
+      },
+      "finish": {
+        "updates": 91,
+        "frame": 7,
+        "position": [
+          162,
+          155
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 0
+    },
+    {
+      "start": {
+        "updates": 481,
+        "frame": 33
+      },
+      "finish": {
+        "updates": 526,
+        "frame": 36,
+        "position": [
+          162,
+          156
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 1
+    },
+    {
+      "start": {
+        "updates": 901,
+        "frame": 61
+      },
+      "finish": {
+        "updates": 946,
+        "frame": 64,
+        "position": [
+          162,
+          156
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 2
+    },
+    {
+      "start": {
+        "updates": 1321,
+        "frame": 89
+      },
+      "finish": {
+        "updates": 1366,
+        "frame": 92,
+        "position": [
+          162,
+          156
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 3
+    },
+    {
+      "start": {
+        "updates": 1741,
+        "frame": 117
+      },
+      "finish": {
+        "updates": 1786,
+        "frame": 120,
+        "position": [
+          162,
+          156
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 4
+    },
+    {
+      "start": {
+        "updates": 1951,
+        "frame": 131
+      },
+      "finish": {
+        "updates": 1996,
+        "frame": 134,
+        "position": [
+          163,
+          156
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 4
+    },
+    {
+      "start": {
+        "updates": 2326,
+        "frame": 156
+      },
+      "finish": {
+        "updates": 2371,
+        "frame": 159,
+        "position": [
+          162,
+          156
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 5
+    },
+    {
+      "start": {
+        "updates": 2532,
+        "frame": 168
+      },
+      "finish": {
+        "updates": 2577,
+        "frame": 171,
+        "position": [
+          162,
+          156
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 5
+    },
+    {
+      "start": {
+        "updates": 2753,
+        "frame": 182
+      },
+      "finish": {
+        "updates": 2798,
+        "frame": 185,
+        "position": [
+          162,
+          156
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 5
+    },
+    {
+      "start": {
+        "updates": 2944,
+        "frame": 195
+      },
+      "finish": {
+        "updates": 2989,
+        "frame": 198,
+        "position": [
+          162,
+          156
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 5
+    },
+    {
+      "start": {
+        "updates": 3079,
+        "frame": 204
+      },
+      "finish": {
+        "updates": 3124,
+        "frame": 207,
+        "position": [
+          162,
+          156
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 5
+    },
+    {
+      "start": {
+        "updates": 3544,
+        "frame": 235
+      },
+      "finish": {
+        "updates": 3589,
+        "frame": 238,
+        "position": [
+          162,
+          156
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 6
+    },
+    {
+      "start": {
+        "updates": 3964,
+        "frame": 263
+      },
+      "finish": {
+        "updates": 4009,
+        "frame": 266,
+        "position": [
+          162,
+          156
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 7
+    },
+    {
+      "start": {
+        "updates": 4384,
+        "frame": 291
+      },
+      "finish": {
+        "updates": 4429,
+        "frame": 294,
+        "position": [
+          162,
+          156
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 8
+    },
+    {
+      "start": {
+        "updates": 5659,
+        "frame": 376
+      },
+      "finish": {
+        "updates": 5704,
+        "frame": 379,
+        "position": [
+          210,
+          129
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 8
+    }
+  ],
+  "layout": [
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "Esta sala e outras próximas já foram",
+          "width": 504
+        },
+        {
+          "text": "escritórios, mas os saques e a deterioração",
+          "width": 602
+        },
+        {
+          "text": "deixaram apenas suas estruturas...",
+          "width": 476
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "Esta sala e outras próximas já foram",
+          "width": 504
+        },
+        {
+          "text": "escritórios, mas os saques e a deterioração",
+          "width": 602
+        },
+        {
+          "text": "deixaram apenas suas estruturas...",
+          "width": 476
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "Esta sala e outras próximas já foram",
+          "width": 504
+        },
+        {
+          "text": "escritórios, mas os saques e a deterioração",
+          "width": 602
+        },
+        {
+          "text": "deixaram apenas suas estruturas...",
+          "width": 476
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "Esta sala e outras próximas já foram",
+          "width": 504
+        },
+        {
+          "text": "escritórios, mas os saques e a deterioração",
+          "width": 602
+        },
+        {
+          "text": "deixaram apenas suas estruturas...",
+          "width": 476
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "Esta sala e outras próximas já foram",
+          "width": 504
+        },
+        {
+          "text": "escritórios, mas os saques e a deterioração",
+          "width": 602
+        },
+        {
+          "text": "deixaram apenas suas estruturas...",
+          "width": 476
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "Esta sala e outras próximas já foram",
+          "width": 504
+        },
+        {
+          "text": "escritórios, mas os saques e a deterioração",
+          "width": 602
+        },
+        {
+          "text": "deixaram apenas suas estruturas...",
+          "width": 476
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "Esta sala e outras próximas já foram",
+          "width": 504
+        },
+        {
+          "text": "escritórios, mas os saques e a deterioração",
+          "width": 602
+        },
+        {
+          "text": "deixaram apenas suas estruturas...",
+          "width": 476
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "Esta sala e outras próximas já foram",
+          "width": 504
+        },
+        {
+          "text": "escritórios, mas os saques e a deterioração",
+          "width": 602
+        },
+        {
+          "text": "deixaram apenas suas estruturas...",
+          "width": 476
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    }
+  ],
+  "treasures": [],
+  "regressions": [
+    {
+      "fixture": {
+        "open": false,
+        "stage": 40,
+        "collected": false
+      },
+      "method": "Technical door/quest/receipt preparation; actual keyboard entry; snapshot compared after preparation"
+    },
+    {
+      "fixture": {
+        "open": true,
+        "stage": 100,
+        "collected": true
+      },
+      "method": "Technical door/quest/receipt preparation; actual keyboard entry; snapshot compared after preparation"
+    },
+    "TEXT0 native entry/reentry preserved",
+    "TEXT2 native entry/reentry preserved",
+    "TEXT1 once/save self-switch preserved"
+  ],
+  "checks": [
+    "Native exit/east and return/west re-displays once; stationary/closed-window updates do not repeat",
+    "Normal isolated save/load over the label preserves position; no read flag or automatic message",
+    "Synthetic old event array over source hydrates one event without repositioning or display",
+    "Native technical transfer/reload directly onto source and action key do not count as movement entry",
+    "After load/hydration/direct transfer, actual exit and entry still display exactly once; resources/quests/items/self-switches unchanged"
+  ],
+  "totalDisplays": 8,
+  "nativeObservations": [
+    {
+      "frame": 15,
+      "map": 15,
+      "position": [
+        162,
+        156
+      ]
+    },
+    {
+      "frame": 44,
+      "map": 15,
+      "position": [
+        162,
+        156
+      ]
+    },
+    {
+      "frame": 72,
+      "map": 15,
+      "position": [
+        162,
+        156
+      ]
+    },
+    {
+      "frame": 100,
+      "map": 15,
+      "position": [
+        162,
+        156
+      ]
+    },
+    {
+      "frame": 139,
+      "map": 15,
+      "position": [
+        162,
+        156
+      ]
+    },
+    {
+      "frame": 218,
+      "map": 15,
+      "position": [
+        162,
+        156
+      ]
+    },
+    {
+      "frame": 246,
+      "map": 15,
+      "position": [
+        162,
+        156
+      ]
+    },
+    {
+      "frame": 274,
+      "map": 15,
+      "position": [
+        162,
+        156
+      ]
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "limits": "Disposable incognito campaign fixtures/slots31-34; patrols paused. Positioning and direct transfer are technical preparation, not a legitimate full campaign route. Entries/out-and-back use real keys/native movement. Old save is a synthetic event-array fixture, not historical/personal. No original execution, full campaign/manual/balance or spell effect test."
+}
