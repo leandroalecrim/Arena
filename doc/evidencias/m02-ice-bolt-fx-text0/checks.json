@@ -1,0 +1,64 @@
+{
+  "base": "0d6956ed3d63ff888218a0d75677634bbba5a138",
+  "sourceResearch": "34d215efaeb629682a39220961ab9504c1081de9",
+  "cherryPick": "55715c7",
+  "researchReview": "207baad",
+  "runtimeSourceCommit": "2c1e6fdb800277847fad6dff4b368481ee54bb08",
+  "checkedRuntimeFiles": [
+    {
+      "path": "data/Map015.json",
+      "sha256": "ec39cb167771dd4f0dee6982af502d4646121ffcd89f6a75b34d3320045903d9"
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "sha256": "6ab1e95c96727cea0743288e47b4ae108df8b2f9d0fb61f536abe1c110f00a4f"
+    }
+  ],
+  "researchSourceHelperAndManifestPinnedTo34d215e": true,
+  "invalidExeRefused": true,
+  "twoDeterministicRebuilds": true,
+  "text0": {
+    "directions": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "nativeDisplays": 6,
+    "idleChecks": 12,
+    "minimumObservedNativeUpdates": 45,
+    "checks": [
+      "Native exit/east and return/west re-displays once; stationary/closed-window updates do not repeat",
+      "Normal isolated save/load over the label preserves position; no read flag or automatic message",
+      "Synthetic old event array over source hydrates one event without repositioning or display",
+      "Native technical transfer/reload directly onto source and action key do not count as movement entry",
+      "After load/hydration/direct transfer, actual exit and entry still display exactly once; resources/quests/items/self-switches unchanged"
+    ],
+    "errors": [],
+    "missing": []
+  },
+  "text1": {
+    "status": "passed",
+    "comparisonBaseOnly": "1cf977bdd20606cbafc0553613ac3503f9f3c957",
+    "testedRuntimeSource": "2c1e6fdb800277847fad6dff4b368481ee54bb08",
+    "note": "Historical comparator is1cf977b; runner served current workspace including event975, not the historical game version.",
+    "checks": [
+      "Synthetic earlier save: new event hydrated once; no automatic message/state grant",
+      "Real keyboard crossing displays exact translation once; only native self-switch changes; no quest/resource/reward delta",
+      "After save/load: four-direction native crossings and return stay passable, no repetition",
+      "Reentry has one event; crossing/action do not repeat or grant anything",
+      "Save before reading restores unread state; one legitimate display after crossing"
+    ],
+    "errors": [],
+    "missing": []
+  },
+  "notExecuted": [
+    "original DOS",
+    "original effect rendering or extraction",
+    "spell implementation",
+    "full campaign",
+    "manual integrated test",
+    "M02-BAL"
+  ],
+  "limits": "Native fixture checks and static research only; not human approval, visual fidelity, cadence or balance validation"
+}

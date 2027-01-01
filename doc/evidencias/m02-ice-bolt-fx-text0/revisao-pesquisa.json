@@ -1,0 +1,34 @@
+{
+  "base": "0d6956ed3d63ff888218a0d75677634bbba5a138",
+  "sourceCommit": "34d215efaeb629682a39220961ab9504c1081de9",
+  "reproduction": {
+    "segments": 25,
+    "resources": 3,
+    "searches": 5,
+    "divergences": 0
+  },
+  "files": {
+    "ACD.EXE descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+    "GLOBAL.BSA": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+    "SPELLSG.65": "25f50131451eb406ef7222a1839da9e1ba3326db17370a1ea2cfabd7052db364"
+  },
+  "result": {
+    "spellId": 12,
+    "target": 2,
+    "element": 1,
+    "projectile": "fx_id.cfa",
+    "impact": "exp_id.cfa",
+    "playerCastAnimation": "ice.cfa"
+  },
+  "creaturePattern": {
+    "listOffset": "0x3E7FF",
+    "index": 16,
+    "pattern": "ice@.cfa"
+  },
+  "limits": [
+    "No original execution or effect-image extraction/production",
+    "Byte comparisons and arithmetic reproduce recorded inputs/results, not integral semantic validation",
+    "Linear opcode-pattern searches do not prove instruction alignment or exhaustive call-graph coverage; indirect/computed calls remain outside this test",
+    "Enemy/projectile/player-cast links are static interpretations restricted to the examined version and path; appearance/timing/speed/scale not observed"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "attempt1": {
+    "status": "timeout_before_entries",
+    "criterion": "12 native render frames while idle after initial fixture setup",
+    "notClaimed": "No entry/load behavior was approved by this attempt"
+  },
+  "adjustment": "Observe12 actual native Scene_Map.update callbacks instead of render frames; MV may run multiple logic updates per render. Only a transparent observation hook, no forced updates/frame-rate changes. All message/state/movement assertions retained; render counts still recorded.",
+  "attempt2": {
+    "status": "render_counter_deadline",
+    "startFrame": 3,
+    "frameAtDiagnostic": 16,
+    "focus": true,
+    "stopped": false,
+    "error": "none",
+    "displays": 0
+  },
+  "currentAttempt": "Passed native entry/idle/load/hydration/transfer checks; text0/resultado.json",
+  "previousRenderDeadlineDiagnostic": "text0/idle-diagnostic.json is the saved diagnostic of attempt2, not the final run"
+}

@@ -1,0 +1,326 @@
+{
+  "base": "0d6956ed3d63ff888218a0d75677634bbba5a138",
+  "browser": "159.0.8154.113",
+  "event": 975,
+  "original": [
+    30,
+    42
+  ],
+  "position": [
+    180,
+    129
+  ],
+  "entries": [
+    {
+      "direction": 2,
+      "from": [
+        180,
+        128
+      ],
+      "target": [
+        180,
+        129
+      ],
+      "positioning": "technical fixture at adjacent cell",
+      "entry": "real keyboard/native move and message interpreter",
+      "idleNativeUpdates": 12
+    },
+    {
+      "direction": 4,
+      "from": [
+        181,
+        129
+      ],
+      "target": [
+        180,
+        129
+      ],
+      "positioning": "technical fixture at adjacent cell",
+      "entry": "real keyboard/native move and message interpreter",
+      "idleNativeUpdates": 12
+    },
+    {
+      "direction": 6,
+      "from": [
+        179,
+        129
+      ],
+      "target": [
+        180,
+        129
+      ],
+      "positioning": "technical fixture at adjacent cell",
+      "entry": "real keyboard/native move and message interpreter",
+      "idleNativeUpdates": 12
+    },
+    {
+      "direction": 8,
+      "from": [
+        180,
+        130
+      ],
+      "target": [
+        180,
+        129
+      ],
+      "positioning": "technical fixture at adjacent cell",
+      "entry": "real keyboard/native move and message interpreter",
+      "idleNativeUpdates": 12
+    }
+  ],
+  "idleObservations": [
+    {
+      "start": {
+        "updates": 31,
+        "frame": 3
+      },
+      "finish": {
+        "updates": 76,
+        "frame": 6,
+        "position": [
+          180,
+          128
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 0
+    },
+    {
+      "start": {
+        "updates": 406,
+        "frame": 28
+      },
+      "finish": {
+        "updates": 451,
+        "frame": 31,
+        "position": [
+          180,
+          129
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 1
+    },
+    {
+      "start": {
+        "updates": 766,
+        "frame": 52
+      },
+      "finish": {
+        "updates": 811,
+        "frame": 55,
+        "position": [
+          180,
+          129
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 2
+    },
+    {
+      "start": {
+        "updates": 1126,
+        "frame": 76
+      },
+      "finish": {
+        "updates": 1171,
+        "frame": 79,
+        "position": [
+          180,
+          129
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 3
+    },
+    {
+      "start": {
+        "updates": 1486,
+        "frame": 100
+      },
+      "finish": {
+        "updates": 1531,
+        "frame": 103,
+        "position": [
+          180,
+          129
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 4
+    },
+    {
+      "start": {
+        "updates": 1696,
+        "frame": 114
+      },
+      "finish": {
+        "updates": 1741,
+        "frame": 117,
+        "position": [
+          181,
+          129
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 4
+    },
+    {
+      "start": {
+        "updates": 2011,
+        "frame": 135
+      },
+      "finish": {
+        "updates": 2056,
+        "frame": 138,
+        "position": [
+          180,
+          129
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 5
+    },
+    {
+      "start": {
+        "updates": 2202,
+        "frame": 146
+      },
+      "finish": {
+        "updates": 2247,
+        "frame": 149,
+        "position": [
+          180,
+          129
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 5
+    },
+    {
+      "start": {
+        "updates": 2408,
+        "frame": 159
+      },
+      "finish": {
+        "updates": 2453,
+        "frame": 162,
+        "position": [
+          180,
+          129
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 5
+    },
+    {
+      "start": {
+        "updates": 2584,
+        "frame": 171
+      },
+      "finish": {
+        "updates": 2629,
+        "frame": 174,
+        "position": [
+          180,
+          129
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 5
+    },
+    {
+      "start": {
+        "updates": 2719,
+        "frame": 180
+      },
+      "finish": {
+        "updates": 2764,
+        "frame": 183,
+        "position": [
+          180,
+          129
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 5
+    },
+    {
+      "start": {
+        "updates": 3124,
+        "frame": 207
+      },
+      "finish": {
+        "updates": 3169,
+        "frame": 210,
+        "position": [
+          180,
+          129
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 6
+    }
+  ],
+  "checks": [
+    "Native exit/east and return/west re-displays once; stationary/closed-window updates do not repeat",
+    "Normal isolated save/load over the label preserves position; no read flag or automatic message",
+    "Synthetic old event array over source hydrates one event without repositioning or display",
+    "Native technical transfer/reload directly onto source and action key do not count as movement entry",
+    "After load/hydration/direct transfer, actual exit and entry still display exactly once; resources/quests/items/self-switches unchanged"
+  ],
+  "totalDisplays": 6,
+  "nativeObservations": [
+    {
+      "frame": 14,
+      "map": 15,
+      "position": [
+        180,
+        129
+      ]
+    },
+    {
+      "frame": 39,
+      "map": 15,
+      "position": [
+        180,
+        129
+      ]
+    },
+    {
+      "frame": 63,
+      "map": 15,
+      "position": [
+        180,
+        129
+      ]
+    },
+    {
+      "frame": 87,
+      "map": 15,
+      "position": [
+        180,
+        129
+      ]
+    },
+    {
+      "frame": 122,
+      "map": 15,
+      "position": [
+        180,
+        129
+      ]
+    },
+    {
+      "frame": 194,
+      "map": 15,
+      "position": [
+        180,
+        129
+      ]
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "limits": "Disposable incognito campaign fixtures/slots31-32; patrols paused. Positioning and direct transfer are technical preparation, not a legitimate full campaign route. Entries/out-and-back use real keys/native movement. Old save is a synthetic event-array fixture, not historical/personal. No original execution, full campaign/manual/balance or spell effect test."
+}
