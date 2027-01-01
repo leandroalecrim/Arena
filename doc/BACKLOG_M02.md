@@ -1,6 +1,15 @@
 # M02 — revisão de fechamento (01/12/2026)
 
-## Estado vigente — TEXT2 delimitado, sem implementação
+## Estado vigente — TEXT2 aprovado em MIF(63,70)
+
+Base develop `a6c3102b38fd8a0154da890ad44309e1017daf01`, feature `feature/m02-stonekeep-text2`. O responsável aprovou o contrato localizado, inclusive apresentação depois da coleta dos baús829/830. [Evento976, Map015(81,213)](STONEKEEP_TEXT2_PLANEJAMENTO.md#estado-vigente--contrato-aprovado-e-implementação-localizada): descrição hipotética de baú mofado, por entrada real no tile, repetível após sair/voltar, sem persistência/colisão/quest/loot ou ação por botão. Load/hidratação/transferência direta não são entradas. Independente dos recibos e sem alvo de baú exclusivo. Frequência/independência são adaptações aprovadas, não observação do DOS.
+
+Somente esta referência TEXT2 foi portada; as outras três permanecem sem implementação. TEXT0/975 e TEXT1/974 mantêm contratos distintos. [Reconstruções](evidencias/m02-stonekeep-text2/reconstrucao.json), [checks focais](evidencias/m02-stonekeep-text2/checks.json) e [verificador](evidencias/m02-stonekeep-text2/verifier.json). Restam27textos +24sons sem port nominal;180encontros,70portas,22tesouros,seis refúgios e90adereços preservados. Sem alteração de runtime JavaScript, recursos, recibos ou progressão. Testes de fixtures não equivalem a testes manuais ou balanceamento.
+
+Próximo recorte recomendado, **não iniciado**: delimitar somente TEXT3 em MIF(36,51), já presente no inventário, confrontando a descrição dos antigos escritórios com representações existentes antes de propor gatilho/frequência. Não portar suas seis referências em lote nem reabrir bloqueios. Pages continua `mq02-test-42bd59e`; propostas/seleção mundial separadas; WARDROBE sem distribuição/nichos pendentes; testes manuais integrados e M02-BAL adiados. Sem deploy/tag/release ou fechamento de Stonekeep/M02.
+
+
+## Histórico integrado — TEXT2 delimitado antes da aprovação
 
 Base develop `98b73f5efe3ff30450520634836edf96ba125279`, feature `feature/m02-stonekeep-text2-delimitacao`. [TEXT2 em MIF(63,70) → Map015(81,213)](STONEKEEP_TEXT2_PLANEJAMENTO.md): descrição integral de baú mofado, comparação hipotética com submersão; TRIG(63,70,2,255), sem flat no ponto. Eventos829/CHESTC e830/CHESTO já coletam tesouros próximos; não exibem essa descrição e não demonstram alvo exclusivo do texto. TEXT1/mofo da masmorra alagada e TEXT0/identificação de prisões não são equivalentes contextuais.
 

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "verifierSha256": "1521ac7e458d850e010e35ed708241f10c5b52caf48c5d591d0866d9738f57b8",
+  "contract": "m02-stonekeep-text2-prefixo976-a6c3102",
+  "contractSha256": "f6559fc851c89de77645e2c9c1d4386c1adf3500aa00b5c475ef54ac2f111676",
+  "base": {
+    "ref": "a6c3102b38fd8a0154da890ad44309e1017daf01",
+    "commit": "a6c3102b38fd8a0154da890ad44309e1017daf01"
+  },
+  "delivery": {
+    "ref": "HEAD",
+    "commit": "35af82fe5173634008091503eaaaa374a8417474"
+  },
+  "status": "technical_pass",
+  "checks": [
+    {
+      "id": "scope",
+      "required": true,
+      "observed": {
+        "changed": {
+          "count": 18,
+          "shown": [
+            "data/ArenaStonekeepWhole.json",
+            "data/Map015.json",
+            "doc/BACKLOG_M02.md",
+            "doc/STONEKEEP_OBJETOS_RESIDUAIS_M02.md",
+            "doc/STONEKEEP_TEXT2_PLANEJAMENTO.md",
+            "doc/evidencias/m02-stonekeep-text2/checks.json",
+            "doc/evidencias/m02-stonekeep-text2/origem-integrada.json",
+            "doc/evidencias/m02-stonekeep-text2/reconstrucao.json",
+            "doc/evidencias/m02-stonekeep-text2/tentativas.json",
+            "doc/evidencias/m02-stonekeep-text2/text2/mensagem-text2.png",
+            "doc/evidencias/m02-stonekeep-text2/text2/progresso.json",
+            "doc/evidencias/m02-stonekeep-text2/text2/resultado.json"
+          ],
+          "omitted": 6,
+          "sha256": "1426400f76d2065b59a844597eda69d4374abca21b56a11792cb4062818eeab2"
+        },
+        "outsideScope": 0
+      },
+      "status": "pass"
+    },
+    {
+      "id": "protected.files",
+      "required": false,
+      "status": "not_declared"
+    },
+    {
+      "id": "protected.fields",
+      "required": true,
+      "observed": {
+        "fieldsCompared": 976
+      },
+      "status": "pass"
+    },
+    {
+      "id": "assets",
+      "required": false,
+      "status": "not_declared"
+    },
+    {
+      "id": "counts",
+      "required": false,
+      "status": "not_declared"
+    }
+  ],
+  "manualTests": [],
+  "notExecuted": [
+    "Browser/gameplay/sprite ordering",
+    "Reconstruction/determinism of generators",
+    "Save/load and personal/browser storage",
+    "Original-source fidelity and balance",
+    "Public Pages publication",
+    "Remote freshness: no fetch performed"
+  ],
+  "limits": [
+    "Contract-scoped static verification only; not milestone or manual approval",
+    "Proposal ancestry and declared-path equality do not rule out copies elsewhere"
+  ]
+}

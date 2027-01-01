@@ -1,0 +1,595 @@
+{
+  "status": "technical_pass",
+  "state": "integrated",
+  "commit": "95c58e3936de8d5c1f11528ecf2299e803e208ae",
+  "source": {
+    "originalMifSha256Inherited": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+    "cache": {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\m02-objects\\39699021.MIF-1.json",
+      "sha256": "1e8a4501963e8060e4ec770b5f3f35b878c2a5290f94de99cd2eece9e2c32c74"
+    },
+    "inf": {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\m02-objects\\STKEEP1.INF",
+      "sha256": "22650b76e46bf5b9381d99a2c8ca79e52a5dba11014ee70cf3db510bb4606b29"
+    },
+    "textIndex": 2,
+    "text": "The chest is moldy, as if it had been submerged in water before being brought here.",
+    "allReferences": [
+      [
+        63,
+        70,
+        2,
+        255
+      ],
+      [
+        62,
+        71,
+        2,
+        255
+      ],
+      [
+        35,
+        62,
+        2,
+        255
+      ],
+      [
+        36,
+        62,
+        2,
+        255
+      ]
+    ],
+    "selected": [
+      63,
+      70
+    ],
+    "trigger": [
+      63,
+      70,
+      2,
+      255
+    ],
+    "triggerOrdinalZeroBased": 2,
+    "itemDeclarations": {
+      "7": "CHESTC.IMG",
+      "8": "CHESTO.IMG"
+    },
+    "map1": 0,
+    "flor": 512
+  },
+  "projected": [
+    81,
+    213
+  ],
+  "atSource": [
+    {
+      "id": 976,
+      "note": "StonekeepAmbient:stonekeep.ambient.text2.mif63.70"
+    }
+  ],
+  "registered": [
+    {
+      "id": "stonekeep.ambient.text2.mif63.70",
+      "eventId": 976,
+      "original": [
+        63,
+        70
+      ],
+      "position": [
+        81,
+        213
+      ],
+      "textIndex": 2,
+      "soundIndex": 255,
+      "activation": "playerTouchEveryEntry"
+    }
+  ],
+  "neighborhood": [
+    {
+      "position": [
+        80,
+        212
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        81,
+        212
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        82,
+        212
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        80,
+        213
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        81,
+        213
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        82,
+        213
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        80,
+        214
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        81,
+        214
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        82,
+        214
+      ],
+      "region": 4
+    }
+  ],
+  "nearbySources": [
+    {
+      "original": [
+        62,
+        69
+      ],
+      "resource": "CHESTC.IMG",
+      "flat": 17,
+      "map1": 32785,
+      "projected": [
+        84,
+        210
+      ],
+      "logicalId": "MQ02.stonekeep.treasure.62.69",
+      "eventId": 829,
+      "pages": [
+        {
+          "trigger": 0,
+          "priority": 0,
+          "through": true,
+          "conditions": {
+            "actorId": 1,
+            "actorValid": false,
+            "itemId": 1,
+            "itemValid": false,
+            "selfSwitchCh": "A",
+            "selfSwitchValid": false,
+            "switch1Id": 1,
+            "switch1Valid": false,
+            "switch2Id": 1,
+            "switch2Valid": false,
+            "variableId": 1,
+            "variableValid": false,
+            "variableValue": 0
+          },
+          "commands": [
+            {
+              "code": 355,
+              "indent": 0,
+              "parameters": [
+                "ArenaStonekeepWhole.collectTreasure(this);"
+              ]
+            },
+            {
+              "code": 0,
+              "indent": 0,
+              "parameters": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "original": [
+        62,
+        70
+      ],
+      "resource": "CHESTO.IMG",
+      "flat": 18,
+      "map1": 32786,
+      "projected": [
+        84,
+        213
+      ],
+      "logicalId": "MQ02.stonekeep.treasure.62.70",
+      "eventId": 830,
+      "pages": [
+        {
+          "trigger": 0,
+          "priority": 0,
+          "through": true,
+          "conditions": {
+            "actorId": 1,
+            "actorValid": false,
+            "itemId": 1,
+            "itemValid": false,
+            "selfSwitchCh": "A",
+            "selfSwitchValid": false,
+            "switch1Id": 1,
+            "switch1Valid": false,
+            "switch2Id": 1,
+            "switch2Valid": false,
+            "variableId": 1,
+            "variableValid": false,
+            "variableValue": 0
+          },
+          "commands": [
+            {
+              "code": 355,
+              "indent": 0,
+              "parameters": [
+                "ArenaStonekeepWhole.collectTreasure(this);"
+              ]
+            },
+            {
+              "code": 0,
+              "indent": 0,
+              "parameters": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "nearbyEvents": [
+    {
+      "id": 829,
+      "position": [
+        84,
+        210
+      ],
+      "note": "MQ02.stonekeep.treasure.62.69"
+    },
+    {
+      "id": 830,
+      "position": [
+        84,
+        213
+      ],
+      "note": "MQ02.stonekeep.treasure.62.70"
+    },
+    {
+      "id": 853,
+      "position": [
+        81,
+        210
+      ],
+      "note": "stonekeep.prop.barrel.mif63.69"
+    },
+    {
+      "id": 976,
+      "position": [
+        81,
+        213
+      ],
+      "note": "StonekeepAmbient:stonekeep.ambient.text2.mif63.70"
+    }
+  ],
+  "currentTexts": [
+    {
+      "id": "stonekeep.ambient.text1.mif20.42",
+      "eventId": 974,
+      "original": [
+        20,
+        42
+      ],
+      "position": [
+        210,
+        129
+      ],
+      "textIndex": 1,
+      "soundIndex": 255,
+      "activation": "playerTouchOnceSelfSwitchA"
+    },
+    {
+      "id": "stonekeep.ambient.text0.mif30.42",
+      "eventId": 975,
+      "original": [
+        30,
+        42
+      ],
+      "position": [
+        180,
+        129
+      ],
+      "textIndex": 0,
+      "soundIndex": 255,
+      "activation": "playerTouchEveryEntry"
+    },
+    {
+      "id": "stonekeep.ambient.text2.mif63.70",
+      "eventId": 976,
+      "original": [
+        63,
+        70
+      ],
+      "position": [
+        81,
+        213
+      ],
+      "textIndex": 2,
+      "soundIndex": 255,
+      "activation": "playerTouchEveryEntry"
+    }
+  ],
+  "search": {
+    "paths": [
+      "data/Actors.json",
+      "data/Animations.json",
+      "data/ArenaAbilities.json",
+      "data/ArenaArchitectureLab.json",
+      "data/ArenaArtSamples.json",
+      "data/ArenaAttributes.json",
+      "data/ArenaBattle.json",
+      "data/ArenaBattleMotion.json",
+      "data/ArenaBattleUI.json",
+      "data/ArenaCampaign.json",
+      "data/ArenaCatalog.json",
+      "data/ArenaCharacterVisuals.json",
+      "data/ArenaCourt.json",
+      "data/ArenaDebugHub.json",
+      "data/ArenaDungeon.json",
+      "data/ArenaEncounters.json",
+      "data/ArenaFangCells.json",
+      "data/ArenaFangLava.json",
+      "data/ArenaFangLavaStudy.json",
+      "data/ArenaGhost.json",
+      "data/ArenaGhoul.json",
+      "data/ArenaHammerfellDungeon39.json",
+      "data/ArenaIceGolem.json",
+      "data/ArenaInventory.json",
+      "data/ArenaIronGolem.json",
+      "data/ArenaLizardPatrol.json",
+      "data/ArenaLoot.json",
+      "data/ArenaM02DungeonObjects.json",
+      "data/ArenaM03Objects.json",
+      "data/ArenaMinotaur.json",
+      "data/ArenaNPCDialogues.json",
+      "data/ArenaNarrative.json",
+      "data/ArenaOrc.json",
+      "data/ArenaProgression.json",
+      "data/ArenaPursuit.json",
+      "data/ArenaQuestJournal.json",
+      "data/ArenaQuests.json",
+      "data/ArenaRecovery.json",
+      "data/ArenaRiaVision.json",
+      "data/ArenaRihad.json",
+      "data/ArenaRihadDirections.json",
+      "data/ArenaScenery.json",
+      "data/ArenaSkeleton.json",
+      "data/ArenaSnowWolf.json",
+      "data/ArenaSpider.json",
+      "data/ArenaStonekeep.json",
+      "data/ArenaStonekeepRuntimeProof.json",
+      "data/ArenaStonekeepWhole.json",
+      "data/ArenaTroll.json",
+      "data/ArenaWarrior.json",
+      "data/ArenaWolf.json",
+      "data/ArenaWorldMap.json",
+      "data/ArenaWraith.json",
+      "data/ArenaZombie.json",
+      "data/Armors.json",
+      "data/Classes.json",
+      "data/CommonEvents.json",
+      "data/Enemies.json",
+      "data/Items.json",
+      "data/Map001.json",
+      "data/Map002.json",
+      "data/Map003.json",
+      "data/Map004.json",
+      "data/Map005.json",
+      "data/Map006.json",
+      "data/Map007.json",
+      "data/Map008.json",
+      "data/Map009.json",
+      "data/Map010.json",
+      "data/Map011.json",
+      "data/Map012.json",
+      "data/Map013.json",
+      "data/Map014.json",
+      "data/Map015.json",
+      "data/Map016.json",
+      "data/Map017.json",
+      "data/Map018.json",
+      "data/Map019.json",
+      "data/Map020.json",
+      "data/Map021.json",
+      "data/Map022.json",
+      "data/Map023.json",
+      "data/Map024.json",
+      "data/Map025.json",
+      "data/Map026.json",
+      "data/MapInfos.json",
+      "data/Skills.json",
+      "data/States.json",
+      "data/System.json",
+      "data/Tilesets.json",
+      "data/Troops.json",
+      "data/Weapons.json",
+      "js/libs/fpsmeter.js",
+      "js/libs/iphone-inline-video.browser.js",
+      "js/libs/lz-string.js",
+      "js/libs/pixi-picture.js",
+      "js/libs/pixi-tilemap.js",
+      "js/libs/pixi.js",
+      "js/main.js",
+      "js/plugins.js",
+      "js/plugins/Arena_Abilities.js",
+      "js/plugins/Arena_AbilityLab.js",
+      "js/plugins/Arena_ArchitectureLab.js",
+      "js/plugins/Arena_ArtPreview.js",
+      "js/plugins/Arena_Attributes.js",
+      "js/plugins/Arena_BalanceLab.js",
+      "js/plugins/Arena_Battle.js",
+      "js/plugins/Arena_BattleMotion.js",
+      "js/plugins/Arena_BattleUI.js",
+      "js/plugins/Arena_CampaignConfig.js",
+      "js/plugins/Arena_CharacterCreation.js",
+      "js/plugins/Arena_Continuation.js",
+      "js/plugins/Arena_Court.js",
+      "js/plugins/Arena_CourtDelivery.js",
+      "js/plugins/Arena_DebugHub.js",
+      "js/plugins/Arena_Dungeon.js",
+      "js/plugins/Arena_Encounters.js",
+      "js/plugins/Arena_FangCells.js",
+      "js/plugins/Arena_FangLava.js",
+      "js/plugins/Arena_FangLavaStudy.js",
+      "js/plugins/Arena_Ghost.js",
+      "js/plugins/Arena_Ghoul.js",
+      "js/plugins/Arena_HammerfellDungeon39.js",
+      "js/plugins/Arena_Inventory.js",
+      "js/plugins/Arena_LizardPatrol.js",
+      "js/plugins/Arena_Loot.js",
+      "js/plugins/Arena_M02DungeonObjects.js",
+      "js/plugins/Arena_Minotaur.js",
+      "js/plugins/Arena_NPCDialogues.js",
+      "js/plugins/Arena_Narrative.js",
+      "js/plugins/Arena_Orc.js",
+      "js/plugins/Arena_Persistence.js",
+      "js/plugins/Arena_QuestJournal.js",
+      "js/plugins/Arena_QuestNotices.js",
+      "js/plugins/Arena_Quests.js",
+      "js/plugins/Arena_Recovery.js",
+      "js/plugins/Arena_Resources.js",
+      "js/plugins/Arena_RiaVision.js",
+      "js/plugins/Arena_Rihad.js",
+      "js/plugins/Arena_RihadArchitecture.js",
+      "js/plugins/Arena_RihadDecor.js",
+      "js/plugins/Arena_RihadDirections.js",
+      "js/plugins/Arena_Runtime.js",
+      "js/plugins/Arena_Scenery.js",
+      "js/plugins/Arena_Skeleton.js",
+      "js/plugins/Arena_Spider.js",
+      "js/plugins/Arena_Stonekeep.js",
+      "js/plugins/Arena_StonekeepAccess.js",
+      "js/plugins/Arena_StonekeepRuntimeProof.js",
+      "js/plugins/Arena_StonekeepWhole.js",
+      "js/plugins/Arena_TechnicalPreview.js",
+      "js/plugins/Arena_TitleArt.js",
+      "js/plugins/Arena_Wolf.js",
+      "js/plugins/Arena_WorldMap.js",
+      "js/plugins/Community_Basic.js",
+      "js/plugins/MV_AbilityRules.js",
+      "js/plugins/MV_ArchitecturePlanes.js",
+      "js/plugins/MV_AttributePoints.js",
+      "js/plugins/MV_BattleSlots.js",
+      "js/plugins/MV_CampaignConfig.js",
+      "js/plugins/MV_ChapterContinuation.js",
+      "js/plugins/MV_CharacterRules.js",
+      "js/plugins/MV_EncounterRules.js",
+      "js/plugins/MV_EquipmentTransaction.js",
+      "js/plugins/MV_JournalModel.js",
+      "js/plugins/MV_LootRules.js",
+      "js/plugins/MV_MotionTimeline.js",
+      "js/plugins/MV_NarrativePages.js",
+      "js/plugins/MV_QuestRules.js",
+      "js/plugins/MV_ResourceProgression.js",
+      "js/plugins/MV_StateStore.js",
+      "js/plugins/MV_WebStorageNamespace.js",
+      "js/rpg_core.js",
+      "js/rpg_managers.js",
+      "js/rpg_objects.js",
+      "js/rpg_scenes.js",
+      "js/rpg_sprites.js",
+      "js/rpg_windows.js"
+    ],
+    "files": 178,
+    "stringsOrLines": 110106,
+    "exact": [],
+    "topicPattern": "moldy|mold and decay|mofo|bolor|mofad|submer|brought here|trazid[oa] para c[aá]",
+    "topicHits": [
+      {
+        "path": "data/Map015.json",
+        "location": "/events/974/pages/0/list/2/parameters/0",
+        "text": "O cheiro de mofo e decomposição"
+      },
+      {
+        "path": "data/Map015.json",
+        "location": "/events/976/name",
+        "text": "Stonekeep · TEXT2 · baú mofado"
+      },
+      {
+        "path": "data/Map015.json",
+        "location": "/events/976/pages/0/list/1/parameters/0",
+        "text": "O baú está mofado, como se tivesse sido"
+      },
+      {
+        "path": "data/Map015.json",
+        "location": "/events/976/pages/0/list/2/parameters/0",
+        "text": "submerso antes de ser trazido para cá."
+      },
+      {
+        "path": "js/plugins/Arena_StonekeepAccess.js",
+        "location": "line 82",
+        "text": "  var passages=[config().dryPassage].concat(config().submergedPassages||[]).filter(Boolean);"
+      }
+    ],
+    "chestHits": [
+      {
+        "path": "data/ArenaStonekeepWhole.json",
+        "location": "/treasures/7/sourceFlat",
+        "text": "CHESTC.IMG"
+      },
+      {
+        "path": "data/ArenaStonekeepWhole.json",
+        "location": "/treasures/9/sourceFlat",
+        "text": "CHESTO.IMG"
+      },
+      {
+        "path": "data/ArenaStonekeepWhole.json",
+        "location": "/treasures/11/sourceFlat",
+        "text": "CHESTC.IMG"
+      },
+      {
+        "path": "data/ArenaStonekeepWhole.json",
+        "location": "/treasures/14/sourceFlat",
+        "text": "CHESTC.IMG"
+      },
+      {
+        "path": "data/ArenaStonekeepWhole.json",
+        "location": "/treasures/15/sourceFlat",
+        "text": "CHESTC.IMG"
+      },
+      {
+        "path": "data/ArenaStonekeepWhole.json",
+        "location": "/treasures/16/sourceFlat",
+        "text": "CHESTC.IMG"
+      },
+      {
+        "path": "data/ArenaStonekeepWhole.json",
+        "location": "/treasures/17/sourceFlat",
+        "text": "CHESTO.IMG"
+      }
+    ],
+    "limits": "Lexical candidate selection only. Human review of consumer purpose/conditions is required; no universal semantic-absence proof."
+  },
+  "limits": [
+    "No original execution, extraction, browser, saves, generation or network",
+    "MIF hash inherited; existing cache/decoded INF bytes rehashed",
+    "TRIG and nearby chest coordinates do not establish causal binding, original activation, frequency or persistence",
+    "No production function loaded or executed; technical_pass certifies this static query, not implementation or manual acceptance"
+  ]
+}

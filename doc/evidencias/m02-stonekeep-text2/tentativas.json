@@ -1,0 +1,22 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "result": "harness_assertion_failure",
+      "detail": "Parameterized runner retained fixed TEXT0 expectation. Actual native message contained the correct two TEXT2 lines. Exact assertion and observer were changed to the selected source text; production unchanged."
+    },
+    {
+      "attempt": 2,
+      "result": "interrupted_inconclusive",
+      "detail": "Four directions, initial load/hydration/direct transfer, native treasure collection and post-collection load progressed; runner waited for the final reentry message without a bounded observable result. Only its Chrome PID22928/profile playwright_chromiumdev_profile-EwFUyd was terminated after identity/parent validation using CIM, return0. Stack identified post-collection/load reentry. No pass inferred from this interrupted run."
+    },
+    {
+      "attempt": 3,
+      "result": "passed",
+      "report": "text2/resultado.json",
+      "runtimeSourceCommit": "95c58e3",
+      "details": "All requested movement/load/hydration/transfer/chest and TEXT0/TEXT1 focal cases completed. No production change since the initial implementation."
+    }
+  ],
+  "runnerAdjustment": "Explicit 25-second polling timeouts, stage log and failure diagnostic, bounded close. Native movement/state/message assertions retained. No production change."
+}
