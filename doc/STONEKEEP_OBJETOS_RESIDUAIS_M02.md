@@ -1,13 +1,20 @@
 # Stonekeep — revisão residual de objetos e interações
 
-## Delimitação vigente — TEXT2 em MIF(63,70), ainda sem port
+## Estado vigente — uma referência TEXT2 portada
+
+[TEXT2 aprovado e aplicado](STONEKEEP_TEXT2_PLANEJAMENTO.md#estado-vigente--contrato-aprovado-e-implementação-localizada): MIF(63,70) → Map015(81,213), evento976. Mensagem ambiental invisível por movimento, repetível após saída/reentrada, sem persistência e independente da coleta dos baús829/830, inclusive após ela por aprovação explícita. Não é fonte de loot, objeto físico ou vínculo exclusivo com baú. Outras três referências TEXT2 não portadas; TEXT0/975 e TEXT1/974 preservados.
+
+Dos55TRIGs,4têm port nominal (chave/TEXT8,TEXT1,TEXT0,esta TEXT2); restam **27textos +24sons**,51referências. Adereços continuam90/194; tesouros22 e demais fontes/recibos preservados. A delimitação anterior abaixo é histórico, não ausência vigente desta mensagem. Sem reabrir diagnósticos ou distribuir WARDROBE. [Checks e limitações](evidencias/m02-stonekeep-text2/checks.json).
+
+
+## Histórico — delimitação de TEXT2 antes da aprovação
 
 [Origem, equivalência e contrato proposto](STONEKEEP_TEXT2_PLANEJAMENTO.md), base develop `98b73f5`: TRIG TEXT2/som255 em Map015(81,213), descrição de baú mofado que **parece** ter sido submerso. Fontes CHESTC/CHESTO próximas já representadas pelos eventos829/830 e recibos de coleta; não são ausências funcionais de tesouro nem equivalentes à descrição. TEXT1 usa mofo em outro contexto/local. Nenhum vínculo exclusivo com baú demonstrado por proximidade.
 
 Descrição classificada como ausente e implementável; gatilho/frequência/persistência e apresentação depois de coletar os baús são adaptações propostas para decisão, sem implementação. Não reservar ID ou contar esta delimitação como cobertura entregue. Mantidos28textos +24sons sem port nominal,90/194adereços e todos os objetos/fontes existentes. Próximo passo: avaliação do contrato localizado, não port em lote. [Consulta somente leitura](evidencias/stonekeep-text2-delimitacao/consulta.json).
 
 
-## Estado vigente — TEXT0 e TEXT1 portados, sem novo adereço
+## Histórico — TEXT0 e TEXT1 antes do port de TEXT2
 
 TEXT0 “As prisões”, MIF(30,42) → Map015(180,129), evento975: identificação de área por entrada legítima no tile, repetível após sair/voltar, sem persistência ou self-switch. Contrato aprovado pelo responsável; frequência adaptada, não observada no DOS. [Contrato/implementação e evidências](STONEKEEP_TEXT0_PLANEJAMENTO.md#estado-vigente--contrato-aprovado-e-implementação-delimitada). TEXT1/evento974 continua uma vez por save e TEXT8 continua adaptado pela chave.
 

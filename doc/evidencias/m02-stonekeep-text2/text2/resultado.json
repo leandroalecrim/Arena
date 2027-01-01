@@ -1,0 +1,816 @@
+{
+  "base": "a6c3102b38fd8a0154da890ad44309e1017daf01",
+  "browser": "159.0.8154.113",
+  "index": 2,
+  "event": 976,
+  "original": [
+    63,
+    70
+  ],
+  "position": [
+    81,
+    213
+  ],
+  "entries": [
+    {
+      "direction": 2,
+      "from": [
+        81,
+        212
+      ],
+      "target": [
+        81,
+        213
+      ],
+      "positioning": "technical fixture at adjacent cell",
+      "entry": "real keyboard/native move and message interpreter",
+      "idleNativeUpdates": 12
+    },
+    {
+      "direction": 4,
+      "from": [
+        82,
+        213
+      ],
+      "target": [
+        81,
+        213
+      ],
+      "positioning": "technical fixture at adjacent cell",
+      "entry": "real keyboard/native move and message interpreter",
+      "idleNativeUpdates": 12
+    },
+    {
+      "direction": 6,
+      "from": [
+        80,
+        213
+      ],
+      "target": [
+        81,
+        213
+      ],
+      "positioning": "technical fixture at adjacent cell",
+      "entry": "real keyboard/native move and message interpreter",
+      "idleNativeUpdates": 12
+    },
+    {
+      "direction": 8,
+      "from": [
+        81,
+        214
+      ],
+      "target": [
+        81,
+        213
+      ],
+      "positioning": "technical fixture at adjacent cell",
+      "entry": "real keyboard/native move and message interpreter",
+      "idleNativeUpdates": 12
+    }
+  ],
+  "idleObservations": [
+    {
+      "start": {
+        "updates": 46,
+        "frame": 4
+      },
+      "finish": {
+        "updates": 91,
+        "frame": 7,
+        "position": [
+          81,
+          212
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 0
+    },
+    {
+      "start": {
+        "updates": 436,
+        "frame": 30
+      },
+      "finish": {
+        "updates": 481,
+        "frame": 33,
+        "position": [
+          81,
+          213
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 1
+    },
+    {
+      "start": {
+        "updates": 811,
+        "frame": 55
+      },
+      "finish": {
+        "updates": 856,
+        "frame": 58,
+        "position": [
+          81,
+          213
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 2
+    },
+    {
+      "start": {
+        "updates": 1186,
+        "frame": 80
+      },
+      "finish": {
+        "updates": 1231,
+        "frame": 83,
+        "position": [
+          81,
+          213
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 3
+    },
+    {
+      "start": {
+        "updates": 1561,
+        "frame": 105
+      },
+      "finish": {
+        "updates": 1606,
+        "frame": 108,
+        "position": [
+          81,
+          213
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 4
+    },
+    {
+      "start": {
+        "updates": 1771,
+        "frame": 119
+      },
+      "finish": {
+        "updates": 1816,
+        "frame": 122,
+        "position": [
+          82,
+          213
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 4
+    },
+    {
+      "start": {
+        "updates": 2101,
+        "frame": 141
+      },
+      "finish": {
+        "updates": 2146,
+        "frame": 144,
+        "position": [
+          81,
+          213
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 5
+    },
+    {
+      "start": {
+        "updates": 2308,
+        "frame": 153
+      },
+      "finish": {
+        "updates": 2353,
+        "frame": 156,
+        "position": [
+          81,
+          213
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 5
+    },
+    {
+      "start": {
+        "updates": 2529,
+        "frame": 167
+      },
+      "finish": {
+        "updates": 2574,
+        "frame": 170,
+        "position": [
+          81,
+          213
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 5
+    },
+    {
+      "start": {
+        "updates": 2721,
+        "frame": 180
+      },
+      "finish": {
+        "updates": 2766,
+        "frame": 183,
+        "position": [
+          81,
+          213
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 5
+    },
+    {
+      "start": {
+        "updates": 2856,
+        "frame": 189
+      },
+      "finish": {
+        "updates": 2901,
+        "frame": 192,
+        "position": [
+          81,
+          213
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 5
+    },
+    {
+      "start": {
+        "updates": 3276,
+        "frame": 217
+      },
+      "finish": {
+        "updates": 3321,
+        "frame": 220,
+        "position": [
+          81,
+          213
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 6
+    },
+    {
+      "start": {
+        "updates": 3666,
+        "frame": 243
+      },
+      "finish": {
+        "updates": 3711,
+        "frame": 246,
+        "position": [
+          84,
+          210
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 6
+    },
+    {
+      "start": {
+        "updates": 4056,
+        "frame": 269
+      },
+      "finish": {
+        "updates": 4101,
+        "frame": 272,
+        "position": [
+          84,
+          213
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 6
+    },
+    {
+      "start": {
+        "updates": 4476,
+        "frame": 297
+      },
+      "finish": {
+        "updates": 4521,
+        "frame": 300,
+        "position": [
+          81,
+          213
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 7
+    },
+    {
+      "start": {
+        "updates": 4682,
+        "frame": 310
+      },
+      "finish": {
+        "updates": 4727,
+        "frame": 313,
+        "position": [
+          81,
+          213
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 7
+    },
+    {
+      "start": {
+        "updates": 5132,
+        "frame": 340
+      },
+      "finish": {
+        "updates": 5177,
+        "frame": 343,
+        "position": [
+          81,
+          213
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 8
+    },
+    {
+      "start": {
+        "updates": 6062,
+        "frame": 402
+      },
+      "finish": {
+        "updates": 6107,
+        "frame": 405,
+        "position": [
+          210,
+          129
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 8
+    },
+    {
+      "start": {
+        "updates": 6268,
+        "frame": 414
+      },
+      "finish": {
+        "updates": 6313,
+        "frame": 417,
+        "position": [
+          210,
+          129
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 8
+    },
+    {
+      "start": {
+        "updates": 6493,
+        "frame": 429
+      },
+      "finish": {
+        "updates": 6538,
+        "frame": 432,
+        "position": [
+          210,
+          129
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 8
+    }
+  ],
+  "layout": [
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "O baú está mofado, como se tivesse sido",
+          "width": 546
+        },
+        {
+          "text": "submerso antes de ser trazido para cá.",
+          "width": 532
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "O baú está mofado, como se tivesse sido",
+          "width": 546
+        },
+        {
+          "text": "submerso antes de ser trazido para cá.",
+          "width": 532
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "O baú está mofado, como se tivesse sido",
+          "width": 546
+        },
+        {
+          "text": "submerso antes de ser trazido para cá.",
+          "width": 532
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "O baú está mofado, como se tivesse sido",
+          "width": 546
+        },
+        {
+          "text": "submerso antes de ser trazido para cá.",
+          "width": 532
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "O baú está mofado, como se tivesse sido",
+          "width": 546
+        },
+        {
+          "text": "submerso antes de ser trazido para cá.",
+          "width": 532
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "O baú está mofado, como se tivesse sido",
+          "width": 546
+        },
+        {
+          "text": "submerso antes de ser trazido para cá.",
+          "width": 532
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        820,
+        650
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "O baú está mofado, como se tivesse sido",
+          "width": 546
+        },
+        {
+          "text": "submerso antes de ser trazido para cá.",
+          "width": 532
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        820,
+        650
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "O baú está mofado, como se tivesse sido",
+          "width": 546
+        },
+        {
+          "text": "submerso antes de ser trazido para cá.",
+          "width": 532
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    }
+  ],
+  "treasures": [
+    {
+      "eventId": 829,
+      "source": [
+        62,
+        69
+      ],
+      "receipt": "container/MQ02.stonekeep.treasure.62.69",
+      "before": {
+        "gold": 0,
+        "items": {}
+      },
+      "after": {
+        "gold": 0,
+        "items": {
+          "2": 1
+        },
+        "receipt": {
+          "exp": 0,
+          "origins": [
+            {
+              "origin": "MQ02.stonekeep.treasure.62.69",
+              "rows": [
+                {
+                  "kind": "item",
+                  "id": 2,
+                  "quantity": 1,
+                  "category": "potions",
+                  "rare": false
+                }
+              ],
+              "candidates": 0,
+              "questSources": []
+            }
+          ],
+          "received": [
+            {
+              "kind": "item",
+              "id": 2,
+              "quantity": 1,
+              "category": "potions",
+              "rare": false,
+              "origin": "MQ02.stonekeep.treasure.62.69"
+            }
+          ],
+          "pending": [],
+          "sources": []
+        }
+      },
+      "collection": "real keyboard action through native map event",
+      "duplicateNativeActionNoChange": true,
+      "technicalDuplicateCallRefused": true
+    },
+    {
+      "eventId": 830,
+      "source": [
+        62,
+        70
+      ],
+      "receipt": "container/MQ02.stonekeep.treasure.62.70",
+      "before": {
+        "gold": 0,
+        "items": {
+          "2": 1
+        }
+      },
+      "after": {
+        "gold": 8,
+        "items": {
+          "2": 1
+        },
+        "receipt": {
+          "exp": 0,
+          "origins": [
+            {
+              "origin": "MQ02.stonekeep.treasure.62.70",
+              "rows": [
+                {
+                  "kind": "gold",
+                  "quantity": 8,
+                  "category": "gold",
+                  "rare": false
+                }
+              ],
+              "candidates": 0,
+              "questSources": []
+            }
+          ],
+          "received": [
+            {
+              "kind": "gold",
+              "quantity": 8,
+              "category": "gold",
+              "rare": false,
+              "origin": "MQ02.stonekeep.treasure.62.70"
+            }
+          ],
+          "pending": [],
+          "sources": []
+        }
+      },
+      "collection": "real keyboard action through native map event",
+      "duplicateNativeActionNoChange": true,
+      "technicalDuplicateCallRefused": true
+    }
+  ],
+  "regressions": [
+    "TEXT0 native keyboard entry/reentry, still no persistent state",
+    "TEXT1 native entry once/save, self-switch A retained through exit/reentry and isolated save/load"
+  ],
+  "checks": [
+    "Native exit/east and return/west re-displays once; stationary/closed-window updates do not repeat",
+    "Normal isolated save/load over the label preserves position; no read flag or automatic message",
+    "Synthetic old event array over source hydrates one event without repositioning or display",
+    "Native technical transfer/reload directly onto source and action key do not count as movement entry",
+    "After load/hydration/direct transfer, actual exit and entry still display exactly once; resources/quests/items/self-switches unchanged",
+    "Both chests collected by native action; unique receipts/rewards, duplicate keyboard actions and technical calls grant nothing. TEXT2 still displays after collection and load, without modifying receipts."
+  ],
+  "totalDisplays": 8,
+  "nativeObservations": [
+    {
+      "frame": 15,
+      "map": 15,
+      "position": [
+        81,
+        213
+      ]
+    },
+    {
+      "frame": 41,
+      "map": 15,
+      "position": [
+        81,
+        213
+      ]
+    },
+    {
+      "frame": 66,
+      "map": 15,
+      "position": [
+        81,
+        213
+      ]
+    },
+    {
+      "frame": 91,
+      "map": 15,
+      "position": [
+        81,
+        213
+      ]
+    },
+    {
+      "frame": 127,
+      "map": 15,
+      "position": [
+        81,
+        213
+      ]
+    },
+    {
+      "frame": 203,
+      "map": 15,
+      "position": [
+        81,
+        213
+      ]
+    },
+    {
+      "frame": 283,
+      "map": 15,
+      "position": [
+        81,
+        213
+      ]
+    },
+    {
+      "frame": 326,
+      "map": 15,
+      "position": [
+        81,
+        213
+      ]
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "limits": "Disposable incognito campaign fixtures/slots31-34; patrols paused. Positioning and direct transfer are technical preparation, not a legitimate full campaign route. Entries/out-and-back use real keys/native movement. Old save is a synthetic event-array fixture, not historical/personal. No original execution, full campaign/manual/balance or spell effect test."
+}

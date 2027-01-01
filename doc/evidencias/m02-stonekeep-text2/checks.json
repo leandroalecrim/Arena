@@ -1,0 +1,64 @@
+{
+  "base": "a6c3102b38fd8a0154da890ad44309e1017daf01",
+  "runtimeSourceCommit": "95c58e3",
+  "status": "technical_pass",
+  "sourceQuery": {
+    "integrated": "origem-integrada.json",
+    "plannedCompatibility": "Output equal to prior delimitation after excluding commit/state metadata"
+  },
+  "generator": {
+    "report": "reconstrucao.json",
+    "baselineTenOutputsIdentical": true,
+    "twoRebuildsDeterministic": true,
+    "prior976SlotsAndLayersPreserved": true
+  },
+  "browser": {
+    "report": "text2/resultado.json",
+    "realKeyboardDirections": 4,
+    "legitimateText2Displays": 8,
+    "idleObservations": 20,
+    "minimumNativeUpdates": 45,
+    "nativeChestActions": [
+      829,
+      830
+    ],
+    "duplicateNativeActionsNoChange": true,
+    "technicalDuplicateCallsRefused": true,
+    "loadHydrationTransferNoAutomaticMessage": true,
+    "text0EntryReentryPassed": true,
+    "text1OnceSaveAndLoadPassed": true,
+    "errors": [],
+    "missing": [],
+    "layout": {
+      "logical": [
+        816,
+        624
+      ],
+      "viewports": [
+        [
+          1080,
+          850
+        ],
+        [
+          820,
+          650
+        ]
+      ],
+      "lineWidths": [
+        546,
+        532
+      ],
+      "available": 780
+    }
+  },
+  "runnerSha256": "7ccc97b9291653c03df0f2e3d19e1e709a62b9b0d18b328c7b2dadffa27ca194",
+  "notExecuted": [
+    "full standalone TEXT0/TEXT1 runners; focal regressions executed in parameterized mode2",
+    "original/emulator",
+    "full campaign/manual/balance",
+    "online Pages",
+    "historical/personal saves"
+  ],
+  "scope": "Only source TEXT2(63,70), official generator, data Map015/ArenaStonekeepWhole, source checker, existing native runner and documentation. No runtime JavaScript, image, treasure/loot-rule or progression changes.",
+  "retention": "One worktree and ephemeral localhost/incognito context; no new caches or project copies. All runners exited and browser/server closed. Commit selected evidence, then remove integrated clean worktree after retention audit."
+}
