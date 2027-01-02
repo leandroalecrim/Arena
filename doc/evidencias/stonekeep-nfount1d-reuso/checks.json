@@ -198,7 +198,7 @@
     "save access",
     "campaign reconstruction",
     "original gameplay",
-    "new art/export",
+    "runtime art generation/edit/reexport (reference extraction and montages only)",
     "prototype/collision",
     "manual acceptance",
     "online Pages"
@@ -208,5 +208,10 @@
     "worktree": "Retain proposal for evaluation",
     "runtimeArtifacts": "None written; montage only"
   },
-  "toolSha256": "e1d5eb0210ef744c7945f7303970278e0d8308241e48cc77904c9bd0afccf19c"
+  "toolSha256": "e1d5eb0210ef744c7945f7303970278e0d8308241e48cc77904c9bd0afccf19c",
+  "relativeLinks": {
+    "checked": 5,
+    "missing": []
+  },
+  "verifier": "technical_pass"
 }
