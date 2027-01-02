@@ -44,3 +44,5 @@ O fluxo evitou repetir instruções de confiança/base/escopo/testes/relato nos 
 Saídas desta tarefa são textos/JSON versionados na única worktree sparse. Sem caches novos, cópias completas, servidor, diretório de testes por caso ou limpeza geral. A retenção segue a diretiva vigente após integração, com conferência de conteúdo único e consumidores; referências de propostas permanecem preservadas.
 
 Somente skill, contrato e documentação/evidências desta tarefa seguem para integração. Jogo, assets, mapas, runtime, propostas, WARDROBE e seleção mundial permanecem inalterados. Pages permanece congelado em mq02-test-42bd59e; sem deploy, tag ou release. Testes manuais integrados e M02-BAL seguem adiados, sem aprovação presumida.
+
+Verificação da entrega da skill: base `248ea245`, candidata `cf01f20`, [relatório](evidencias/skill-revisao-entregas/verificador.json): `technical_pass`, sete checagens passaram, zero divergências requeridas. Critérios de assets/contagens/distribuição não declarados porque não se aplicam; Pages público não consultado. O relatório identifica os commits exatos avaliados, sem autodeclarar aprovação do commit posterior que o registra.
