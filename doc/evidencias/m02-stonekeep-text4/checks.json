@@ -1,0 +1,494 @@
+{
+  "base": "fd545f629fac4d16a47afb5c943dabc93a24efbd",
+  "status": "technical_pass",
+  "event": 978,
+  "position": [
+    102,
+    123
+  ],
+  "phases": [
+    {
+      "phase": "entries",
+      "report": "text4/resultado-entries.json",
+      "entries": 4,
+      "displays": 5,
+      "checks": [
+        "Native exit/east and return/west re-displays once; stationary/closed-window updates do not repeat"
+      ],
+      "regressions": [],
+      "layout": [
+        {
+          "game": [
+            816,
+            624
+          ],
+          "viewport": [
+            1080,
+            850
+          ],
+          "window": {
+            "x": 0,
+            "y": 444,
+            "width": 816,
+            "height": 180
+          },
+          "available": 780,
+          "rows": [
+            {
+              "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+              "width": 588
+            },
+            {
+              "text": "o palácio estão perdidos. Nós, os últimos",
+              "width": 574
+            },
+            {
+              "text": "sobreviventes da corte de Stonekeep, seguimos",
+              "width": 630
+            },
+            {
+              "text": "para o sul pelas cavernas dos goblins.’",
+              "width": 546
+            }
+          ],
+          "lineHeight": 36,
+          "contentsHeight": 144
+        },
+        {
+          "game": [
+            816,
+            624
+          ],
+          "viewport": [
+            1080,
+            850
+          ],
+          "window": {
+            "x": 0,
+            "y": 444,
+            "width": 816,
+            "height": 180
+          },
+          "available": 780,
+          "rows": [
+            {
+              "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+              "width": 588
+            },
+            {
+              "text": "o palácio estão perdidos. Nós, os últimos",
+              "width": 574
+            },
+            {
+              "text": "sobreviventes da corte de Stonekeep, seguimos",
+              "width": 630
+            },
+            {
+              "text": "para o sul pelas cavernas dos goblins.’",
+              "width": 546
+            }
+          ],
+          "lineHeight": 36,
+          "contentsHeight": 144
+        },
+        {
+          "game": [
+            816,
+            624
+          ],
+          "viewport": [
+            1080,
+            850
+          ],
+          "window": {
+            "x": 0,
+            "y": 444,
+            "width": 816,
+            "height": 180
+          },
+          "available": 780,
+          "rows": [
+            {
+              "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+              "width": 588
+            },
+            {
+              "text": "o palácio estão perdidos. Nós, os últimos",
+              "width": 574
+            },
+            {
+              "text": "sobreviventes da corte de Stonekeep, seguimos",
+              "width": 630
+            },
+            {
+              "text": "para o sul pelas cavernas dos goblins.’",
+              "width": 546
+            }
+          ],
+          "lineHeight": 36,
+          "contentsHeight": 144
+        },
+        {
+          "game": [
+            816,
+            624
+          ],
+          "viewport": [
+            1080,
+            850
+          ],
+          "window": {
+            "x": 0,
+            "y": 444,
+            "width": 816,
+            "height": 180
+          },
+          "available": 780,
+          "rows": [
+            {
+              "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+              "width": 588
+            },
+            {
+              "text": "o palácio estão perdidos. Nós, os últimos",
+              "width": 574
+            },
+            {
+              "text": "sobreviventes da corte de Stonekeep, seguimos",
+              "width": 630
+            },
+            {
+              "text": "para o sul pelas cavernas dos goblins.’",
+              "width": 546
+            }
+          ],
+          "lineHeight": 36,
+          "contentsHeight": 144
+        },
+        {
+          "game": [
+            816,
+            624
+          ],
+          "viewport": [
+            1080,
+            850
+          ],
+          "window": {
+            "x": 0,
+            "y": 444,
+            "width": 816,
+            "height": 180
+          },
+          "available": 780,
+          "rows": [
+            {
+              "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+              "width": 588
+            },
+            {
+              "text": "o palácio estão perdidos. Nós, os últimos",
+              "width": 574
+            },
+            {
+              "text": "sobreviventes da corte de Stonekeep, seguimos",
+              "width": 630
+            },
+            {
+              "text": "para o sul pelas cavernas dos goblins.’",
+              "width": 546
+            }
+          ],
+          "lineHeight": 36,
+          "contentsHeight": 144
+        }
+      ]
+    },
+    {
+      "phase": "lifecycle",
+      "report": "text4/resultado-lifecycle.json",
+      "entries": 0,
+      "displays": 2,
+      "checks": [
+        "Native exit/east and return/west re-displays once; stationary/closed-window updates do not repeat",
+        "Normal isolated save/load over the label preserves position; no read flag or automatic message",
+        "Synthetic old event array over source hydrates one event without repositioning or display",
+        "Native technical transfer/reload directly onto source and action key do not count as movement entry",
+        "After load/hydration/direct transfer, actual exit and entry still display exactly once; resources/quests/items/self-switches unchanged"
+      ],
+      "regressions": [],
+      "layout": [
+        {
+          "game": [
+            816,
+            624
+          ],
+          "viewport": [
+            1080,
+            850
+          ],
+          "window": {
+            "x": 0,
+            "y": 444,
+            "width": 816,
+            "height": 180
+          },
+          "available": 780,
+          "rows": [
+            {
+              "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+              "width": 588
+            },
+            {
+              "text": "o palácio estão perdidos. Nós, os últimos",
+              "width": 574
+            },
+            {
+              "text": "sobreviventes da corte de Stonekeep, seguimos",
+              "width": 630
+            },
+            {
+              "text": "para o sul pelas cavernas dos goblins.’",
+              "width": 546
+            }
+          ],
+          "lineHeight": 36,
+          "contentsHeight": 144
+        },
+        {
+          "game": [
+            816,
+            624
+          ],
+          "viewport": [
+            1080,
+            850
+          ],
+          "window": {
+            "x": 0,
+            "y": 444,
+            "width": 816,
+            "height": 180
+          },
+          "available": 780,
+          "rows": [
+            {
+              "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+              "width": 588
+            },
+            {
+              "text": "o palácio estão perdidos. Nós, os últimos",
+              "width": 574
+            },
+            {
+              "text": "sobreviventes da corte de Stonekeep, seguimos",
+              "width": 630
+            },
+            {
+              "text": "para o sul pelas cavernas dos goblins.’",
+              "width": 546
+            }
+          ],
+          "lineHeight": 36,
+          "contentsHeight": 144
+        }
+      ]
+    },
+    {
+      "phase": "states",
+      "report": "text4/resultado-states.json",
+      "entries": 0,
+      "displays": 3,
+      "checks": [
+        "Native exit/east and return/west re-displays once; stationary/closed-window updates do not repeat"
+      ],
+      "regressions": [
+        {
+          "fixture": {
+            "open": false,
+            "stage": 40,
+            "collected": false
+          },
+          "method": "Technical door/quest/receipt preparation; actual keyboard entry; snapshot compared after preparation"
+        },
+        {
+          "fixture": {
+            "open": true,
+            "stage": 100,
+            "collected": true
+          },
+          "method": "Technical door/quest/receipt preparation; actual keyboard entry; snapshot compared after preparation"
+        }
+      ],
+      "layout": [
+        {
+          "game": [
+            816,
+            624
+          ],
+          "viewport": [
+            1080,
+            850
+          ],
+          "window": {
+            "x": 0,
+            "y": 444,
+            "width": 816,
+            "height": 180
+          },
+          "available": 780,
+          "rows": [
+            {
+              "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+              "width": 588
+            },
+            {
+              "text": "o palácio estão perdidos. Nós, os últimos",
+              "width": 574
+            },
+            {
+              "text": "sobreviventes da corte de Stonekeep, seguimos",
+              "width": 630
+            },
+            {
+              "text": "para o sul pelas cavernas dos goblins.’",
+              "width": 546
+            }
+          ],
+          "lineHeight": 36,
+          "contentsHeight": 144
+        },
+        {
+          "game": [
+            816,
+            624
+          ],
+          "viewport": [
+            1080,
+            850
+          ],
+          "window": {
+            "x": 0,
+            "y": 444,
+            "width": 816,
+            "height": 180
+          },
+          "available": 780,
+          "rows": [
+            {
+              "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+              "width": 588
+            },
+            {
+              "text": "o palácio estão perdidos. Nós, os últimos",
+              "width": 574
+            },
+            {
+              "text": "sobreviventes da corte de Stonekeep, seguimos",
+              "width": 630
+            },
+            {
+              "text": "para o sul pelas cavernas dos goblins.’",
+              "width": 546
+            }
+          ],
+          "lineHeight": 36,
+          "contentsHeight": 144
+        },
+        {
+          "game": [
+            816,
+            624
+          ],
+          "viewport": [
+            1080,
+            850
+          ],
+          "window": {
+            "x": 0,
+            "y": 444,
+            "width": 816,
+            "height": 180
+          },
+          "available": 780,
+          "rows": [
+            {
+              "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+              "width": 588
+            },
+            {
+              "text": "o palácio estão perdidos. Nós, os últimos",
+              "width": 574
+            },
+            {
+              "text": "sobreviventes da corte de Stonekeep, seguimos",
+              "width": 630
+            },
+            {
+              "text": "para o sul pelas cavernas dos goblins.’",
+              "width": 546
+            }
+          ],
+          "lineHeight": 36,
+          "contentsHeight": 144
+        }
+      ]
+    },
+    {
+      "phase": "regressions",
+      "report": "text4/resultado-regressions.json",
+      "entries": 0,
+      "displays": 1,
+      "checks": [
+        "Native exit/east and return/west re-displays once; stationary/closed-window updates do not repeat"
+      ],
+      "regressions": [
+        "TEXT0 native entry/reentry preserved",
+        "TEXT2 native entry/reentry preserved",
+        "TEXT3 native entry/reentry preserved",
+        "TEXT1 once/save self-switch preserved"
+      ],
+      "layout": [
+        {
+          "game": [
+            816,
+            624
+          ],
+          "viewport": [
+            1080,
+            850
+          ],
+          "window": {
+            "x": 0,
+            "y": 444,
+            "width": 816,
+            "height": 180
+          },
+          "available": 780,
+          "rows": [
+            {
+              "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+              "width": 588
+            },
+            {
+              "text": "o palácio estão perdidos. Nós, os últimos",
+              "width": 574
+            },
+            {
+              "text": "sobreviventes da corte de Stonekeep, seguimos",
+              "width": 630
+            },
+            {
+              "text": "para o sul pelas cavernas dos goblins.’",
+              "width": 546
+            }
+          ],
+          "lineHeight": 36,
+          "contentsHeight": 144
+        }
+      ]
+    }
+  ],
+  "interruptedAttempt": "Initial all-phase session ended without a final report; excluded from pass. Same runner split into short phases without removing assertions; all four completed with exit0.",
+  "limits": "Adjacent positioning and door/receipt/quest states are technical fixtures; entries/actions use native keyboard movement. Snapshots compared after fixture preparation. Representative joint states, not exhaustive combinations or full campaign/manual/balance. No personal/historical saves, original execution, new assets or online Pages."
+}

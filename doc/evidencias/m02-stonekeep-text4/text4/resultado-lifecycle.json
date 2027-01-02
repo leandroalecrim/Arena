@@ -1,0 +1,269 @@
+{
+  "base": "fd545f629fac4d16a47afb5c943dabc93a24efbd",
+  "phase": "lifecycle",
+  "browser": "159.0.8154.113",
+  "index": 4,
+  "event": 978,
+  "original": [
+    56,
+    40
+  ],
+  "position": [
+    102,
+    123
+  ],
+  "entries": [],
+  "idleObservations": [
+    {
+      "start": {
+        "updates": 46,
+        "frame": 4
+      },
+      "finish": {
+        "updates": 91,
+        "frame": 7,
+        "position": [
+          102,
+          122
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 0
+    },
+    {
+      "start": {
+        "updates": 166,
+        "frame": 12
+      },
+      "finish": {
+        "updates": 211,
+        "frame": 15,
+        "position": [
+          102,
+          123
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 0
+    },
+    {
+      "start": {
+        "updates": 361,
+        "frame": 25
+      },
+      "finish": {
+        "updates": 406,
+        "frame": 28,
+        "position": [
+          103,
+          123
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 0
+    },
+    {
+      "start": {
+        "updates": 736,
+        "frame": 50
+      },
+      "finish": {
+        "updates": 781,
+        "frame": 53,
+        "position": [
+          102,
+          123
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 1
+    },
+    {
+      "start": {
+        "updates": 942,
+        "frame": 62
+      },
+      "finish": {
+        "updates": 987,
+        "frame": 65,
+        "position": [
+          102,
+          123
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 1
+    },
+    {
+      "start": {
+        "updates": 1164,
+        "frame": 76
+      },
+      "finish": {
+        "updates": 1209,
+        "frame": 79,
+        "position": [
+          102,
+          123
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 1
+    },
+    {
+      "start": {
+        "updates": 1355,
+        "frame": 89
+      },
+      "finish": {
+        "updates": 1400,
+        "frame": 92,
+        "position": [
+          102,
+          123
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 1
+    },
+    {
+      "start": {
+        "updates": 1490,
+        "frame": 98
+      },
+      "finish": {
+        "updates": 1535,
+        "frame": 101,
+        "position": [
+          102,
+          123
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 1
+    },
+    {
+      "start": {
+        "updates": 1955,
+        "frame": 129
+      },
+      "finish": {
+        "updates": 2000,
+        "frame": 132,
+        "position": [
+          102,
+          123
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 2
+    }
+  ],
+  "layout": [
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+          "width": 588
+        },
+        {
+          "text": "o palácio estão perdidos. Nós, os últimos",
+          "width": 574
+        },
+        {
+          "text": "sobreviventes da corte de Stonekeep, seguimos",
+          "width": 630
+        },
+        {
+          "text": "para o sul pelas cavernas dos goblins.’",
+          "width": 546
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+          "width": 588
+        },
+        {
+          "text": "o palácio estão perdidos. Nós, os últimos",
+          "width": 574
+        },
+        {
+          "text": "sobreviventes da corte de Stonekeep, seguimos",
+          "width": 630
+        },
+        {
+          "text": "para o sul pelas cavernas dos goblins.’",
+          "width": 546
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    }
+  ],
+  "treasures": [],
+  "regressions": [],
+  "checks": [
+    "Native exit/east and return/west re-displays once; stationary/closed-window updates do not repeat",
+    "Normal isolated save/load over the label preserves position; no read flag or automatic message",
+    "Synthetic old event array over source hydrates one event without repositioning or display",
+    "Native technical transfer/reload directly onto source and action key do not count as movement entry",
+    "After load/hydration/direct transfer, actual exit and entry still display exactly once; resources/quests/items/self-switches unchanged"
+  ],
+  "totalDisplays": 2,
+  "nativeObservations": [
+    {
+      "frame": 33,
+      "map": 15,
+      "position": [
+        102,
+        123
+      ]
+    },
+    {
+      "frame": 112,
+      "map": 15,
+      "position": [
+        102,
+        123
+      ]
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "limits": "Disposable incognito campaign fixtures/slots31-34; patrols paused. Positioning and direct transfer are technical preparation, not a legitimate full campaign route. Entries/out-and-back use real keys/native movement. Old save is a synthetic event-array fixture, not historical/personal. No original execution, full campaign/manual/balance or spell effect test."
+}
