@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "arena-skill-revisao-entregas-base-248ea245",
+  "allowedChanges": [
+    ".agents/skills/arena-revisar-entrega/SKILL.md",
+    "doc/SKILL_REVISAO_ENTREGAS.md",
+    "doc/VERIFICADOR_LOCAL_DE_ENTREGAS.md",
+    "tools/delivery-contracts/arena-skill-revisao-entregas.json",
+    "doc/evidencias/skill-revisao-entregas/**"
+  ],
+  "protectedFiles": [
+    "data/**",
+    "js/**",
+    "img/**",
+    "art/**",
+    ".github/**",
+    "index.html",
+    "package.json",
+    "Game.rpgproject",
+    "tools/pages-package-policy.json",
+    "doc/mapas/**",
+    "doc/referencias/**",
+    "tools/verify-delivery.cjs",
+    "tools/test-delivery-verifier.cjs",
+    "doc/DESENVOLVIMENTO_E_VERSIONAMENTO.md",
+    "doc/INICIO_NO_CODEX.md",
+    "doc/DIRECAO_DE_ARTE.md",
+    "doc/MANUTENCAO_ARMAZENAMENTO_LOCAL.md"
+  ],
+  "proposals": [
+    {
+      "ref": "refs/remotes/origin/feature/m02-stonekeep-wardrobe-oclusao-v02",
+      "contentPaths": [
+        "art/candidates/stonekeep-wardrobe-v01/**",
+        "tools/prototypes/stonekeep-object.js"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/review/hammerfell39-visuais-combinados",
+      "contentPaths": [
+        "data/Tilesets.json",
+        "js/plugins/Arena_HammerfellDungeon39.js",
+        "img/characters/!$Arena_Hammerfell39_Column_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots1_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots2_V01.png",
+        "img/characters/!$Arena_Hammerfell39_StairUp_V01.png",
+        "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/feature/qualidade-mapa-mundial-selecao",
+      "contentPaths": [
+        "js/plugins/Arena_WorldMap.js"
+      ]
+    },
+    {
+      "ref": "origin/feature/qualidade-aranha-geracoes",
+      "contentPaths": [
+        "img/enemies/Arena_Combat_spider_v01.png",
+        "art/candidates/aranha-geracoes/**"
+      ]
+    }
+  ],
+  "pages": {
+    "version": "mq02-test-42bd59e",
+    "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+    "manifestSha256": "9d3d2ce72474c2f2b38e08e4d82c5323de52b1c8cbfcf7e52ffe84971f9d33ec",
+    "manifestUrl": "https://leandroalecrim.github.io/Arena/package-manifest.json",
+    "declarationPath": "doc/evidencias/mq02-preview-42bd59e/publication.json",
+    "onlineRequired": false
+  },
+  "manualTests": [
+    {
+      "id": "integrated-M02",
+      "status": "deferred"
+    },
+    {
+      "id": "M02-BAL",
+      "status": "pending"
+    },
+    {
+      "id": "pilot-manual-balance",
+      "status": "pending"
+    },
+    {
+      "id": "WARDROBE-niches",
+      "status": "pending"
+    }
+  ]
+}
