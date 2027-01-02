@@ -1,0 +1,212 @@
+{
+  "base": "248ea2456481407ea26d3e212f1e621b53d754bf",
+  "status": "technical_pass",
+  "source": {
+    "flat": 30,
+    "original": [
+      39,
+      30
+    ],
+    "projected": [
+      153,
+      93
+    ],
+    "occurrences": 1,
+    "resourceSha256": "837e99e6fcb5af559b3eb6575e127996570052db7e2eab14532b3ccc2681feea",
+    "multipleDifferentFrames": true,
+    "trailerLimitation": true
+  },
+  "candidate": {
+    "file": "img/characters/!$Arena_Rihad_Fountain_Reuse_V01.png",
+    "sha256": "ac65be9c6c34810d47b2df07ec77ed9d0078086d5b8da8f90f8c1374d6d7389b",
+    "dimensions": [
+      288,
+      576
+    ],
+    "alpha": {
+      "size": [
+        96,
+        144
+      ],
+      "bbox": [
+        2,
+        48,
+        90,
+        138
+      ],
+      "bbox16": [
+        17,
+        62,
+        79,
+        125
+      ],
+      "bbox128": [
+        18,
+        63,
+        78,
+        124
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "opaque": 112
+    },
+    "sameAtlasPixels": true,
+    "cityRepresentative": {
+      "eventId": 1001,
+      "position": [
+        258,
+        9
+      ],
+      "image": {
+        "characterName": "!$Arena_Rihad_Fountain_Reuse_V01",
+        "characterIndex": 0,
+        "tileId": 0,
+        "direction": 2,
+        "pattern": 1
+      },
+      "walkAnime": false,
+      "stepAnime": false
+    },
+    "approval": "No visual/physical approval inferred"
+  },
+  "proximity": {
+    "keyEvent841": [
+      150,
+      93
+    ],
+    "mapGrid": [
+      {
+        "position": [
+          152,
+          91
+        ],
+        "region": 4
+      },
+      {
+        "position": [
+          153,
+          91
+        ],
+        "region": 4
+      },
+      {
+        "position": [
+          154,
+          91
+        ],
+        "region": 4
+      },
+      {
+        "position": [
+          155,
+          91
+        ],
+        "region": 4
+      },
+      {
+        "position": [
+          152,
+          92
+        ],
+        "region": 4
+      },
+      {
+        "position": [
+          153,
+          92
+        ],
+        "region": 4
+      },
+      {
+        "position": [
+          154,
+          92
+        ],
+        "region": 4
+      },
+      {
+        "position": [
+          155,
+          92
+        ],
+        "region": 4
+      },
+      {
+        "position": [
+          152,
+          93
+        ],
+        "region": 4
+      },
+      {
+        "position": [
+          153,
+          93
+        ],
+        "region": 4
+      },
+      {
+        "position": [
+          154,
+          93
+        ],
+        "region": 4
+      },
+      {
+        "position": [
+          155,
+          93
+        ],
+        "region": 4
+      },
+      {
+        "position": [
+          152,
+          94
+        ],
+        "region": 4
+      },
+      {
+        "position": [
+          153,
+          94
+        ],
+        "region": 4
+      },
+      {
+        "position": [
+          154,
+          94
+        ],
+        "region": 4
+      },
+      {
+        "position": [
+          155,
+          94
+        ],
+        "region": 4
+      }
+    ],
+    "notMovementTest": true
+  },
+  "mechanical": "GitReader blobs/inventory/map references + existing RLE reader, source hashes and Pillow alpha/dimensions. Semantic/visual decision is human review, no automatic approval.",
+  "notExecuted": [
+    "browser",
+    "save access",
+    "campaign reconstruction",
+    "original gameplay",
+    "new art/export",
+    "prototype/collision",
+    "manual acceptance",
+    "online Pages"
+  ],
+  "retention": {
+    "originalPixels": "Only shared ignored tmp/stonekeep-nfount1d-reuso; preserve during review",
+    "worktree": "Retain proposal for evaluation",
+    "runtimeArtifacts": "None written; montage only"
+  },
+  "toolSha256": "e1d5eb0210ef744c7945f7303970278e0d8308241e48cc77904c9bd0afccf19c"
+}
