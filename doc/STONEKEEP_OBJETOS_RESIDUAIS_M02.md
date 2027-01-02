@@ -1,5 +1,12 @@
 # Stonekeep — revisão residual de objetos e interações
 
+## Seleção residual vigente — aviso local, sem implementação
+
+Base develop `c9a59db`; [comparação de cinco pendências e delimitação](STONEKEEP_PROXIMO_RECORTE_M02.md). Selecionada somente TEXT4 em MIF(56,40) → Map015(102,123): aviso histórico dos sobreviventes da corte rumo ao sul, com informação distinta dos textos já disponíveis. A escolha compara também ocorrências restantes de TEXT2/TEXT3, reuso condicional de NFOUNT1D, asset de NCOLUMN1 e WARDROBE fisicamente pendente; não decorre automaticamente do próximo índice.
+
+Descrição ausente e implementável sob aprovação de tradução/gatilho/frequência/persistência e independência de porta/coleta/quest. Não criar placa física ou tratar sul como destino/rota obrigatória atual. Nenhum ID reservado, evento ou asset entregue. Restam26textos +24sons sem port nominal e104/194adereços sem representação específica; só as quatro referências TEXT0/1/2/3 efetivamente portadas contam, além de TEXT8/chave. Próximo passo: avaliar o contrato localizado, sem iniciar implementação ou geração. Propostas/seleção mundial separadas, WARDROBE pendente; Pages congelado, testes manuais/M02-BAL adiados.
+
+
 ## Implementação vigente — TEXT3 aprovado em MIF(36,51)
 
 Evento977, Map015(162,156): descrição ambiental por entrada, repetível após sair/voltar, sem persistência, independente de porta/coleta/progressão por aprovação explícita. Somente esta referência portada; outras cinco pendentes. TEXT0/TEXT2 e TEXT1 preservados. Restam26textos +24sons sem port nominal; contagens de encontros/portas/tesouros/adereços inalteradas. [Contrato, automação e limites](STONEKEEP_TEXT3_PLANEJAMENTO.md#implementação-vigente--text3-aprovado). Testes manuais e M02-BAL adiados, Pages congelado, propostas separadas e WARDROBE pendente. Próximo recorte: selecionar uma pendência residual antes de autorizar novo port, sem iniciar agora.
