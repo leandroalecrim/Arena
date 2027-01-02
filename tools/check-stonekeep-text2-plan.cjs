@@ -4,7 +4,7 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const {GitReader,projectStonekeep,sha}=require('./verify-delivery.cjs');
 function inspect(root,ref,cacheRoot,original=[63,70],state='planned',textIndex=2){
- assert([2,3].includes(textIndex),'Only TEXT2/TEXT3 supported');assert(['planned','integrated'].includes(state),'Invalid state');assert(textIndex===2||state==='planned','TEXT3 has no approved integrated contract');
+ assert([2,3,4].includes(textIndex),'Only TEXT2/TEXT3/TEXT4 supported');assert(['planned','integrated'].includes(state),'Invalid state');assert(textIndex===2||state==='planned',textIndex===3?'TEXT3 has no approved integrated contract':'TEXT4 has no approved integrated contract');
  const r=new GitReader(root),commit=r.resolve(ref),read=p=>JSON.parse(r.read(commit,p));
  const provenance=read('doc/mapas/STONEKEEP_TEXT1_M02.json');
  const cp=path.join(cacheRoot,'m02-objects/39699021.MIF-1.json'),ip=path.join(cacheRoot,'m02-objects/STKEEP1.INF');
@@ -13,10 +13,10 @@ function inspect(root,ref,cacheRoot,original=[63,70],state='planned',textIndex=2
  const cache=JSON.parse(cb),inf=ib.toString('latin1');
  const block=inf.match(new RegExp('\\*TEXT '+textIndex+'\\s+([\\s\\S]*?)(?=\\*TEXT '+(textIndex+1)+')'));assert(block);
  const text=block[1].trim().replace(/\s+/g,' ');
- assert.equal(text,textIndex===2?'The chest is moldy, as if it had been submerged in water before being brought here.':'This room, and others nearby, were offices at one time, but looting and decay have left them mere shells...');
+ assert.equal(text,textIndex===2?'The chest is moldy, as if it had been submerged in water before being brought here.':textIndex===3?'This room, and others nearby, were offices at one time, but looting and decay have left them mere shells...':"An old faded sign reads \"The king and palace are lost. We, the last survivors of the court of Stonekeep, are heading south through the goblins' caves.\"");
  if(textIndex===2){assert(/\*ITEM 7\s+chestc\.img/i.test(inf));assert(/\*ITEM 8\s+chesto\.img/i.test(inf));}
  const triggers=[];for(let i=0;i<cache.level.TRIG.length;i+=4)triggers.push(cache.level.TRIG.slice(i,i+4));
- const refs=triggers.filter(t=>t[2]===textIndex);if(textIndex===2)assert.deepEqual(refs,[[63,70,2,255],[62,71,2,255],[35,62,2,255],[36,62,2,255]]);else {const inv=read('doc/evidencias/m02-stonekeep-cobertura/inventario.json').triggers.filter(t=>t.textIndex===3);assert.equal(refs.length,6);assert.deepEqual(refs,inv.map(t=>[...t.original,t.textIndex,t.soundIndex]));}
+ const refs=triggers.filter(t=>t[2]===textIndex);if(textIndex===2)assert.deepEqual(refs,[[63,70,2,255],[62,71,2,255],[35,62,2,255],[36,62,2,255]]);else {const inv=read('doc/evidencias/m02-stonekeep-cobertura/inventario.json').triggers.filter(t=>t.textIndex===textIndex);assert.equal(refs.length,textIndex===3?6:9);assert.deepEqual(refs,inv.map(t=>[...t.original,t.textIndex,t.soundIndex]));}
  assert(refs.some(t=>t[0]===original[0]&&t[1]===original[1]),'Coordinate is not a confirmed TEXT'+textIndex+' reference');
  const indexed=read('doc/evidencias/stonekeep-revisao-residual/revisao.json').triggers.filter(t=>t.textIndex===textIndex);
  assert.equal(indexed.length,refs.length);
@@ -34,7 +34,7 @@ function inspect(root,ref,cacheRoot,original=[63,70],state='planned',textIndex=2
  const radius=textIndex===2?3:6;const nearbyEvents=map.events.filter(e=>e&&Math.abs(e.x-projected[0])<=radius&&Math.abs(e.y-projected[1])<=radius).map(e=>({id:e.id,position:[e.x,e.y],note:e.note}));
  const neighborhood=[];for(let y=projected[1]-1;y<=projected[1]+1;y++)for(let x=projected[0]-1;x<=projected[0]+1;x++)neighborhood.push({position:[x,y],region:map.data[(5*map.height+y)*map.width+x]});
  const paths=r.paths(commit).filter(p=>p.startsWith('data/')&&p.endsWith('.json')||p.startsWith('js/')&&p.endsWith('.js'));
- const topic=textIndex===2?/moldy|mold and decay|mofo|bolor|mofad|submer|brought here|trazid[oa] para c[aá]/i:/offices?|escrit[oó]ri|looting|saque|decay|decad[eê]n|ru[ií]n/i,exact=[],topicHits=[],chestHits=[];
+ const topic=textIndex===2?/moldy|mold and decay|mofo|bolor|mofad|submer|brought here|trazid[oa] para c[aá]/i:textIndex===3?/offices?|escrit[oó]ri|looting|saque|decay|decad[eê]n|ru[ií]n/i:/surviv|sobreviv|king and palace|heading south/i,exact=[],topicHits=[],chestHits=[];
  let strings=0;
  const record=(p,location,s)=>{strings++;const normalized=s.replace(/\s+/g,' ').trim();if(normalized===text)exact.push({path:p,location,text:s});if(topic.test(s))topicHits.push({path:p,location,text:s});if((textIndex===2?/ba[uú]|chest/i:/offices?|escrit[oó]ri|rooms?|salas?/i).test(s)&&/Stonekeep|Quests|Dialog|Journal/.test(p))chestHits.push({path:p,location,text:s});};
  function walk(p,v,ptr=''){if(typeof v==='string')record(p,ptr,v);else if(v&&typeof v==='object')for(const [k,w]of Object.entries(v))walk(p,w,ptr+'/'+k.replace(/~/g,'~0').replace(/\//g,'~1'));}
@@ -50,7 +50,7 @@ function inspect(root,ref,cacheRoot,original=[63,70],state='planned',textIndex=2
   for(const t of refs.slice(1)){const xy=projectStonekeep(t);assert(!map.events.some(e=>e&&e.note===('StonekeepAmbient:stonekeep.ambient.text2.mif'+t[0]+'.'+t[1])));assert(!registered.some(v=>v.position.join()===xy.join()));}
  }
  const result={status:'technical_pass',state,commit,source:{originalMifSha256Inherited:provenance.originalMifSha256,cache:{path:cp,sha256:sha(cb)},inf:{path:ip,sha256:sha(ib)},textIndex,text,allReferences:refs,selected:original,trigger:refs.find(t=>t[0]===original[0]&&t[1]===original[1]),triggerOrdinalZeroBased:triggers.findIndex(t=>t[0]===original[0]&&t[1]===original[1]&&t[2]===textIndex),itemDeclarations:{7:'CHESTC.IMG',8:'CHESTO.IMG'},map1:cache.level.MAP1[sourceAt],flor:cache.level.FLOR[sourceAt]},projected,atSource,registered,neighborhood,nearbySources,nearbyEvents,currentTexts:whole.environmentTexts,search:{paths,files:paths.length,stringsOrLines:strings,exact,topicPattern:topic.source,topicHits,chestHits,limits:'Lexical candidate selection only. Human review of consumer purpose/conditions is required; no universal semantic-absence proof.'},limits:['No original execution, extraction, browser, saves, generation or network','MIF hash inherited; existing cache/decoded INF bytes rehashed','TRIG and nearby chest coordinates do not establish causal binding, original activation, frequency or persistence','No production function loaded or executed; technical_pass certifies this static query, not implementation or manual acceptance']};
- if(textIndex===3){
+ if(textIndex>=3){
   delete result.source.itemDeclarations;result.limits[2]='TRIG and nearby objects/doors do not establish causal binding, original activation, frequency or persistence';result.search.contextHits=result.search.chestHits;delete result.search.chestHits;
   result.nearbyDoors=whole.doors.filter(d=>Math.abs(d.center[0]-projected[0])<=7&&Math.abs(d.center[1]-projected[1])<=7).map(d=>({id:d.id,sourceOriginal:d.sourceOriginal,center:d.center,footprint:d.footprint,lockValue:d.lockValue,eventIds:d.eventIds}));
   result.nearbyDecor=inventory.decor.filter(d=>Math.abs(d.original[0]-original[0])<=2&&Math.abs(d.original[1]-original[1])<=2).map(d=>({resource:d.resource,original:d.original,projected:projectStonekeep(d.original)}));
@@ -62,6 +62,6 @@ function inspect(root,ref,cacheRoot,original=[63,70],state='planned',textIndex=2
  return result;
 }
 if(require.main===module){try{const o={};for(let i=2;i<process.argv.length;i++){const k=process.argv[i];if(k==='--json'){assert(!o[k]);o[k]=true;}else {assert(['--root','--ref','--cache-root','--original','--state','--text-index'].includes(k)&&!o[k]);o[k]=process.argv[++i];assert(o[k]);}}
- assert(o['--cache-root'],'Explicit --cache-root required');const textIndex=Number(o['--text-index']||2);assert([2,3].includes(textIndex));const xy=(o['--original']||(textIndex===2?'63,70':'36,51')).split(',').map(Number);assert(xy.length===2&&xy.every(v=>Number.isInteger(v)&&v>=0&&v<90));const result=inspect(o['--root']||'.',o['--ref']||'HEAD',o['--cache-root'],xy,o['--state']||'planned',textIndex);console.log(o['--json']?JSON.stringify(result,null,2):`${result.status}: TEXT${textIndex} MIF(${xy}) -> Map015(${result.projected}); state=${result.state}; references=${result.source.allReferences.length}; sourcesNearby=${result.nearbySources.length}; exactTextHits=${result.search.exact.length}; scanned=${result.search.files}; static query only`);
+ assert(o['--cache-root'],'Explicit --cache-root required');const textIndex=Number(o['--text-index']||2);assert([2,3,4].includes(textIndex));const xy=(o['--original']||(textIndex===2?'63,70':textIndex===3?'36,51':'56,40')).split(',').map(Number);assert(xy.length===2&&xy.every(v=>Number.isInteger(v)&&v>=0&&v<90));const result=inspect(o['--root']||'.',o['--ref']||'HEAD',o['--cache-root'],xy,o['--state']||'planned',textIndex);console.log(o['--json']?JSON.stringify(result,null,2):`${result.status}: TEXT${textIndex} MIF(${xy}) -> Map015(${result.projected}); state=${result.state}; references=${result.source.allReferences.length}; sourcesNearby=${result.nearbySources.length}; exactTextHits=${result.search.exact.length}; scanned=${result.search.files}; static query only`);
  }catch(e){console.error(e.message);process.exitCode=1;}}
 module.exports={inspect};
