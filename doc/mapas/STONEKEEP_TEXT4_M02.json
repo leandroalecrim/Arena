@@ -1,0 +1,27 @@
+{
+  "id": "stonekeep.ambient.text4.mif56.40",
+  "mapId": 15,
+  "eventId": 978,
+  "original": [
+    56,
+    40
+  ],
+  "position": [
+    102,
+    123
+  ],
+  "originalResource": "39699021.MIF / STKEEP1.INF / TEXT4 sound255",
+  "originalMifSha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+  "cacheSha256": "1e8a4501963e8060e4ec770b5f3f35b878c2a5290f94de99cd2eece9e2c32c74",
+  "decodedInfSha256": "22650b76e46bf5b9381d99a2c8ca79e52a5dba11014ee70cf3db510bb4606b29",
+  "originalText": "An old faded sign reads \"The king and palace are lost. We, the last survivors of the court of Stonekeep, are heading south through the goblins' caves.\"",
+  "text": [
+    "Uma placa antiga e desbotada diz: ‘O rei e",
+    "o palácio estão perdidos. Nós, os últimos",
+    "sobreviventes da corte de Stonekeep, seguimos",
+    "para o sul pelas cavernas dos goblins.’"
+  ],
+  "activation": "Native player-touch after movement, repeat only after exit/reentry; no persistence. Load/hydration/direct transfer are not entries.",
+  "approval": "Owner approved this historical quotation and movement entry/reentry without persistence, independently of door, collection and progression. Adaptation, not observed original activation.",
+  "scope": "Only TEXT4 MIF(56,40); no physical sign, marker, route, diary change, reward or other reference."
+}

@@ -1,0 +1,161 @@
+{
+  "base": "fd545f629fac4d16a47afb5c943dabc93a24efbd",
+  "phase": "regressions",
+  "browser": "159.0.8154.113",
+  "index": 4,
+  "event": 978,
+  "original": [
+    56,
+    40
+  ],
+  "position": [
+    102,
+    123
+  ],
+  "entries": [],
+  "idleObservations": [
+    {
+      "start": {
+        "updates": 46,
+        "frame": 4
+      },
+      "finish": {
+        "updates": 91,
+        "frame": 7,
+        "position": [
+          102,
+          122
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 0
+    },
+    {
+      "start": {
+        "updates": 166,
+        "frame": 12
+      },
+      "finish": {
+        "updates": 211,
+        "frame": 15,
+        "position": [
+          102,
+          123
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 0
+    },
+    {
+      "start": {
+        "updates": 361,
+        "frame": 25
+      },
+      "finish": {
+        "updates": 406,
+        "frame": 28,
+        "position": [
+          103,
+          123
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 0
+    },
+    {
+      "start": {
+        "updates": 736,
+        "frame": 50
+      },
+      "finish": {
+        "updates": 781,
+        "frame": 53,
+        "position": [
+          102,
+          123
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 1
+    },
+    {
+      "start": {
+        "updates": 2446,
+        "frame": 164
+      },
+      "finish": {
+        "updates": 2491,
+        "frame": 167,
+        "position": [
+          210,
+          129
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 1
+    }
+  ],
+  "layout": [
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+          "width": 588
+        },
+        {
+          "text": "o palácio estão perdidos. Nós, os últimos",
+          "width": 574
+        },
+        {
+          "text": "sobreviventes da corte de Stonekeep, seguimos",
+          "width": 630
+        },
+        {
+          "text": "para o sul pelas cavernas dos goblins.’",
+          "width": 546
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    }
+  ],
+  "treasures": [],
+  "regressions": [
+    "TEXT0 native entry/reentry preserved",
+    "TEXT2 native entry/reentry preserved",
+    "TEXT3 native entry/reentry preserved",
+    "TEXT1 once/save self-switch preserved"
+  ],
+  "checks": [
+    "Native exit/east and return/west re-displays once; stationary/closed-window updates do not repeat"
+  ],
+  "totalDisplays": 1,
+  "nativeObservations": [
+    {
+      "frame": 33,
+      "map": 15,
+      "position": [
+        102,
+        123
+      ]
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "limits": "Disposable incognito campaign fixtures/slots31-34; patrols paused. Positioning and direct transfer are technical preparation, not a legitimate full campaign route. Entries/out-and-back use real keys/native movement. Old save is a synthetic event-array fixture, not historical/personal. No original execution, full campaign/manual/balance or spell effect test."
+}

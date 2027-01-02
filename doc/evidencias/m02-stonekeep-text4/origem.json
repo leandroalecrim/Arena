@@ -1,0 +1,633 @@
+{
+  "status": "technical_pass",
+  "state": "planned",
+  "commit": "fd545f629fac4d16a47afb5c943dabc93a24efbd",
+  "source": {
+    "originalMifSha256Inherited": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+    "cache": {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\m02-objects\\39699021.MIF-1.json",
+      "sha256": "1e8a4501963e8060e4ec770b5f3f35b878c2a5290f94de99cd2eece9e2c32c74"
+    },
+    "inf": {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\m02-objects\\STKEEP1.INF",
+      "sha256": "22650b76e46bf5b9381d99a2c8ca79e52a5dba11014ee70cf3db510bb4606b29"
+    },
+    "textIndex": 4,
+    "text": "An old faded sign reads \"The king and palace are lost. We, the last survivors of the court of Stonekeep, are heading south through the goblins' caves.\"",
+    "allReferences": [
+      [
+        56,
+        40,
+        4,
+        255
+      ],
+      [
+        65,
+        63,
+        4,
+        255
+      ],
+      [
+        39,
+        67,
+        4,
+        255
+      ],
+      [
+        27,
+        58,
+        4,
+        255
+      ],
+      [
+        66,
+        71,
+        4,
+        255
+      ],
+      [
+        12,
+        49,
+        4,
+        255
+      ],
+      [
+        8,
+        22,
+        4,
+        255
+      ],
+      [
+        17,
+        13,
+        4,
+        255
+      ],
+      [
+        26,
+        20,
+        4,
+        255
+      ]
+    ],
+    "selected": [
+      56,
+      40
+    ],
+    "trigger": [
+      56,
+      40,
+      4,
+      255
+    ],
+    "triggerOrdinalZeroBased": 12,
+    "map1": 0,
+    "flor": 512
+  },
+  "projected": [
+    102,
+    123
+  ],
+  "atSource": [],
+  "registered": [],
+  "neighborhood": [
+    {
+      "position": [
+        101,
+        122
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        102,
+        122
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        103,
+        122
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        101,
+        123
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        102,
+        123
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        103,
+        123
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        101,
+        124
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        102,
+        124
+      ],
+      "region": 4
+    },
+    {
+      "position": [
+        103,
+        124
+      ],
+      "region": 4
+    }
+  ],
+  "nearbySources": [],
+  "nearbyEvents": [
+    {
+      "id": 153,
+      "position": [
+        101,
+        119
+      ],
+      "note": "A2 central native door / no LOCK"
+    },
+    {
+      "id": 154,
+      "position": [
+        102,
+        119
+      ],
+      "note": "A2 central native door / no LOCK"
+    },
+    {
+      "id": 155,
+      "position": [
+        103,
+        119
+      ],
+      "note": "A2 central native door / no LOCK"
+    },
+    {
+      "id": 156,
+      "position": [
+        101,
+        120
+      ],
+      "note": "A2 central native door / no LOCK"
+    },
+    {
+      "id": 157,
+      "position": [
+        102,
+        120
+      ],
+      "note": "A2 central native door / no LOCK"
+    },
+    {
+      "id": 158,
+      "position": [
+        103,
+        120
+      ],
+      "note": "A2 central native door / no LOCK"
+    },
+    {
+      "id": 159,
+      "position": [
+        101,
+        121
+      ],
+      "note": "A2 central native door / no LOCK"
+    },
+    {
+      "id": 160,
+      "position": [
+        102,
+        121
+      ],
+      "note": "A2 central native door / no LOCK"
+    },
+    {
+      "id": 161,
+      "position": [
+        103,
+        121
+      ],
+      "note": "A2 central native door / no LOCK"
+    },
+    {
+      "id": 344,
+      "position": [
+        96,
+        117
+      ],
+      "note": "ArenaEncounter:stonekeep.b2.enemy.mif58.38"
+    }
+  ],
+  "currentTexts": [
+    {
+      "id": "stonekeep.ambient.text1.mif20.42",
+      "eventId": 974,
+      "original": [
+        20,
+        42
+      ],
+      "position": [
+        210,
+        129
+      ],
+      "textIndex": 1,
+      "soundIndex": 255,
+      "activation": "playerTouchOnceSelfSwitchA"
+    },
+    {
+      "id": "stonekeep.ambient.text0.mif30.42",
+      "eventId": 975,
+      "original": [
+        30,
+        42
+      ],
+      "position": [
+        180,
+        129
+      ],
+      "textIndex": 0,
+      "soundIndex": 255,
+      "activation": "playerTouchEveryEntry"
+    },
+    {
+      "id": "stonekeep.ambient.text2.mif63.70",
+      "eventId": 976,
+      "original": [
+        63,
+        70
+      ],
+      "position": [
+        81,
+        213
+      ],
+      "textIndex": 2,
+      "soundIndex": 255,
+      "activation": "playerTouchEveryEntry"
+    },
+    {
+      "id": "stonekeep.ambient.text3.mif36.51",
+      "eventId": 977,
+      "original": [
+        36,
+        51
+      ],
+      "position": [
+        162,
+        156
+      ],
+      "textIndex": 3,
+      "soundIndex": 255,
+      "activation": "playerTouchEveryEntry"
+    }
+  ],
+  "search": {
+    "paths": [
+      "data/Actors.json",
+      "data/Animations.json",
+      "data/ArenaAbilities.json",
+      "data/ArenaArchitectureLab.json",
+      "data/ArenaArtSamples.json",
+      "data/ArenaAttributes.json",
+      "data/ArenaBattle.json",
+      "data/ArenaBattleMotion.json",
+      "data/ArenaBattleUI.json",
+      "data/ArenaCampaign.json",
+      "data/ArenaCatalog.json",
+      "data/ArenaCharacterVisuals.json",
+      "data/ArenaCourt.json",
+      "data/ArenaDebugHub.json",
+      "data/ArenaDungeon.json",
+      "data/ArenaEncounters.json",
+      "data/ArenaFangCells.json",
+      "data/ArenaFangLava.json",
+      "data/ArenaFangLavaStudy.json",
+      "data/ArenaGhost.json",
+      "data/ArenaGhoul.json",
+      "data/ArenaHammerfellDungeon39.json",
+      "data/ArenaIceGolem.json",
+      "data/ArenaInventory.json",
+      "data/ArenaIronGolem.json",
+      "data/ArenaLizardPatrol.json",
+      "data/ArenaLoot.json",
+      "data/ArenaM02DungeonObjects.json",
+      "data/ArenaM03Objects.json",
+      "data/ArenaMinotaur.json",
+      "data/ArenaNPCDialogues.json",
+      "data/ArenaNarrative.json",
+      "data/ArenaOrc.json",
+      "data/ArenaProgression.json",
+      "data/ArenaPursuit.json",
+      "data/ArenaQuestJournal.json",
+      "data/ArenaQuests.json",
+      "data/ArenaRecovery.json",
+      "data/ArenaRiaVision.json",
+      "data/ArenaRihad.json",
+      "data/ArenaRihadDirections.json",
+      "data/ArenaScenery.json",
+      "data/ArenaSkeleton.json",
+      "data/ArenaSnowWolf.json",
+      "data/ArenaSpider.json",
+      "data/ArenaStonekeep.json",
+      "data/ArenaStonekeepRuntimeProof.json",
+      "data/ArenaStonekeepWhole.json",
+      "data/ArenaTroll.json",
+      "data/ArenaWarrior.json",
+      "data/ArenaWolf.json",
+      "data/ArenaWorldMap.json",
+      "data/ArenaWraith.json",
+      "data/ArenaZombie.json",
+      "data/Armors.json",
+      "data/Classes.json",
+      "data/CommonEvents.json",
+      "data/Enemies.json",
+      "data/Items.json",
+      "data/Map001.json",
+      "data/Map002.json",
+      "data/Map003.json",
+      "data/Map004.json",
+      "data/Map005.json",
+      "data/Map006.json",
+      "data/Map007.json",
+      "data/Map008.json",
+      "data/Map009.json",
+      "data/Map010.json",
+      "data/Map011.json",
+      "data/Map012.json",
+      "data/Map013.json",
+      "data/Map014.json",
+      "data/Map015.json",
+      "data/Map016.json",
+      "data/Map017.json",
+      "data/Map018.json",
+      "data/Map019.json",
+      "data/Map020.json",
+      "data/Map021.json",
+      "data/Map022.json",
+      "data/Map023.json",
+      "data/Map024.json",
+      "data/Map025.json",
+      "data/Map026.json",
+      "data/MapInfos.json",
+      "data/Skills.json",
+      "data/States.json",
+      "data/System.json",
+      "data/Tilesets.json",
+      "data/Troops.json",
+      "data/Weapons.json",
+      "js/libs/fpsmeter.js",
+      "js/libs/iphone-inline-video.browser.js",
+      "js/libs/lz-string.js",
+      "js/libs/pixi-picture.js",
+      "js/libs/pixi-tilemap.js",
+      "js/libs/pixi.js",
+      "js/main.js",
+      "js/plugins.js",
+      "js/plugins/Arena_Abilities.js",
+      "js/plugins/Arena_AbilityLab.js",
+      "js/plugins/Arena_ArchitectureLab.js",
+      "js/plugins/Arena_ArtPreview.js",
+      "js/plugins/Arena_Attributes.js",
+      "js/plugins/Arena_BalanceLab.js",
+      "js/plugins/Arena_Battle.js",
+      "js/plugins/Arena_BattleMotion.js",
+      "js/plugins/Arena_BattleUI.js",
+      "js/plugins/Arena_CampaignConfig.js",
+      "js/plugins/Arena_CharacterCreation.js",
+      "js/plugins/Arena_Continuation.js",
+      "js/plugins/Arena_Court.js",
+      "js/plugins/Arena_CourtDelivery.js",
+      "js/plugins/Arena_DebugHub.js",
+      "js/plugins/Arena_Dungeon.js",
+      "js/plugins/Arena_Encounters.js",
+      "js/plugins/Arena_FangCells.js",
+      "js/plugins/Arena_FangLava.js",
+      "js/plugins/Arena_FangLavaStudy.js",
+      "js/plugins/Arena_Ghost.js",
+      "js/plugins/Arena_Ghoul.js",
+      "js/plugins/Arena_HammerfellDungeon39.js",
+      "js/plugins/Arena_Inventory.js",
+      "js/plugins/Arena_LizardPatrol.js",
+      "js/plugins/Arena_Loot.js",
+      "js/plugins/Arena_M02DungeonObjects.js",
+      "js/plugins/Arena_Minotaur.js",
+      "js/plugins/Arena_NPCDialogues.js",
+      "js/plugins/Arena_Narrative.js",
+      "js/plugins/Arena_Orc.js",
+      "js/plugins/Arena_Persistence.js",
+      "js/plugins/Arena_QuestJournal.js",
+      "js/plugins/Arena_QuestNotices.js",
+      "js/plugins/Arena_Quests.js",
+      "js/plugins/Arena_Recovery.js",
+      "js/plugins/Arena_Resources.js",
+      "js/plugins/Arena_RiaVision.js",
+      "js/plugins/Arena_Rihad.js",
+      "js/plugins/Arena_RihadArchitecture.js",
+      "js/plugins/Arena_RihadDecor.js",
+      "js/plugins/Arena_RihadDirections.js",
+      "js/plugins/Arena_Runtime.js",
+      "js/plugins/Arena_Scenery.js",
+      "js/plugins/Arena_Skeleton.js",
+      "js/plugins/Arena_Spider.js",
+      "js/plugins/Arena_Stonekeep.js",
+      "js/plugins/Arena_StonekeepAccess.js",
+      "js/plugins/Arena_StonekeepRuntimeProof.js",
+      "js/plugins/Arena_StonekeepWhole.js",
+      "js/plugins/Arena_TechnicalPreview.js",
+      "js/plugins/Arena_TitleArt.js",
+      "js/plugins/Arena_Wolf.js",
+      "js/plugins/Arena_WorldMap.js",
+      "js/plugins/Community_Basic.js",
+      "js/plugins/MV_AbilityRules.js",
+      "js/plugins/MV_ArchitecturePlanes.js",
+      "js/plugins/MV_AttributePoints.js",
+      "js/plugins/MV_BattleSlots.js",
+      "js/plugins/MV_CampaignConfig.js",
+      "js/plugins/MV_ChapterContinuation.js",
+      "js/plugins/MV_CharacterRules.js",
+      "js/plugins/MV_EncounterRules.js",
+      "js/plugins/MV_EquipmentTransaction.js",
+      "js/plugins/MV_JournalModel.js",
+      "js/plugins/MV_LootRules.js",
+      "js/plugins/MV_MotionTimeline.js",
+      "js/plugins/MV_NarrativePages.js",
+      "js/plugins/MV_QuestRules.js",
+      "js/plugins/MV_ResourceProgression.js",
+      "js/plugins/MV_StateStore.js",
+      "js/plugins/MV_WebStorageNamespace.js",
+      "js/rpg_core.js",
+      "js/rpg_managers.js",
+      "js/rpg_objects.js",
+      "js/rpg_scenes.js",
+      "js/rpg_sprites.js",
+      "js/rpg_windows.js"
+    ],
+    "files": 178,
+    "stringsOrLines": 110116,
+    "exact": [],
+    "topicPattern": "surviv|sobreviv|king and palace|heading south",
+    "topicHits": [
+      {
+        "path": "data/ArenaNarrative.json",
+        "location": "/sections/10/text",
+        "text": "Ainda consigo exercer minha magia até certo ponto. Se seguir para oeste a partir desta cela e depois para sul, encontrará um Shift Gate, um portal mágico de transporte. Ele levará você para longe o bastante do centro do Império para ficar em segurança. Se sobreviver a estes esgotos, voltará a me ver."
+      },
+      {
+        "path": "js/plugins/Arena_Encounters.js",
+        "location": "line 61",
+        "text": "    // No wall-clock timeout survives blur, pause or navigation. Formation is"
+      }
+    ],
+    "limits": "Lexical candidate selection only. Human review of consumer purpose/conditions is required; no universal semantic-absence proof.",
+    "contextHits": [
+      {
+        "path": "data/ArenaNPCDialogues.json",
+        "location": "/blocks/common.palace/texts/0",
+        "text": "Acho que a {rulerTitle} está procurando alguém no palácio. Se estiver recebendo visitantes na sala de audiência, poderá contar tudo."
+      },
+      {
+        "path": "data/ArenaQuestJournal.json",
+        "location": "/quests/1/steps/8/text",
+        "text": "Recuperar o primeiro fragmento do Cajado do Caos na sala além da porta."
+      },
+      {
+        "path": "data/ArenaStonekeepWhole.json",
+        "location": "/points/32/name",
+        "text": "B1 · salas e portas"
+      },
+      {
+        "path": "data/ArenaStonekeepWhole.json",
+        "location": "/points/40/name",
+        "text": "C1 norte · sala do esqueleto"
+      },
+      {
+        "path": "data/ArenaStonekeepWhole.json",
+        "location": "/b1/water/limits",
+        "text": "Northern Orc room reachable by existing A2/A1 OPEN-water alternative, explicitly avoiding all wet cells with nonzero MAP1. Existing (67,26)/0x1008 wet projection remains unconfirmed and unchanged; not required by the verified alternative. MAP1(68,51..52)=0x2808 kept solid; A1 wet elevated candidates unchanged. No new under-wall interpretation or DOS observation."
+      },
+      {
+        "path": "data/ArenaStonekeepWhole.json",
+        "location": "/c1Central/connection",
+        "text": "Native C1 north corridor into central; lower rooms use existing edge corridor Y80 (MV242), without new content there. No new geometry/doors/water; no DOS observation."
+      },
+      {
+        "path": "data/ArenaStonekeepWhole.json",
+        "location": "/c2Central/connection",
+        "text": "Existing C2 north/central corridors; approaches to the eastern rooms and southern skeleton reuse corridors as far as Y85. No new content outside Y70-74, geometry, doors or water. No new DOS observation."
+      },
+      {
+        "path": "data/ArenaStonekeepWhole.json",
+        "location": "/c2CentralSouth/connection",
+        "text": "Existing C2 north/central corridors; approaches to the eastern rooms and southern skeleton reuse corridors as far as Y85. No new content outside Y75-79, geometry, doors or water. No new DOS observation."
+      }
+    ]
+  },
+  "limits": [
+    "No original execution, extraction, browser, saves, generation or network",
+    "MIF hash inherited; existing cache/decoded INF bytes rehashed",
+    "TRIG and nearby objects/doors do not establish causal binding, original activation, frequency or persistence",
+    "No production function loaded or executed; technical_pass certifies this static query, not implementation or manual acceptance",
+    "Nearby events radius6 tiles; inventory objects radius2 MIF; doors radius7 tiles. Static flags are not executed movement or a campaign-access proof."
+  ],
+  "nearbyDoors": [
+    {
+      "id": "stonekeep.a2b2.door.mif56.39",
+      "sourceOriginal": [
+        56,
+        39
+      ],
+      "center": [
+        102,
+        120
+      ],
+      "footprint": [
+        101,
+        119,
+        3,
+        3
+      ],
+      "lockValue": null,
+      "eventIds": [
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161
+      ]
+    }
+  ],
+  "nearbyDecor": [],
+  "staticApproaches": [
+    {
+      "direction": 2,
+      "from": [
+        102,
+        122
+      ],
+      "to": [
+        102,
+        123
+      ],
+      "flagsAllow": true
+    },
+    {
+      "direction": 4,
+      "from": [
+        103,
+        123
+      ],
+      "to": [
+        102,
+        123
+      ],
+      "flagsAllow": true
+    },
+    {
+      "direction": 6,
+      "from": [
+        101,
+        123
+      ],
+      "to": [
+        102,
+        123
+      ],
+      "flagsAllow": true
+    },
+    {
+      "direction": 8,
+      "from": [
+        102,
+        124
+      ],
+      "to": [
+        102,
+        123
+      ],
+      "flagsAllow": true
+    }
+  ]
+}

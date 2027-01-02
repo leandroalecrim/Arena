@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "verifierSha256": "1521ac7e458d850e010e35ed708241f10c5b52caf48c5d591d0866d9738f57b8",
+  "contract": "m02-stonekeep-text4-fd545f6",
+  "contractSha256": "c975e32d712c16f09fecf35c7f381803e2ba68d08bef255b15913fd8805c03ca",
+  "base": {
+    "ref": "fd545f629fac4d16a47afb5c943dabc93a24efbd",
+    "commit": "fd545f629fac4d16a47afb5c943dabc93a24efbd"
+  },
+  "delivery": {
+    "ref": "HEAD",
+    "commit": "0b203fc04e02b8dbfb122efcf8435f4cb26d33e2"
+  },
+  "status": "technical_pass",
+  "checks": [
+    {
+      "id": "scope",
+      "required": true,
+      "observed": {
+        "changed": {
+          "count": 18,
+          "shown": [
+            "data/ArenaStonekeepWhole.json",
+            "data/Map015.json",
+            "doc/BACKLOG_M02.md",
+            "doc/STONEKEEP_OBJETOS_RESIDUAIS_M02.md",
+            "doc/STONEKEEP_PROXIMO_RECORTE_M02.md",
+            "doc/evidencias/m02-stonekeep-text4/checks.json",
+            "doc/evidencias/m02-stonekeep-text4/origem.json",
+            "doc/evidencias/m02-stonekeep-text4/reconstrucao.json",
+            "doc/evidencias/m02-stonekeep-text4/text4/mensagem-text4.png",
+            "doc/evidencias/m02-stonekeep-text4/text4/progresso.json",
+            "doc/evidencias/m02-stonekeep-text4/text4/resultado-entries.json",
+            "doc/evidencias/m02-stonekeep-text4/text4/resultado-lifecycle.json"
+          ],
+          "omitted": 6,
+          "sha256": "73d371fc788e306d650c01a8c5d14f38ffccadd9eb192270e892c08403dee017"
+        },
+        "outsideScope": 0
+      },
+      "status": "pass"
+    },
+    {
+      "id": "protected.files",
+      "required": true,
+      "observed": {
+        "filesCompared": 811,
+        "method": "Raw Git tree diff for unchanged blobs; byte comparison for changed protected files"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "protected.fields",
+      "required": true,
+      "observed": {
+        "fieldsCompared": 58
+      },
+      "status": "pass"
+    },
+    {
+      "id": "assets",
+      "required": false,
+      "status": "not_declared"
+    },
+    {
+      "id": "counts",
+      "required": true,
+      "observed": {
+        "countsCompared": 5
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.0",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/feature/m02-stonekeep-wardrobe-oclusao-v02",
+        "commit": "d6cd4369bfb8e5bf19213b59db097a71d4b5166c",
+        "ancestor": false,
+        "contentPaths": [
+          "art/candidates/stonekeep-wardrobe-v01/**",
+          "tools/prototypes/stonekeep-object.js"
+        ],
+        "filesCompared": 0,
+        "emptyPathsVerifiedAbsent": true,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.1",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/review/hammerfell39-visuais-combinados",
+        "commit": "84c7507d817b5296eb579270bf4b4d42fee86aca",
+        "ancestor": false,
+        "contentPaths": [
+          "data/Tilesets.json",
+          "js/plugins/Arena_HammerfellDungeon39.js",
+          "img/characters/!$Arena_Hammerfell39_Column_V01.png",
+          "img/characters/!$Arena_Hammerfell39_Roots1_V01.png",
+          "img/characters/!$Arena_Hammerfell39_Roots2_V01.png",
+          "img/characters/!$Arena_Hammerfell39_StairUp_V01.png",
+          "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png"
+        ],
+        "filesCompared": 2,
+        "emptyPathsVerifiedAbsent": false,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.2",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/feature/qualidade-mapa-mundial-selecao",
+        "commit": "b32de9eb5ec68d6d954798f2f899488b27b5898e",
+        "ancestor": false,
+        "contentPaths": [
+          "js/plugins/Arena_WorldMap.js"
+        ],
+        "filesCompared": 1,
+        "emptyPathsVerifiedAbsent": false,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.3",
+      "required": true,
+      "observed": {
+        "ref": "origin/feature/qualidade-aranha-geracoes",
+        "commit": "899b71a77cdd940ae0baa44f8945f84d47a30c97",
+        "ancestor": false,
+        "contentPaths": [
+          "img/enemies/Arena_Combat_spider_v01.png",
+          "art/candidates/aranha-geracoes/**"
+        ],
+        "filesCompared": 1,
+        "emptyPathsVerifiedAbsent": false,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "pages.local-declaration",
+      "required": true,
+      "observed": {
+        "version": "mq02-test-42bd59e",
+        "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+        "manifestSha256": "9d3d2ce72474c2f2b38e08e4d82c5323de52b1c8cbfcf7e52ffe84971f9d33ec",
+        "publicationVerified": false
+      },
+      "status": "pass"
+    },
+    {
+      "id": "pages.online",
+      "required": false,
+      "status": "not_executed",
+      "issue": "Local declaration only; publication not queried"
+    }
+  ],
+  "manualTests": [
+    {
+      "id": "integrated-M02",
+      "status": "deferred"
+    },
+    {
+      "id": "M02-BAL",
+      "status": "pending"
+    },
+    {
+      "id": "pilot-manual-balance",
+      "status": "pending"
+    },
+    {
+      "id": "WARDROBE-niches",
+      "status": "pending"
+    }
+  ],
+  "notExecuted": [
+    "Browser/gameplay/sprite ordering",
+    "Reconstruction/determinism of generators",
+    "Save/load and personal/browser storage",
+    "Original-source fidelity and balance",
+    "Public Pages publication",
+    "Remote freshness: no fetch performed"
+  ],
+  "limits": [
+    "Contract-scoped static verification only; not milestone or manual approval",
+    "Proposal ancestry and declared-path equality do not rule out copies elsewhere"
+  ]
+}

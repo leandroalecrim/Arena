@@ -1,0 +1,425 @@
+{
+  "base": "fd545f629fac4d16a47afb5c943dabc93a24efbd",
+  "phase": "entries",
+  "browser": "159.0.8154.113",
+  "index": 4,
+  "event": 978,
+  "original": [
+    56,
+    40
+  ],
+  "position": [
+    102,
+    123
+  ],
+  "entries": [
+    {
+      "direction": 2,
+      "from": [
+        102,
+        122
+      ],
+      "target": [
+        102,
+        123
+      ],
+      "positioning": "technical fixture at adjacent cell",
+      "entry": "real keyboard/native move and message interpreter",
+      "idleNativeUpdates": 12
+    },
+    {
+      "direction": 4,
+      "from": [
+        103,
+        123
+      ],
+      "target": [
+        102,
+        123
+      ],
+      "positioning": "technical fixture at adjacent cell",
+      "entry": "real keyboard/native move and message interpreter",
+      "idleNativeUpdates": 12
+    },
+    {
+      "direction": 6,
+      "from": [
+        101,
+        123
+      ],
+      "target": [
+        102,
+        123
+      ],
+      "positioning": "technical fixture at adjacent cell",
+      "entry": "real keyboard/native move and message interpreter",
+      "idleNativeUpdates": 12
+    },
+    {
+      "direction": 8,
+      "from": [
+        102,
+        124
+      ],
+      "target": [
+        102,
+        123
+      ],
+      "positioning": "technical fixture at adjacent cell",
+      "entry": "real keyboard/native move and message interpreter",
+      "idleNativeUpdates": 12
+    }
+  ],
+  "idleObservations": [
+    {
+      "start": {
+        "updates": 46,
+        "frame": 4
+      },
+      "finish": {
+        "updates": 91,
+        "frame": 7,
+        "position": [
+          102,
+          122
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 0
+    },
+    {
+      "start": {
+        "updates": 481,
+        "frame": 33
+      },
+      "finish": {
+        "updates": 526,
+        "frame": 36,
+        "position": [
+          102,
+          123
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 1
+    },
+    {
+      "start": {
+        "updates": 901,
+        "frame": 61
+      },
+      "finish": {
+        "updates": 946,
+        "frame": 64,
+        "position": [
+          102,
+          123
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 2
+    },
+    {
+      "start": {
+        "updates": 1321,
+        "frame": 89
+      },
+      "finish": {
+        "updates": 1366,
+        "frame": 92,
+        "position": [
+          102,
+          123
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 3
+    },
+    {
+      "start": {
+        "updates": 1741,
+        "frame": 117
+      },
+      "finish": {
+        "updates": 1786,
+        "frame": 120,
+        "position": [
+          102,
+          123
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 4
+    },
+    {
+      "start": {
+        "updates": 1951,
+        "frame": 131
+      },
+      "finish": {
+        "updates": 1996,
+        "frame": 134,
+        "position": [
+          103,
+          123
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 4
+    },
+    {
+      "start": {
+        "updates": 2326,
+        "frame": 156
+      },
+      "finish": {
+        "updates": 2371,
+        "frame": 159,
+        "position": [
+          102,
+          123
+        ]
+      },
+      "minimumNativeUpdates": 12,
+      "expectedDisplays": 5
+    }
+  ],
+  "layout": [
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+          "width": 588
+        },
+        {
+          "text": "o palácio estão perdidos. Nós, os últimos",
+          "width": 574
+        },
+        {
+          "text": "sobreviventes da corte de Stonekeep, seguimos",
+          "width": 630
+        },
+        {
+          "text": "para o sul pelas cavernas dos goblins.’",
+          "width": 546
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+          "width": 588
+        },
+        {
+          "text": "o palácio estão perdidos. Nós, os últimos",
+          "width": 574
+        },
+        {
+          "text": "sobreviventes da corte de Stonekeep, seguimos",
+          "width": 630
+        },
+        {
+          "text": "para o sul pelas cavernas dos goblins.’",
+          "width": 546
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+          "width": 588
+        },
+        {
+          "text": "o palácio estão perdidos. Nós, os últimos",
+          "width": 574
+        },
+        {
+          "text": "sobreviventes da corte de Stonekeep, seguimos",
+          "width": 630
+        },
+        {
+          "text": "para o sul pelas cavernas dos goblins.’",
+          "width": 546
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+          "width": 588
+        },
+        {
+          "text": "o palácio estão perdidos. Nós, os últimos",
+          "width": 574
+        },
+        {
+          "text": "sobreviventes da corte de Stonekeep, seguimos",
+          "width": 630
+        },
+        {
+          "text": "para o sul pelas cavernas dos goblins.’",
+          "width": 546
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    },
+    {
+      "game": [
+        816,
+        624
+      ],
+      "viewport": [
+        1080,
+        850
+      ],
+      "window": {
+        "x": 0,
+        "y": 444,
+        "width": 816,
+        "height": 180
+      },
+      "available": 780,
+      "rows": [
+        {
+          "text": "Uma placa antiga e desbotada diz: ‘O rei e",
+          "width": 588
+        },
+        {
+          "text": "o palácio estão perdidos. Nós, os últimos",
+          "width": 574
+        },
+        {
+          "text": "sobreviventes da corte de Stonekeep, seguimos",
+          "width": 630
+        },
+        {
+          "text": "para o sul pelas cavernas dos goblins.’",
+          "width": 546
+        }
+      ],
+      "lineHeight": 36,
+      "contentsHeight": 144
+    }
+  ],
+  "treasures": [],
+  "regressions": [],
+  "checks": [
+    "Native exit/east and return/west re-displays once; stationary/closed-window updates do not repeat"
+  ],
+  "totalDisplays": 5,
+  "nativeObservations": [
+    {
+      "frame": 15,
+      "map": 15,
+      "position": [
+        102,
+        123
+      ]
+    },
+    {
+      "frame": 44,
+      "map": 15,
+      "position": [
+        102,
+        123
+      ]
+    },
+    {
+      "frame": 72,
+      "map": 15,
+      "position": [
+        102,
+        123
+      ]
+    },
+    {
+      "frame": 100,
+      "map": 15,
+      "position": [
+        102,
+        123
+      ]
+    },
+    {
+      "frame": 139,
+      "map": 15,
+      "position": [
+        102,
+        123
+      ]
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "limits": "Disposable incognito campaign fixtures/slots31-34; patrols paused. Positioning and direct transfer are technical preparation, not a legitimate full campaign route. Entries/out-and-back use real keys/native movement. Old save is a synthetic event-array fixture, not historical/personal. No original execution, full campaign/manual/balance or spell effect test."
+}
