@@ -1,0 +1,196 @@
+{
+  "base": "c9a59dbda5f410edd6157e3f2eb23ab87669150a",
+  "status": "technical_pass",
+  "text2IntegratedExactlyPreserved": true,
+  "text3PlannedExactlyPreserved": true,
+  "text4References": 9,
+  "selected": [
+    56,
+    40
+  ],
+  "projected": [
+    102,
+    123
+  ],
+  "sourceHashes": {
+    "originalMifSha256Inherited": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+    "cache": {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\m02-objects\\39699021.MIF-1.json",
+      "sha256": "1e8a4501963e8060e4ec770b5f3f35b878c2a5290f94de99cd2eece9e2c32c74"
+    },
+    "inf": {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\m02-objects\\STKEEP1.INF",
+      "sha256": "22650b76e46bf5b9381d99a2c8ca79e52a5dba11014ee70cf3db510bb4606b29"
+    },
+    "textIndex": 4,
+    "text": "An old faded sign reads \"The king and palace are lost. We, the last survivors of the court of Stonekeep, are heading south through the goblins' caves.\"",
+    "allReferences": [
+      [
+        56,
+        40,
+        4,
+        255
+      ],
+      [
+        65,
+        63,
+        4,
+        255
+      ],
+      [
+        39,
+        67,
+        4,
+        255
+      ],
+      [
+        27,
+        58,
+        4,
+        255
+      ],
+      [
+        66,
+        71,
+        4,
+        255
+      ],
+      [
+        12,
+        49,
+        4,
+        255
+      ],
+      [
+        8,
+        22,
+        4,
+        255
+      ],
+      [
+        17,
+        13,
+        4,
+        255
+      ],
+      [
+        26,
+        20,
+        4,
+        255
+      ]
+    ],
+    "selected": [
+      56,
+      40
+    ],
+    "trigger": [
+      56,
+      40,
+      4,
+      255
+    ],
+    "triggerOrdinalZeroBased": 12,
+    "map1": 0,
+    "flor": 512
+  },
+  "limits": "Static source/registration/lexical checks; semantic comparison and prioritization are human decisions. No browser, saves, generator, extraction, original execution or online Pages.",
+  "selection": {
+    "families": [
+      {
+        "resource": "NFOUNT1D.DFA",
+        "count": 1,
+        "registered": 0
+      },
+      {
+        "resource": "NCOLUMN1.IMG",
+        "count": 8,
+        "registered": 0
+      },
+      {
+        "resource": "WARDROBE.IMG",
+        "count": 14,
+        "registered": 0
+      }
+    ],
+    "decorations": 90,
+    "sourceDecorations": 194,
+    "unrepresented": 104,
+    "environmentTexts": [
+      {
+        "id": "stonekeep.ambient.text1.mif20.42",
+        "eventId": 974,
+        "original": [
+          20,
+          42
+        ],
+        "position": [
+          210,
+          129
+        ],
+        "textIndex": 1,
+        "soundIndex": 255,
+        "activation": "playerTouchOnceSelfSwitchA"
+      },
+      {
+        "id": "stonekeep.ambient.text0.mif30.42",
+        "eventId": 975,
+        "original": [
+          30,
+          42
+        ],
+        "position": [
+          180,
+          129
+        ],
+        "textIndex": 0,
+        "soundIndex": 255,
+        "activation": "playerTouchEveryEntry"
+      },
+      {
+        "id": "stonekeep.ambient.text2.mif63.70",
+        "eventId": 976,
+        "original": [
+          63,
+          70
+        ],
+        "position": [
+          81,
+          213
+        ],
+        "textIndex": 2,
+        "soundIndex": 255,
+        "activation": "playerTouchEveryEntry"
+      },
+      {
+        "id": "stonekeep.ambient.text3.mif36.51",
+        "eventId": 977,
+        "original": [
+          36,
+          51
+        ],
+        "position": [
+          162,
+          156
+        ],
+        "textIndex": 3,
+        "soundIndex": 255,
+        "activation": "playerTouchEveryEntry"
+      }
+    ],
+    "sourceTextReferencesRemaining": 26,
+    "soundReferencesRemaining": 24,
+    "reuseCandidate": {
+      "file": "img/characters/!$Arena_Rihad_Fountain_Reuse_V01.png",
+      "sha256": "ac65be9c6c34810d47b2df07ec77ed9d0078086d5b8da8f90f8c1374d6d7389b",
+      "width": 288,
+      "height": 576,
+      "approval": "Not inferred from availability; Stonekeep reuse/fit not approved by this query"
+    }
+  },
+  "relativeLinks": {
+    "checked": 269,
+    "missing": []
+  },
+  "verifier": "technical_pass"
+}
