@@ -1,0 +1,50 @@
+{
+  "status": "pass",
+  "method": "Independent checks of simple name/description mapping and local paths; NOT replacement for PyYAML validator",
+  "skillSha256": "bc432e814a416c455a654299ff44dbfb2df039d34baa932dce7adbd547687ded",
+  "links": [
+    {
+      "from": ".agents/skills/arena-revisar-entrega/SKILL.md",
+      "target": "../../../doc/INICIO_NO_CODEX.md"
+    },
+    {
+      "from": ".agents/skills/arena-revisar-entrega/SKILL.md",
+      "target": "../../../doc/DESENVOLVIMENTO_E_VERSIONAMENTO.md"
+    },
+    {
+      "from": ".agents/skills/arena-revisar-entrega/SKILL.md",
+      "target": "../../../doc/VERIFICADOR_LOCAL_DE_ENTREGAS.md"
+    },
+    {
+      "from": "doc/SKILL_REVISAO_ENTREGAS.md",
+      "target": "../.agents/skills/arena-revisar-entrega/SKILL.md"
+    },
+    {
+      "from": "doc/SKILL_REVISAO_ENTREGAS.md",
+      "target": "VERIFICADOR_LOCAL_DE_ENTREGAS.md"
+    },
+    {
+      "from": "doc/SKILL_REVISAO_ENTREGAS.md",
+      "target": "evidencias/verificador-entregas-v1/testes.json"
+    },
+    {
+      "from": "doc/SKILL_REVISAO_ENTREGAS.md",
+      "target": "../tools/delivery-contracts/arena-skill-revisao-entregas.json"
+    },
+    {
+      "from": "doc/SKILL_REVISAO_ENTREGAS.md",
+      "target": "evidencias/skill-revisao-entregas/estrutura.json"
+    },
+    {
+      "from": "doc/SKILL_REVISAO_ENTREGAS.md",
+      "target": "evidencias/skill-revisao-entregas/demonstracao.json"
+    },
+    {
+      "from": "doc/SKILL_REVISAO_ENTREGAS.md",
+      "target": "evidencias/skill-revisao-entregas/proposta-pendente.json"
+    }
+  ],
+  "officialValidator": "attempted; blocked before validation by missing PyYAML",
+  "hostDiscovery": "not tested in already open session",
+  "browserOrCampaignTests": 0
+}
