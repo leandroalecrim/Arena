@@ -187,5 +187,10 @@
       "height": 576,
       "approval": "Not inferred from availability; Stonekeep reuse/fit not approved by this query"
     }
-  }
+  },
+  "relativeLinks": {
+    "checked": 269,
+    "missing": []
+  },
+  "verifier": "technical_pass"
 }
