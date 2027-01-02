@@ -87,3 +87,7 @@ Snapshots de conteúdo/mtime antes e depois demonstram preservação das fontes 
 A fixture mínima e os relatórios externos `D:\RPG Maker MV\delivery-verifier-reports\v1-*` ficam identificados no resultado focal para reprodução/inspeção; não são ambiente de campanha ou caches originais. Retenção: preservar durante revisão da v1; retirada posterior exige conferir seus consumidores. Nenhuma limpeza geral ou automática é instalada. A worktree integrada da ferramenta pode ser retirada após auditoria de conteúdo único, referências, ignorados e consumidores, mantendo branch, commits e evidências.
 
 Esta entrega não altera runtime, assets, regras ou saves. WARDROBE permanece sem distribuição, nichos pendentes e transparência aprovada; propostas visuais e seleção do mapa mundial continuam separadas. Testes integrados e M02-BAL continuam pendentes. Pages, tags/releases e fechamento de Stonekeep/M02 permanecem fora do escopo.
+
+## Skill de revisão do projeto
+
+O fluxo de revisão assistida está em [.agents/skills/arena-revisar-entrega/SKILL.md](../.agents/skills/arena-revisar-entrega/SKILL.md). Ele referencia este procedimento, sem substituir contratos ou autorizar integração. [Descoberta, validação e demonstração](SKILL_REVISAO_ENTREGAS.md).
