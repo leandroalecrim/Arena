@@ -8,7 +8,7 @@
     "tools/delivery-contracts/m02-stonekeep-text4-implementacao.json",
     "data/Map015.json",
     "data/ArenaStonekeepWhole.json",
-    "doc/STONEKEEP_TEXT3_PLANEJAMENTO.md",
+    "doc/STONEKEEP_PROXIMO_RECORTE_M02.md",
     "doc/BACKLOG_M02.md",
     "doc/STONEKEEP_OBJETOS_RESIDUAIS_M02.md",
     "doc/evidencias/m02-stonekeep-text4/**"
@@ -120,7 +120,8 @@
     "doc/evidencias/stonekeep-text2-delimitacao/**",
     "doc/mapas/STONEKEEP_TEXT2_M02.json",
     "tools/check-stonekeep-text2-plan.cjs",
-    "doc/mapas/STONEKEEP_TEXT3_M02.json"
+    "doc/mapas/STONEKEEP_TEXT3_M02.json",
+    "doc/STONEKEEP_TEXT3_PLANEJAMENTO.md"
   ],
   "proposals": [
     {

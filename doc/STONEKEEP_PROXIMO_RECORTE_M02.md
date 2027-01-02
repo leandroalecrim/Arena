@@ -1,5 +1,22 @@
 # M02-04 — seleção residual após TEXT3
 
+## Estado vigente — TEXT4 aprovado em MIF(56,40)
+
+Base develop `fd545f629fac4d16a47afb5c943dabc93a24efbd`, feature `feature/m02-stonekeep-text4`. Aprovação explícita do responsável: tradução histórica e contrato independente de porta/coleta/progressão. Evento978, Map015(102,123), um ponto invisível por entrada legítima, repetível somente após sair/voltar. Sem persistência, self-switch, flag, recibo, ação por botão, placa física, som, recompensa, destino ou mudança de diário. Não é ordem atual ao jogador nem rota obrigatória. Gatilho/frequência são adaptações aprovadas; não observados no original.
+
+[Texto aprovado/cadastro](mapas/STONEKEEP_TEXT4_M02.json): quatro linhas preservando integralmente a citação. Reuso do gerador/consumidor nativo de TEXT0/TEXT2/TEXT3, sem alteração do runtime JavaScript; TEXT1 continua uma vez/save. Porta153–161, encontro344, todas as camadas e978slots anteriores preservados. As outras oito referências TEXT4 não foram portadas. Restam25textos +24sons sem port nominal;180encontros,70portas,22tesouros,seis refúgios e90adereços mantidos.
+
+[Origem](evidencias/m02-stonekeep-text4/origem.json), [reconstrução](evidencias/m02-stonekeep-text4/reconstrucao.json), [runner](evidencias/m02-stonekeep-text4/text4/resultado.json) e [verificador](evidencias/m02-stonekeep-text4/verifier.json). Comandos: `ARENA_TEXT_INDEX=4 node tools/test-stonekeep-text0.cjs`; `node tools/check-stonekeep-text2-plan.cjs --text-index 4 --ref fd545f6 --cache-root "D:/RPG Maker MV/Projects/Arena/tmp" --json`; `node tools/verify-delivery.cjs --base fd545f6 --delivery HEAD --contract tools/delivery-contracts/m02-stonekeep-text4-implementacao.json --format text`.
+
+Estados representativos preparados tecnicamente: porta próxima fechada/MQ02=40/sem coleta versus aberta/MQ02=100/recibos829–830 pela API existente. Snapshots são comparados depois da preparação, não contra o estado de quest anterior. Entradas são por teclado/motor nativo; posicionamento/quest/recibos/porta são fixtures. Não demonstra todas as combinações nem percurso de campanha. Regressões focais de TEXT0/2/3 repetíveis e TEXT1 uma vez/save no mesmo runner; históricos completos não repetidos. Sem saves pessoais, emulador, bateria ampla ou inferência de aprovação manual.
+
+Uma worktree, servidor/contexto Chrome efêmeros; somente evidências selecionadas versionadas, sem cópias completas por caso ou caches novos. Aplicar retenção do checkout integrado após publicação/auditoria. Próximo recorte recomendado, não iniciado: comparar referência e asset ativo de NFOUNT1D em MIF(39,30), delimitando reuso/protótipo antes de distribuir ou gerar arte. Não continuar a sequência TEXT automaticamente. Pages `mq02-test-42bd59e` congelado; propostas/seleção mundial separadas; WARDROBE/nichos pendentes; testes manuais integrados e M02-BAL adiados. Sem deploy/tag/release ou fechamento de marco.
+
+## Histórico anterior à aprovação de TEXT4
+
+A seleção/contratos propostos abaixo pertencem à base anterior; a situação atual desta referência é a registrada acima.
+
+
 Base develop **`c9a59dbda5f410edd6157e3f2eb23ab87669150a`**, main correspondente `faac964`; feature `feature/m02-stonekeep-selecao-residual`. Escopo prévio fixado em `63d0ddf`. Somente seleção/conferência/delimitação, sem implementação, reserva de IDs, reconstrução, navegador ou produção de arte.
 
 ## Estado efetivamente conferido

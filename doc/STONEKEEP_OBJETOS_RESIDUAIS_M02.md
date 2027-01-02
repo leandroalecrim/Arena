@@ -1,5 +1,10 @@
 # Stonekeep — revisão residual de objetos e interações
 
+## TEXT4 integrado — uma referência
+
+Evento978 em MIF(56,40) → Map015(102,123), contrato/tradução aprovados e independentes de porta/coleta/progressão. Mensagem histórica por entrada, repetível após sair/voltar, sem persistência ou efeitos. Outras oito referências não portadas; demais contratos ambientais preservados. Restam25textos +24sons sem port nominal; contagens físicas/funcionais inalteradas. [Implementação, automação, fixtures e limites](STONEKEEP_PROXIMO_RECORTE_M02.md#estado-vigente--text4-aprovado-em-mif5640). Próximo recorte recomendado: comparação de reuso NFOUNT1D, sem iniciar produção/distribuição. Pages congelado, propostas separadas, WARDROBE pendente e testes manuais/M02-BAL adiados.
+
+
 ## Seleção residual vigente — aviso local, sem implementação
 
 Base develop `c9a59db`; [comparação de cinco pendências e delimitação](STONEKEEP_PROXIMO_RECORTE_M02.md). Selecionada somente TEXT4 em MIF(56,40) → Map015(102,123): aviso histórico dos sobreviventes da corte rumo ao sul, com informação distinta dos textos já disponíveis. A escolha compara também ocorrências restantes de TEXT2/TEXT3, reuso condicional de NFOUNT1D, asset de NCOLUMN1 e WARDROBE fisicamente pendente; não decorre automaticamente do próximo índice.
